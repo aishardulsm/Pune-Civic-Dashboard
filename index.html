@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pune Civic Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Devanagari:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#1B2A4A;
+    --ink-2:#26385E;
+    --paper:#EFEBE0;
+    --paper-2:#E4DFCF;
+    --paper-3:#F6F3EA;
+    --seal:#A63D2F;
+    --gold:#9C6F1E;
+    --sage:#3F5E42;
+    --grey:#6B6A5E;
+    --line:#C9C2AC;
+    --line-dark:#3A4C74;
+  }
+
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'IBM Plex Sans','IBM Plex Sans Devanagari',sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  h1,h2,h3{font-family:'Zilla Slab',serif;margin:0;font-weight:600;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  a{color:inherit;}
+  button,select{font:inherit;}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 32px;}
+
+  /* NAV */
+  .nav{background:var(--ink);color:var(--paper);}
+  .nav .wrap{
+    display:flex;align-items:center;justify-content:space-between;
+    padding-top:20px;padding-bottom:20px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;}
+  .brand-mark{
+    width:34px;height:34px;border-radius:50%;
+    border:1.5px solid var(--paper);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.4px;
+    flex-shrink:0;
+  }
+  .brand-name{
+    font-family:'Zilla Slab',serif;font-weight:600;font-size:20px;
+    letter-spacing:.2px;
+  }
+  .brand-name .devanagari{
+    font-family:'IBM Plex Sans Devanagari',sans-serif;
+    font-weight:500;opacity:.85;font-size:15px;margin-left:8px;
+  }
+  .nav-links{display:flex;gap:28px;font-size:14px;}
+  .nav-links a{
+    text-decoration:none;opacity:.85;border-bottom:1px solid transparent;
+    padding-bottom:2px;
+  }
+  .nav-links a:hover{opacity:1;border-bottom-color:var(--paper);}
+
+  /* HERO */
+  .hero{
+    background:var(--ink);color:var(--paper);
+    padding:64px 0 72px;
+    background-image:radial-gradient(circle at 92% 8%,rgba(239,235,224,.05),transparent 45%);
+  }
+  .hero-eyebrow{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;
+    letter-spacing:1.5px;text-transform:uppercase;
+    color:#B9C3D9;margin-bottom:18px;
+  }
+  .hero h1{font-size:44px;line-height:1.18;font-weight:600;max-width:820px;}
+  .hero h1 .accent{color:#E4B36B;}
+  .hero p.sub{
+    font-size:17px;line-height:1.6;color:#C7CEDF;
+    max-width:680px;margin:18px 0 30px;font-weight:400;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:38px;}
+  .chip{
+    font-size:13px;padding:10px 16px;border-radius:20px;
+    border:1px solid #9AA6C0;color:#F3EDE2;background:rgba(255,255,255,.06);
+    font-family:'IBM Plex Mono',monospace;font-weight:500;
+    cursor:pointer;transition:all .15s ease;
+  }
+  .chip:hover{border-color:#F3EDE2;background:#F3EDE2;color:var(--ink);}
+  .chip.active{border-color:#F3EDE2;background:#F3EDE2;color:var(--ink);}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:46px;}
+  .btn{
+    display:inline-block;padding:12px 22px;border-radius:3px;font-size:14px;
+    font-weight:500;text-decoration:none;font-family:'IBM Plex Sans',sans-serif;
+    cursor:pointer;
+  }
+  .btn-primary{background:var(--paper);color:var(--ink);}
+  .btn-ghost{border:1px solid var(--line-dark);color:var(--paper);background:transparent;}
+  .stat-strip{
+    display:grid;grid-template-columns:repeat(4,1fr);
+    border-top:1px solid var(--line-dark);padding-top:28px;gap:16px;
+  }
+  .stat .n{
+    font-family:'Zilla Slab',serif;font-size:30px;font-weight:600;color:var(--paper);
+  }
+  .stat .l{font-size:12px;color:#9AA6C0;margin-top:4px;}
+
+  /* SECTIONS */
+  .section{padding:56px 0;}
+  .section-head{
+    display:flex;align-items:baseline;justify-content:space-between;
+    margin-bottom:28px;border-bottom:1px solid var(--line);padding-bottom:16px;
+  }
+  .section-eyebrow{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--seal);
+    letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;
+  }
+  .section-head h2{font-size:26px;}
+  .section-head .desc{
+    font-size:14px;color:var(--grey);max-width:360px;text-align:right;
+  }
+
+  /* WARDS */
+  .ward-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+  .ward-card{
+    background:var(--paper-3);border:1px solid var(--line);
+    padding:18px;position:relative;text-decoration:none;color:var(--ink);
+    transition:border-color .15s ease,transform .15s ease;
+    cursor:pointer;
+  }
+  .ward-card:hover{border-color:var(--ink);transform:translateY(-1px);}
+  .ward-card.active{border-color:var(--seal);border-width:2px;}
+  .ward-card.disabled{opacity:.55;cursor:pointer;}
+  .ward-card.disabled:hover{transform:none;}
+  .ward-num{font-family:'Zilla Slab',serif;font-size:26px;font-weight:600;}
+  .ward-name{font-size:13px;color:var(--grey);margin-top:2px;min-height:32px;}
+  .ward-stamp{
+    position:absolute;top:14px;right:14px;width:46px;height:46px;
+    border-radius:50%;border:1.5px solid var(--seal);color:var(--seal);
+    display:flex;align-items:center;justify-content:center;flex-direction:column;
+    transform:rotate(-8deg);font-family:'IBM Plex Mono',monospace;
+  }
+  .ward-card.disabled .ward-stamp{border-color:var(--grey);color:var(--grey);}
+  .ward-stamp .cnt{font-size:15px;font-weight:500;line-height:1;}
+  .ward-stamp .lbl{
+    font-size:7px;letter-spacing:.5px;text-transform:uppercase;
+    line-height:1;margin-top:1px;
+  }
+  .ward-member{
+    font-size:12px;color:var(--grey);margin-top:14px;
+    border-top:1px solid var(--line);padding-top:10px;
+    display:flex;justify-content:space-between;align-items:center;gap:8px;
+  }
+  .party-tag{
+    font-family:'IBM Plex Mono',monospace;font-size:10px;
+    padding:2px 6px;border-radius:2px;flex-shrink:0;
+  }
+  .party-BJP{background:#F1E4D8;color:var(--gold);}
+  .party-NCP{background:#E2E9DE;color:var(--sage);}
+  .party-INC{background:#E9DCE0;color:var(--seal);}
+  .party-mixed{background:var(--paper-2);color:var(--grey);}
+
+  /* FEATURE / CATEGORY CARDS */
+  .feature-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+    background:var(--line);border:1px solid var(--line);
+  }
+  .feature-card{background:var(--paper);padding:24px 20px;}
+  .feature-num{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;
+    color:var(--gold);margin-bottom:14px;
+  }
+  .feature-card h3{font-size:17px;margin-bottom:8px;}
+  .feature-card h3 .mr{
+    display:block;font-family:'IBM Plex Sans Devanagari',sans-serif;
+    font-size:13px;font-weight:500;color:var(--grey);margin-top:3px;
+  }
+  .feature-card p{font-size:13px;color:var(--grey);line-height:1.55;margin:0;}
+
+  /* WARD DETAIL */
+  #wardDetail{display:none;background:var(--ink);color:var(--paper);}
+  #wardDetail.show{display:block;}
+  .detail-wrap{padding-top:42px;padding-bottom:46px;}
+  .detail-head{
+    display:flex;justify-content:space-between;align-items:flex-start;
+    gap:20px;border-bottom:1px solid var(--line-dark);padding-bottom:20px;
+    margin-bottom:24px;
+  }
+  .detail-head h2{color:var(--paper);font-size:30px;}
+  .detail-meta{font-size:13px;color:#9AA6C0;margin-top:6px;}
+  .close-btn{
+    background:none;border:1px solid var(--line-dark);color:var(--paper);
+    padding:7px 12px;font-size:12px;cursor:pointer;white-space:nowrap;
+  }
+  .close-btn:hover{border-color:var(--paper);}
+
+  /* TIME / CATEGORY NAVIGATION */
+  .filter-bar{
+    display:grid;grid-template-columns:1fr 1fr 1.4fr;
+    gap:12px;margin-bottom:26px;
+  }
+  .filter-group label{
+    display:block;font-family:'IBM Plex Mono',monospace;
+    font-size:10px;letter-spacing:.8px;text-transform:uppercase;
+    color:#9AA6C0;margin-bottom:7px;
+  }
+  .filter-group select{
+    width:100%;background:#243758;color:var(--paper);
+    border:1px solid var(--line-dark);padding:10px 12px;
+    border-radius:2px;outline:none;
+  }
+  .filter-group select:focus{border-color:#9AA6C0;}
+
+  .category-tabs{
+    display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;
+  }
+  .category-tab{
+    border:1px solid var(--line-dark);background:transparent;
+    color:#C7CEDF;padding:7px 11px;border-radius:18px;
+    cursor:pointer;font-size:12px;
+  }
+  .category-tab:hover{border-color:#9AA6C0;color:var(--paper);}
+  .category-tab.active{background:var(--paper);color:var(--ink);border-color:var(--paper);}
+  .category-tab .mr{
+    font-family:'IBM Plex Sans Devanagari',sans-serif;
+    font-size:11px;margin-left:3px;
+  }
+
+  .detail-summary{
+    display:flex;justify-content:space-between;align-items:baseline;
+    gap:20px;margin-bottom:12px;
+  }
+  .detail-summary h3{font-size:18px;color:var(--paper);}
+  .detail-summary .count{font-size:11px;color:#9AA6C0;font-family:'IBM Plex Mono',monospace;}
+
+  .item-card{
+    background:#243758;padding:18px 20px;margin-bottom:12px;
+    border-left:2px solid transparent;
+  }
+  .item-card:hover{border-left-color:#E4B36B;}
+  .item-top{
+    display:flex;justify-content:space-between;align-items:flex-start;
+    gap:16px;margin-bottom:8px;
+  }
+  .item-subj{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#E4B36B;}
+  .item-date{font-size:11px;color:#9AA6C0;text-align:right;}
+  .item-desc{
+    font-size:14px;line-height:1.65;color:#E2E6EE;margin-bottom:10px;
+  }
+  .item-category{
+    display:inline-flex;align-items:center;gap:5px;
+    font-family:'IBM Plex Mono',monospace;font-size:10px;
+    padding:4px 8px;border:1px solid #4A5B7D;
+    color:#DCE2EE;border-radius:12px;margin-bottom:12px;
+  }
+  .item-category .mr{
+    font-family:'IBM Plex Sans Devanagari',sans-serif;
+    font-size:10px;
+  }
+  .item-foot{
+    display:flex;flex-wrap:wrap;gap:16px;font-size:11px;color:#9AA6C0;
+    border-top:1px solid var(--line-dark);padding-top:10px;
+  }
+  .item-foot .mono{color:#C7CEDF;}
+  .item-foot b{color:#E2E6EE;font-weight:500;}
+  .empty-detail{
+    border:1px dashed var(--line-dark);padding:28px;text-align:center;
+    color:#9AA6C0;font-size:13px;
+  }
+
+  /* RECENT FEED */
+  .feed-item{
+    display:grid;grid-template-columns:90px 1fr 130px;gap:18px;
+    padding:18px 0;border-bottom:1px solid var(--line);align-items:start;
+  }
+  .feed-item:last-child{border-bottom:none;}
+  .feed-code{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;
+    color:var(--grey);padding-top:2px;
+  }
+  .feed-desc{font-size:14px;line-height:1.55;}
+  .feed-desc .ward-tag{
+    font-family:'IBM Plex Mono',monospace;font-size:11px;
+    background:var(--paper-2);padding:2px 6px;border-radius:2px;margin-right:8px;
+  }
+  .feed-meta{font-size:11px;color:var(--grey);margin-top:6px;}
+  .feed-category{
+    display:inline-block;font-family:'IBM Plex Mono',monospace;
+    font-size:9px;color:var(--seal);margin-left:8px;
+  }
+  .status{
+    justify-self:end;font-size:11px;padding:4px 10px;border-radius:20px;
+    font-family:'IBM Plex Mono',monospace;text-align:center;height:fit-content;
+  }
+  .status-approved{background:#E2E9DE;color:var(--sage);}
+  .status-deferred{background:#F1E4D8;color:var(--gold);}
+  .status-tendered{background:#E0E5EE;color:var(--ink-2);}
+  .status-other{background:var(--paper-2);color:var(--grey);}
+
+  /* NOTE */
+  .flag-box{
+    background:var(--paper-3);border-left:3px solid var(--seal);
+    padding:22px 26px;display:flex;gap:20px;align-items:flex-start;
+  }
+  .flag-badge{
+    font-family:'IBM Plex Mono',monospace;font-size:10px;color:#fff;
+    background:var(--seal);padding:4px 8px;letter-spacing:.5px;
+    text-transform:uppercase;flex-shrink:0;margin-top:4px;
+  }
+  .flag-box h3{font-size:17px;margin-bottom:8px;}
+  .flag-box p{font-size:14px;line-height:1.6;color:var(--grey);margin:0;}
+
+  /* FOOTER */
+  footer{
+    background:var(--ink);color:#9AA6C0;padding:44px 0 32px;margin-top:20px;
+  }
+  footer .cols{
+    display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;margin-bottom:32px;
+  }
+  footer h4{
+    font-family:'IBM Plex Sans',sans-serif;color:var(--paper);font-size:13px;
+    font-weight:500;margin-bottom:12px;text-transform:uppercase;letter-spacing:.5px;
+  }
+  footer p{font-size:13px;line-height:1.6;margin:0 0 8px;}
+  footer a{
+    font-size:13px;text-decoration:none;display:block;margin-bottom:8px;color:#B9C3D9;
+  }
+  footer a:hover{color:var(--paper);}
+  .footer-bottom{
+    border-top:1px solid var(--line-dark);padding-top:20px;font-size:12px;
+    display:flex;justify-content:space-between;gap:20px;
+  }
+
+  .status-note{
+    background:var(--paper-3);border-left:3px solid var(--gold);
+    padding:12px 16px;font-size:12px;color:var(--grey);
+    margin-bottom:24px;line-height:1.5;
+  }
+  .category-link{cursor:pointer;}
+  .category-link:hover{border-color:#F3EDE2;color:var(--ink);background:#F3EDE2;}
+  .feature-card{cursor:pointer;transition:transform .18s ease,border-color .18s ease,background .18s ease;}
+  .feature-card:hover{transform:translateY(-2px);border-color:var(--seal);background:var(--paper-3);}
+  .feature-card.active{border-color:var(--seal);box-shadow:inset 0 3px 0 var(--seal);}
+  .browse-note{
+    background:var(--paper-3);border-left:3px solid var(--seal);
+    padding:12px 16px;font-size:12px;color:var(--grey);margin:0 0 18px;
+  }
+
+
+  @media(max-width:900px){
+    .wrap{padding:0 20px;}
+    .hero h1{font-size:32px;}
+    .stat-strip{grid-template-columns:repeat(2,1fr);}
+    .ward-grid{grid-template-columns:repeat(2,1fr);}
+    .feature-grid{grid-template-columns:repeat(2,1fr);}
+    .filter-bar{grid-template-columns:1fr 1fr;}
+    .filter-group:last-child{grid-column:1 / -1;}
+    footer .cols{grid-template-columns:1fr;}
+    .feed-item{grid-template-columns:1fr;gap:6px;}
+    .status{justify-self:start;}
+    .section-head{flex-direction:column;align-items:flex-start;gap:8px;}
+    .section-head .desc{text-align:left;}
+  }
+
+  @media(max-width:600px){
+    .nav .wrap{align-items:flex-start;gap:16px;}
+    .nav-links{display:none;}
+    .ward-grid{grid-template-columns:1fr;}
+    .feature-grid{grid-template-columns:1fr;}
+    .filter-bar{grid-template-columns:1fr;}
+    .filter-group:last-child{grid-column:auto;}
+    .detail-head{flex-direction:column;}
+    .item-top{flex-direction:column;}
+    .item-date{text-align:left;}
+    .footer-bottom{flex-direction:column;}
+  }
+</style>
+</head>
+
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <div class="brand">
+      <div class="brand-mark">PMC</div>
+      <div class="brand-name">Pune Civic Dashboard<span class="devanagari">पुणे नागरी डॅशबोर्ड</span></div>
+    </div>
+    <div class="nav-links">
+      <a href="#wards">Wards</a>
+      <a href="#track">Categories</a>
+      <a href="#feed">Recent decisions</a>
+      <a href="#sources">Sources</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-eyebrow">Pune Municipal Corporation — civic decision tracker</div>
+    <h1>Pune <span class="accent">Civic</span> Dashboard</h1>
+    <p class="sub">
+      Explore Standing Committee decisions by ward, month and civic subject —
+      from roads and drainage to water supply, parks and waste management.
+      Decisions are organised around the ward they affect.
+    </p>
+
+    <div class="chips">
+      <button class="chip category-link" data-top-category="roads" type="button">रस्ते · Roads</button>
+      <button class="chip category-link" data-top-category="water" type="button">पाणीपुरवठा · Water supply</button>
+      <button class="chip category-link" data-top-category="drainage" type="button">ड्रेनेज · Drainage</button>
+      <button class="chip category-link" data-top-category="parks-recreation" type="button">उद्याने व क्रीडा · Parks & recreation</button>
+      <button class="chip category-link" data-top-category="waste" type="button">घनकचरा · Waste mgmt</button>
+    </div>
+
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#wards">Browse by ward →</a>
+      <a class="btn btn-ghost" href="#feed">See recent decisions</a>
+    </div>
+
+    <div class="stat-strip">
+      <div class="stat"><div class="n" id="statWards">41</div><div class="l">Wards in master list</div></div>
+      <div class="stat"><div class="n" id="statItems">—</div><div class="l">Agenda items logged</div></div>
+      <div class="stat"><div class="n" id="statMeetings">—</div><div class="l">Meetings tracked</div></div>
+      <div class="stat"><div class="n" id="statUpdated">—</div><div class="l">Latest decision date</div></div>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="wards">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-eyebrow">Select a ward</div>
+        <h2>Find ongoing / approved work in your प्रभाग</h2>
+      </div>
+      <div class="desc">
+        Select any ward to open its decision history. Inside each ward, navigate
+        by year, month and civic category.
+      </div>
+    </div>
+
+    <div class="status-note" id="statusNote">
+      Fetching live data from Supabase…
+    </div>
+
+    <div class="ward-grid" id="wardGrid"></div>
+  </div>
+</section>
+
+<section id="wardDetail">
+  <div class="wrap detail-wrap">
+    <div class="detail-head">
+      <div>
+        <h2 id="detailTitle">Ward</h2>
+        <div class="detail-meta" id="detailMeta"></div>
+      </div>
+      <button class="close-btn" id="closeDetail">Close ✕</button>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filter-group">
+        <label for="yearFilter">Year</label>
+        <select id="yearFilter"></select>
+      </div>
+      <div class="filter-group">
+        <label for="monthFilter">Month</label>
+        <select id="monthFilter"></select>
+      </div>
+      <div class="filter-group">
+        <label for="categoryFilter">Category / विषय</label>
+        <select id="categoryFilter"></select>
+      </div>
+    </div>
+
+    <div class="category-tabs" id="categoryTabs"></div>
+
+    <div class="detail-summary">
+      <h3 id="detailPeriodTitle">All decisions</h3>
+      <div class="count" id="detailCount"></div>
+    </div>
+
+    <div id="detailItems"></div>
+  </div>
+</section>
+
+<section class="section" id="track" style="background:var(--paper-2);">
+  <div class="wrap">
+    <div class="section-head" style="border-bottom-color:var(--grey);">
+      <div>
+        <div class="section-eyebrow">What we track</div>
+        <h2>Civic decisions by subject</h2>
+      </div>
+      <div class="desc">
+        Each decision can be tagged in the database and surfaced under the relevant
+        civic subject in both English and Marathi.
+      </div>
+    </div>
+
+    <div class="feature-grid" id="categoryGrid"></div>
+    <div class="browse-note" id="categoryBrowseNote" hidden></div>
+  </div>
+</section>
+
+<section class="section" id="feed">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-eyebrow">Recent decisions · अलीकडील निर्णय</div>
+        <h2>Recently decided</h2>
+      </div>
+      <div class="desc">
+        Latest ward-linked Standing Committee agenda items available in the database.
+      </div>
+    </div>
+
+    <div id="recentFeed">
+      <div class="status-note">Loading recent decisions…</div>
+    </div>
+  </div>
+</section>
+
+
+
+<footer id="sources">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>About this project</h4>
+        <p>
+          Pune Civic Dashboard is an independent civic transparency prototype that
+          organises Pune Municipal Corporation Standing Committee information by
+          ward, time and civic subject.
+        </p>
+      </div>
+      <div>
+        <h4>Sources</h4>
+        <a href="#">PMC budget documents</a>
+        <a href="#">Standing Committee agendas</a>
+        <a href="#">Ward &amp; corporator list</a>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <a href="#wards">Browse wards</a>
+        <a href="#track">Browse categories</a>
+        <a href="#feed">Recent decisions</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Live data from Supabase</span>
+      <span>Unofficial civic transparency project</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/*
+  SUPABASE
+  Keep only the project URL here. The REST path is added by fetch().
+*/
+const SUPABASE_URL = "https://tmadecudidpxvtideol.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_Su2bSBlELPYTUOfL180Fvg_IyP7fW1z";
+
+const headers = {
+  apikey: SUPABASE_ANON_KEY,
+  Authorization: `Bearer ${SUPABASE_ANON_KEY}`
+};
+
+/*
+  WARD MASTER FALLBACK
+  The ward cards are structural navigation, so they should remain visible
+  even if a live Supabase request temporarily fails. Live counts,
+  corporators and agenda data are overlaid when available.
+*/
+const WARD_MASTER_FALLBACK = [
+  {ward_number:'1', ward_name:'Kalas-Dhanori-Lohegaon'},
+  {ward_number:'2', ward_name:'Phulenagar-Nagpur Chawl'},
+  {ward_number:'3', ward_name:'Vimannagar-Lohegaon'},
+  {ward_number:'4', ward_name:'Kharadi-Wagholi'},
+  {ward_number:'5', ward_name:'Kalyaninagar-Vadgaonsheri'},
+  {ward_number:'6', ward_name:'Yerawada-Gandhinagar'},
+  {ward_number:'7', ward_name:'Gokhalenagar-Wakdewadi'},
+  {ward_number:'8', ward_name:'Aundh-Bopodi'},
+  {ward_number:'9', ward_name:'Sus-Baner-Pashan'},
+  {ward_number:'10', ward_name:'Bavdhan-Bhusari Colony'},
+  {ward_number:'11', ward_name:'Rambaug-Shivteerthnagar'},
+  {ward_number:'12', ward_name:'Shivajinagar-Model Colony'},
+  {ward_number:'13', ward_name:'Pune Station-Jay Jawannagar'},
+  {ward_number:'14', ward_name:'Koregaon Park-Mundhwa'},
+  {ward_number:'15', ward_name:'Manjari-Keshavnagar'},
+  {ward_number:'16', ward_name:'Hadapsar-Satavwadi'},
+  {ward_number:'17', ward_name:'Ramtekdi-Malwadi'},
+  {ward_number:'18', ward_name:'Wanowrie-Salunke Vihar'},
+  {ward_number:'19', ward_name:'Kondhwa Khurd-Kausar Baug'},
+  {ward_number:'20', ward_name:'Shankar Maharaj-Bibwewadi'},
+  {ward_number:'21', ward_name:'Mukundnagar-Salisbury Park'},
+  {ward_number:'22', ward_name:'Kashewadi-Dias Plot'},
+  {ward_number:'23', ward_name:'Raviwar Peth-Nana Peth'},
+  {ward_number:'24', ward_name:'Kasba Ganpati-K.E.M. Hospital'},
+  {ward_number:'25', ward_name:'Shaniwar Peth-Mandai'},
+  {ward_number:'26', ward_name:'Ghorpade Peth-Samatabhumi'},
+  {ward_number:'27', ward_name:'Navi Peth-Parvati'},
+  {ward_number:'28', ward_name:'Janta Vasahat-Hingne Khurd'},
+  {ward_number:'29', ward_name:'Deccan Gymkhana-Happy Colony'},
+  {ward_number:'30', ward_name:'Karvenagar-Hingne Home Colony'},
+  {ward_number:'31', ward_name:'Mayur Colony-Kothrud'},
+  {ward_number:'32', ward_name:'Warje-Popular Nagar'},
+  {ward_number:'33', ward_name:'Shivane-Khadakwasla-Dhayari'},
+  {ward_number:'34', ward_name:'Narhe-Vadgaon Budruk-Dhayari'},
+  {ward_number:'35', ward_name:'Sun City-Manik Bagh'},
+  {ward_number:'36', ward_name:'Sahakarnagar-Padmavati'},
+  {ward_number:'37', ward_name:'Dhankawadi-Katrej Deori'},
+  {ward_number:'38', ward_name:'Balajinagar-Ambegaon-Katraj'},
+  {ward_number:'39', ward_name:'Upper Super-Indiranagar'},
+  {ward_number:'40', ward_name:'Kondhwa Budruk-Yewalewadi'},
+  {ward_number:'41', ward_name:'Mohamadwadi-Undri'}
+];
+
+
+/*
+  DATABASE TAGGING CONTRACT — ready for the next DB update
+
+  Preferred future columns on agenda_items:
+    category_en  -> e.g. "Roads"
+    category_mr  -> e.g. "रस्ते"
+
+  The UI also accepts these fallback names so it can tolerate a few
+  reasonable schema variations:
+    topic_en / topic_mr
+    subject_en / subject_mr
+    category / topic
+
+  Year and month are derived from meeting_date, so no separate year/month
+  columns are required.
+*/
+
+const AGENDA_FALLBACK = [{"id":"1","subject_no":"Vishay-427","meeting":"Regular_16_07_KP16","meeting_date":"2026-07-16","ward_no":"32B","section":"Member Proposal - Reclassification","description":"Reclassify funds from library/study-center work to two new works (box cricket/football court, wrestling complex materials)","category_en":"Parks & recreation","category_mr":"उद्याने व क्रीडा सुविधा","mover":"","status_note":""},{"id":"2","subject_no":"Vishay-428","meeting":"Regular_16_07_KP16","meeting_date":"2026-07-16","ward_no":"32B","section":"Member Proposal - Reclassification","description":"Reclassify drainage-line-laying provision into 5 new drainage repair/maintenance works across Warje localities","category_en":"Drainage","category_mr":"ड्रेनेज","mover":"","status_note":""},{"id":"3","subject_no":"Vishay-433","meeting":"Regular_16_07_KP16","meeting_date":"2026-07-16","ward_no":"38E","section":"Member Proposal - Reclassification","description":"Reclassify smashan bhoomi (cremation ground) development provision into 3 new road-development works","category_en":"Roads","category_mr":"रस्ते","mover":"","status_note":""},{"id":"4","subject_no":"Vishay-435","meeting":"Regular_16_07_KP16","meeting_date":"2026-07-16","ward_no":"","section":"Member Proposal - New Policy (city-wide, not ward-specific)","description":"Proposal to develop modern tech-based system (shredding/recycling) for disposal of bulky waste (mattresses, furniture, glass) at 4 locations citywide","category_en":"Waste management","category_mr":"घनकचरा व्यवस्थापन","mover":"","status_note":""},{"id":"5","subject_no":"Vishay-436","meeting":"Regular_16_07_KP16","meeting_date":"2026-07-16","ward_no":"","section":"Member Proposal - Policy/Governance","description":"Proposal for decentralization of tender allocation based on contractor capacity (manpower, machinery, financial strength) to prevent over-concentration of work with few contractors","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"6","subject_no":"Vishay-447","meeting":"Regular_16_07_KP16","meeting_date":"2026-07-16","ward_no":"","section":"Tender Award (lowest bid)","description":"Filter bed regrading & V-wire nozzle replacement at Holkar Lashkar water center","category_en":"Water supply","category_mr":"पाणीपुरवठा","mover":"","status_note":""},{"id":"7","subject_no":"Vishay-449","meeting":"Regular_16_07_KP16","meeting_date":"2026-07-16","ward_no":"","section":"Tender Award (single bid)","description":"Various development works at Nageshwar Mandir (ancient), Ward 16","category_en":"Buildings & civic facilities","category_mr":"इमारती व नागरी सुविधा","mover":"","status_note":""},{"id":"8","subject_no":"Vishay-455","meeting":"Regular_16_07_KP16","meeting_date":"2026-07-16","ward_no":"19D","section":"Deferred from Previous Meeting","description":"Recommend to General Body: reclassify road-work provision into remaining skating ring ground works, Kondhwa Khurd-Kausarbaug","category_en":"Parks & recreation","category_mr":"उद्याने व क्रीडा सुविधा","mover":"","status_note":""},{"id":"9","subject_no":"Vishay-456","meeting":"Regular_16_07_KP16","meeting_date":"2026-07-16","ward_no":"41B","section":"Deferred from Previous Meeting","description":"Recommend to General Body: reclassify Rs.4 crore across 14 new ward-development works (roads, drainage, statue, garden)","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"10","subject_no":"424","meeting":"Dakhal_08_07","meeting_date":"2026-07-08","ward_no":"","section":"Dakhal (Urgent Addendum)","description":"पुणे शहरामध्ये होणारा पालखी विविध उत्सव व इतर कार्यक्रमांसाठी मोबाईल टॉयलेट पुरविणे व देखभाल दुरुस्ती करणे कामी टेंडर्स मागविली असता आलेल्या २ टेंडर्स पैकी ठेकेदार मे. 3D ENVIRONMENTAL SERVICES यांचे टेंडर दोघात कमी रक","category_en":"Waste management","category_mr":"घनकचरा व्यवस्थापन","mover":"","status_note":""},{"id":"11","subject_no":"425","meeting":"Dakhal_08_07","meeting_date":"2026-07-08","ward_no":"","section":"Dakhal (Urgent Addendum)","description":"पुणे महानगरपालिकेमधील १५ क्षेत्रीय कार्यालय अंतर्गत झाडणकाम ठेकेदार यांचा ३ महिने कालावधी करिता प्रायोगिक तत्वावर प्रकल्प राबविणे त्या अंतर्गत झाडणकाम ठेकेदार यांचे कडील कामगारांच्या संख्येत वाढ करणेस, वाढ केलेल्या संख","category_en":"Waste management","category_mr":"घनकचरा व्यवस्थापन","mover":"","status_note":""},{"id":"12","subject_no":"393","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Member Proposal","description":"पुणे महानगरपालिका उपआयुक्त परिमंडळ विभाग क्र.१ यांचे कार्यक्षेत्रातील ढोले पाटील, येरवडा वडगाव शेरी, नगररोड वाघोली क्षेत्रीय कार्यालयांकडील माहे मे २०२६ चा मासिक अहवाल निदर्शनास आणणेबाबत मा.अति. महापालिका आयुक्त (ज) या","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"13","subject_no":"394","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Member Proposal","description":"पुणे महानगरपालिका उपआयुक्त परिमंडळ विभाग क्र.५ यांचे कार्यक्षेत्रातील बिबवेवाडी, भवानीपेठ, कसबा-विश्रामबागवाडा क्षेत्रीय कार्यालयांकडील १४ मुद्यांबाबतचा माहे मे २०२६ चा एकत्रित मासिक अहवाल निदर्शनास आणणेबाबत मा.अति. मह","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"14","subject_no":"395","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"4B","section":"Member Proposal","description":"मा.रत्माला संदिप सातव यांचे दि. २४/०६/२०२६ चे पत्र. प्रभाग ४ ब मध्ये विविध विकास कामे करणेसाठी र.रु. २८५ लक्षाचे खालीलप्रमाणे वर्गीकरण करणेस मान्यता द्यावी अशी मा.मुख्य सभेकडे शिफारस करणेबाबत. अर्थशीर्षक चे नाव कमी अधि","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"15","subject_no":"396","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"40B","section":"Member Proposal","description":"मा. वृषाली सुनिल कामठे यांचे, दि.२५/०६/२०२६ चे पत्र. प्रभाग क्र. ४० ब मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु. २०,००,००० /- लक्षांचे वर्गीकरण करून मिळणेबाबत मा.मुख्य सभेकडे शिफारस करणे बाबत. अ.क्र. कामे क","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"16","subject_no":"397","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"40B","section":"Member Proposal","description":"मा. वृषाली सुनिल कामठे यांचे, दि.२५/०६/२०२६ चे पत्र. प्रभाग क्र. ४० ब मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु. २०,००,००० /- लक्षांचे वर्गीकरण करून मिळणेबाबत मा.मुख्य सभेकडे शिफारस करणे बाबत. 1८० अ.क्र. क","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"17","subject_no":"398","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"40B","section":"Member Proposal","description":"मा. वृषाली सुनिल कामठे यांचे, दि.२५/०६/२०२६ चे पत्र. प्रभाग क्र. ४० ब मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु. ५००,००,००० /- लक्षांचे वर्गीकरण करून मिळणेबाबत मा.मुख्य सभेकडे शिफारस करणे बाबत. अ.क्र. कामे","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"18","subject_no":"399","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"40B","section":"Member Proposal","description":"मा. वृषाली सुनिल कामठे यांचे, दि.२५/०६/२०२६ चे पत्र. प्रभाग क्र. ४० ब मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु.२०,००,००० /- लक्षांचे वर्गीकरण करून मिळणेबाबत मा.मुख्य सभेकडे शिफारस करणे बाबत. अ.क्र. कामे कम","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"19","subject_no":"400","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"40B","section":"Member Proposal","description":"मा. वृषाली सुनिल कामठे यांचे, दि.२५/०६/२०२६ चे पत्र. प्रभाग क्र. ४० ब मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु.२०,००,००० /- लक्षांचे वर्गीकरण करून मिळणेबाबत मा.मुख्य सभेकडे शिफारस करणे बाबत. अ.क्र. कामे कम","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"20","subject_no":"401","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"40B","section":"Member Proposal","description":"मा. वृषाली सुनिल कामठे यांचे, दि.२५/०६/२०२६ चे पत्र. प्रभाग क्र. ४० ब मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु.२०,००,००० /- लक्षांचे वर्गीकरण करून मिळणेबाबत मा.मुख्य सभेकडे शिफारस करणे बाबत. अ.क्र. कामे कम","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"21","subject_no":"402","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"10B","section":"Member Proposal","description":"मा. रुपाली सचिन पवार यांचे, दि.३०/०६/२०२६ चे पत्र. प्रभाग क्र. १० ब मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु.७५ लक्षांचे वर्गीकरण करून मिळणेबाबत मा.मुख्य सभेकडे शिफारस करणे बाबत. अ.क्र. कामे कमी अधिक १. ।","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"22","subject_no":"403","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"9A","section":"Member Proposal","description":"मा. रोहिणी सुधीर चिमटे यांचे, दि.३०/०६/२०२६ चे पत्र. प्रभाग क्र. ९ अ मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु.२५ लक्षांचे वर्गीकरण करून मिळणेबाबत मा.मुख्य सभेकडे शिफारस करणे बाबत. अ.क्र. कामे कमी अधिक १. ।","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"23","subject_no":"404","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"10B","section":"Member Proposal","description":"मा. रुपाली सचिन पवार यांचे, दि.३०/०६/२०२६ चे पत्र. प्रभाग क्र. १० ब, मधील स.नं.४८, कोकाटे वस्ती, बावधान , पुणे येथील मैदानावर आंतरराष्ट्रीय दर्जाचे जिम्लॅशियम हॉल बांधणेसाठी र.रु.५० लाखाचे खालीलप्रमाने वर्गीकरण करण्यास","category_en":"Parks & recreation","category_mr":"उद्याने व क्रीडा सुविधा","mover":"","status_note":""},{"id":"24","subject_no":"405","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"6D","section":"Member Proposal","description":"मा. विशाल हरी मलके यांचे, दि.०२/०७/२०२६ चे पत्र. प्रभाग क्र ६ ड मध्ये विविध विकास कामे करणेसाठी र.रु. १०० लक्षाचे खालीलप्रमाणे करणेस मानता द्यावी अशी मा.मुख्य सभेकडे शिफारस करणेबाबत. अर्थशीर्षक कमी अधिक प्रभाग ६ ड मध्","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"25","subject_no":"406","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"19D","section":"Member Proposal","description":"मा. अँड.अब्दुल गफूर अहमंद पठाण यांचे, दि.०२/०७/२०२६ चे पत्र. प्रभाग क्र. १९ ड कोंढवा खुर्द - कौसरबाग मध्ये खालील विविध विकास कामे करण्यासाठी रु. ५० लाखाची वर्गीकरण करण्यास मान्यता द्यावी अशी मा.मुख्य सभेकडे शिफारस करणे","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"26","subject_no":"407","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"10A","section":"Member Proposal","description":"मा. किरण दगडे पाटील यांचे, दि.०२/०७/२०२६ चे पत्र. प्रभाग क्र.१० अ मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु. ७५ लक्षांचे वर्गीकरण करणेस मान्यता द्यावी अशी मा. मुख्य सभेकडे शिफारस करणेबाबत. कामे कमी अधिक १)प","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"27","subject_no":"408","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"10B","section":"Member Proposal","description":"मा. किरण दगडे पाटील व मा.सौ.अल्पना गणेश वरपे यांचे, दि.०२/०७/२०२६ चे पत्र. पुणे महानगरपालिकेत नव्याने समाविष्ट ३२ गावांच्या सर्वांगीण व नियोजित विकासासाठी आधुनिक व दर्जेदार पायाभूत सुविधांची उभारणी करणे अत्यंत आवश्यक आ","category_en":"Urban development & land","category_mr":"नगरविकास व जमीन","mover":"","status_note":""},{"id":"28","subject_no":"409","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Informational","description":"आरोग्य कार्यालयाकडील निलंबित सेवक डॉ. यशवंत तुळशीराम उजागरे - दंतशल्य चिकीत्सक - वर्ग १ यांचे निलंबन प्रकरणी पहिली ते तिसरी सहामाही निदर्शनास आणणेबाबत मा.महा.आयुक्त यांचे जा.क्र. मआ/साप्र/२२५, दि.२९/०६/२०२६ चे पत्र. स","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"29","subject_no":"410","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Tender Award","description":"पुणे मनपाच्या अंतर्गत येणाऱ्या विवध छोट्या व मोठ्या मृत प्राण्यांच्या इन्सीनरेटरची ऑपरेटिंग ची कामे करणे कामी टेंडर्स मागविली असता आलेल्या ३ टेंडर्स पैकी ठेकेदार मे. 530 SOLUTIONS यांचे टेंडर सर्वात कमी रकमेचे (टेंडर","category_en":"Waste management","category_mr":"घनकचरा व्यवस्थापन","mover":"","status_note":""},{"id":"30","subject_no":"411","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Tender Award","description":"पुणे महानगरपालिकेच्या प्रशासकीय कामकाजाकरीता टुरिस्ट परवाना असलेली पारंपारिक इंधनावर चालणारी विविध प्रकारची वाहने भाडेतत्वावर घेणेकामी टेंडर्स मागविली असता आलेल्या २ टेंडर्स पैकी दोघात कमी दर देणारे ठेकेदार मे. जे.के.","category_en":"Transport & traffic","category_mr":"वाहतूक व वाहतूक व्यवस्थापन","mover":"","status_note":""},{"id":"31","subject_no":"412","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Tender Award","description":"शिवाजीनगर घोलेरोड क्षेत्रीय कार्यालयाच्या अंतर्गत येणाऱ्या नाल्यांची साफसफाई करणे कामी टेंडर्स मागविली असता आलेल्या ७ टेंडर्स पैकी ठेकेदार मे. Adarsh Enviro Pvt. Ltd. यांचे टेंडर सर्वात कमी रकमेचे (टेंडर र.रु.९९९९९८४/-","category_en":"Drainage","category_mr":"ड्रेनेज","mover":"","status_note":""},{"id":"32","subject_no":"413","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Tender Award","description":"प्रभाग क्र.१५ मधील ड्रेनेज लाईन मधून जाणाऱ्या पिण्याच्या पाण्याच्या लाईन स्थलांतरीत करणे कामी टेंडर्स मागविली असता आलेल्या २ टेंडर्स पैकी ठेकेदार M/s SHIVRATNA ENTERPRISES यांचे टेंडर दोघात कमी रकमेचे (टेंडर र.रु.४८७३५","category_en":"Water supply","category_mr":"पाणीपुरवठा","mover":"","status_note":""},{"id":"33","subject_no":"414","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Tender Award","description":"पुणे महानगरपालिकेत नवाने समाविष्ट झालेल्या ११ गावांपैकी उंड्री या गावांमधील सोसायट्या, वाड्या, वस्त्या,विहीर, संपवेल मध्ये व कार्यकारी अभियंता स्वारगेट पाणी पुरवठा विभाग क्र. १ यांच्या 10 कार्यक्षेत्रात येणाऱ्या विविध","category_en":"Water supply","category_mr":"पाणीपुरवठा","mover":"","status_note":""},{"id":"34","subject_no":"415","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Tender Award","description":"प्रभाग क्र २ नागपूर चाळ व फुले नगर परिसरात पाणी पुरवठा देखभाल दुरुस्तीची कामे करणे कामी टेंडर्स मागविली असता आलेल्या 3 टेंडर्स पैकी ठेकेदार .SHARMA CONSTRUCTION यांचे टेंडर सर्वात कमी रकमेचे (टेंडर र.रु.३३८९८२०/- पेक्ष","category_en":"Water supply","category_mr":"पाणीपुरवठा","mover":"","status_note":""},{"id":"35","subject_no":"416","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Tender Award","description":"पुणे महानगरपालिकेत नव्याने समाविष्ट 11 व 23 गावांपैकी कार्यकारी अभियंता स्वारगेट पाणीपुरवठा विभाग क्र. 1 यांच्या कार्यक्षेत्रात येणाऱ्या वडाचीवाडी, येवलेवाडी, उंड्री, पिसोळी, कडनगर, कानडेनगर व आसपासच्या परिसरात आवश्यक","category_en":"Water supply","category_mr":"पाणीपुरवठा","mover":"","status_note":""},{"id":"36","subject_no":"417","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Tender Award","description":"धायरी, लोकमत प्रेस व सावित्री गार्डन दरम्यानचा ३० मी.डी.पी. रस्ता विकसित करणे कामी टेंडर्स मागविली असता आलेल्या ¢ टेंडर्स पैकी ठेकेदार मे.(२/४0॥1/४ 62९४ CONSTRUCTION यांचे टेंडर सर्वात कमी रकमेचे (टेंडर र.रु.८२०५१५१/-","category_en":"Roads","category_mr":"रस्ते","mover":"","status_note":""},{"id":"37","subject_no":"418","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Tender Award","description":"पुणे महानगरपालिकेत नव्याने समाविष्ट ११ व २३ गावांमधील आंबेगाव बुद्रुक, आंबेगाव खुर्द व कार्यकारी अभियंता स्वारगेट पाणीपुरवठा विभाग क्र. १ यांच्या कार्यक्षेत्रात येणाऱ्या विविध भागात मागणीनुसार टँकरने पाणीपुरवठा करणे या","category_en":"Water supply","category_mr":"पाणीपुरवठा","mover":"","status_note":""},{"id":"38","subject_no":"419","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Deferred from Previous Meeting","description":"पुणे महानगरपालिका सार्वत्रिक निवडणूक २०२५ करीता विविध प्रकारची वाहने मे. जे.के. डुरिस्ट अँण्ड ट्रान्सपोर्ट व AR ट्रेव्हल्स यांचेकडून त्यांचे टेंडर दराने (तडजोडीने) (निविदा र.रु.६,१६,०९,४८५-५० पेक्षा (1) २% ने जादा) Yo%","category_en":"Transport & traffic","category_mr":"वाहतूक व वाहतूक व्यवस्थापन","mover":"","status_note":""},{"id":"39","subject_no":"420","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Deferred from Previous Meeting","description":"Supply, Installation and Maintenance of Relevant Sewerage and Water based Hydraulic Software for Pune Municipal Corporation (Package B4) कामी बी-२ पद्धतीने निविदा मागविली असता आलेल्या ३ निविदांपैकी निविदाधारक मे. सेइन","category_en":"Water supply","category_mr":"पाणीपुरवठा","mover":"","status_note":""},{"id":"40","subject_no":"421","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Deferred from Previous Meeting","description":"Upgradation, Supply, Installation and Maintenance of ESRI Software Products for Pune Municipal Corporation (Package B3) कामी बी-२ पद्धतीने निविदा 12 मागविली असता आलेल्या 3 निविदांपैकी निविदाधारक मे. निओजिओडइन्फो टेक्","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"41","subject_no":"422","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Miscellaneous","description":"संत गजानन महाराज उद्यान गोखलेनगर, पुणे येथील इमारत स.नं. २०७/९ येथे अशासकीय/समाजिक/स्वयंसेवी संस्था यांना भाडेतत्वावर उपलब्ध करून देणेस मान्यता द्यावी अशी मा.मुख्य सभेकडे शिफारस करणेबाबत मा.महा.आयुक्त यांचे जा.क्र. मआ/","category_en":"Buildings & civic facilities","category_mr":"इमारती व नागरी सुविधा","mover":"","status_note":""},{"id":"42","subject_no":"423","meeting":"Regular_08_07_KP15","meeting_date":"2026-07-08","ward_no":"","section":"Miscellaneous","description":"पुणे पेठ कोथरुड प्रभाग क्र.११ स.नं.८९ पार्ट मधील प्लॉट नं. २२ उत्सव सभागृहासमोरील ३० मी. डी पी रस्त्यामधील ताब्यात न आलेल्या उर्वरित जागा ताब्यात घेणेकामी भूसंपादन कार्यवाही सुरु करणे व त्यासाठी आवश्यक रक्कम पथ विभागाक","category_en":"Roads","category_mr":"रस्ते","mover":"","status_note":""},{"id":"43","subject_no":"506","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Member Proposal","description":"मा.दिपाली संतोष डोख व मा.अँड.रामचंद्र उर्फ चंदूशेठ कदम यांचे, दि. १४/०७/२०२६ चे पत्र. सन २०२६-२०२७ चे अंदाजपत्रका मधील खालील प्रमाणे र.रु.८०.०० लक्षांचे कामाचे वर्गीकरण करणे. अर्थशिर्षक कमी अधिक १) सन २०२६-२७ अंदाजपत","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"44","subject_no":"507","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"10D","section":"Member Proposal","description":"मा.दिलीप वेडे पाटील यांचे, दि. १४/०७/२०२६ चे पत्र. प्रभाग क्र. १० ड मध्ये विविध विकास कामे करणे करीता खालील प्रमाणे र.रु.१.२५ कोटी वर्गीकरण मुख्य सभा मान्यता मिळेल या भरोश्यावर पुढील वर्गीकरण करून मिळणेबाबत . अर्थशिर्","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"45","subject_no":"508","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Informational","description":"दिनांक २९/०६/२०२६ ते. ०५/०७/२०२६ अखेर संपणाऱ्या आठवड्यात पुणे महानगरपालिकेच्या हद्दीत लागलेल्या एकूण २९ आगींबाबत मा.अति.महा.आयुक्त (इ) यांनी जा.क्र.मआ/अग्निशमन/२८७, दि.१५/०७/२०२६ ने पाठविलेला अहवाल माहितीसाठी.","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"46","subject_no":"509","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Informational","description":"उप आयुक्त, परिमंडळ क्र.१ यांच्या अंतर्गत असणाऱ्या कामांच्या दि.०१/०६/२०२६ ते दि.३०/०६/२०२६ अखेरची महाराष्ट्र महानगरपालिका अधिनियम कलम ७३ (ड) नुसार मा. अति. महा. आयुक्त (ज) यांचे विषयपत्रासोबत जोडल्याप्रमाणे संविदा करार","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"47","subject_no":"510","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Audit Report","description":"महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०५(१) अन्वये दिनांक ०४/०४/२०२६ अखेर संपलेल्या आठवड्याच्या तसेच महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०६ (१) (अ) अनुसरुन दिनांक ०४/०४/२०२६ अखेर संपणाऱ्या आठवड्याचा मा.मुख्य लेखा","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"48","subject_no":"511","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Audit Report","description":"महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०५(१) अन्वये दिनांक ११/०४/२०२६ अखेर संपलेल्या आठवड्याच्या तसेच महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०६ (१) (अ) अनुसरुन दिनांक ११/०४/२०२६ अखेर संपणाऱ्या आठवड्याचा मा.मुख्य लेखा","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"49","subject_no":"512","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Audit Report","description":"महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०५(१) अन्वये दिनांक २५/०४/२०२६ अखेर संपलेल्या आठवड्याच्या तसेच महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०६ (१) (अ) अनुसरुन दिनांक २५/०४/२०२६ अखेर संपणाऱ्या आठवड्याचा मा.मुख्य लेखा","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"50","subject_no":"513","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Audit Report","description":"महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०५(१) अन्वये दिनांक १८/०४/२०२६ अखेर संपलेल्या आठवड्याच्या तसेच महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०६ (१) (अ) अनुसरुन दिनांक १८/०४/२०२६ अखेर संपणाऱ्या आठवड्याचा मा.मुख्य लेखा","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"51","subject_no":"514","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Audit Report","description":"महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०५(१) अन्वये दिनांक ३०/०५/२०२६ अखेर संपलेल्या आठवड्याच्या तसेच महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०६ (१) (अ) अनुसरुन दिनांक ३०/०५/२०२६ अखेर संपणाऱ्या आठवड्याचा मा.मुख्य लेखा","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"52","subject_no":"515","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Audit Report","description":"महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०५(१) अन्वये दिनांक २३/०५/२०२६ अखेर संपलेल्या आठवड्याच्या तसेच महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०६ (१) (अ) अनुसरुन दिनांक २३/०५/२०२६ अखेर संपणाऱ्या आठवड्याचा मा.मुख्य लेखा","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"53","subject_no":"516","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Audit Report","description":"महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०५(१) अन्वये दिनांक १६/०५/२०२६ अखेर संपलेल्या आठवड्याच्या तसेच महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०६ (१) (अ) अनुसरुन दिनांक १६/०५/२०२६ अखेर संपणाऱ्या आठवड्याचा मा.मुख्य लेखा","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"54","subject_no":"517","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Audit Report","description":"महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०५(१) अन्वये दिनांक ०९/०५/२०२६ अखेर संपलेल्या आठवड्याच्या तसेच महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०६ (१) (अ) अनुसरुन दिनांक ०९/०५/२०२६ अखेर संपणाऱ्या आठवड्याचा मा.मुख्य लेखा","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"55","subject_no":"518","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Audit Report","description":"महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०५(१) अन्वये दिनांक ०२/०५/२०२६ अखेर संपलेल्या आठवड्याच्या तसेच महाराष्ट्र महानगरपालिका अधिनियम चे कलम १०६ (१)(अ) अनुसरुन दिनांक ०२/०५/२०२६ अखेर संपणाऱ्या आठवड्याचा मा.मुख्य लेखाप","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"56","subject_no":"519","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Tender Award","description":"पुणे महानगरपालिकेच्या सद्‌गुरू जंगली महाराज रस्ता, शिवाजीनगर येथील छ. संभाजी उद्यान येथील मॅकेनिकल पार्किंगचे स्ट्रक्चर काढणे कामी (8-2 पद्धतीने) निविदा मागविली असता आलेल्या ७ निविदांपैकी सर्वात कमी दर देणारे निविदादार","category_en":"Parks & recreation","category_mr":"उद्याने व क्रीडा सुविधा","mover":"","status_note":""},{"id":"57","subject_no":"520","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Deferred from Previous Meeting","description":"Collection & Transportaion of minimum 300 MT Per day dry waste coming daily at Ramps/Transfer stations/ any other suitable location of PMC and its scientific processing and disposal at Cement Industries for a period o","category_en":"Waste management","category_mr":"घनकचरा व्यवस्थापन","mover":"","status_note":""},{"id":"58","subject_no":"521","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Deferred from Previous Meeting","description":"धायरी, लोकमत प्रेस व सावित्री गार्डन दरम्यानचा ३० मी.डी.पी. रस्ता विकसित करणे कामी टेंडर्स मागविली असता आलेल्या ¢ टेंडर्स पैकी ठेकेदार मे.॥[२/(31/४॥ 52९४ CONSTRUCTION यांचे टेंडर सर्वात कमी रकमेचे (टेंडर र.रु.८२०५१५१/-","category_en":"Roads","category_mr":"रस्ते","mover":"","status_note":""},{"id":"59","subject_no":"522","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Deferred from Previous Meeting","description":"संत गजानन महाराज उद्यान गोखलेनगर, पुणे येथील इमारत स.नं. २०७/९ येथे अशासकीय/समाजिक/स्वयंसेवी संस्था यांना भाडेतत्वावर उपलब्ध करून देणेस मान्यता द्यावी अशी मा.मुख्य सभेकडे शिफारस करणेबाबत मा.महा.आयुक्त यांचे जा.क्र. मआ/","category_en":"Buildings & civic facilities","category_mr":"इमारती व नागरी सुविधा","mover":"","status_note":""},{"id":"60","subject_no":"523","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Deferred from Previous Meeting","description":"महाराष्ट्र महानगरपालिका अधिनियम मधील कलम ७७ अन्वये पालखी सोहळ्याच्या विठोबा मंदिर परिसरातील भवानी पेठ सि.स.नं. १२२६ व १२२७येथील खासगी मिळकती तडजोडीने ताब्यात घेण्यास, सबंधित मिळकतधारकांना नियमानुसार अनुज्ञेय मोबदला आदा","category_en":"Urban development & land","category_mr":"नगरविकास व जमीन","mover":"","status_note":""},{"id":"61","subject_no":"524","meeting":"Regular_23_07_KP17","meeting_date":"2026-07-23","ward_no":"","section":"Miscellaneous","description":"पुणे महानगरपालिकेचे नवीन आर्किटेक्टस्‌ पॅनल, इंटेरिअर डिझायनर्सचे पॅनेल, कॉन्झर्व्हेशन आर्किटेक्टस्‌ पॅनेल व स्ट्रक्‍चरल डिझायनर्सचे पॅनेल तयार करणेबाबत मा.महा.आयुक्त यांचे जा.क्र. मआ/भवन/२८४, दि. १३/०७/२०२६ चे पत्र.","category_en":"Buildings & civic facilities","category_mr":"इमारती व नागरी सुविधा","mover":"","status_note":""},{"id":"62","subject_no":"542","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Member Proposal","description":"पुणे महानगरपालिकेच्या घनकचरा व्यवस्थापनाविषयी १५ क्षेत्रीय कार्यालयाकडील दि.०१/०६/२०२६ ते दि.३०/०६/२०२६ अखेर पर्यंत पाठविलेला अहवाल निदर्शनास आणणे बाबत मा.अति.महा.आयुक्त (इ) यांचे जा.क्र.मआ/घकव्यका/३ १२, दि.२१/०७/२०२६","category_en":"Waste management","category_mr":"घनकचरा व्यवस्थापन","mover":"","status_note":""},{"id":"63","subject_no":"543","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"6D","section":"Member Proposal","description":"मा.विशाल हरी मलके यांचे, दि. २५/०६/२०२६ चे पत्र. क्रांतीवीर लहुजी वस्ताद साळवे हे सामाजिक परिवर्तन, शिक्षण, व्यायाम संस्कृती व राष्ट्रप्रेमाची प्रेरणा देणारे महान समाजसुधारक होते. त्यांच्या कार्याचा आदर्श विद्यार्थ्यां","category_en":"Buildings & civic facilities","category_mr":"इमारती व नागरी सुविधा","mover":"","status_note":""},{"id":"64","subject_no":"544","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"9A","section":"Member Proposal","description":"मा.रोहिणी सुधीर चिमटे यांचे, दि. २०/०७/२०२६ चे पत्र. प्रभाग क्र. ९ अ मध्ये विविध विकास कामे करणे करीता खालील प्रमाणे र.रु.२० लक्षांचे वर्गीकरण करून मिळणेबाबत . अ.क्र. कामे कमी अधिक १. ।पुणे मनपा सन २०२६-२७ अंदाजपत्रक","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"65","subject_no":"545","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Member Proposal","description":"मा.अरविंद तुकाराम शिंदे व मा.रामचंद्र उर्फ चंदूशेठ कदम यांचे, दि. २०/०७/२०२६ चे पत्र. दक्षता विभागाने ओला कचरा व सुका कचरा यांच्या प्रक्रिया विभिन्न असल्याने दोन्ही प्रकारच्या कचऱ्याच्या स्वतंत्र निविदा मागवण्याचा लेखी","category_en":"Waste management","category_mr":"घनकचरा व्यवस्थापन","mover":"","status_note":""},{"id":"66","subject_no":"546","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"18A","section":"Member Proposal","description":"मा.अँड.साहील केदारी व मा.प्रशांत जगताप यांचे, दि. २१/०७/२०२६ चे पत्र. प्रभाग क्र.१८ अ मध्ये विविध विकास कामे करण्यासाठी र.रु.५०.०० लक्षाचे खालील प्रमाणे वर्गीकरण करणेस मान्यता द्यावी. अ.क्र. कामे कमी अधिक १. ।पुणे मनपा","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"67","subject_no":"547","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Member Proposal","description":"मा.निशा मानवतकर व मा.पुजा जागडे यांचे, दि. २२/०७/२०२६ चे पत्र. शिवाजीनगर मतदार संघातील प्रभाग क्र. ७ व १२ मध्ये विविध विकास कामे करणेसाठी र.रु.१ कोटीचे खालीलप्रमाणे वर्गीकरण करण्यास मान्यता देण्यात यावी. अ.क्र. अर्थशी","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"68","subject_no":"548","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"4B","section":"Member Proposal","description":"मा.रत्नमाला सातव यांचे, दि. २२/०७/२०२६ चे पत्र. प्रभाग क्र. ४ ब मधील बाइफ रोड, चोखीढाणी रोड तसेच बकोरी रोड या प्रमुख मार्गांवर सध्या पुरेशी प्रकाश व्यवस्था उपलब्ध नसल्याने नागरिक, पादचारी व वाहनचालकांना रात्रीच्या वेळी","category_en":"Street lighting & electricity","category_mr":"पथदिवे व वीज व्यवस्था","mover":"","status_note":""},{"id":"69","subject_no":"549","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"4B","section":"Member Proposal","description":"मा.रत्नमाला सातव यांचे, दि. २२/०७/२०२६ चे पत्र. प्रभाग क्र.४ ब पुणे महानगरपालिके मध्ये नव्याने समाविष्ट झालेल्या वाघोली गावामध्ये लोकसंख्या व नागरी वस्तीमध्ये मोठ्या प्रमाणात वाढ झाली असून परिसरातील मुख्य व अंतर्गत रस्","category_en":"Roads","category_mr":"रस्ते","mover":"","status_note":""},{"id":"70","subject_no":"550","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"31A","section":"Member Proposal","description":"मा.माथवड दिनेश महादेव यांचे, दि. २२/०७/२०२६ चे पत्र. प्रभाग क्र.३१ अ मध्ये विविध विकास कामे करणे करीता खालील प्रमाणे र.रु.३०लक्षांचे वर्गीकरण करून मिळणेबाबत. अ.क्र. कामे कमी अधिक १. ॥पुणे मनपा सन २०२६-२७ अंदाजपत्रक बज","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"71","subject_no":"551","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"22B","section":"Member Proposal","description":"मा.रफिक शेख व मा.अरविंद शिंदे यांचे, दि. २३/०७/२०२६ चे पत्र. प्रभाग क्र.२२ ब मध्ये विविध विकास कामे करणे करीता खालील प्रमाणे र.रु.१००लक्षांचे वर्गीकरण करून मिळणेबाबत. अ.क्र. कामे कमी अधिक १. ।सन २०२६-२७ अंदाजपत्रक क य","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"72","subject_no":"552","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Member Proposal","description":"मा.प्रसन्न जगताप व विशाल धनवडे यांचे, दि. २३/०७/२०२६ चे पत्र. पुणे महानगरपालिकेच्या सन २०२६-२७ च्या अंदाजपत्रकामधील खालीलप्रमाणे सुचविलेल्या कामांच्या वर्गीकरणाला मान्यता देण्यात यावी. अ.क्र. कामे कमी अधिक १. ।सन२०२६-","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"73","subject_no":"553","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Member Proposal","description":"मा.हरिदास चरवड, मा.संदिप बेलदरे व मा.अनिल टिंगरे यांचे दि.२३/०७/२०२६ चे पत्र. विषय : पुणे महानगरपालिकेच्या सर्व पदांच्या भरती प्रक्रिया पुणे महानगरपालिका स्तरावर राबविणे, यामध्ये पुणे शहर व पुणे जिल्ह्यातील स्थानिक पा","category_en":"Governance & administration","category_mr":"प्रशासन व शासन","mover":"","status_note":""},{"id":"74","subject_no":"554","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"34A","section":"Member Proposal","description":"मा.हरिदास चरवड व मा.संदिप बेलदरे यांचे दि.२३/०७/२०२६ चे पत्र. प्रभाग क्र.३४ अ मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु.२,००,००,०००/- वर्गीकरण करून मिळणेबाबत. अ.क्र. कामे कमी अधिक १. | IO महानगरपालिका सन","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"75","subject_no":"555","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Member Proposal","description":"मा.रत्नमाला सातव यांचे दि.२३/०७/२०२६ चे पत्र. पुणे महानगरपालिकेत समाविष्ट झालेल्या गावांमध्ये झपाट्याने नागरीकरण होत असून लोकसंख्या, निवासी संकुले, व्यावसायिक आस्थापना व औद्योगिक वापर वाढल्यामुळे विद्युत वितरण व्यवस्थे","category_en":"Street lighting & electricity","category_mr":"पथदिवे व वीज व्यवस्था","mover":"","status_note":""},{"id":"76","subject_no":"556","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"37A","section":"Member Proposal","description":"मा.बाळाभाऊ उर्फ किशोर धनकवडे व मा.अरुण राजवाडे यांचे दि.२३/०७/२०२६ चे पत्र. प्रभाग क्र.३७ अ मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु.४५ लक्ष वर्गीकरण करणे. मुख्य सभा मान्यता मिळेल या भरोश्यावर पुढील वर्गीकरण","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"77","subject_no":"557","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Member Proposal","description":"मा.तेजश्री पवळे व मा.सुनीलजी पांडे यांचे दि.२३/०७/२०२६ चे पत्र. प्रभाग क्र.३० मधील वारजे कर्वेनगर परिसरातील वाढती लोकसंख्येचा विचार घेता आणि नागरिकांच्या वारंवार मागणीनुसार वारजे जलशुद्धीकरण केंद्रा जवळ टँकर पॉइंट करणे","category_en":"Water supply","category_mr":"पाणीपुरवठा","mover":"","status_note":""},{"id":"78","subject_no":"558","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"38B","section":"Member Proposal","description":"मा.संदिप बेलदरे यांचे दि.२३/०७/२०२६ चे पत्र. प्रभाग क्र.३८ ब मध्ये विविध विकास कामे करणे करिता खालील प्रमाणे र.रु.२ कोटी चे वर्गीकरण मिळणेबाबत. अ.क्र. कामे कमी अधिक १. प्रभाग क्रमांक ३८(ब) मध्ये दत्तनगर ते भूमकर ब्रिज","category_en":"Roads","category_mr":"रस्ते","mover":"","status_note":""},{"id":"79","subject_no":"559","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Informational","description":"दिनांक ०६/०७/२०२६ ते. १२/०७/२०२६ अखेर संपणाऱ्या आठवड्यात पुणे महानगरपालिकेच्या हद्दीत लागलेल्या एकूण २९ आगींबाबत मा.अति.महा.आयुक्त (इ) यांनी जा.क्र.मआ/अग्रिशमन/३१३, दि.२१/०७/२०२६ ने पाठविलेला अहवाल माहितीसाठी. सर्वात","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"80","subject_no":"560","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Informational","description":"पुणे महानगरपालिकेच्या खराडी मैलापाणी शुद्धीकरण केंद्र येथिल एरीयेशन झोनमध्ये ट्यूब डीफ्युजरचे मेंम्ब्रेन पुरविणे, बसविणे कामी टेंडर्स मागविली असता आलेल्या २ टेंडर्स पैकी ठेकेदार मे.'आतझी Enterprises Pvt. Ltd. यांचे टें","category_en":"Drainage","category_mr":"ड्रेनेज","mover":"","status_note":""},{"id":"81","subject_no":"561","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Informational","description":"प्रभाग क्र. २२ विठ्ठलराव तुपे क्रीडासंकुल, हडपसर येथे विविध विकास कामे करणे कामी टेंडर्स मागविली असता आलेल्या ४ टेंडर्स पैकी ठेकेदार H.Saileela Construction यांचे टेंडर सर्वात कमी रकमेचे (टेंडर र.रु.४६४१८२३/- पेक्षा ५.","category_en":"Parks & recreation","category_mr":"उद्याने व क्रीडा सुविधा","mover":"","status_note":""},{"id":"82","subject_no":"562","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Informational","description":"पुणे महानगरपालिकेच्या अंतर्गत सिटी लायब्ररी येथे विद्युत व प्रकाश व्यवस्था कामे करणे कामी टेंडर्स मागविली असता आलेल्या ४ टेंडर्स पैकी ठेकेदार मे.1४४ ENGINEERING यांचे टेंडर सर्वात कमी रकमेचे (टेंडर र.रु.६३१४९४८/-(अधिक","category_en":"Street lighting & electricity","category_mr":"पथदिवे व वीज व्यवस्था","mover":"","status_note":""},{"id":"83","subject_no":"563","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Informational","description":"बिबवेवाडी क्षेत्रीय कार्यालयाच्या अखत्यारीतील ड्रेनेज लाईन साफसफाई करणे व तदनुषंगिक कामे करणे कामी टेंडर्स मागविली असता आलेल्या ६ टेंडर्स पैकी ठेकेदार मे.॥२(1511/811 CONSTRUCTION यांचे टेंडर सर्वात कमी रकमेचे (टेंडर र","category_en":"Drainage","category_mr":"ड्रेनेज","mover":"","status_note":""},{"id":"84","subject_no":"564","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Informational","description":"स.नं.१६ महमंदवाडी येथे बॅडमिंटन हॉल उर्वरित कामे करणे कामी टेंडर्स मागविली असता आलेल्या ४ टेंडर्स पैकी ठेकेदार मे.5/0५०// ANANDRAO JAMBHALE यांचे टेंडर सर्वात कमी रकमेचे (टेंडर र.रु.८३१७५१०/- पेक्षा ५.५००% ने कमी) असल्","category_en":"Parks & recreation","category_mr":"उद्याने व क्रीडा सुविधा","mover":"","status_note":""},{"id":"85","subject_no":"565","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"20D","section":"Deferred from Previous Meeting","description":"मा. गौरव गणेश घुले व सुहास विजय टिंगरे यांचे दि. १५/०६/२०२६ चे पत्र. प्रभाग क्र. २० ड मध्ये खालील विकास कामे करण्यासाठी र.रु.१ कोटीचे खालीलप्रमाणे वर्गीकरण करणेस मान्यता मिळावी अ.क्र. अर्थशिर्षक कमी अधिक १. । प्र.क्र","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"86","subject_no":"566","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"19C","section":"Deferred from Previous Meeting","description":"मा. वृषाली कामठे व डॉ.दादा कोद्रे यांचे दि. १६/०६/२०२६ चे पत्र. प्रभाग क्र. १९ कोंढवा खुर्द मध्ये विविध विकास कामे करणे करिता खालीलप्रमाणे र.रु. ०१ कोटी ७० लक्ष रुपयांचे वर्गीकरण करून मिळणेबाबत. अ.क्र. अर्थशिर्षक कमी","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"87","subject_no":"567","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"2A","section":"Deferred from Previous Meeting","description":"मा. नंदिनी धेंडे व मा. हर्शल टिंगरे यांचे दि. १६/०६/२०२६ चे पत्र. प्रभाग क्र. २ अ मधील मुकुंदराव आंबेडकर चौक विश्रांतवाडी येथे भारतरत्न डॉ. बाबासाहेब आंबेडकर यांचा पुतळा बसविणार आहे तिथे तद्‌नुषंगिक कामे करणे करिता खा","category_en":"Buildings & civic facilities","category_mr":"इमारती व नागरी सुविधा","mover":"","status_note":""},{"id":"88","subject_no":"568","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Deferred from Previous Meeting","description":"मा. नंदा अनिल आबनावे व मा.प्रतिभा रोहिदास चोरघे यांचे दि. १७/०६/२०२६ चे पत्र. प्रभाग क्र. १५-अ खालील विविध विकास कामे करणेसाठी रु. ०१ कोटीचे खालीलप्रमाणे वर्गीकरण करण्यास मान्यता द्यावी. अर्थशिर्षक कमी अधिक सन २०२६-२","category_en":"Other","category_mr":"इतर","mover":"","status_note":""},{"id":"89","subject_no":"569","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"41C","section":"Deferred from Previous Meeting","description":"मा. श्वेता सचिन घुले यांचे दि.१८/०६/२०२६ चे पत्र. प्रभाग क्र. ४१ क मधील खालील कामांसाठी रुपये. ३०,००,०००/- ( तीस लक्ष ) लाखाचे खालीलप्रमाणे वर्गीकरण करण्यात यावे. अर्थशिर्षक कमी अधिक प्र. क्र. ४१ क मध्ये उंड्री येथील","category_en":"Water supply","category_mr":"पाणीपुरवठा","mover":"","status_note":""},{"id":"90","subject_no":"570","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Deferred from Previous Meeting","description":"पुणे महानगरपालिकेत नव्याने समाविष्ट 11 व 23 गावांपैकी कार्यकारी अभियंता स्वारगेट पाणीपुरवठा विभाग क्र. 1 यांच्या कार्यक्षेत्रात येणाऱ्या वडाचीवाडी, येवलेवाडी, उंड्री, पिसोळी, कडनगर, कानडेनगर व आसपासच्या परिसरात आवश्यक","category_en":"Water supply","category_mr":"पाणीपुरवठा","mover":"","status_note":""},{"id":"91","subject_no":"571","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Deferred from Previous Meeting","description":"धायरी, लोकमत प्रेस व सावित्री गार्डन दरम्यानचा 30 मी.डी.पी. रस्ता विकसित करणे कामी टेंडर्स मागविली असता आलेल्या ¢ टेंडर्स पैकी ठेकेदार मे.॥[२/(31/४॥ 52९४ CONSTRUCTION यांचे टेंडर सर्वात कमी रकमेचे (टेंडर र.रु.८२०५१५१/-","category_en":"Roads","category_mr":"रस्ते","mover":"","status_note":""},{"id":"92","subject_no":"572","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Deferred from Previous Meeting","description":"पुणे महानगरपालिकेचे नवीन आर्किटेक्टस्‌ पॅनल, इंटेरिअर डिझायनर्सचे पॅनेल, कॉन्झर्व्हेशन आर्किटेक्टस्‌ पॅनेल व स्ट्रक्‍चरल डिझायनर्सचे पॅनेल तयार करणेबाबत मा.महा.आयुक्त यांचे जा.क्र. मआ/भवन/२८४, दि.१३/०७/२०२६ चे पत्र. (ट","category_en":"Buildings & civic facilities","category_mr":"इमारती व नागरी सुविधा","mover":"","status_note":""},{"id":"93","subject_no":"573","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Miscellaneous","description":"मा.डॉ.दादा कोद्रे व मा.जयश्री भूमकर यांचे दि.२१/०४/२०२६ चे पत्रावर झालेला मा.शहर सुधारणा ठराव क्र.८३,दि.०३/०७/२०२६ चा विचारासाठी. प्रभाग क्र.१५ मधील ज्येष्ठ नागरिकांसाठी विरंगुळा केंद्र व नाना - नानी पार्कची अत्यंत गरज","category_en":"Parks & recreation","category_mr":"उद्याने व क्रीडा सुविधा","mover":"","status_note":""},{"id":"94","subject_no":"574","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Miscellaneous","description":"मा.नंदिनी धेंडे यांचे दि.१०/०३/२०२६ चे पत्रावर झालेला मा.शहर सुधारणा ठराव क्र.१४०,दि.२०/०३/२०२६ वर प्राप्त झालेला मा.महा.आयुक्त यांचा जा.क्र.मआ/शहर अभियंता/३६, दि.२२/०४/२०२६ चा अभिप्राय विचारासाठी. मा.शहर सुधारणा समिती","category_en":"Urban development & land","category_mr":"नगरविकास व जमीन","mover":"","status_note":""},{"id":"95","subject_no":"575","meeting":"Regular_30_07_KP18","meeting_date":"2026-07-30","ward_no":"","section":"Miscellaneous","description":"पुणे पेठ शेवाळवाडी स.नं. १७ येथील जुनी अस्तित्वातील पाण्याची टाकी (28) निर्लेखित (Demolished) करणेसाठी मा.स्थायी समिती मार्फत मा.मुख्य सभेची मान्यता मिळणेबाबत मा.महा.आयुक्त यांचे जा.क्र.मआ/पापु/५४,दि.३०/०४/२०२६ चे पत्र","category_en":"Water supply","category_mr":"पाणीपुरवठा","mover":"","status_note":""}];
+
+const CATEGORY_DEFS = [
+  {key:"roads", en:"Roads", mr:"रस्ते"},
+  {key:"water", en:"Water supply", mr:"पाणीपुरवठा"},
+  {key:"drainage", en:"Drainage", mr:"ड्रेनेज"},
+  {key:"parks-recreation", en:"Parks & recreation", mr:"उद्याने व क्रीडा सुविधा"},
+  {key:"waste", en:"Waste management", mr:"घनकचरा व्यवस्थापन"},
+  {key:"health", en:"Public health", mr:"सार्वजनिक आरोग्य"},
+  {key:"transport", en:"Transport & traffic", mr:"वाहतूक व वाहतूक व्यवस्थापन"},
+  {key:"buildings", en:"Buildings & civic facilities", mr:"इमारती व नागरी सुविधा"},
+  {key:"street-lighting", en:"Street lighting & electricity", mr:"पथदिवे व वीज व्यवस्था"},
+  {key:"urban-development", en:"Urban development & land", mr:"नगरविकास व जमीन"},
+  {key:"governance", en:"Governance & administration", mr:"प्रशासन व शासन"},
+  {key:"other", en:"Other", mr:"इतर"}
+];
+
+const MONTHS = [
+  ["01","January","जानेवारी"],["02","February","फेब्रुवारी"],
+  ["03","March","मार्च"],["04","April","एप्रिल"],
+  ["05","May","मे"],["06","June","जून"],
+  ["07","July","जुलै"],["08","August","ऑगस्ट"],
+  ["09","September","सप्टेंबर"],["10","October","ऑक्टोबर"],
+  ["11","November","नोव्हेंबर"],["12","December","डिसेंबर"]
+];
+
+let wards = [];
+let corporators = [];
+let items = [];
+let wardsByKey = {};
+let activeWard = null;
+let activeCategory = "all";
+let topCategory = null;
+
+const grid = document.getElementById("wardGrid");
+const statusNote = document.getElementById("statusNote");
+const detailSection = document.getElementById("wardDetail");
+const yearFilter = document.getElementById("yearFilter");
+const monthFilter = document.getElementById("monthFilter");
+const categoryFilter = document.getElementById("categoryFilter");
+const categoryTabs = document.getElementById("categoryTabs");
+const detailItems = document.getElementById("detailItems");
+
+function esc(value) {
+  return String(value ?? "")
+    .replace(/&/g,"&amp;")
+    .replace(/</g,"&lt;")
+    .replace(/>/g,"&gt;")
+    .replace(/"/g,"&quot;")
+    .replace(/'/g,"&#039;");
+}
+
+function formatDate(value) {
+  if (!value) return "";
+  const d = new Date(value + "T00:00:00");
+  if (Number.isNaN(d.getTime())) return value;
+  return d.toLocaleDateString("en-IN", {
+    day:"2-digit", month:"short", year:"numeric"
+  });
+}
+
+function yearOf(item) {
+  return item.meeting_date ? String(item.meeting_date).slice(0,4) : "";
+}
+
+function monthOf(item) {
+  return item.meeting_date ? String(item.meeting_date).slice(5,7) : "";
+}
+
+function categoryFor(item) {
+  const en = item.category_en || item.topic_en || item.subject_en || "";
+  const mr = item.category_mr || item.topic_mr || item.subject_mr || "";
+
+  if (en || mr) {
+    const match = CATEGORY_DEFS.find(c =>
+      c.en.toLowerCase() === String(en).toLowerCase() ||
+      c.mr === mr
+    );
+    return {
+      key: match ? match.key : String(en || mr).toLowerCase().replace(/\s+/g,"-"),
+      en: en || (match ? match.en : "Other"),
+      mr: mr || (match ? match.mr : "इतर")
+    };
+  }
+
+  const raw = String(item.category || item.topic || "").trim();
+  if (!raw) return {key:"uncategorised", en:"Uncategorised", mr:"वर्गीकृत नाही"};
+
+  const match = CATEGORY_DEFS.find(c =>
+    c.en.toLowerCase() === raw.toLowerCase() || c.mr === raw
+  );
+  return match || {key:raw.toLowerCase().replace(/\s+/g,"-"), en:raw, mr:""};
+}
+
+function partyClass(party) {
+  const p = String(party || "").toUpperCase();
+  if (p.includes("BJP")) return "party-BJP";
+  if (p.includes("NCP")) return "party-NCP";
+  if (p.includes("INC") || p.includes("CONGRESS")) return "party-INC";
+  return "party-mixed";
+}
+
+function statusClass(status) {
+  const s = String(status || "").toLowerCase();
+  if (s.includes("defer")) return "status-deferred";
+  if (s.includes("tender")) return "status-tendered";
+  if (s.includes("approv") || s.includes("sanction") || s.includes("pass")) return "status-approved";
+  return "status-other";
+}
+
+function statusLabel(status) {
+  return status || "Recorded";
+}
+
+function parentWardKey(value) {
+  const match = String(value ?? "").match(/^(\d+)/);
+  return match ? match[1] : String(value ?? "");
+}
+
+function displayWardNumber(key) {
+  return `Ward ${String(key || "")}`;
+}
+
+function buildWardModel() {
+  wardsByKey = {};
+
+  // The ward master is numbered 1–41, while corporators and agenda items
+  // use seat-level identifiers such as 32B. Aggregate those records into
+  // their parent ward so the public dashboard can browse Ward 32 as a unit.
+  wards.forEach(w => {
+    const key = parentWardKey(w.ward_number);
+    wardsByKey[key] = {
+      number:key,
+      name:w.ward_name || "Unknown ward",
+      corporators:[],
+      items:[]
+    };
+  });
+
+  corporators.forEach(c => {
+    const key = parentWardKey(c.ward_number || c.ward_no);
+    if (!wardsByKey[key]) {
+      wardsByKey[key] = {number:key,name:"Unknown ward",corporators:[],items:[]};
+    }
+    wardsByKey[key].corporators.push(c);
+  });
+
+  items.forEach(it => {
+    if (!it.ward_no) return;
+    const key = parentWardKey(it.ward_no);
+    if (!wardsByKey[key]) {
+      wardsByKey[key] = {number:key,name:"Unknown ward",corporators:[],items:[]};
+    }
+    wardsByKey[key].items.push(it);
+  });
+}
+
+function wardMemberText(w) {
+  if (!w.corporators.length) return "No corporator record";
+  const names = w.corporators.map(c => c.name).filter(Boolean);
+  if (!names.length) return "No name";
+  if (names.length <= 2) return names.join(" · ");
+  return `${names.slice(0,2).join(" · ")} +${names.length - 2} more`;
+}
+
+function wardParty(w) {
+  const parties = [...new Set(w.corporators.map(c => c.party).filter(Boolean))];
+  if (parties.length === 1) return parties[0];
+  if (parties.length > 1) return "Mixed";
+  return "";
+}
+
+function renderWardGrid() {
+  grid.innerHTML = "";
+
+  let allWardKeys = Object.keys(wardsByKey).sort((a,b) =>
+    a.localeCompare(b, undefined, {numeric:true})
+  );
+
+
+  allWardKeys.forEach(key => {
+    const w = wardsByKey[key];
+    const categoryItems = topCategory
+      ? w.items.filter(it => categoryFor(it).key === topCategory)
+      : w.items;
+
+    const hasItems = categoryItems.length > 0;
+    const party = wardParty(w);
+
+    const div = document.createElement("div");
+    div.className = "ward-card" + (hasItems ? "" : " disabled");
+    div.id = "card-" + key;
+
+    div.innerHTML = `
+      <div class="ward-stamp">
+        <span class="cnt">${categoryItems.length}</span>
+        <span class="lbl">${topCategory ? "category items" : "items"}</span>
+      </div>
+      <div class="ward-num">${esc(displayWardNumber(key))}</div>
+      <div class="ward-name">${esc(w.name)}</div>
+      <div class="ward-member">
+        <span>${esc(wardMemberText(w))}</span>
+        ${party ? `<span class="party-tag ${partyClass(party)}">${esc(party)}</span>` : ""}
+      </div>
+      ${topCategory ? `<div class="tap-hint">View ${esc(categoryFor({category_en: CATEGORY_DEFS.find(c=>c.key===topCategory)?.en || ""}).en)} →</div>` : ""}
+    `;
+
+    div.addEventListener("click", () => openWard(key, topCategory || "all"));
+    grid.appendChild(div);
+  });
+
+  const browseNote = document.getElementById("categoryBrowseNote");
+  if (topCategory) {
+    const c = CATEGORY_DEFS.find(c => c.key === topCategory);
+    const count = items.filter(i => i.ward_no && categoryFor(i).key === topCategory).length;
+    browseNote.hidden = false;
+    browseNote.innerHTML = `
+      <b>${esc(c?.en || topCategory)}</b>
+      <span class="mr"> · ${esc(c?.mr || "")}</span>
+      — showing ${count} ward-linked decision${count === 1 ? "" : "s"} across
+      ${allWardKeys.length} ward${allWardKeys.length === 1 ? "" : "s"}.
+      <button type="button" id="clearCategoryBrowse" style="margin-left:12px;background:none;border:0;text-decoration:underline;cursor:pointer;font:inherit;color:var(--seal);">Show all wards</button>
+    `;
+    document.getElementById("clearCategoryBrowse").addEventListener("click", clearTopCategory);
+  } else {
+    browseNote.hidden = true;
+    browseNote.innerHTML = "";
+  }
+
+  document.querySelectorAll("[data-top-category]").forEach(el => {
+    el.classList.toggle("active", el.dataset.topCategory === topCategory);
+  });
+  document.querySelectorAll(".feature-card").forEach(el => {
+    el.classList.toggle("active", el.dataset.categoryKey === topCategory);
+  });
+}
+function renderStats() {
+  document.getElementById("statWards").textContent = wards.length || "41";
+  document.getElementById("statItems").textContent = items.length;
+
+  const meetings = new Set(items.map(i => i.meeting).filter(Boolean));
+  document.getElementById("statMeetings").textContent = meetings.size || "—";
+
+  const dates = items.map(i => i.meeting_date).filter(Boolean).sort();
+  document.getElementById("statUpdated").textContent =
+    dates.length ? formatDate(dates[dates.length - 1]).replace(/\s+\d{4}$/,"") : "—";
+}
+
+function renderCategoryGrid() {
+  const grid = document.getElementById("categoryGrid");
+  grid.innerHTML = CATEGORY_DEFS.map((c,i) => {
+    const count = items.filter(it => it.ward_no && categoryFor(it).key === c.key).length;
+    return `
+      <div class="feature-card" data-category-key="${esc(c.key)}" role="button" tabindex="0"
+           aria-label="Browse ${esc(c.en)}">
+        <div class="feature-num">${String(i+1).padStart(2,"0")} — Subject</div>
+        <h3>${esc(c.en)}<span class="mr">${esc(c.mr)}</span></h3>
+        <p>${count} ward-linked decision${count === 1 ? "" : "s"} in the current dataset.</p>
+      </div>
+    `;
+  }).join("");
+
+  grid.querySelectorAll(".feature-card").forEach(card => {
+    const activate = () => browseCategory(card.dataset.categoryKey);
+    card.addEventListener("click", activate);
+    card.addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        activate();
+      }
+    });
+  });
+}
+function populateYears(wardItems) {
+  const years = [...new Set(wardItems.map(yearOf).filter(Boolean))].sort((a,b) => b.localeCompare(a));
+  yearFilter.innerHTML = `<option value="all">All years · सर्व वर्षे</option>` +
+    years.map(y => `<option value="${esc(y)}">${esc(y)}</option>`).join("");
+}
+
+function populateMonths(wardItems, selectedYear) {
+  const available = new Set(
+    wardItems
+      .filter(i => selectedYear === "all" || yearOf(i) === selectedYear)
+      .map(monthOf)
+      .filter(Boolean)
+  );
+
+  monthFilter.innerHTML =
+    `<option value="all">All months · सर्व महिने</option>` +
+    MONTHS.filter(m => available.has(m[0]))
+      .map(m => `<option value="${m[0]}">${m[1]} · ${m[2]}</option>`)
+      .join("");
+}
+
+function populateCategories(wardItems) {
+  const categories = new Map();
+
+  wardItems.forEach(i => {
+    const c = categoryFor(i);
+    categories.set(c.key, c);
+  });
+
+  const options = [...categories.values()].sort((a,b) => a.en.localeCompare(b.en));
+
+  categoryFilter.innerHTML =
+    `<option value="all">All subjects · सर्व विषय</option>` +
+    options.map(c =>
+      `<option value="${esc(c.key)}">${esc(c.en)}${c.mr ? " · " + esc(c.mr) : ""}</option>`
+    ).join("");
+
+  categoryTabs.innerHTML = `
+    <button class="category-tab active" data-category="all">All · सर्व</button>
+    ${options.map(c => `
+      <button class="category-tab" data-category="${esc(c.key)}">
+        ${esc(c.en)}${c.mr ? ` <span class="mr">· ${esc(c.mr)}</span>` : ""}
+      </button>
+    `).join("")}
+  `;
+
+  categoryTabs.querySelectorAll(".category-tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeCategory = btn.dataset.category;
+      categoryFilter.value = activeCategory;
+      updateDetail();
+    });
+  });
+}
+
+function browseCategory(key) {
+  topCategory = key;
+  activeCategory = key;
+  renderWardGrid();
+  document.getElementById("wards").scrollIntoView({behavior:"smooth", block:"start"});
+}
+
+function clearTopCategory() {
+  topCategory = null;
+  activeCategory = "all";
+  renderWardGrid();
+}
+
+function openWard(key, requestedCategory = null) {
+  activeWard = key;
+  activeCategory = requestedCategory || "all";
+
+  document.querySelectorAll(".ward-card").forEach(el => el.classList.remove("active"));
+  const card = document.getElementById("card-" + key);
+  if (card) card.classList.add("active");
+
+  const w = wardsByKey[key];
+  document.getElementById("detailTitle").textContent =
+    `Ward ${displayWardNumber(key)} — ${w.name}`;
+  document.getElementById("detailMeta").textContent =
+    `${wardMemberText(w)} · ${w.items.length} agenda item${w.items.length === 1 ? "" : "s"} logged`;
+
+  populateYears(w.items);
+  yearFilter.value = "all";
+  populateMonths(w.items, "all");
+  monthFilter.value = "all";
+  populateCategories(w.items);
+  categoryFilter.value = activeCategory;
+  if (activeCategory !== "all" && !w.items.some(i => categoryFor(i).key === activeCategory)) {
+    activeCategory = "all";
+    categoryFilter.value = "all";
+  }
+
+  updateDetail();
+
+  detailSection.classList.add("show");
+  setTimeout(() => detailSection.scrollIntoView({behavior:"smooth",block:"start"}), 30);
+}
+
+function updateDetail() {
+  if (!activeWard) return;
+
+  const w = wardsByKey[activeWard];
+  const year = yearFilter.value;
+  const month = monthFilter.value;
+  const category = categoryFilter.value;
+
+  activeCategory = category;
+
+  document.querySelectorAll(".category-tab").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.category === category);
+  });
+
+  const filtered = w.items
+    .filter(i => year === "all" || yearOf(i) === year)
+    .filter(i => month === "all" || monthOf(i) === month)
+    .filter(i => category === "all" || categoryFor(i).key === category)
+    .sort((a,b) => String(b.meeting_date || "").localeCompare(String(a.meeting_date || "")));
+
+  const yearText = year === "all" ? "All years" : year;
+  const monthText = month === "all"
+    ? ""
+    : ` · ${MONTHS.find(m => m[0] === month)?.[1] || month}`;
+
+  document.getElementById("detailPeriodTitle").textContent =
+    `${yearText}${monthText}`;
+
+  document.getElementById("detailCount").textContent =
+    `${filtered.length} decision${filtered.length === 1 ? "" : "s"}`;
+
+  if (!filtered.length) {
+    detailItems.innerHTML = `
+      <div class="empty-detail">
+        No decisions match this year / month / subject combination.
+      </div>
+    `;
+    return;
+  }
+
+  detailItems.innerHTML = filtered.map(it => {
+    const c = categoryFor(it);
+    return `
+      <div class="item-card">
+        <div class="item-top">
+          <span class="item-subj">Vishay ${esc(it.subject_no || "?")}</span>
+          <span class="item-date">
+            ${esc(formatDate(it.meeting_date))}${it.meeting ? " · " + esc(it.meeting) : ""}
+          </span>
+        </div>
+
+        <div class="item-category">
+          ${esc(c.en)}${c.mr ? ` <span class="mr">· ${esc(c.mr)}</span>` : ""}
+        </div>
+
+        <div class="item-desc">
+          ${esc(it.description || "(no description captured)")}
+        </div>
+
+        <div class="item-foot">
+          <span><b>Section:</b> ${esc(it.section || "—")}</span>
+          <span><b>Mover:</b> ${esc(it.mover || "—")}</span>
+          <span><b>Status:</b> ${esc(it.status_note || "—")}</span>
+          <span class="mono"><b>Budget code:</b> ${esc(it.budget_codes || "—")}</span>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function renderRecentFeed() {
+  const feed = document.getElementById("recentFeed");
+
+  const liveRecent = items
+    .filter(i => i.ward_no)
+    .sort((a,b) => String(b.meeting_date || "").localeCompare(String(a.meeting_date || "")))
+    .slice(0,3);
+
+  // Demo fallback uses three real ward-linked records from the supplied agenda CSV.
+  const demoRecent = [
+    {
+      subject_no:"Vishay-427", ward_no:"32B", meeting_date:"2026-07-16",
+      mover:"Bharatbhushan Barate; Sayali Wanjale",
+      description:"Reclassify funds from library/study-center work to two new works (box cricket/football court, wrestling complex materials)",
+      category_en:"Parks & recreation", category_mr:"उद्याने व क्रीडा सुविधा",
+      status_note:"Recorded"
+    },
+    {
+      subject_no:"Vishay-428", ward_no:"32B", meeting_date:"2026-07-16",
+      mover:"Bharatbhushan Barate; Sayali Wanjale",
+      description:"Reclassify drainage-line-laying provision into 5 new drainage repair/maintenance works across Warje localities",
+      category_en:"Drainage", category_mr:"ड्रेनेज",
+      status_note:"Recorded"
+    },
+    {
+      subject_no:"Vishay-433", ward_no:"38E", meeting_date:"2026-07-16",
+      mover:"Venkoji Khopade; Sandeep Belhekar",
+      description:"Reclassify smashan bhoomi (cremation ground) development provision into 3 new road-development works",
+      category_en:"Roads", category_mr:"रस्ते",
+      status_note:"Recorded"
+    }
+  ];
+
+  const recent = liveRecent.length ? liveRecent : demoRecent;
+
+  feed.innerHTML = recent.map(it => {
+    const c = categoryFor(it);
+    return `
+      <div class="feed-item">
+        <div class="feed-code">${esc(it.subject_no || "—")}</div>
+        <div class="feed-desc">
+          <span class="ward-tag">${esc(displayWardNumber(it.ward_no || "—"))}</span>
+          ${esc(it.description || "(no description captured)")}
+          <span class="feed-category">${esc(c.en)}${c.mr ? ` · ${esc(c.mr)}` : ""}</span>
+          <div class="feed-meta">
+            ${esc(it.mover || it.section || "Standing Committee")}
+            ${it.meeting_date ? " · " + esc(formatDate(it.meeting_date)) : ""}
+          </div>
+        </div>
+        <div class="status ${statusClass(it.status_note)}">${esc(statusLabel(it.status_note))}</div>
+      </div>
+    `;
+  }).join("");
+}
+async function fetchTable(table, query) {
+  const response = await fetch(
+    `${SUPABASE_URL}/rest/v1/${table}?${query}`,
+    {headers}
+  );
+  if (!response.ok) {
+    throw new Error(`${table}: ${response.status}`);
+  }
+  return response.json();
+}
+
+document.querySelectorAll("[data-top-category]").forEach(el => {
+  el.addEventListener("click", () => browseCategory(el.dataset.topCategory));
+});
+
+async function loadData() {
+  // Render the ward navigation immediately from the master list.
+  // This keeps the core UI visible even before live data arrives.
+  wards = WARD_MASTER_FALLBACK.slice();
+  corporators = [];
+  items = AGENDA_FALLBACK.slice();
+  buildWardModel();
+  renderStats();
+  renderWardGrid();
+  renderCategoryGrid();
+  renderRecentFeed();
+
+  const results = await Promise.allSettled([
+    fetchTable("wards", "select=*"),
+    fetchTable("corporators", "select=*"),
+    fetchTable("agenda_items", "select=*")
+  ]);
+
+  const [wardResult, corporatorResult, itemResult] = results;
+
+  if (wardResult.status === "fulfilled") {
+    wards = wardResult.value;
+  } else {
+    console.warn("wards table unavailable; using ward master fallback", wardResult.reason);
+  }
+
+  if (corporatorResult.status === "fulfilled") {
+    corporators = corporatorResult.value;
+  } else {
+    console.warn("corporators table unavailable", corporatorResult.reason);
+  }
+
+  if (itemResult.status === "fulfilled") {
+    items = itemResult.value;
+  } else {
+    // Keep the reviewed dataset as a local fallback so Ward → Year → Month →
+    // Subject remains usable even when the browser cannot reach Supabase.
+    items = AGENDA_FALLBACK.slice();
+    console.warn("agenda_items table unavailable; using reviewed local fallback", itemResult.reason);
+  }
+
+  buildWardModel();
+  renderStats();
+  renderWardGrid();
+  renderCategoryGrid();
+  renderRecentFeed();
+
+  const failed = results.filter(r => r.status === "rejected").length;
+  const linkedItems = items.filter(i => i.ward_no).length;
+
+  if (failed === 0) {
+    statusNote.textContent =
+      `Live from Supabase: ${items.length} agenda items loaded; ${linkedItems} currently linked to a ward.`;
+    statusNote.style.borderLeftColor = "var(--sage)";
+  } else {
+    statusNote.textContent =
+      `Ward and decision data are available. Live Supabase sync is temporarily unavailable; showing the latest reviewed dataset.`;
+    statusNote.style.borderLeftColor = "var(--seal)";
+  }
+}
+
+/* FILTER EVENTS */
+yearFilter.addEventListener("change", () => {
+  if (!activeWard) return;
+  populateMonths(wardsByKey[activeWard].items, yearFilter.value);
+  monthFilter.value = "all";
+  updateDetail();
+});
+
+monthFilter.addEventListener("change", updateDetail);
+categoryFilter.addEventListener("change", () => {
+  activeCategory = categoryFilter.value;
+  updateDetail();
+});
+
+document.getElementById("closeDetail").addEventListener("click", () => {
+  detailSection.classList.remove("show");
+  document.querySelectorAll(".ward-card").forEach(el => el.classList.remove("active"));
+  activeWard = null;
+  window.location.hash = "wards";
+});
+
+/* START */
+loadData();
+</script>
+
+</body>
+</html>
