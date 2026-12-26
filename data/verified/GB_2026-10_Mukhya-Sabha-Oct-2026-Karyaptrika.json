@@ -162,27 +162,10 @@
   "problems": []
  },
  "403": {
-  "mark": "c27b136dcfaa",
+  "mark": "820da2a20285",
   "page": 16,
   "private": false,
-  "problems": [
-   {
-    "field": "lines",
-    "site_says": "Developing roads, with scabbling work and traffic safety works, in Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar; ward 33A; amount_rupees 10000000.0 (second 'to' line)",
-    "pdf_says": "This row is for ward 34C (प्रभाग क्र.३४क) and the increase is ₹1 crore 50 lakh (१ कोटी ५० लक्ष). Only the last row of the table is for ward 33A with ₹1 crore. With ₹1.5 crore here, the four increases add up to the ₹5 crore being moved.",
-    "correct_value": "{\"direction\": \"to\", \"work\": \"Developing roads, with scabbling work and traffic safety works, in Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar\", \"ward\": \"34C\", \"amount_rupees\": 15000000.0, \"budget_code\": \"\"}",
-    "severity": "wrong",
-    "reader_note": "The agenda gives ₹1.5 crore for these road works in ward 34C, not ₹1 crore in ward 33A, which is a separate entry."
-   },
-   {
-    "field": "lines",
-    "site_says": "Developing roads, with scrabbling work and traffic safety works",
-    "pdf_says": "The page says 'scabbling work' (स्कॅब्लिंग वर्क), the same term as in the ward 34C row.",
-    "correct_value": "{\"direction\": \"to\", \"work\": \"Developing roads, with scabbling work and traffic safety works, in Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar\", \"ward\": \"33A\", \"amount_rupees\": 10000000.0, \"budget_code\": \"\"}",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "404": {
   "mark": "42ae2cfe1bb3",
@@ -227,7 +210,7 @@
   "problems": []
  },
  "411": {
-  "mark": "f61d86d177c9",
+  "mark": "0a1f22698194",
   "page": 20,
   "private": false,
   "problems": []
@@ -281,6 +264,7 @@
   408,
   409,
   410,
-  411
+  411,
+  412
  ]
 }

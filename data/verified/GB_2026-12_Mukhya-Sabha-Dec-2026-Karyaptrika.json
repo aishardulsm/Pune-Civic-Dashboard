@@ -159,13 +159,13 @@
   "problems": []
  },
  "618": {
-  "mark": "2a00da08e522",
+  "mark": "f16cfc004496",
   "page": 15,
   "private": false,
   "problems": []
  },
  "619": {
-  "mark": "967dd5311875",
+  "mark": "aa78fea93aed",
   "page": 16,
   "private": false,
   "problems": []
@@ -177,10 +177,19 @@
   "problems": []
  },
  "621": {
-  "mark": "5c8f2fe84887",
+  "mark": "6192fd166348",
   "page": 16,
   "private": false,
-  "problems": []
+  "problems": [
+   {
+    "field": "proposed_by",
+    "site_says": "Aishwarya Pathare",
+    "pdf_says": "The notice of 4/8/2026 is from Komal Navale and Aishwarya Patil (मा.कोमल नवले व मा.ऐश्वर्या पाटील). No member is listed as Aishwarya Patil, and two members have the first name Aishwarya: Pathare (3C) and Thorat (26C). The page does not show which one is meant.",
+    "correct_value": null,
+    "severity": "unclear",
+    "reader_note": "The agenda names the second proposer as Aishwarya Patil, which matches no listed corporator; it does not show whether Aishwarya Pathare or Aishwarya Thorat is meant."
+   }
+  ]
  },
  "622": {
   "mark": "18a458f10b67",
@@ -408,6 +417,7 @@
   621,
   622,
   623,
+  624,
   625,
   626,
   627,

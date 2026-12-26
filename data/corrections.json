@@ -1037,7 +1037,8 @@
     "a": 10000000.0,
     "c": ""
    }
-  ]
+  ],
+  "uq": "The term printed as \"scabbling work\" (स्कॅब्लिंग वर्क) is unclear, and the survey numbers are printed irregularly."
  },
  "SC-1279": {
   "t": "Commissioner's reply to committee resolution on Ratnamala Satav's letter"
@@ -1219,5 +1220,11 @@
  },
  "GB-490": {
   "t": "Developing amenity spaces near four housing societies in Ward 38D"
+ },
+ "GB-135": {
+  "m": [
+   "Komal Navale"
+  ],
+  "uq": "The agenda prints the name as Aishwarya Atul Patil, which does not match any name in the list of members."
  }
 }

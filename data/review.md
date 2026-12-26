@@ -400,18 +400,7 @@
 - SC item 633: could continue any of items 429, 430. Not linked.
 - SC item 710: could continue any of items 605, 606. Not linked.
 - SC item 751: could continue any of items 429, 633, 634. Not linked.
-- SC item 221: not yet checked against the PDF in a second reading.
-- GB item 135: not yet checked against the PDF in a second reading.
-- SC item 758: not yet checked against the PDF in a second reading.
 - SC item 781, unclear, lines: the site says “Buckets for disposal of wet and dry waste across the ward”. PDF: Row 7 prints "ओला व सुका कचऱ्याचे विल्हेवाट लावणेसाठी बँकेत वापरणे", literally "to use in the bank for disposal of wet and dry waste"; "बँकेत" is probably a misprint for "बकेट" (bucket), but the page does not say so.
-- SC item 786: not yet checked against the PDF in a second reading.
 - GB item 138, unclear, figures: the site says “Offer above PMC's amount: ₹19,63,928.778 (46.227%)”. PDF: The page prints 46.227% (४६.२२७% ने जास्त), but its own amounts, ₹19,63,928.778 over ₹42,43,855, work out to about 46.277%. The percentage looks like a misprint in the agenda; the summary repeats it.
-- GB item 272: not yet checked against the PDF in a second reading.
-- SC item 1155: not yet checked against the PDF in a second reading.
-- GB item 403: not yet checked against the PDF in a second reading.
-- GB item 411: not yet checked against the PDF in a second reading.
-- GB item 512: not yet checked against the PDF in a second reading.
-- GB item 618: not yet checked against the PDF in a second reading.
-- GB item 619: not yet checked against the PDF in a second reading.
-- GB item 621: not yet checked against the PDF in a second reading.
+- GB item 621, unclear, proposed_by: the site says “Aishwarya Pathare”. PDF: The notice of 4/8/2026 is from Komal Navale and Aishwarya Patil (मा.कोमल नवले व मा.ऐश्वर्या पाटील). No member is listed as Aishwarya Patil, and two members have the first name Aishwarya: Pathare (3C) and Thorat (26C). The page does not show which one is meant.
 - GB item 649, unclear, details: the site says “Bal Gandharva Rangmandir would host the opening, a book exhibition, plays, film shows and costume and rangoli contests.”. PDF: Row 3 of the table contradicts itself on the book exhibition: the programme column places it at Ganesh Kala Krida Kendra ("गणेश कला क्रीडा केंद्र येथे ... पुस्तकांचे प्रदर्शन"), while the venue column says Bal Gandharva Rangmandir ("बालगंधर्व रंगमंदिर").

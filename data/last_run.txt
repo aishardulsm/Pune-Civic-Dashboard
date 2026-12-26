@@ -1,12 +1,14 @@
 0 new agenda PDFs, 71 known
 Nothing new to read.
-39 requests, 44 items to check
-About 31,346 input tokens per request. Estimated cost $3.81
-Sent batch msgbatch_017dD25DAQ7YrfkU1kmud1nU
-Cost of this check: $2.05 for 39 requests, 0 repeated, 0 items without an answer
+11 requests, 12 items to check
+About 30,448 input tokens per request. Estimated cost $1.05
+Sent batch msgbatch_01Koj5XPp1kHKtvyaq6G2mM9
+Cost of this check: $0.58 for 11 requests, 0 repeated, 0 items without an answer
 Corrected 2 items
-Everything on the site has been checked already.
-Corrected 2 items
-Everything on the site has been checked already.
-Corrected 2 items
-1474 matters (1795 items read), 0 not checked yet, 405 notes in data/review.md
+2 requests, 2 items to check
+About 25,850 input tokens per request. Estimated cost $0.17
+Sent batch msgbatch_01TRnZavXxuKamgGDDudmNJE
+Cost of this check: $0.08 for 2 requests, 0 repeated, 0 items without an answer
+Corrected 0 items
+No GEMINI_API_KEY, so the check by a second company's model is skipped.
+1474 matters (1795 items read), 0 not checked yet, 404 notes in data/review.md
