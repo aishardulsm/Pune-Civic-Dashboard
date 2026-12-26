@@ -41,5 +41,267 @@
   "private": false,
   "problems": []
  },
+ "1356": {
+  "mark": "29fcd213109b",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1357": {
+  "mark": "17d9711e9ff0",
+  "page": 5,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "The whole amount of two 2026-27 budget entries in the same ward would be used.",
+    "pdf_says": "The table only shows a reduction (कमी) of ₹10 lakh (१० लक्ष) from each of the two budget entries. It does not give the total provision of either entry, so the page does not support saying that the whole amount would be used.",
+    "correct_value": "The school stands at Survey No. 76/87, New Ahire, Warje Popular Nagar. ₹10 lakh would be taken from each of two 2026-27 budget entries in the same ward. The agenda does not say what the civil works would consist of. The committee is asked to recommend the transfer to the General Body for approval.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "1358": {
+  "mark": "751aabac46b7",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "1359": {
+  "mark": "08f7b38d4ff8",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1360": {
+  "mark": "08f596728582",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1361": {
+  "mark": "1634b092c7af",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1362": {
+  "mark": "b21a93049d83",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1363": {
+  "mark": "a2aded78320c",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1364": {
+  "mark": "c8fc12f201b2",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "1365": {
+  "mark": "cc406c726adc",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "1366": {
+  "mark": "64a3fd8f47ed",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "1367": {
+  "mark": "4aa18503631b",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "1368": {
+  "mark": "dcaa01f39ce8",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "1369": {
+  "mark": "0fab81f542c1",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "1370": {
+  "mark": "46fef9a07627",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "1371": {
+  "mark": "1874bd8b89d2",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "1372": {
+  "mark": "1d1a0a8bc02b",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "1373": {
+  "mark": "4902de9b8988",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "1374": {
+  "mark": "1ea6bd2e9837",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "1375": {
+  "mark": "58c9a4ea3823",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "1376": {
+  "mark": "cd0a1ee17645",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "1377": {
+  "mark": "ed7811caad96",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "1378": {
+  "mark": "f316195686f9",
+  "page": 9,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Material testing: ₹0",
+    "pdf_says": "Material charges Rs. 0 (मटेरियल चार्जेस र.रु. ०/-); the page does not mention testing",
+    "correct_value": "Material charges: ₹0",
+    "severity": "minor"
+   }
+  ]
+ },
+ "1379": {
+  "mark": "250b19f0f50b",
+  "page": 9,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Material testing: ₹0",
+    "pdf_says": "Material charges Rs. 0 (मटेरियल चार्जेस र.रु. ०/-); the page does not mention testing",
+    "correct_value": "Material charges: ₹0",
+    "severity": "minor"
+   }
+  ]
+ },
+ "1380": {
+  "mark": "6930db6b220d",
+  "page": 10,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Material testing: ₹0",
+    "pdf_says": "Material charges Rs 0 (मटेरियल चार्जेस र.रु. ०/-); the page does not mention testing",
+    "correct_value": "Material charges: ₹0",
+    "severity": "minor"
+   }
+  ]
+ },
+ "1381": {
+  "mark": "431a20c1fce6",
+  "page": 10,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Material testing: ₹0",
+    "pdf_says": "Material charges Rs 0 (मटेरियल चार्जेस र.रु. ०/-); the page does not mention testing",
+    "correct_value": "Material charges: ₹0",
+    "severity": "minor"
+   }
+  ]
+ },
+ "1382": {
+  "mark": "775d13b79288",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "1383": {
+  "mark": "c37202c84bd7",
+  "page": 10,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Material testing: ₹0",
+    "pdf_says": "Material charges Rs 0 (मटेरियल चार्जेस र.रु. ०/-); the page does not mention testing",
+    "correct_value": "Material charges: ₹0",
+    "severity": "minor"
+   }
+  ]
+ },
+ "1384": {
+  "mark": "87972eb7edc6",
+  "page": 11,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Material testing: ₹0",
+    "pdf_says": "Material charges Rs 0 (मटेरियल चार्जेस र.रु. ०/-); the page does not mention testing",
+    "correct_value": "Material charges: ₹0",
+    "severity": "minor"
+   }
+  ]
+ },
+ "1385": {
+  "mark": "a640a77bed1a",
+  "page": 11,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Material testing: ₹0",
+    "pdf_says": "Material charges Rs 0 (मटेरियल चार्जेस र.रु. ०/-); the page does not mention testing",
+    "correct_value": "Material charges: ₹0",
+    "severity": "minor"
+   }
+  ]
+ },
+ "1386": {
+  "mark": "7ba381f88539",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "1387": {
+  "mark": "afc53df1530d",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "1388": {
+  "mark": "224024481517",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
  "missing": []
 }

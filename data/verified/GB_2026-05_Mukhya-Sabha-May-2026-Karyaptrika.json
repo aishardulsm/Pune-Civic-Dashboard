@@ -1,0 +1,189 @@
+{
+ "24": {
+  "mark": "4d106b6b0808",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "25": {
+  "mark": "a629fe66b0b8",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "26": {
+  "mark": "b14c6706e0d6",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "27": {
+  "mark": "51d901cbed30",
+  "page": 2,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "AIDS medical officer",
+    "pdf_says": "The second post in the list is printed \"एड्स मोडल ऑफिसर (वर्ग-१)\", literally \"AIDS modal officer\", evidently a misprint for \"nodal officer\" (नोडल). The page does not say \"medical officer\".",
+    "correct_value": "The posts are skin specialist, AIDS nodal officer, neurosurgeon, urosurgeon, blood transfusion officer, anaesthetist, biologist, deputy chief, divisional and assistant divisional fire officers, protocol officer, assistant information and public relations officer, and aquarium supervisor. IBPS is named in government decisions of 21 November 2022 and 14 February 2023. The Additional Municipal Commissioner (General) would sign the agreement with IBPS, take decisions during the process and act as chair of the staff selection committee. Exam fees would be paid into a municipal bank account and used to pay IBPS. The remaining fee money would cover GST, staff honoraria and related costs, while other recruitment costs would come from the recruitment and examination department's budget. The Standing Committee recommends the proposal, and a proposed amendment dated 24 April 2026 is also listed.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "28": {
+  "mark": "26372e3a9869",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "29": {
+  "mark": "9ec1283fcdbc",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "30": {
+  "mark": "5a5c725d793b",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "31": {
+  "mark": "45ab080f8cc8",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "32": {
+  "mark": "55fbe21b5c26",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "33": {
+  "mark": "2ff37271fe97",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "34": {
+  "mark": "b7cb386e0aad",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "35": {
+  "mark": "991413661ed8",
+  "page": 7,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "because this year's budget covers only a small part of the cost",
+    "pdf_says": "The page says only that the available provision (उपलब्ध तरतूद) is ₹150 lakh and that ₹817 lakh is short. The only budget it cites is that of 2025-26, which is not the current year at a meeting in May 2026.",
+    "correct_value": "The General Body is asked to commit future funds for developing the road from Lexicon School to Mhasoba Temple to Kesnand in Wagholi, because the funds now available cover only a small part of the cost.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "36": {
+  "mark": "81bff820fb91",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "37": {
+  "mark": "9031563bdd06",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "38": {
+  "mark": "64034c436214",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "39": {
+  "mark": "ad6291ab5d1d",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "40": {
+  "mark": "5b981a667aac",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "41": {
+  "mark": "277639ea2812",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "42": {
+  "mark": "3516af6f7146",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "43": {
+  "mark": "ae83ba9f135e",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "44": {
+  "mark": "232ef020f86d",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "45": {
+  "mark": "c7177c9a70d5",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "46": {
+  "mark": "810e175b1ca0",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "47": {
+  "mark": "15f500f360d6",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "48": {
+  "mark": "8f13872aefa9",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "49": {
+  "mark": "f4e34880ceb3",
+  "page": 14,
+  "private": false,
+  "problems": [
+   {
+    "field": "marathi_subject",
+    "site_says": "विद्यार्थी व शिक्षक उपस्थिती",
+    "pdf_says": "The page prints \"विद्यार्थी व शिक्षण उपस्थिती\" (students and education attendance). This is probably a misprint for शिक्षक (teacher), since the body text also speaks of teachers, but the record changes the printed wording without saying so.",
+    "correct_value": "पुणे महानगरपालिकेच्या शाळांमधील विद्यार्थी व शिक्षण उपस्थिती (Attendance) डिजिटलायझेशन स्वरूपात करण्याबाबत",
+    "severity": "minor"
+   }
+  ]
+ },
+ "50": {
+  "mark": "2d54b313d0de",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

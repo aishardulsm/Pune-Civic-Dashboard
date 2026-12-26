@@ -1,0 +1,55 @@
+{
+ "88": {
+  "mark": "b0d4e826c72a",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "89": {
+  "mark": "f1af7a2d679f",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "90": {
+  "mark": "75ed5179a616",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "91": {
+  "mark": "61c03f7e0961",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "92": {
+  "mark": "aff247192bfe",
+  "page": 2,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "the letter submitted by Smita Sudhir Kondhre, Vaishali Bankar, Suhas Tingre, and Amol Balwadkar regarding Resolution No. 1987",
+    "pdf_says": "The members' letter is dated 11/03/2026. Resolution No. 1987 of 13/3/2026 was passed on that letter (पत्रावर झालेला ठराव) and called for the Commissioner's opinion, so the letter is not about the resolution.",
+    "correct_value": "Consider the Municipal Commissioner's opinion, called for by Standing Committee Resolution No. 1987, on a letter from Smita Sudhir Kondhre, Vaishali Bankar, Suhas Tingre and Amol Balwadkar.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "93": {
+  "mark": "7a930a3a1bcb",
+  "page": 2,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "for PMC Social Development Department programs",
+    "pdf_says": "The page mentions no programmes. It only names the PMC Social Development Department alongside Sky Foundation: \"या वास्तूमध्ये पुणे महानगरपालिका समाज विकास विभाग व स्काय फाउंडेशन ... या संस्थेस भाडे तत्वावर देणे कामी\" (in this building, PMC Social Development Department and Sky Foundation ... to give to this organisation on rent).",
+    "correct_value": "Lease the multipurpose hall (157.30 sq.m.) in the amenity space of Vasant Kamal Vihar Society at Warje to Sky Foundation on rent. The agenda names PMC's Social Development Department alongside the foundation, but does not state the purpose.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "missing": []
+}

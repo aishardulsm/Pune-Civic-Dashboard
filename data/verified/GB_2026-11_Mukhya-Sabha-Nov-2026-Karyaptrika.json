@@ -1,4 +1,675 @@
 {
+ "416": {
+  "mark": "9961dda11d3e",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "417": {
+  "mark": "eb13c093cea7",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "418": {
+  "mark": "b81dab347bb3",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "419": {
+  "mark": "2a4283e21b4b",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "420": {
+  "mark": "595dde9faaf4",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "421": {
+  "mark": "c1827c39ad2a",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "422": {
+  "mark": "de03868e281f",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "423": {
+  "mark": "c3f75fe3c4e0",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "424": {
+  "mark": "2de651317592",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "425": {
+  "mark": "7cf6d8f3d7eb",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "426": {
+  "mark": "edaa6379ce4c",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "427": {
+  "mark": "0d423ade49a7",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "428": {
+  "mark": "83b273d1c485",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "429": {
+  "mark": "3872b216d653",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "430": {
+  "mark": "4e9759aeb64b",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "431": {
+  "mark": "cd52117fb95e",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "432": {
+  "mark": "2c3cd39e68b0",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "433": {
+  "mark": "b2c289df2c11",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "434": {
+  "mark": "795058e9b383",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "435": {
+  "mark": "277a16a07a30",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "436": {
+  "mark": "dc344f299ba2",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "437": {
+  "mark": "a6cf8616f6d2",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "438": {
+  "mark": "777a62a5b20d",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "439": {
+  "mark": "83a454c51985",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "440": {
+  "mark": "95058fa1be76",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "441": {
+  "mark": "d45b59510893",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "442": {
+  "mark": "aa6b2c6d5f4d",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "443": {
+  "mark": "9c8826b6fb29",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "444": {
+  "mark": "8d7995855601",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "445": {
+  "mark": "b48d1be82ac4",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "446": {
+  "mark": "f3ee3e422324",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "447": {
+  "mark": "cdb7e628be3f",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "448": {
+  "mark": "e219ea5d499a",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "449": {
+  "mark": "3a55788e013c",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "450": {
+  "mark": "82d2c5efc4d3",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "451": {
+  "mark": "b36de00b5d60",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "452": {
+  "mark": "1d2242a9e084",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "453": {
+  "mark": "ea26f9c64ab9",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "454": {
+  "mark": "65c596e5c724",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "455": {
+  "mark": "218fa97554da",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "456": {
+  "mark": "204f8fdaa2c1",
+  "page": 22,
+  "private": false,
+  "problems": [
+   {
+    "field": "lines",
+    "site_says": "Repairing the electric and gas cremation system and exhaust system at Dhankawadi crematorium",
+    "pdf_says": "The page prints \"विद्युत गॅस वाहिनी व एक्झॉस्ट प्रणाली दुरूस्ती\", literally repair of the electric/gas line (वाहिनी) and exhaust system. \"Cremation system\" assumes a misprint for दाहिनी, which the page does not say.",
+    "correct_value": "{\"direction\": \"from\", \"work\": \"Repairing the electric and gas line and exhaust system at Dhankawadi crematorium, and development and repair works on its premises\", \"ward\": \"37C\", \"amount_rupees\": 1000000.0, \"budget_code\": \"CE20C352/SB5-2835\"}",
+    "severity": "minor"
+   }
+  ]
+ },
+ "457": {
+  "mark": "e29eaf945474",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "458": {
+  "mark": "5a63a331010a",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "459": {
+  "mark": "2b722ae95ac3",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "460": {
+  "mark": "fe865acab745",
+  "page": 28,
+  "private": false,
+  "problems": []
+ },
+ "461": {
+  "mark": "a7aee91a09fe",
+  "page": 29,
+  "private": false,
+  "problems": []
+ },
+ "462": {
+  "mark": "d406c9c171ef",
+  "page": 29,
+  "private": false,
+  "problems": []
+ },
+ "463": {
+  "mark": "5273e8a49442",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "464": {
+  "mark": "d0396b739a3f",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "465": {
+  "mark": "37213d34fcca",
+  "page": 31,
+  "private": false,
+  "problems": []
+ },
+ "466": {
+  "mark": "54ae0ee25b88",
+  "page": 31,
+  "private": false,
+  "problems": []
+ },
+ "467": {
+  "mark": "d63536d7de1c",
+  "page": 32,
+  "private": false,
+  "problems": []
+ },
+ "468": {
+  "mark": "ef58b9518faa",
+  "page": 33,
+  "private": false,
+  "problems": []
+ },
+ "469": {
+  "mark": "50c04ce573bf",
+  "page": 34,
+  "private": false,
+  "problems": []
+ },
+ "470": {
+  "mark": "436ff8268d4d",
+  "page": 34,
+  "private": false,
+  "problems": []
+ },
+ "471": {
+  "mark": "1d95a25e2591",
+  "page": 35,
+  "private": false,
+  "problems": []
+ },
+ "472": {
+  "mark": "f2577046784f",
+  "page": 35,
+  "private": false,
+  "problems": []
+ },
+ "473": {
+  "mark": "dc77ec6950a6",
+  "page": 35,
+  "private": false,
+  "problems": []
+ },
+ "474": {
+  "mark": "0ab9946ac249",
+  "page": 36,
+  "private": false,
+  "problems": []
+ },
+ "475": {
+  "mark": "5b31640838b5",
+  "page": 37,
+  "private": false,
+  "problems": []
+ },
+ "476": {
+  "mark": "510f7d5415a6",
+  "page": 37,
+  "private": false,
+  "problems": []
+ },
+ "477": {
+  "mark": "b4fb49f3ab9f",
+  "page": 38,
+  "private": false,
+  "problems": []
+ },
+ "478": {
+  "mark": "7c342dc71e7f",
+  "page": 38,
+  "private": false,
+  "problems": []
+ },
+ "479": {
+  "mark": "0023fee08430",
+  "page": 38,
+  "private": false,
+  "problems": []
+ },
+ "480": {
+  "mark": "0c1eea2e11f2",
+  "page": 39,
+  "private": false,
+  "problems": []
+ },
+ "481": {
+  "mark": "b395a15b0d2d",
+  "page": 39,
+  "private": false,
+  "problems": []
+ },
+ "482": {
+  "mark": "4328882f3cfc",
+  "page": 39,
+  "private": false,
+  "problems": []
+ },
+ "483": {
+  "mark": "d9f0ccc6bd9f",
+  "page": 40,
+  "private": false,
+  "problems": []
+ },
+ "484": {
+  "mark": "05c7cc42372a",
+  "page": 40,
+  "private": false,
+  "problems": []
+ },
+ "485": {
+  "mark": "f89373b534b1",
+  "page": 41,
+  "private": false,
+  "problems": []
+ },
+ "486": {
+  "mark": "aca474fd6b7a",
+  "page": 41,
+  "private": false,
+  "problems": []
+ },
+ "487": {
+  "mark": "4b7b3e969522",
+  "page": 41,
+  "private": false,
+  "problems": []
+ },
+ "488": {
+  "mark": "5ce63773e78c",
+  "page": 42,
+  "private": false,
+  "problems": []
+ },
+ "489": {
+  "mark": "196d67ccddab",
+  "page": 42,
+  "private": false,
+  "problems": [
+   {
+    "field": "lines",
+    "site_says": "'revals' (as printed)",
+    "pdf_says": "The printed word is रेवलर्स, which reads 'revalars', not 'revals'",
+    "correct_value": "{\"direction\": \"from\", \"work\": \"Installing speed breakers and 'revalars' (as printed), painting stripes and putting up traffic improvement boards in Ambegaon Gaothan\", \"ward\": \"38D\", \"amount_rupees\": 500000.0, \"budget_code\": \"CE20B102/ST2-1819\"}",
+    "severity": "minor"
+   }
+  ]
+ },
+ "490": {
+  "mark": "a57d732bd6c8",
+  "page": 43,
+  "private": false,
+  "problems": []
+ },
+ "491": {
+  "mark": "7816cc911c50",
+  "page": 43,
+  "private": false,
+  "problems": []
+ },
+ "492": {
+  "mark": "4e5da2714f69",
+  "page": 44,
+  "private": false,
+  "problems": [
+   {
+    "field": "proposed_by",
+    "site_says": "Ujwala Jangle, Rohini Chimate",
+    "pdf_says": "The proposal comes from the Municipal Commissioner's letter No. मआ/माध्यमिक/443 of 13/8/2026 (मा.महापालिका आयुक्त यांचेकडील पत्र). Ujwala Jangle and Rohini Chimate are cited only for an amendment (उपसूचना) dated 30/10/2026, not as proposers of the junior college.",
+    "correct_value": "Municipal Commissioner",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "493": {
+  "mark": "82520a48addd",
+  "page": 44,
+  "private": false,
+  "problems": []
+ },
+ "494": {
+  "mark": "a32ff13c12a7",
+  "page": 44,
+  "private": false,
+  "problems": []
+ },
+ "495": {
+  "mark": "5a347479016d",
+  "page": 45,
+  "private": false,
+  "problems": []
+ },
+ "496": {
+  "mark": "af5fe0acd288",
+  "page": 45,
+  "private": false,
+  "problems": []
+ },
+ "497": {
+  "mark": "b57709b661a3",
+  "page": 46,
+  "private": false,
+  "problems": []
+ },
+ "498": {
+  "mark": "5c8995d180aa",
+  "page": 46,
+  "private": false,
+  "problems": []
+ },
+ "499": {
+  "mark": "97740bc293f7",
+  "page": 47,
+  "private": false,
+  "problems": []
+ },
+ "500": {
+  "mark": "8d72c5c97a59",
+  "page": 48,
+  "private": false,
+  "problems": []
+ },
+ "501": {
+  "mark": "8c405b0a7238",
+  "page": 48,
+  "private": false,
+  "problems": []
+ },
+ "502": {
+  "mark": "20085d3225c6",
+  "page": 49,
+  "private": false,
+  "problems": []
+ },
+ "503": {
+  "mark": "c0ede3d8906d",
+  "page": 50,
+  "private": false,
+  "problems": []
+ },
+ "504": {
+  "mark": "c72aff81c7d6",
+  "page": 50,
+  "private": false,
+  "problems": []
+ },
+ "505": {
+  "mark": "cf1cdeac48f5",
+  "page": 51,
+  "private": false,
+  "problems": []
+ },
+ "506": {
+  "mark": "c30e01dcb8f8",
+  "page": 52,
+  "private": false,
+  "problems": []
+ },
+ "507": {
+  "mark": "cdbe185b5737",
+  "page": 52,
+  "private": false,
+  "problems": []
+ },
+ "508": {
+  "mark": "8c21004651c8",
+  "page": 53,
+  "private": false,
+  "problems": []
+ },
+ "509": {
+  "mark": "031c0f11ca27",
+  "page": 53,
+  "private": false,
+  "problems": []
+ },
+ "510": {
+  "mark": "89d2fe86c520",
+  "page": 53,
+  "private": false,
+  "problems": []
+ },
+ "511": {
+  "mark": "f5a10c7c5e3e",
+  "page": 54,
+  "private": false,
+  "problems": []
+ },
+ "512": {
+  "mark": "7bba7127100e",
+  "page": 54,
+  "private": false,
+  "problems": []
+ },
+ "513": {
+  "mark": "f52ec09f7754",
+  "page": 55,
+  "private": false,
+  "problems": [
+   {
+    "field": "headline",
+    "site_says": "moved to electrical works",
+    "pdf_says": "The Standing Committee only recommends that the General Body approve the transfer (मान्यता द्यावी, अशी मा. मुख्य सभेकडे शिफारस करण्यात येत आहे); 'moved' can be read as already done.",
+    "correct_value": "Proposal to move money for burying dangerous cables to electrical works, Ward 4D",
+    "severity": "minor"
+   }
+  ]
+ },
+ "514": {
+  "mark": "95addb368c82",
+  "page": 55,
+  "private": false,
+  "problems": [
+   {
+    "field": "headline",
+    "site_says": "moved to road works",
+    "pdf_says": "The Standing Committee only recommends that the General Body approve the transfer (मान्यता द्यावी, अशी मा. मुख्य सभेकडे शिफारस करण्यात येत आहे); 'moved' can be read as already done. The new works also include ₹40 lakh for cleaning and repairing drain chambers, not only road works.",
+    "correct_value": "Proposal to move clinic, school and other funds to road and drain works, Ward 27B",
+    "severity": "minor"
+   },
+   {
+    "field": "details",
+    "site_says": "the blood bank at the Hirabag health office",
+    "pdf_says": "The page says only 'Hirabag Kothi' (हिराबाग कोठी येथील अर्धवट असलेली ब्लड बँकेचे काम); it does not call it a health office (आरोग्य कोठी).",
+    "correct_value": "The money would be taken from ten budget entries, several of them for completing half-finished buildings. These include the Balasaheb Thackeray clinic, Ambedkar Vidyalaya (School No. 72) and the blood bank at Hirabag Kothi. It would go to six new works. Most of the new works are described only as being at \"various places\" in the ward; Mitra Mandal, Parvati Darshan, Parvati Gaon and Laxminagar are named. The proposal follows a letter from the member and a discussion in the Standing Committee. The Standing Committee recommends that the General Body give its approval.",
+    "severity": "unclear"
+   }
+  ]
+ },
+ "515": {
+  "mark": "686adc7f97f0",
+  "page": 56,
+  "private": false,
+  "problems": []
+ },
+ "516": {
+  "mark": "887315a8e463",
+  "page": 57,
+  "private": false,
+  "problems": []
+ },
+ "517": {
+  "mark": "c56a0a9a5aee",
+  "page": 58,
+  "private": false,
+  "problems": []
+ },
+ "518": {
+  "mark": "629e5c67be75",
+  "page": 59,
+  "private": false,
+  "problems": []
+ },
+ "519": {
+  "mark": "a6ff0ab97524",
+  "page": 59,
+  "private": false,
+  "problems": []
+ },
  "520": {
   "mark": "dd5357ccf77f",
   "page": 61,

@@ -1,0 +1,375 @@
+{
+ "1389": {
+  "mark": "c89b6251ae45",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "1390": {
+  "mark": "ad478d3d71cf",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "1391": {
+  "mark": "2a1395693c68",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "1392": {
+  "mark": "9ec4e52426fe",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "1393": {
+  "mark": "7c844d02a136",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1394": {
+  "mark": "3ee35b325be2",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1395": {
+  "mark": "c2819b5e9497",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1396": {
+  "mark": "ab1fc4d221c5",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1397": {
+  "mark": "6aa238eeaf7a",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1398": {
+  "mark": "607ab8670fb7",
+  "page": 4,
+  "private": false,
+  "problems": [
+   {
+    "field": "lines",
+    "site_says": "Repairing the electric/gas crematorium and exhaust system at Dhankawadi crematorium",
+    "pdf_says": "The page prints \"विद्युत गॅस वाहिनी व एक्झॉस्ट प्रणाली\", literally \"electric gas line/duct and exhaust system\". \"वाहिनी\" (line) may be a misprint for \"दाहिनी\" (cremation furnace), which is how the record reads it, but the page does not settle this.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "1399": {
+  "mark": "28a3a3de2532",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1400": {
+  "mark": "87240f23fdef",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "1401": {
+  "mark": "681140ea4a19",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "1402": {
+  "mark": "cad598270da7",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "1403": {
+  "mark": "281ddbdef117",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "1404": {
+  "mark": "792c45afa24b",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "1405": {
+  "mark": "972951939a1c",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "1406": {
+  "mark": "aa76582c6aef",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "1407": {
+  "mark": "a6b78b042294",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "1408": {
+  "mark": "f80054a60ea8",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "1409": {
+  "mark": "eb3583450f44",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "1410": {
+  "mark": "6bbbfc7f3446",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "1411": {
+  "mark": "016d6788c1cf",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "1412": {
+  "mark": "22bd612d5610",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "1413": {
+  "mark": "21420d6d8e49",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "1414": {
+  "mark": "099c523d6234",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "1415": {
+  "mark": "2ab083018d37",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "1416": {
+  "mark": "92134de4693e",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "1417": {
+  "mark": "1b691970b505",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "1418": {
+  "mark": "9877e6993527",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "1419": {
+  "mark": "42af6d1de706",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "1420": {
+  "mark": "476189cebbbb",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "1421": {
+  "mark": "a56320bc71a5",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "1422": {
+  "mark": "0014d047ae17",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "1423": {
+  "mark": "ea7df6a773b5",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "1424": {
+  "mark": "41201b9605d4",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "1425": {
+  "mark": "8ac43e1df4d0",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "1426": {
+  "mark": "707f23246fff",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "1427": {
+  "mark": "a616f257018b",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "1428": {
+  "mark": "ddbb9c7c0b1d",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "1429": {
+  "mark": "e2b379873a08",
+  "page": 25,
+  "private": false,
+  "problems": []
+ },
+ "1430": {
+  "mark": "cd6b932c8775",
+  "page": 25,
+  "private": false,
+  "problems": []
+ },
+ "1431": {
+  "mark": "2efbc22f8464",
+  "page": 25,
+  "private": false,
+  "problems": []
+ },
+ "1432": {
+  "mark": "e582c91d569e",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "1433": {
+  "mark": "9950477755b6",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "1434": {
+  "mark": "c4386d7686ec",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "1435": {
+  "mark": "98e4a5874e14",
+  "page": 27,
+  "private": false,
+  "problems": [
+   {
+    "field": "lines",
+    "site_says": "'revals' (as printed)",
+    "pdf_says": "The printed word is रेवलर्स ('revalers'), not 'revals'; the meaning is unclear on the page, but the record claims to quote it as printed.",
+    "correct_value": "{\"direction\": \"from\", \"work\": \"Installing speed breakers and 'revalers' (रेवलर्स, as printed), painting road stripes and putting up traffic improvement boards in Ambegaon Gaothan\", \"ward\": \"38D\", \"amount_rupees\": 500000.0, \"budget_code\": \"CE20B102/ST2-1819\"}",
+    "severity": "minor"
+   }
+  ]
+ },
+ "1436": {
+  "mark": "ef5fbecb9b53",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "1437": {
+  "mark": "393821ff52c9",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "1438": {
+  "mark": "b09f7a1245bb",
+  "page": 28,
+  "private": false,
+  "problems": []
+ },
+ "1439": {
+  "mark": "a7ad41183d3f",
+  "page": 29,
+  "private": false,
+  "problems": []
+ },
+ "1440": {
+  "mark": "7c1e069c1497",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "1441": {
+  "mark": "09a7556ff1fa",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "1442": {
+  "mark": "cbcd5da7487c",
+  "page": 30,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Bid amount: ₹56,45,454.93",
+    "pdf_says": "The page does print र.रु.५६,४५,४५४=९३, but its own figures do not add up: ₹56,45,454.93 + GST ₹10,13,896 + royalty ₹15,133 + material testing ₹65,510 = ₹67,39,993.93, while the page gives the total as ₹67,27,293.64 in both figures and words. The difference is ₹12,700.29. The agenda does not explain it, so one of the printed amounts may be a misprint.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "1443": {
+  "mark": "581270327b97",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "1444": {
+  "mark": "e7bca9793074",
+  "page": 31,
+  "private": false,
+  "problems": []
+ },
+ "1445": {
+  "mark": "cae9b5d8d866",
+  "page": 31,
+  "private": false,
+  "problems": []
+ },
+ "1446": {
+  "mark": "d4f2c6489127",
+  "page": 31,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

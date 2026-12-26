@@ -1,4 +1,72 @@
 {
+ "228": {
+  "mark": "196cf5f5e384",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "229": {
+  "mark": "84e1c5344353",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "230": {
+  "mark": "7f9682e9540f",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "231": {
+  "mark": "8c01daf9d04d",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "232": {
+  "mark": "8260cf144e25",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "233": {
+  "mark": "a79ec19767e2",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "234": {
+  "mark": "527153561a6a",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "235": {
+  "mark": "9d056059e0b4",
+  "page": 3,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "on removing the BRT lane between Vishrantwadi Chowk and Phulenagar",
+    "pdf_says": "The page does not state the subject of the resolution. It says only that the Municipal Commissioner's opinion (ref. मआ/पथ/१४४, dated 29/05/2026) on Standing Committee Resolution No. 73 of 16/04/2026, passed on Suhas Vijay Tingre's letter of 16/04/2026, is placed for consideration. Neither a BRT lane, Vishrantwadi Chowk nor Phulenagar is mentioned, and the record's own details say the subject is not printed.",
+    "correct_value": "Commissioner's reply to Resolution No. 73 of 16 April 2026, passed on a letter from Suhas Tingre of the same date, placed before the committee for consideration.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "236": {
+  "mark": "09e5b900f6d2",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "237": {
+  "mark": "0df059e7beab",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
  "238": {
   "mark": "6303f917a659",
   "page": 4,

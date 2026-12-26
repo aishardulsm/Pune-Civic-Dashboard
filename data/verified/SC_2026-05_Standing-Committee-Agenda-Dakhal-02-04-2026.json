@@ -1,0 +1,179 @@
+{
+ "13": {
+  "mark": "67c09b7e2c1b",
+  "page": 1,
+  "private": false,
+  "problems": [
+   {
+    "field": "organisation",
+    "site_says": "Rangnath Enterprises",
+    "pdf_says": "The firm's name is printed with \"Shri\": श्री रंगनाथ ऐंटरप्राईजेस (Shri Rangnath Enterprises).",
+    "correct_value": "Shri Rangnath Enterprises",
+    "severity": "minor"
+   }
+  ]
+ },
+ "14": {
+  "mark": "188d9ec8064d",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "15": {
+  "mark": "82dfc10463b1",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "16": {
+  "mark": "87247a803f41",
+  "page": 2,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "ATYIV Enterprises",
+    "pdf_says": "The firm is मे.क्रिएटीव्ह इंटरप्रायजेस (M/s Creative Enterprises).",
+    "correct_value": "Approve contract execution and payment of up to ₹89,77,500 to manufacturer/vendor Creative Enterprises for purchasing tracksuits (jacket with full pants) for Mayor's Cup 2025-26 under Section 5(2)(2).",
+    "severity": "wrong"
+   },
+   {
+    "field": "organisation",
+    "site_says": "ATYIV Enterprises",
+    "pdf_says": "The firm is मे.क्रिएटीव्ह इंटरप्रायजेस (M/s Creative Enterprises).",
+    "correct_value": "Creative Enterprises",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "17": {
+  "mark": "8a19253a9d9d",
+  "page": 2,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "Sarvagandhi Jyeshtha Nagarik Sangh",
+    "pdf_says": "The association is सवंगडी जेष्ठ नागरिक संघ (Savangadi Jyeshtha Nagarik Sangh).",
+    "correct_value": "Lease the PMC hall on Savarkar Ground at S.No. 97, Right Bhusari Colony to Savangadi Jyeshtha Nagarik Sangh (Senior Citizens Association) for another 10 years following expiration of the original lease.",
+    "severity": "wrong"
+   },
+   {
+    "field": "organisation",
+    "site_says": "Sarvagandhi Jyeshtha Nagarik Sangh",
+    "pdf_says": "The association is सवंगडी जेष्ठ नागरिक संघ (Savangadi Jyeshtha Nagarik Sangh).",
+    "correct_value": "Savangadi Jyeshtha Nagarik Sangh",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "18": {
+  "mark": "52a8f17ce72d",
+  "page": 2,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "₹63,68,029.08",
+    "pdf_says": "The total is printed as र.रु.६३६८०२९=८, that is ₹63,68,029.8 (80 paise). The components 52,94,452.8 + 9,53,002 + 56,855 + 63,720 add up to 63,68,029.8.",
+    "correct_value": "Award the tender for developing a partly developed 18m DP road in front of Kalepadal Ravi Park Gopinath Nagar Udyan in Ward No. 26 to lowest bidder Chandramukhi Sales for ₹63,68,029.80.",
+    "severity": "wrong"
+   },
+   {
+    "field": "summary",
+    "site_says": "an undeveloped 18m DP road",
+    "pdf_says": "The road is अर्धविकसित, meaning half or partly developed, not undeveloped.",
+    "correct_value": "Award the tender for developing a partly developed 18m DP road in front of Kalepadal Ravi Park Gopinath Nagar Udyan in Ward No. 26 to lowest bidder Chandramukhi Sales for ₹63,68,029.80.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "19": {
+  "mark": "6cf7754613c3",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "20": {
+  "mark": "d17669b15f95",
+  "page": 3,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "the late Diliprao Vitthaldas Chavan Samaj Mandir",
+    "pdf_says": "The hall is कै दलितमित्र विठ्ठलदास चव्हाण समाज मंदिर. \"Dalitmitra\" is a title; no \"Diliprao\" appears on the page.",
+    "correct_value": "Cancel the lease rent of ₹7,650/month and the agreement for the late Dalitmitra Vitthaldas Chavan Samaj Mandir (leased to Mehtar Valmiki Samaj Panchayat for 5 years under Resolution 335), and grant it lifetime free of rent since it is used only for non-commercial and social activities.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "21": {
+  "mark": "dd9316e2f019",
+  "page": 3,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "Swatantraveer Raje Chhatrapati Sambhaji Maharaj Sports Complex",
+    "pdf_says": "The complex is स्वराज्यरक्षक छत्रपती संभाजी महाराज क्रीडा संकुल (Swarajyarakshak Chhatrapati Sambhaji Maharaj Krida Sankul).",
+    "correct_value": "Renew the lease of Swarajyarakshak Chhatrapati Sambhaji Maharaj Sports Complex at Karvenagar to Shri Dnyanyog Seva Trust for 10 years after its expiration in 2026 under the Municipal Property Lease Renewal Rules.",
+    "severity": "wrong"
+   },
+   {
+    "field": "summary",
+    "site_says": "after its expiration in May 2026",
+    "pdf_says": "The page says only that the agreement ends \"माहे २०२६ मध्ये\". माहे means \"in the month of\", and no month is named, so only the year 2026 is given.",
+    "correct_value": "Renew the lease of Swarajyarakshak Chhatrapati Sambhaji Maharaj Sports Complex at Karvenagar to Shri Dnyanyog Seva Trust for 10 years after its expiration in 2026 under the Municipal Property Lease Renewal Rules.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "22": {
+  "mark": "f05fe23ad24d",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "23": {
+  "mark": "081cbbf67e93",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "24": {
+  "mark": "6c37dd87a3d2",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "25": {
+  "mark": "58a3a00aee62",
+  "page": 4,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "Shri Kalbhairavnath Jogeshwari Mata Temple Yerwada",
+    "pdf_says": "The item does not place the temple in Yerawada. It says only that the temple is within PMC limits (पुणे महानगरपालिका हद्दीतील) and that Holkar Pumping Station (होळकर पंपिंग स्टेशन) works are under way at the site. Yerawada appears only in the next item, no. 26.",
+    "correct_value": "Asks for immediate renovation, clearing of soil mounds, proper drainage construction, and beautification of Shri Kalbhairavnath Jogeshwari Mata Temple, where Holkar Pumping Station works have buried temple premises.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "26": {
+  "mark": "2fd1264ce51b",
+  "page": 5,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "Tadgutta slum",
+    "pdf_says": "The slum is named ताडीगुत्ता झोपडपट्टी (Tadigutta), as spelled in the record's own details and places.",
+    "correct_value": "Provide commercial stalls within Yerwada Crematorium on rent to local funeral goods vendors affected by Tadigutta slum rehabilitation to preserve their livelihoods and assist citizens.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "missing": []
+}

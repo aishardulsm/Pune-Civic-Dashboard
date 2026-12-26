@@ -1,0 +1,164 @@
+{
+ "141": {
+  "mark": "de940184dedd",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "142": {
+  "mark": "67c0b7619a50",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "143": {
+  "mark": "72df22e91699",
+  "page": 2,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "garden waste composting plant",
+    "pdf_says": "The page says only 'garden waste project' (गार्डन वेस्ट प्रकल्प). It does not mention composting.",
+    "correct_value": "Award the tender to contractor Pooja Construction (lowest of 7 bids) for civil repair works to bring the garden waste project at Devachi Uruli into operation, under the Solid Waste Management Department.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "144": {
+  "mark": "88b61b95c67c",
+  "page": 2,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "civil works and security arrangements at the garbage transfer station",
+    "pdf_says": "The work is to enclose the waste transfer station and carry out civil works (कचरा हस्तांतर केंद्र बंदिस्त करणे व स्थापत्य विषयक कामे करणे). 'बंदिस्त' means enclosed; security arrangements (बंदोबस्त) are not mentioned.",
+    "correct_value": "Award the tender to contractor Shambhavi Construction (lowest of 5 bids) for enclosing the garbage transfer station at Plot No. 100, Hadapsar Industrial Estate, and carrying out civil works there.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "145": {
+  "mark": "1afabf63d303",
+  "page": 2,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "an advance of ₹1,00,000 per officer for course fees",
+    "pdf_says": "An advance of about ₹1,00,000 each for the expenses of the course (कोर्सच्या खर्चाकरिता ... अंदाजे रक्कम), not specifically fees.",
+    "correct_value": "Approve a request to send 5 fire department Station Duty Officers to National Fire Service College, Nagpur, for a 25-week Divisional Officers Course on duty, with an advance of about ₹1,00,000 per officer for course expenses.",
+    "severity": "minor"
+   },
+   {
+    "field": "amount_label",
+    "site_says": "course fee advance",
+    "pdf_says": "The advance is for course expenses (कोर्सच्या खर्चाकरिता), not specifically fees.",
+    "correct_value": "course expenses advance",
+    "severity": "minor"
+   }
+  ]
+ },
+ "146": {
+  "mark": "f410435baf9d",
+  "page": 3,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "an advance of ₹1,00,000 per officer for course fees",
+    "pdf_says": "An advance of about ₹1,00,000 for each employee admitted, for the expenses of the course (कोर्सच्या खर्चाकरिता ... अंदाजे रक्कम), not specifically fees.",
+    "correct_value": "Approve a request to send 17 fire department Lead Firemen to National Fire Service College, Nagpur, for a 25-week Sub Officer Course on duty, with an advance of about ₹1,00,000 per person for course expenses.",
+    "severity": "minor"
+   },
+   {
+    "field": "amount_label",
+    "site_says": "course fee advance",
+    "pdf_says": "The advance is for course expenses (कोर्सच्या खर्चाकरिता), not specifically fees.",
+    "correct_value": "course expenses advance",
+    "severity": "minor"
+   }
+  ]
+ },
+ "147": {
+  "mark": "380d5c376199",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "148": {
+  "mark": "bb35f8cf7e00",
+  "page": 4,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "accepted at 3.90% above estimate",
+    "pdf_says": "The bid is 3.900% above the tender amount of ₹2,63,94,164. The agenda only asks for approval (मान्यता मिळणे बाबत); nothing has been accepted yet.",
+    "correct_value": "Proposal to award the tender to contractor Mahimna Construction Private Limited (lower of 2 bids, 3.90% above estimate) for building a canopy (meghdambari) in stone masonry and beautifying the surroundings, including the subway, at the Dharmaveer Chhatrapati Shri Sambhaji Maharaj Memorial, Deccan, Pune.",
+    "severity": "wrong"
+   },
+   {
+    "field": "summary",
+    "site_says": "Dharamveer Chhatrapati Shri Sambhaji Maharaj Memorial Garden in Pune",
+    "pdf_says": "The place is the memorial at Deccan, Pune (धर्मवीर छत्रपती श्री संभाजी महाराज स्मारक डेक्कन पुणे). No garden is mentioned.",
+    "correct_value": "Proposal to award the tender to contractor Mahimna Construction Private Limited (lower of 2 bids, 3.90% above estimate) for building a canopy (meghdambari) in stone masonry and beautifying the surroundings, including the subway, at the Dharmaveer Chhatrapati Shri Sambhaji Maharaj Memorial, Deccan, Pune.",
+    "severity": "wrong"
+   },
+   {
+    "field": "summary",
+    "site_says": "beautifying the subway area",
+    "pdf_says": "Beautification of the surroundings including the subway (भुयारी मार्गासह परिसर सुशोभीकरण करणे), not only the subway area.",
+    "correct_value": "Proposal to award the tender to contractor Mahimna Construction Private Limited (lower of 2 bids, 3.90% above estimate) for building a canopy (meghdambari) in stone masonry and beautifying the surroundings, including the subway, at the Dharmaveer Chhatrapati Shri Sambhaji Maharaj Memorial, Deccan, Pune.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "149": {
+  "mark": "6a39ea17ec7c",
+  "page": 4,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "providing pandal, seating, and stage arrangements",
+    "pdf_says": "Only marquee and seating arrangements (मंडप व्यवस्था व बैठक व्यवस्था करणे). No stage is mentioned.",
+    "correct_value": "Proposal to award the tender to lowest bidder Shri Ranganath Enterprises for providing pandal and seating arrangements for various PMC official events (Yoga Day, Lok Adalat, Marathi Language Day, etc.) at a total cost of up to ₹3,71,99,117, with the work counted from 13-04-2026.",
+    "severity": "wrong"
+   },
+   {
+    "field": "summary",
+    "site_says": "at a total accepted cost of ₹3,71,99,117",
+    "pdf_says": "A total of up to ₹3,71,99,117 (पर्यंत), for which approval is only being requested (मान्यता मिळणेबाबत). It has not been accepted yet.",
+    "correct_value": "Proposal to award the tender to lowest bidder Shri Ranganath Enterprises for providing pandal and seating arrangements for various PMC official events (Yoga Day, Lok Adalat, Marathi Language Day, etc.) at a total cost of up to ₹3,71,99,117, with the work counted from 13-04-2026.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "150": {
+  "mark": "cdf643f99140",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "151": {
+  "mark": "a815e51152e2",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "152": {
+  "mark": "068f53760f91",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "153": {
+  "mark": "53befb0245c2",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

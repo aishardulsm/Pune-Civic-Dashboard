@@ -58,5 +58,37 @@
    }
   ]
  },
+ "20": {
+  "mark": "29fefc9c7a09",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "21": {
+  "mark": "a6277b9c866b",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "22": {
+  "mark": "a8535624ad30",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "23": {
+  "mark": "bfbb0e6adf20",
+  "page": 11,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "A note printed under the item says it was already dealt with at the General Body meeting held on 20 April 2026.",
+    "pdf_says": "The note says the item has been approved (\"मान्य करणेत आलेला आहे\") at the General Body meeting held on 20/4/2026, not merely dealt with.",
+    "correct_value": "The proposal comes in a letter from the Municipal Commissioner. It relies on Rules 4 and 5 of the Maharashtra Municipal Corporation (Qualification and Appointment of Nominated Members) Rules, 2012. A note printed under the item says it was approved at the General Body meeting held on 20 April 2026.",
+    "severity": "minor"
+   }
+  ]
+ },
  "missing": []
 }

@@ -1,0 +1,385 @@
+{
+ "593": {
+  "mark": "9a3402b6c492",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "594": {
+  "mark": "42b00d1c09b6",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "595": {
+  "mark": "89f87704dbdc",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "596": {
+  "mark": "c826d5b75b4c",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "597": {
+  "mark": "0373fa574109",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "598": {
+  "mark": "bb752b086863",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "599": {
+  "mark": "558a516ff379",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "600": {
+  "mark": "9db86fb186b2",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "601": {
+  "mark": "b705d2a667bb",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "602": {
+  "mark": "41573e18e697",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "603": {
+  "mark": "077292a3bd3b",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "604": {
+  "mark": "60c6955d657b",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "605": {
+  "mark": "7e4aec029037",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "606": {
+  "mark": "d732d153ec4e",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "607": {
+  "mark": "3aa8f31ec8a2",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "608": {
+  "mark": "8f3ae8c91f34",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "609": {
+  "mark": "c07a6a653622",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "610": {
+  "mark": "0f70a1285206",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "611": {
+  "mark": "08ccd2ea4da1",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "612": {
+  "mark": "d4410b7f44e9",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "613": {
+  "mark": "ada96933c62f",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "614": {
+  "mark": "32bbcee0c2e3",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "615": {
+  "mark": "54003677459b",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "616": {
+  "mark": "567024589767",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "617": {
+  "mark": "11f4996b1ab9",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "618": {
+  "mark": "0825a74374d0",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "619": {
+  "mark": "2037d5631900",
+  "page": 16,
+  "private": false,
+  "problems": [
+   {
+    "field": "proposed_by",
+    "site_says": "Amar Awale",
+    "pdf_says": "The item prints 'मा.अमर आवळे' (Amar Awale). Item 618, on the previous page, has the same other proposers and the same date (30/7/2026) but prints 'मा.महेश आवळे' (Mahesh Awale), who is the sitting member for 27A. No Amar Awale is in the member list, so the name in item 619 may be a misprint in the agenda.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "620": {
+  "mark": "1bb76871510f",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "621": {
+  "mark": "5c8f2fe84887",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "622": {
+  "mark": "18a458f10b67",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "623": {
+  "mark": "91145005cc3c",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "624": {
+  "mark": "e8638e3ae159",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "625": {
+  "mark": "aa6c1442adc2",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "626": {
+  "mark": "7e1bb3a15fda",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "627": {
+  "mark": "2d1992dd3c8e",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "628": {
+  "mark": "1608bee53b14",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "629": {
+  "mark": "f711c09b649d",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "630": {
+  "mark": "722282ffe06f",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "631": {
+  "mark": "1d5e4f99b472",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "632": {
+  "mark": "7bafe229c104",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "633": {
+  "mark": "b11df5488882",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "634": {
+  "mark": "75dbd52030fd",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "635": {
+  "mark": "77cd4f6b687d",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "636": {
+  "mark": "ce830168cd10",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "637": {
+  "mark": "35c9cc6f5208",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "638": {
+  "mark": "08c591c9929d",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "639": {
+  "mark": "47234ef271fc",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "640": {
+  "mark": "8a2b8771116d",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "641": {
+  "mark": "3d74958721b7",
+  "page": 25,
+  "private": false,
+  "problems": []
+ },
+ "642": {
+  "mark": "35539bb7431b",
+  "page": 25,
+  "private": false,
+  "problems": []
+ },
+ "643": {
+  "mark": "6e8286526ce3",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "644": {
+  "mark": "1d7b6e6f9424",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "645": {
+  "mark": "1f9e3b0555c8",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "646": {
+  "mark": "bc78451f45b4",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "647": {
+  "mark": "755b2ab75611",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "648": {
+  "mark": "7d7a89b78bd3",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "649": {
+  "mark": "31206dd8b5f8",
+  "page": 27,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Bal Gandharva Rangmandir would host the opening, a book exhibition, plays, film shows and costume and rangoli contests.",
+    "pdf_says": "The page contradicts itself on the book exhibition (row 3 of the table). The event column says it is to be held at Ganesh Kala Krida Kendra (गणेश कला क्रीडा केंद्र येथे ... पुस्तकांचे प्रदर्शन), while the venue column says Bal Gandharva Rangmandir (बालगंधर्व रंगमंदिर).",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "650": {
+  "mark": "79d8f134393a",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "651": {
+  "mark": "b7d6cd1b6c33",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "652": {
+  "mark": "2c3b682a28d0",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "653": {
+  "mark": "6e0e4d55dca9",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

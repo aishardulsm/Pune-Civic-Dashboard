@@ -1,4 +1,234 @@
 {
+ "598": {
+  "mark": "075fda86495d",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "599": {
+  "mark": "1e499bf7ebd5",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "600": {
+  "mark": "001ba48d8aaf",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "601": {
+  "mark": "181a26ca2c5f",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "602": {
+  "mark": "12b80bae9b7f",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "603": {
+  "mark": "39deca420a90",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "604": {
+  "mark": "ca6584f4fd8c",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "605": {
+  "mark": "cfbe9d694fb5",
+  "page": 6,
+  "private": false,
+  "problems": [
+   {
+    "field": "same_matter_as",
+    "site_says": "Two members ask to move ₹50 lakh from building a community hall at 276 Ota, Bibwewadi. It would go to repairs at the recreation centre in the badminton hall and a sports complex behind Anandnagar.",
+    "pdf_says": "A different transfer, in the opposite direction: ₹50 lakh is taken from the sports complex (क्रीडा संकुल) behind the Anandnagar slum, survey no. 579 (CE27A241/SJ24-1159), and given to works at the badminton hall (₹25 lakh) and to building a community hall (समाज मंदिर) at 276 Ota (₹25 lakh). The community hall receives money and the sports complex loses it. The earlier matter that fits this item is the one now attached to record 606 ('Badminton hall works and community hall in Ward 20C').",
+    "correct_value": null,
+    "severity": "wrong"
+   }
+  ]
+ },
+ "606": {
+  "mark": "7d45aed1e935",
+  "page": 6,
+  "private": false,
+  "problems": [
+   {
+    "field": "same_matter_as",
+    "site_says": "Money set aside for a sports complex behind the Anandnagar slum would go instead to works at the badminton hall and to building a community hall at 276 Ota, both in Ward 20C.",
+    "pdf_says": "A different matter, about drainage: ₹50 lakh is taken from laying a large-diameter line from Gangadham Chowk to Jhala Complex (गंगाधाम चौक ते झाला कॉम्प्लेक्स, ZE16B102/SD2-4882) and given to drainage lines at various places around Jhala Complex (₹25 lakh) and drainage line repairs in the Anandnagar slum area (₹25 lakh). The matter described in the record is item 605 on the same page.",
+    "correct_value": null,
+    "severity": "wrong"
+   }
+  ]
+ },
+ "607": {
+  "mark": "fb2e72cb52e8",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "608": {
+  "mark": "0594e1c0de7a",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "609": {
+  "mark": "508287e19300",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "610": {
+  "mark": "425ce52a7d7a",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "611": {
+  "mark": "33e98926b11e",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "612": {
+  "mark": "a40773da6bb7",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "613": {
+  "mark": "5a9f157b524f",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "614": {
+  "mark": "f4475676ba9c",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "615": {
+  "mark": "0bfac403769c",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "616": {
+  "mark": "69dcb477278c",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "617": {
+  "mark": "1ee260555e70",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "618": {
+  "mark": "3988010a67f3",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "619": {
+  "mark": "258d4c72e103",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "620": {
+  "mark": "4f23c657dfe8",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "621": {
+  "mark": "912b2618a187",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "622": {
+  "mark": "eb6fce387e9f",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "623": {
+  "mark": "5397d5a7277a",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "624": {
+  "mark": "aee8a63a2dba",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "625": {
+  "mark": "4a75d27d9950",
+  "page": 13,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Work starts from: 2026-05-05",
+    "pdf_says": "The sentence is garbled: 'करारनामा करून, या दिनांका (०५-०५-२०२६) काम करून घेणेस' (having made an agreement, 'this date' (05-05-2026), to have the work done). The word 'from' (पासून) is not printed, and the page does not say that this is the day work starts. The details field reads the date the same way.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "626": {
+  "mark": "1934d3da7236",
+  "page": 13,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Work starts from: 2026-05-07",
+    "pdf_says": "The sentence is garbled: 'करारनामा करून, या दिनांका (०७-०५-२०२६) काम करून घेणेस' (having made an agreement, 'this date' (07-05-2026), to have the work done). The word 'from' (पासून) is not printed, and the page does not say that this is the day work starts. The details field reads the date the same way.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "627": {
+  "mark": "161e9944e642",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "628": {
+  "mark": "2f2483ee7c57",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "629": {
+  "mark": "f2c395556c20",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "630": {
+  "mark": "6c2cd9242e40",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
  "631": {
   "mark": "1f22c6540e1e",
   "page": 16,
@@ -32,6 +262,216 @@
  "636": {
   "mark": "c4912654e904",
   "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "637": {
+  "mark": "9c4a6a6f58cb",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "638": {
+  "mark": "b1dbf2740a8e",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "639": {
+  "mark": "10382b5a889e",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "640": {
+  "mark": "4d714a4596e7",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "641": {
+  "mark": "17cf4586bc3a",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "642": {
+  "mark": "01b8caedf917",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "643": {
+  "mark": "fc096745719e",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "644": {
+  "mark": "eed1f01f9f59",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "645": {
+  "mark": "cdd424710fa7",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "646": {
+  "mark": "7076e194176b",
+  "page": 25,
+  "private": false,
+  "problems": []
+ },
+ "647": {
+  "mark": "a00c518f5925",
+  "page": 25,
+  "private": false,
+  "problems": []
+ },
+ "648": {
+  "mark": "64f93bbdf951",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "649": {
+  "mark": "cad53311760b",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "650": {
+  "mark": "988312640d42",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "651": {
+  "mark": "2045138020bf",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "652": {
+  "mark": "dc2d9b70128a",
+  "page": 28,
+  "private": false,
+  "problems": []
+ },
+ "653": {
+  "mark": "a37c1cb6aec8",
+  "page": 29,
+  "private": false,
+  "problems": []
+ },
+ "654": {
+  "mark": "2b41a2ab64b1",
+  "page": 31,
+  "private": false,
+  "problems": []
+ },
+ "655": {
+  "mark": "e3738ac0e562",
+  "page": 31,
+  "private": false,
+  "problems": []
+ },
+ "656": {
+  "mark": "2394e915f068",
+  "page": 32,
+  "private": false,
+  "problems": []
+ },
+ "657": {
+  "mark": "178a7167c9b0",
+  "page": 32,
+  "private": false,
+  "problems": []
+ },
+ "658": {
+  "mark": "c22bc5337640",
+  "page": 33,
+  "private": false,
+  "problems": []
+ },
+ "659": {
+  "mark": "434808028f23",
+  "page": 33,
+  "private": false,
+  "problems": []
+ },
+ "660": {
+  "mark": "ca5c0a37e36b",
+  "page": 34,
+  "private": false,
+  "problems": []
+ },
+ "661": {
+  "mark": "e0cf12eed445",
+  "page": 35,
+  "private": false,
+  "problems": []
+ },
+ "662": {
+  "mark": "14120b7c1e0e",
+  "page": 35,
+  "private": false,
+  "problems": []
+ },
+ "663": {
+  "mark": "4dc4fd9e6c52",
+  "page": 36,
+  "private": false,
+  "problems": []
+ },
+ "664": {
+  "mark": "7f17b16e72dd",
+  "page": 37,
+  "private": false,
+  "problems": []
+ },
+ "665": {
+  "mark": "e957cfb64316",
+  "page": 38,
+  "private": false,
+  "problems": []
+ },
+ "666": {
+  "mark": "386e5240e865",
+  "page": 38,
+  "private": false,
+  "problems": []
+ },
+ "667": {
+  "mark": "d425563de199",
+  "page": 39,
+  "private": false,
+  "problems": []
+ },
+ "668": {
+  "mark": "ea6cd52bc091",
+  "page": 39,
+  "private": false,
+  "problems": []
+ },
+ "669": {
+  "mark": "f16a672d1b61",
+  "page": 39,
+  "private": false,
+  "problems": []
+ },
+ "670": {
+  "mark": "22f8b32b5216",
+  "page": 40,
+  "private": false,
+  "problems": []
+ },
+ "671": {
+  "mark": "cfb9eee1c9d4",
+  "page": 40,
   "private": false,
   "problems": []
  },

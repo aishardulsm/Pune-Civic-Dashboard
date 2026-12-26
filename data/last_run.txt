@@ -1,7 +1,8 @@
 0 new agenda PDFs, 71 known
 Nothing new to read.
-12 requests, 70 items to check
-About 32,845 input tokens per request. Estimated cost $1.63
-Sent batch msgbatch_014hRgfMrdo15Hosjsm1xEHG
-Cost of this check: $0.81 for 12 requests, 0 repeated, 0 items without an answer
+262 requests, 1725 items to check
+About 32,097 input tokens per request. Estimated cost $35.16
+Sent batch msgbatch_011FuA5JRxMagLU4Sf9VoH9K
+Cost of this check: $15.54 for 262 requests, 0 repeated, 0 items without an answer
+Planted 65 errors, the checker found 65: claim of approval 22/22, amount_rupees 13/13, figures 19/19, proposed_by 7/7, wards 3/3, lines 1/1. Cost $2.13
 1478 matters (1795 items read), 407 notes in data/review.md

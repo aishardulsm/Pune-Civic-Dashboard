@@ -1,0 +1,173 @@
+{
+ "971": {
+  "mark": "00e45fc704ac",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "972": {
+  "mark": "0fc8599d627e",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "973": {
+  "mark": "bf0971bbd9f9",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "974": {
+  "mark": "c99226e41f5d",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "975": {
+  "mark": "83d7329b5379",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "976": {
+  "mark": "795ddc11527c",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "977": {
+  "mark": "f084f7d186a7",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "978": {
+  "mark": "1d51de45d19c",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "979": {
+  "mark": "655c4ee19068",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "980": {
+  "mark": "62448612a2bb",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "981": {
+  "mark": "9961125c6b36",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "982": {
+  "mark": "3f23580680a8",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "983": {
+  "mark": "27b867c7b174",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "984": {
+  "mark": "952e3049362d",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "985": {
+  "mark": "a999c8250019",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "986": {
+  "mark": "9a026c79eb54",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "987": {
+  "mark": "67efd71b2f8d",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "988": {
+  "mark": "1420cd48f5eb",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "989": {
+  "mark": "d15b5f8a798a",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "990": {
+  "mark": "75a414e20ad6",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "991": {
+  "mark": "4f88bd89a5e7",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "992": {
+  "mark": "d83aa9ea46ad",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "993": {
+  "mark": "3ba32040abe7",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "994": {
+  "mark": "2242e938677d",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "995": {
+  "mark": "97e65f0fe2f3",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "996": {
+  "mark": "a5f3f7d3b283",
+  "page": 8,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "but the firm was asked to continue",
+    "pdf_says": "The page says only that the work's term had expired and that the bill is for work the corporation had done in the period after that (त्यापुढील कालावधीत करून घेणेत आलेल्या कामाचे बिल). It does not mention a request to the firm to continue.",
+    "correct_value": "Kalagram stands at Parvati survey numbers 121 and 122. The firm had been doing the daily cleaning under section 67(3)(c) of the Maharashtra Municipal Corporations Act. The period of that work ended, but the corporation had work done in the period after that. The proposal is to pay the bill for the later period; no amount or dates are stated. The Standing Committee is asked for approval after the fact, and a report would go to the General Body for its information.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "997": {
+  "mark": "388b294e5d36",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

@@ -1,0 +1,77 @@
+{
+ "54": {
+  "mark": "23781103ab25",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "55": {
+  "mark": "b6061e02cefc",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "56": {
+  "mark": "c17a948bdab4",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "57": {
+  "mark": "4e2ef02fafa0",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "58": {
+  "mark": "67afa5dc7618",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "59": {
+  "mark": "3c855be22323",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "60": {
+  "mark": "de9cd77b0a89",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "61": {
+  "mark": "7fd66af66e58",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "62": {
+  "mark": "2563d0575455",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "63": {
+  "mark": "5ec059419867",
+  "page": 5,
+  "private": false,
+  "problems": [
+   {
+    "field": "wards",
+    "site_says": "39D",
+    "pdf_says": "The page does print 'प्रभाग क्र.३९ड' for entries 7, 8, 9, 13 and 15, so the record copies it faithfully. But the page looks misprinted: Shastrinagar (शास्त्रीनगर) is placed in 31D in entry 2 and in 39D in entry 15, and Yashwantrao Chavan Natyagruha (entry 7) is in Kothrud, which is Ward 31, while Ward 39 is Upper Super-Indiranagar. '३९ड' may be a slip for '३१ड'.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "64": {
+  "mark": "4f4ffb16dea1",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

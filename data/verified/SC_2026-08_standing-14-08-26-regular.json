@@ -1,4 +1,522 @@
 {
+ "709": {
+  "mark": "722d8d247bba",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "710": {
+  "mark": "68f48f37e346",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "711": {
+  "mark": "f4f753249293",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "712": {
+  "mark": "a9df2bd01c1a",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "713": {
+  "mark": "66acd62b36b0",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "714": {
+  "mark": "a2cd638219dd",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "715": {
+  "mark": "84f7c4cf1919",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "716": {
+  "mark": "8c33f935cdbd",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "717": {
+  "mark": "e50ef45e5e81",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "718": {
+  "mark": "5518ff26fbf8",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "719": {
+  "mark": "91be40adb573",
+  "page": 6,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "Two members ask to move ₹2.5 crore from nominated member Datta Dhankawade's development fund to 15 listed works.",
+    "pdf_says": "The request and the 'कमी' (decrease) column say ₹250 lakh, but the 15 listed works in the 'अधिक' (increase) column add up to only ₹150 lakh (13 works at ₹10 lakh, one at ₹15 lakh, one at ₹5 lakh). The agenda does not account for the other ₹100 lakh, so the page does not support saying that the full ₹2.5 crore goes to these 15 works.",
+    "correct_value": "Two members ask to move ₹2.5 crore from nominated member Datta Dhankawade's development fund. The 15 works listed add up to only ₹1.5 crore, and the agenda does not explain the difference. Most are drainage, road, cleaning and repair works in Dhankawadi, Ambegaon and Katraj, with a few in Wards 1, 8 and 36.",
+    "severity": "unclear"
+   }
+  ]
+ },
+ "720": {
+  "mark": "273bf4f81f35",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "721": {
+  "mark": "0bb3e92f7779",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "722": {
+  "mark": "cdfe1c39e22c",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "723": {
+  "mark": "3bac4335ad86",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "724": {
+  "mark": "6ee4c0e11ec0",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "725": {
+  "mark": "0c81ecc002ca",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "726": {
+  "mark": "ef5efd29f93a",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "727": {
+  "mark": "ae36419d330e",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "728": {
+  "mark": "1b8eac8eb8f5",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "729": {
+  "mark": "795ef2e82609",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "730": {
+  "mark": "61995f1a61a8",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "731": {
+  "mark": "db4ea6fe4f40",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "732": {
+  "mark": "3b7805607d17",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "733": {
+  "mark": "07a50bdce973",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "734": {
+  "mark": "e1c47ba1df16",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "735": {
+  "mark": "6c825de3c18f",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "736": {
+  "mark": "87973d14fbc6",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "737": {
+  "mark": "97831b2ab37f",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "738": {
+  "mark": "09f5653e4ff5",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "739": {
+  "mark": "31077433e241",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "740": {
+  "mark": "5d0359883620",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "741": {
+  "mark": "8bb186944c2f",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "742": {
+  "mark": "be2838ab0be8",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "743": {
+  "mark": "f177b6ed4b94",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "744": {
+  "mark": "b61d31e70b42",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "745": {
+  "mark": "7f8836618964",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "746": {
+  "mark": "583a59ac88b6",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "747": {
+  "mark": "cc626f754edd",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "748": {
+  "mark": "61320601cbf5",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "749": {
+  "mark": "61fb6b8239d6",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "750": {
+  "mark": "9dec417b1e28",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "751": {
+  "mark": "09c4f3ed47f8",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "752": {
+  "mark": "21b1d8318fe9",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "753": {
+  "mark": "88a538f8c610",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "754": {
+  "mark": "95ce6ab466b7",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "755": {
+  "mark": "f1f4561d60d1",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "756": {
+  "mark": "80a73e9e9762",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "757": {
+  "mark": "320fd01b46ed",
+  "page": 24,
+  "private": false,
+  "problems": [
+   {
+    "field": "lines",
+    "site_says": "Buying HDP buckets and wheeled pushcarts for various places: CE22A704/SJ20-1742",
+    "pdf_says": "The page does print CE22A704/SJ20-1742 for this row, but it is the same code as the row above (library books, list SJ, page 264), while this row is said to be in list SH, page 275. The code looks like a misprint in the agenda, and the page does not show the right one.",
+    "correct_value": null,
+    "severity": "unclear"
+   },
+   {
+    "field": "summary",
+    "site_says": "wheeled waste buckets",
+    "pdf_says": "\"HDP etc. bucket wheels (pushcart)\" (HDP इत्यादी बकेट व्हील्स (ढकलगाडी)). The page does not say that they are for waste.",
+    "correct_value": "Two corporators ask to move ₹50 lakh to supply saplings for tree planting in Ward 11D and elsewhere in the city. The money would be taken from high-mast lights, library books and facilities, and wheeled buckets (pushcarts).",
+    "severity": "minor"
+   }
+  ]
+ },
+ "758": {
+  "mark": "e1d58380df14",
+  "page": 25,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "mostly in Sahakarnagar, Janata Vasahat and Ghorpade Peth",
+    "pdf_says": "Only about 10 of the 25 works name these places: works 1-3 (Pratap Society, Sahakarnagar), 4 and 18 (Janata Vasahat) and 7-11 (Ghorpade Peth). The rest are elsewhere, or name only a ward, the Parvati constituency or no place.",
+    "correct_value": "The committee is asked to move ₹2.5 crore from nominated member Vishwas Nanavare's citywide development fund to 25 works of ₹10 lakh each, including drainage, debris removal, repairs and benches, in places such as Sahakarnagar, Janata Vasahat and Ghorpade Peth.",
+    "severity": "minor"
+   },
+   {
+    "field": "proposed_by",
+    "site_says": "Vishwas Nanaware",
+    "pdf_says": "विश्वास ननावरे; the record's own summary, details and lines spell the same name \"Nanavare\".",
+    "correct_value": "Vrushali Rithe, Vishwas Nanavare",
+    "severity": "minor"
+   }
+  ]
+ },
+ "759": {
+  "mark": "7f7084ab63a2",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "760": {
+  "mark": "45edc3d6bf4e",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "761": {
+  "mark": "e3edc20c732f",
+  "page": 28,
+  "private": false,
+  "problems": []
+ },
+ "762": {
+  "mark": "2681fa981f94",
+  "page": 28,
+  "private": false,
+  "problems": []
+ },
+ "763": {
+  "mark": "31b42c55a567",
+  "page": 28,
+  "private": false,
+  "problems": []
+ },
+ "764": {
+  "mark": "e638ee27a919",
+  "page": 29,
+  "private": false,
+  "problems": []
+ },
+ "765": {
+  "mark": "ba8d496bfa65",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "766": {
+  "mark": "6ac0093966df",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "767": {
+  "mark": "87e8bc52942f",
+  "page": 31,
+  "private": false,
+  "problems": []
+ },
+ "768": {
+  "mark": "e6d765e8f3cc",
+  "page": 31,
+  "private": false,
+  "problems": []
+ },
+ "769": {
+  "mark": "d89539adac2b",
+  "page": 31,
+  "private": false,
+  "problems": []
+ },
+ "770": {
+  "mark": "d38479346f49",
+  "page": 32,
+  "private": false,
+  "problems": []
+ },
+ "771": {
+  "mark": "e4771db52487",
+  "page": 33,
+  "private": false,
+  "problems": []
+ },
+ "772": {
+  "mark": "2733d77ece1a",
+  "page": 35,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "The committee put the item off to its next meeting on 6 August 2026.",
+    "pdf_says": "The note says that at the meeting of 6 August 2026 it was decided to consider the item at the next meeting (सदर विषयाचा विचार पुढील सभेत करण्यात यावा असे दि.०६/०८/२०२६ च्या सभेत ठरले होते). 6 August is the date of the postponement, not of the next meeting.",
+    "correct_value": "The proposal comes from a corporator's letter and concerns the 2026-27 budget. In Pashan, drainage lines would be repaired and cleaned, and concreting done. In the Sutarwadi and Sus Road area, drainage lines would be laid and repaired. At its meeting on 6 August 2026, the committee put the item off to its next meeting. It is now asked to decide on the transfer.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "773": {
+  "mark": "e40dccee67fe",
+  "page": 35,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "The committee put the item off to its next meeting on 6 August 2026.",
+    "pdf_says": "The note says that at the meeting of 6 August 2026 it was decided to consider the item at the next meeting (सदर विषयाचा विचार पुढील सभेत करण्यात यावा असे दि.०६/०८/२०२६ च्या सभेत ठरले होते). 6 August is the date of the postponement, not of the next meeting.",
+    "correct_value": "The proposal comes from a letter by two corporators and concerns the 2026-27 budget. The agenda does not say which works would be done at the hospital. The benches are meant for the convenience of residents. The committee is asked to let further steps go ahead in anticipation of the General Body's approval. At its meeting on 6 August 2026, the committee put the item off to its next meeting.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "774": {
+  "mark": "e8fac491851b",
+  "page": 36,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "The committee put the item off to its next meeting on 6 August 2026.",
+    "pdf_says": "The note says that at the meeting of 6 August 2026 it was decided to consider the item at the next meeting (सदर विषयाचा विचार पुढील सभेत करण्यात यावा असे दि.०६/०८/२०२६ च्या सभेत ठरले होते). 6 August is the date of the postponement, not of the next meeting.",
+    "correct_value": "The proposal comes from a letter by two members and concerns Wards 7 and 12 in the Shivajinagar constituency. The money is in the 2026-27 budget. The new drainage line would be laid at Survey No. 68, Sangamwadi. The committee is asked to let further steps go ahead in anticipation of the General Body's approval. At its meeting on 6 August 2026, the committee put the item off to its next meeting.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "775": {
+  "mark": "334ece5733e9",
+  "page": 36,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "The committee put the item off to its next meeting on 6 August 2026.",
+    "pdf_says": "The note says that at the meeting of 6 August 2026 it was decided to consider the item at the next meeting (सदर विषयाचा विचार पुढील सभेत करण्यात यावा असे दि.०६/०८/२०२६ च्या सभेत ठरले होते). 6 August is the date of the postponement, not of the next meeting.",
+    "correct_value": "The proposal comes from a corporator's letter and concerns the 2026-27 budget. Blocked drainage lines would be cleaned and chambers repaired in Gujarat Colony and other places. Drainage lines whose contents mix with drinking water would be cleaned and laid anew, and broken chambers repaired. At its meeting on 6 August 2026, the committee put the item off to its next meeting. It is now asked to decide on the transfer.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "776": {
+  "mark": "7f167d631bba",
+  "page": 37,
+  "private": false,
+  "problems": []
+ },
+ "777": {
+  "mark": "798429fd9418",
+  "page": 37,
+  "private": false,
+  "problems": []
+ },
+ "778": {
+  "mark": "bf08b1f963be",
+  "page": 38,
+  "private": false,
+  "problems": []
+ },
+ "779": {
+  "mark": "308d0139bfec",
+  "page": 39,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "computer hardware at Thorve School",
+    "pdf_says": "Educational \"IN BUILD HARDWARE\" at Thorve School No. 162 (थोरवे शाळा क्र. १६२ शैक्षणिक IN BUILD HARDWARE बसविणे); the page does not mention computers.",
+    "correct_value": "Two members ask to move ₹45 lakh from educational in-built hardware at Thorve School and drainage chamber repairs in Dhankawadi-Katraj Dairy to hiring labourers for ward depots and for cleaning drains and removing silt.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "780": {
+  "mark": "92f08a409385",
+  "page": 39,
+  "private": false,
+  "problems": [
+   {
+    "field": "marathi_subject",
+    "site_says": "दत्तनगर ते भूमकर ब्रिज मुख्य रस्ता डांबरीकरण करणेकरिता",
+    "pdf_says": "The subject sentence asks for a ₹2 crore transfer for various development works in Ward 38B (विविध विकास कामे करणे करिता); the asphalting of the road appears only in the table.",
+    "correct_value": "प्रभाग क्र. ३८ ब मध्ये विविध विकास कामे करणेकरिता र.रु. २ कोटीचे वर्गीकरण मिळणेबाबत",
+    "severity": "minor"
+   }
+  ]
+ },
  "781": {
   "mark": "188ffcd4cc40",
   "page": 40,
@@ -37,6 +555,220 @@
   "page": 42,
   "private": false,
   "problems": []
+ },
+ "785": {
+  "mark": "0b4463a25650",
+  "page": 43,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "The full amount set aside for the Undri culvert would be moved.",
+    "pdf_says": "The page only shows ₹30 lakh in the 'कमी' (reduce) column against the Undri culvert, budget code CE20A102/SA2-3172. It does not state the total provision for the culvert, so it does not say that the full amount would be moved.",
+    "correct_value": "The proposal comes from a corporator's letter. The drainage work is listed as two separate entries with the same description. The agenda does not name the villages or the exact spots. The committee is asked to approve the budget transfer.",
+    "severity": "unclear"
+   }
+  ]
+ },
+ "786": {
+  "mark": "b56fb1e70a93",
+  "page": 43,
+  "private": false,
+  "problems": [
+   {
+    "field": "proposed_by",
+    "site_says": "Kashif Sayyad",
+    "pdf_says": "The letter is from Asiya Shaikh and 'मा.सय्यद फकरूल' (Sayyad Fakrul). The first name Kashif (काशिफ) does not appear on the page. The members list has only काशिफ सय्यद (19C) with this surname, so he may be meant, but the page does not settle it.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "787": {
+  "mark": "dc8d473e5bdd",
+  "page": 43,
+  "private": false,
+  "problems": []
+ },
+ "788": {
+  "mark": "1f7cb560fdeb",
+  "page": 45,
+  "private": false,
+  "problems": []
+ },
+ "789": {
+  "mark": "87c97d0af76e",
+  "page": 46,
+  "private": false,
+  "problems": []
+ },
+ "790": {
+  "mark": "a2f8fbec7d9d",
+  "page": 47,
+  "private": false,
+  "problems": []
+ },
+ "791": {
+  "mark": "c650b62ad758",
+  "page": 47,
+  "private": false,
+  "problems": []
+ },
+ "792": {
+  "mark": "9a5befd98110",
+  "page": 48,
+  "private": false,
+  "problems": [
+   {
+    "field": "lines",
+    "site_says": "Setting up a fire station at survey nos. 80/2/4 and 80/2/5, Manjari Budruk",
+    "pdf_says": "The page uses the plural, 'fire stations/centres' (अग्निशामक केंद्रे उभारणे), at survey nos. 80/2/4 and 80/2/5; it gives no count, and the plural may be a misprint for one station. The headline, summary and details also use the singular.",
+    "correct_value": null,
+    "severity": "minor"
+   }
+  ]
+ },
+ "793": {
+  "mark": "8950a4c11a25",
+  "page": 48,
+  "private": false,
+  "problems": []
+ },
+ "794": {
+  "mark": "be83086fc58a",
+  "page": 49,
+  "private": false,
+  "problems": []
+ },
+ "795": {
+  "mark": "aa5a3cea3a92",
+  "page": 49,
+  "private": false,
+  "problems": []
+ },
+ "796": {
+  "mark": "86f517f22028",
+  "page": 49,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "survey numbers 63/3 and 63/12/1/2",
+    "pdf_says": "The page prints the survey numbers as \"स.नं. ६३/३ट ९,६३/१२/१/२\", so the first number is 63/3 followed by \"ट ९\" (possibly a misprint), not plain 63/3. The record drops this part without saying so.",
+    "correct_value": "The money would come from the 2026-27 budget for a building and sports complex on amenity space in Ward 38C. The playground would be on amenity space at survey numbers printed as \"63/3ट 9\" and 63/12/1/2, Viva Sarovar Society, Dattanagar. The whole amount would go to this one work. The committee is asked to agree to the transfer.",
+    "severity": "unclear"
+   }
+  ]
+ },
+ "797": {
+  "mark": "9552631895cf",
+  "page": 50,
+  "private": false,
+  "problems": []
+ },
+ "798": {
+  "mark": "10e798a41677",
+  "page": 50,
+  "private": false,
+  "problems": []
+ },
+ "799": {
+  "mark": "4e7efbd9b6e4",
+  "page": 51,
+  "private": false,
+  "problems": []
+ },
+ "800": {
+  "mark": "b423e84bde7e",
+  "page": 51,
+  "private": false,
+  "problems": []
+ },
+ "801": {
+  "mark": "4384bc27c507",
+  "page": 51,
+  "private": false,
+  "problems": []
+ },
+ "802": {
+  "mark": "06102a65f229",
+  "page": 52,
+  "private": false,
+  "problems": []
+ },
+ "803": {
+  "mark": "d56195181f47",
+  "page": 52,
+  "private": false,
+  "problems": []
+ },
+ "804": {
+  "mark": "221fc820ccbe",
+  "page": 52,
+  "private": false,
+  "problems": []
+ },
+ "805": {
+  "mark": "642664a3e15f",
+  "page": 52,
+  "private": false,
+  "problems": []
+ },
+ "806": {
+  "mark": "19eae3a6c80d",
+  "page": 53,
+  "private": false,
+  "problems": []
+ },
+ "807": {
+  "mark": "7588727dba27",
+  "page": 53,
+  "private": false,
+  "problems": []
+ },
+ "808": {
+  "mark": "377ddc671a43",
+  "page": 53,
+  "private": false,
+  "problems": []
+ },
+ "809": {
+  "mark": "bd49d9d3152a",
+  "page": 53,
+  "private": false,
+  "problems": []
+ },
+ "810": {
+  "mark": "5ec915e853c1",
+  "page": 54,
+  "private": false,
+  "problems": []
+ },
+ "811": {
+  "mark": "c6f1f6e2c56f",
+  "page": 54,
+  "private": false,
+  "problems": []
+ },
+ "812": {
+  "mark": "e8bdfd41fc8b",
+  "page": 54,
+  "private": false,
+  "problems": []
+ },
+ "813": {
+  "mark": "cf15b7208e34",
+  "page": 55,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "The appeal comes from an employee of the building development department.",
+    "pdf_says": "The employee belongs to the Bhavan Rachana (building design) department (भवन रचना विभाग). Building development is a different PMC department (बांधकाम विकास विभाग), and the page does not mention it.",
+    "correct_value": "The appeal comes from an employee of the building design (Bhavan Rachana) department. It challenges the decision taken after a departmental inquiry and the order the Municipal Commissioner gave at an appeal hearing. The inquiry concerned TDR on land at survey numbers 143 and 144, Kothrud. The appeal application is dated 31 July 2026. The agenda does not state the findings of the inquiry or the content of the order.",
+    "severity": "wrong"
+   }
+  ]
  },
  "missing": []
 }

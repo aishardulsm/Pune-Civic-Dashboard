@@ -1,0 +1,167 @@
+{
+ "36": {
+  "mark": "50479e2f8277",
+  "page": 1,
+  "private": false,
+  "problems": [
+   {
+    "field": "headline",
+    "site_says": "worn road",
+    "pdf_says": "The road is described as sunken or caved in (खचलेल्या रस्ता), not worn; the record's own details say this correctly.",
+    "correct_value": "Repair of sunken road to PA Inamdar School, Vadgaon Sheri",
+    "severity": "minor"
+   }
+  ]
+ },
+ "37": {
+  "mark": "51f76c12d972",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "38": {
+  "mark": "24ec4cb7380a",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "39": {
+  "mark": "9c1bc13b70be",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "40": {
+  "mark": "53cafaab9558",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "41": {
+  "mark": "ba07b33fa258",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "42": {
+  "mark": "e330458f1161",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "43": {
+  "mark": "a5c15ea34120",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "44": {
+  "mark": "4bc9b9448b28",
+  "page": 4,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "at a nominal rent of Re. 1 per year",
+    "pdf_says": "The page asks for the land at the earlier rent, 'रक्कम रु.१/- नाममात्र भाड्याने' (a nominal rent of Re. 1). It does not say that this is per year.",
+    "correct_value": "Extend the lease of historical school land at Nana Peth House No. 896, S.No. 171/7 to Depressed Classes Mission Society of India for 30 years at the earlier nominal rent of Re. 1 under MMC rules.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "45": {
+  "mark": "4c8d63ed4f83",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "46": {
+  "mark": "874f45954cde",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "47": {
+  "mark": "a3ef2bda741c",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "48": {
+  "mark": "17a9cdcc96d7",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "49": {
+  "mark": "53c3ad1c6c68",
+  "page": 6,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "a maximum daily limit of 500 cumulative metric tons per agency",
+    "pdf_says": "The page sets '५०० मे.टन (Cumulative) परिमाण' per agency, with no further work beyond it. It does not call this limit daily; only the 2,300 to 2,500 tonnes of waste generated is given as a daily figure.",
+    "correct_value": "Restrict PMC from relying on a single solid waste processing agency, recommending multiple agencies with a maximum limit of 500 metric tons (cumulative) per agency.",
+    "severity": "unclear"
+   }
+  ]
+ },
+ "50": {
+  "mark": "648b66e9e626",
+  "page": 6,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "PMC's list of approved consultants",
+    "pdf_says": "The page says 'तज्ञ सल्लागार यादी', the list of expert consultants. The word 'approved' is not used.",
+    "correct_value": "Add Pride Engineering Consultants to PMC's list of expert consultants.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "51": {
+  "mark": "a524a5017d1a",
+  "page": 6,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "database of all wells and borewells within PMC limits",
+    "pdf_says": "The information gathering, status report and takeover cover only wells ('सर्व विहिरींची माहिती संकलन, सद्यस्थितीचा अहवाल'). Borewells ('बोअरवेल्स') are mentioned only as being heavily used during water shortages.",
+    "correct_value": "Prepare a status report and database of all wells within PMC limits, bring them under PMC control, and initiate a process for PMC to take possession of wells fit for public use, for public benefit and groundwater protection.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "52": {
+  "mark": "226185b6b0e9",
+  "page": 7,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "Construct grand entry gates",
+    "pdf_says": "The page says only \"entrance gate\" (प्रवेशद्वार उभारणे); nothing describes the gates as grand.",
+    "correct_value": "Construct entrance gates at the PMC border in Ward 3A at Wadgaon Shinde Road, Harantale Wasti, Lohegaon, and on Pune-Ahilyanagar Road at Wagholi and Lonikand border.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "53": {
+  "mark": "7d21535cf8f7",
+  "page": 7,
+  "private": false,
+  "problems": [
+   {
+    "field": "amount_label",
+    "site_says": "future spending to commit",
+    "pdf_says": "₹417 crore is the sum of the two full cost estimates (पुर्वगणनपत्रक): ₹273.72 crore for Wagholi and ₹143.28 crore for Manjari. The page says ₹25 crore for each village is already provided in the 2026-27 budget, and it gives no figure for the provision needed in future years.",
+    "correct_value": "total estimated cost for both villages",
+    "severity": "unclear"
+   }
+  ]
+ },
+ "missing": []
+}

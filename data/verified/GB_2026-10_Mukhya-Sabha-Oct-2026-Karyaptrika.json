@@ -1,4 +1,227 @@
 {
+ "376": {
+  "mark": "038cfc0a2c7d",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "377": {
+  "mark": "b09e6397c086",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "378": {
+  "mark": "668f88d4f621",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "379": {
+  "mark": "abe367b3c7a7",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "380": {
+  "mark": "117297ba3b18",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "381": {
+  "mark": "aa3fa804f242",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "382": {
+  "mark": "a54195699765",
+  "page": 4,
+  "private": false,
+  "problems": [
+   {
+    "field": "lines",
+    "site_says": "Laying and repairing storm water line from the Lagad house at Nanded Vikas to the river and in other areas",
+    "pdf_says": "From the house of Vikas Lagad in Nanded to the river, and in other areas (नांदेड विकास लगड यांचे घर ते नदीपर्यंत व इतर परिसरात). \"Vikas\" is the first name of the house owner, not part of a place name; there is no place called \"Nanded Vikas\" on the page.",
+    "correct_value": "{\"direction\": \"from\", \"work\": \"Laying and repairing storm water line from the Lagad house in Nanded to the river and in other areas\", \"ward\": \"33A\", \"amount_rupees\": 1000000.0, \"budget_code\": \"CE20E101/SF1-229\"}",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "383": {
+  "mark": "af3e4572088e",
+  "page": 6,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "The full amount for both drainage lines listed would be taken for the new works.",
+    "pdf_says": "The table only shows a reduction (कमी) of ₹25 lakh for each of the two drainage lines. It does not give the total budget of either work, so the page does not support saying that the full amount would be taken.",
+    "correct_value": "The proposal comes from a joint letter by two corporators. The Standing Committee discussed it and recommends that the General Body give its consent to the transfer. ₹25 lakh would be taken from each of the two drainage lines listed for the new works. The agenda does not say whether that is their full budget, and it gives no reason for the change.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "384": {
+  "mark": "48eb37190208",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "385": {
+  "mark": "26ff2a56dcef",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "386": {
+  "mark": "42524c0c8d65",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "387": {
+  "mark": "e3f97d8af94c",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "388": {
+  "mark": "6e0b93f443ef",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "389": {
+  "mark": "7a91ab99acdc",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "390": {
+  "mark": "ab10e330f2ea",
+  "page": 10,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "works at three nearby spots",
+    "pdf_says": "The page places the works in front of Khamkar Garden, Khadke Chawl and Badhai Bakery in Ward 39D (प्रभाग क्र.३९ड). It does not say that these spots are near Mahavir Udyan; only the health centre is on adjoining land (महावीर उद्यान लगत जागेमध्ये).",
+    "correct_value": "The General Body is asked to move ₹50 lakh from development works at Mahavir Udyan in Ward 39D. It would go to a health centre beside the garden, works at three other spots in the ward, and gym equipment.",
+    "severity": "minor"
+   },
+   {
+    "field": "headline",
+    "site_says": "Health centre and development works near Mahavir Udyan, Ward 39D",
+    "pdf_says": "Only the health centre (आरोग्य मंदिर) is described as next to Mahavir Udyan. The other works are simply in Ward 39D.",
+    "correct_value": "Health centre beside Mahavir Udyan and other development works, Ward 39D",
+    "severity": "minor"
+   }
+  ]
+ },
+ "391": {
+  "mark": "35397366cc08",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "392": {
+  "mark": "39b6644a7b7a",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "393": {
+  "mark": "fd1d0094a8e6",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "394": {
+  "mark": "2f1350abe71a",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "395": {
+  "mark": "cb924a60f5f1",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "396": {
+  "mark": "a197440349b7",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "397": {
+  "mark": "6e6c48109ef7",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "398": {
+  "mark": "b713920120c0",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "399": {
+  "mark": "32fa89cc770e",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "400": {
+  "mark": "edfc88710714",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "401": {
+  "mark": "27d0f20683ec",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "402": {
+  "mark": "c945c500abad",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "403": {
+  "mark": "dedaf54e55c3",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "404": {
+  "mark": "42ae2cfe1bb3",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "405": {
+  "mark": "bdbfb21ee7f4",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "406": {
+  "mark": "c0163db36d48",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "407": {
+  "mark": "fc003e898881",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
  "408": {
   "mark": "bdba8291e328",
   "page": 19,
@@ -36,6 +259,24 @@
     "severity": "minor"
    }
   ]
+ },
+ "413": {
+  "mark": "dd9aab201916",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "414": {
+  "mark": "a49e7132c47c",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "415": {
+  "mark": "373b97fefa5a",
+  "page": 23,
+  "private": false,
+  "problems": []
  },
  "missing": []
 }

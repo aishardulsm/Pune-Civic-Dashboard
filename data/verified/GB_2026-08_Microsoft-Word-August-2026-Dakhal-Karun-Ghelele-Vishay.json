@@ -1,0 +1,810 @@
+{
+ "168": {
+  "mark": "efcec8bc2742",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "169": {
+  "mark": "e622a3ea5ee9",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "170": {
+  "mark": "2ce956a49d58",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "171": {
+  "mark": "19d627e9de15",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "172": {
+  "mark": "486dcf6bc0b7",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "173": {
+  "mark": "dd4858b979ec",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "174": {
+  "mark": "271bb633b20f",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "175": {
+  "mark": "3b1c548e1458",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "176": {
+  "mark": "1e002a37a60c",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "177": {
+  "mark": "ea3cdeb13c84",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "178": {
+  "mark": "a71650560e21",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "179": {
+  "mark": "9a83a32fcd57",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "180": {
+  "mark": "224e9b131d05",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "181": {
+  "mark": "ddf1a770c158",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "182": {
+  "mark": "d06193ba8874",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "183": {
+  "mark": "c34b4d7a8d46",
+  "page": 3,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "Two elected members",
+    "pdf_says": "The page only names मा.राकेश कामठे (Rakesh Kamthe) and मा.अजित घुले (Ajit Ghule) and does not say that both are elected. The members list gives no ward seat for Rakesh Kamthe, so he may not be an elected member.",
+    "correct_value": "Two members propose moving ₹30 lakh within the budget to pay for various development works in Ward 40. The circular does not say which works would lose or receive the money.",
+    "severity": "unclear"
+   }
+  ]
+ },
+ "184": {
+  "mark": "e6ce8ac7f3b0",
+  "page": 3,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "Two elected members",
+    "pdf_says": "The page only names मा.दत्तात्रय धनकवडे (Datta Dhankawade) and मा.गौरव घुले (Gaurav Ghule) and does not say that both are elected. The members list gives no ward seat for Datta Dhankawade, so he may not be an elected member.",
+    "correct_value": "Two members propose moving ₹250 lakh (₹2.5 crore) within the budget to pay for various development works in Ward 38. The circular does not say which works would lose or receive the money.",
+    "severity": "unclear"
+   }
+  ]
+ },
+ "185": {
+  "mark": "594d37c6f32f",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "186": {
+  "mark": "b01f8a708a87",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "187": {
+  "mark": "19531ed14042",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "188": {
+  "mark": "5b8af3feb8a2",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "189": {
+  "mark": "27e5ed199e8f",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "190": {
+  "mark": "41c1da946a41",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "191": {
+  "mark": "c1181f2e3c2f",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "192": {
+  "mark": "f1b263619111",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "193": {
+  "mark": "4ced3efe3d0e",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "194": {
+  "mark": "42c0fe24dcdd",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "195": {
+  "mark": "93f359fa119f",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "196": {
+  "mark": "46cd668a4963",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "197": {
+  "mark": "6984b515a183",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "198": {
+  "mark": "7f764ceb1be0",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "199": {
+  "mark": "15f05b55a25e",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "200": {
+  "mark": "abc7a4c16da1",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "201": {
+  "mark": "13f853d52c62",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "202": {
+  "mark": "b54ff6996198",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "203": {
+  "mark": "2a2efa052bdd",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "204": {
+  "mark": "09d86d721240",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "205": {
+  "mark": "65429902814b",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "206": {
+  "mark": "b8d382806f09",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "207": {
+  "mark": "d1c4db3e1a0d",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "208": {
+  "mark": "62bfa0479a28",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "209": {
+  "mark": "09f721432496",
+  "page": 5,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 43, 46 and 47",
+    "pdf_says": "The headings are 43/210, 46/213 and 47/214. The record uses the urgent-list serial numbers, while the website numbers these items 210, 213 and 214.",
+    "correct_value": "The proposal comes from a letter by corporator Mahesh Wable. Items 210, 213 and 214 are separate transfers for the same ward, from letters of the same date. The body is asked to consider the transfer.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "210": {
+  "mark": "e682b88de9fa",
+  "page": 5,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 42, 46 and 47",
+    "pdf_says": "The headings are 42/209, 46/213 and 47/214. The record uses the urgent-list serial numbers, while the website numbers these items 209, 213 and 214.",
+    "correct_value": "The proposal comes from a letter by corporator Mahesh Wable. Items 209, 213 and 214 are separate transfers for the same ward, from letters of the same date. The body is asked to consider the transfer.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "211": {
+  "mark": "4082723ecd83",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "212": {
+  "mark": "388435c7de0b",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "213": {
+  "mark": "78a96b16e937",
+  "page": 6,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 42, 43 and 47",
+    "pdf_says": "The headings are 42/209, 43/210 and 47/214. The record uses the urgent-list serial numbers, while the website numbers these items 209, 210 and 214.",
+    "correct_value": "The proposal comes from a letter by corporator Mahesh Wable. Items 209, 210 and 214 are separate transfers for the same ward, from letters of the same date. The body is asked to consider the transfer.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "214": {
+  "mark": "49eaad27278f",
+  "page": 6,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 42, 43 and 46 are separate transfers for the same ward, from letters of the same date. Item 43 is for the same amount.",
+    "pdf_says": "The headings are 42/209, 43/210 and 46/213. The record uses the urgent-list serial numbers, while the website numbers these items 209, 210 and 213.",
+    "correct_value": "The proposal comes from a letter by corporator Mahesh Wable. Items 209, 210 and 213 are separate transfers for the same ward, from letters of the same date. Item 210 is for the same amount. The body is asked to consider the transfer.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "215": {
+  "mark": "c9f954bc0208",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "216": {
+  "mark": "66268e60e83a",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "217": {
+  "mark": "5800e98bde1c",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "218": {
+  "mark": "6ec320966a30",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "219": {
+  "mark": "6da093cf5382",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "220": {
+  "mark": "753e5e1a188f",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "221": {
+  "mark": "6707a4dfa4dc",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "222": {
+  "mark": "5173364a2f43",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "223": {
+  "mark": "605a5d0edf86",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "224": {
+  "mark": "edbedd9ef150",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "225": {
+  "mark": "034d3bfe02ef",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "226": {
+  "mark": "e48a407126de",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "227": {
+  "mark": "30228dca5335",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "228": {
+  "mark": "de5ec56f1f94",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "229": {
+  "mark": "4da39e223a8e",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "230": {
+  "mark": "96ce127e6444",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "231": {
+  "mark": "9e7129b31a36",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "232": {
+  "mark": "754f5a93ca27",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "233": {
+  "mark": "98cb0ddc91ed",
+  "page": 8,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 67 and 68",
+    "pdf_says": "The headings are 67/234 and 68/235; the numbers the website uses are 234 and 235.",
+    "correct_value": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 234 and 235 are separate transfers for the same ward by the same corporator. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "234": {
+  "mark": "cc05222017ab",
+  "page": 8,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 66 and 68",
+    "pdf_says": "The headings are 66/233 and 68/235; the numbers the website uses are 233 and 235.",
+    "correct_value": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 233 and 235 are separate transfers for the same ward by the same corporator. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "235": {
+  "mark": "ae13714f370d",
+  "page": 8,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 66 and 67",
+    "pdf_says": "The headings are 66/233 and 67/234; the numbers the website uses are 233 and 234.",
+    "correct_value": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 233 and 234 are separate transfers for the same ward by the same corporator. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "236": {
+  "mark": "6b31c1fe64f7",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "237": {
+  "mark": "8a9c7606fc39",
+  "page": 8,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 71 and 72",
+    "pdf_says": "The headings are 71/238 and 72/239; the numbers the website uses are 238 and 239.",
+    "correct_value": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 238 and 239 are separate transfers for the same ward by the same corporators. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "238": {
+  "mark": "7e666a64a987",
+  "page": 9,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 70 and 72",
+    "pdf_says": "The headings are 70/237 and 72/239; the numbers the website uses are 237 and 239.",
+    "correct_value": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 237 and 239 are separate transfers for the same ward by the same corporators. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "239": {
+  "mark": "a33d5a55128b",
+  "page": 9,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 70 and 71",
+    "pdf_says": "The headings are 70/237 and 71/238; the numbers the website uses are 237 and 238.",
+    "correct_value": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 237 and 238 are separate transfers for the same ward by the same corporators. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "240": {
+  "mark": "0fc35cf65cfc",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "241": {
+  "mark": "675e13dcae6e",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "242": {
+  "mark": "a8604e7b8c6b",
+  "page": 9,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 76 and 77",
+    "pdf_says": "The headings are 76/243 and 77/244; the numbers the website uses are 243 and 244.",
+    "correct_value": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 243 and 244 carry the same wording, amount and letter date. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "243": {
+  "mark": "405c08b8f023",
+  "page": 9,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 75 and 77",
+    "pdf_says": "The headings are 75/242 and 77/244; the numbers the website uses are 242 and 244.",
+    "correct_value": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 242 and 244 carry the same wording, amount and letter date. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "244": {
+  "mark": "1ebc593f3f71",
+  "page": 9,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Items 75 and 76",
+    "pdf_says": "The headings are 75/242 and 76/243; the numbers the website uses are 242 and 243.",
+    "correct_value": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 242 and 243 carry the same wording, amount and letter date. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "245": {
+  "mark": "49500efd7c9b",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "246": {
+  "mark": "c27d9e628740",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "247": {
+  "mark": "be1956e9626f",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "248": {
+  "mark": "077ccaaa22c2",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "249": {
+  "mark": "387780a9f710",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "250": {
+  "mark": "2456cbdad863",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "251": {
+  "mark": "b07af0a21e01",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "252": {
+  "mark": "c24f1cd92644",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "253": {
+  "mark": "3823c0ca791c",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "254": {
+  "mark": "71d951e6a549",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "255": {
+  "mark": "f9f4118a255b",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "256": {
+  "mark": "006abf108226",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "257": {
+  "mark": "9013fd2b7f1e",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "258": {
+  "mark": "c8ba59997c2f",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "259": {
+  "mark": "c3327b567306",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "260": {
+  "mark": "16765610a7f4",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "261": {
+  "mark": "db06c8898309",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "262": {
+  "mark": "dc107e7d24a5",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "263": {
+  "mark": "c173f8c6c07a",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "264": {
+  "mark": "82f8a00fa669",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "265": {
+  "mark": "62d581645199",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "266": {
+  "mark": "0441f1650f80",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "267": {
+  "mark": "74bf05e5a082",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "268": {
+  "mark": "05d10955f2f6",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "269": {
+  "mark": "baa2cb150af7",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "270": {
+  "mark": "ddd9797522bd",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "271": {
+  "mark": "e6c08f6e0bcd",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "272": {
+  "mark": "97c4d136ae53",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "273": {
+  "mark": "c6d68dfcfd18",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "274": {
+  "mark": "53ab66a18f16",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "275": {
+  "mark": "a627dcf8c8de",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "276": {
+  "mark": "ca3dbd0747fa",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "277": {
+  "mark": "a350173e19e2",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "278": {
+  "mark": "fb0c42122029",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "279": {
+  "mark": "6e9792692237",
+  "page": 13,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Number of plants: 2",
+    "pdf_says": "The page prints \"१६० TPH क्षमतेचा २ बेंच मिक्स प्लान्ट खरेदी करणे\". The \"२\" stands before \"बेंच मिक्स\" (apparently a misprint for batch mix), while \"क्षमतेचा\" is singular. It is not clear whether two plants are meant or one plant described as \"2 batch mix\". The record's own headline speaks of one plant.",
+    "correct_value": null,
+    "severity": "unclear"
+   },
+   {
+    "field": "marathi_subject",
+    "site_says": "२ बॅच मिक्स प्लान्ट",
+    "pdf_says": "The page prints \"२ बेंच मिक्स प्लान्ट\"; the record silently corrects \"बेंच\" to \"बॅच\" (batch), which is probably the intended word.",
+    "correct_value": null,
+    "severity": "minor"
+   }
+  ]
+ },
+ "missing": []
+}

@@ -1,0 +1,111 @@
+{
+ "318": {
+  "mark": "72f2f564cba1",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "319": {
+  "mark": "c54845ba13ef",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "320": {
+  "mark": "d24bd4c245f0",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "321": {
+  "mark": "d9c3aeec3c24",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "322": {
+  "mark": "7a809baa7146",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "323": {
+  "mark": "9f75c3f87370",
+  "page": 4,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "Bhuram Park in Wagholi",
+    "pdf_says": "The garden is Prabhu Shriram Garden, Wagholi (प्रभू श्रीराम उद्यान वाघोली). No 'Bhuram Park' appears on the page.",
+    "correct_value": "Install an MSEDCL electric meter, LED lights, high mast lights, and electrical poles to illuminate Prabhu Shriram Garden in Wagholi, Ward 4B, for the safety and convenience of visitors.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "324": {
+  "mark": "d1dc9ead562e",
+  "page": 5,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "construct a protective compound wall around the adjacent open well",
+    "pdf_says": "The compound wall is asked for to protect the school premises (शाळा परिसराच्या सुरक्षिततेसाठी ... संरक्षण सीमाभिंत (Compound Wall) बांधण्यात यावी). The well beside the school (शाळेच्या बाजूला विहीर) is only given as the reason for the danger; the page does not ask for a wall around the well.",
+    "correct_value": "Pave internal premises with quality paving blocks, construct a protective compound wall for the school premises, which have a well beside them, and install an electric motor pump on the existing borewell at PMC Primary School, Vitthalwadi, Wagholi, for student safety and water supply.",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "325": {
+  "mark": "a8717ce08625",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "326": {
+  "mark": "d0a2ec63963e",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "327": {
+  "mark": "a69d4a332b42",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "328": {
+  "mark": "9512626f51ab",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "329": {
+  "mark": "2ea5702fe147",
+  "page": 7,
+  "private": false,
+  "problems": [
+   {
+    "field": "amount_rupees",
+    "site_says": "57500000.0 (labelled \"future spending to commit\")",
+    "pdf_says": "The future liability to be accepted for 2027-28 is up to ₹492.50 lakh (रुपये ४९२.५० लक्ष). The ₹82.50 lakh is the current year's money (चालू वर्षातील ८२.५० लक्ष व्यतिरिक्त) and is not part of the future commitment. The page does not print a total of ₹575 lakh.",
+    "correct_value": "49250000.0",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "330": {
+  "mark": "5e6ea46faeb1",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "331": {
+  "mark": "f7c95ad274af",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

@@ -1,0 +1,173 @@
+{
+ "1521": {
+  "mark": "71b73c1a9ccc",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "1522": {
+  "mark": "eb4bb2cf8b0e",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "1523": {
+  "mark": "b188a52bde4e",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "1524": {
+  "mark": "2c32dd05a220",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "1525": {
+  "mark": "f7cb28aaf9a1",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "1526": {
+  "mark": "b66b41d3b9b4",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1527": {
+  "mark": "101fadcf5e09",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1528": {
+  "mark": "f69fe13141c7",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1529": {
+  "mark": "b8d7f54d90c4",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1530": {
+  "mark": "17e677ced7d1",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1531": {
+  "mark": "de6220dcb34c",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1532": {
+  "mark": "1d9e2bbd3191",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1533": {
+  "mark": "65d7c593cfae",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1534": {
+  "mark": "2da9619c657e",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1535": {
+  "mark": "76ec98d4d75a",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "1536": {
+  "mark": "36c7839b1899",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "1537": {
+  "mark": "fb17675e36b1",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "1538": {
+  "mark": "4ab4cc3acab6",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "1539": {
+  "mark": "135a9addedeb",
+  "page": 5,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Work starts from: 3 July 2026 (date the B packet was opened)",
+    "pdf_says": "The page asks for approval to make an agreement and have the work done 'from the date the B packet was opened (03-07-2026)' (ब पाकीट उघडलेचे दिनांक (०३-०७-२०२६) पासून त्यांचेशी करारनामा करून काम करून घेणेस). It does not clearly say that work starts or started on that date; the wording may refer to the agreement.",
+    "correct_value": "B packet opened: 3 July 2026 (the agreement is to count from this date)",
+    "severity": "unclear"
+   }
+  ]
+ },
+ "1540": {
+  "mark": "fa6c9345e48b",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1541": {
+  "mark": "6ce178bb6fa1",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1542": {
+  "mark": "2767f8d8d493",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1543": {
+  "mark": "6dd9dd75b0c8",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1544": {
+  "mark": "b4c68905439b",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1545": {
+  "mark": "0f0f26d888c1",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "1546": {
+  "mark": "466aefec79e2",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "1547": {
+  "mark": "0411170ac2dc",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

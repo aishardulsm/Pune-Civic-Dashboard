@@ -1,4 +1,87 @@
 {
+ "280": {
+  "mark": "3dce053ca1fc",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "281": {
+  "mark": "8cea83b08d78",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "282": {
+  "mark": "b450f7a4d390",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "283": {
+  "mark": "5bfdf94163c6",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "284": {
+  "mark": "004c591a430a",
+  "page": 4,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "buying a new batch mix plant",
+    "pdf_says": "The page contradicts itself on the number of plants. It first says tenders were called for one plant (\"१६० TPH क्षमतेच्या एक बॅच मिक्स प्लान्ट\"), then describes the same work as buying 2 batch mix plants (\"१६० TPH क्षमतेचा २ बॅच मिक्स प्लान्ट खरेदी करणे\").",
+    "correct_value": null,
+    "severity": "unclear"
+   },
+   {
+    "field": "headline",
+    "site_says": "Asphalt batch mix plant",
+    "pdf_says": "The page says only \"batch mix plant\" (बॅच मिक्स प्लान्ट). It does not mention asphalt, which is an inference.",
+    "correct_value": "Batch mix plant for PMC land at Shindewadi",
+    "severity": "minor"
+   }
+  ]
+ },
+ "285": {
+  "mark": "5b08d157bfb8",
+  "page": 4,
+  "private": false,
+  "problems": [
+   {
+    "field": "amount_rupees",
+    "site_says": "99000000.0",
+    "pdf_says": "The text states ₹9 crore 90 lakh and the five new Ward 3 works add up to that, but the amounts printed in the \"कमी\" (reduce) column for the Ward 2D works add up to only ₹9 crore 85 lakh. The record copies the page correctly; the page itself is ₹5 lakh short on the \"from\" side.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "286": {
+  "mark": "9cc1c8082e69",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "287": {
+  "mark": "dd469d9fff0a",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "288": {
+  "mark": "a48286a12fdd",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "289": {
+  "mark": "42129b6fa0ab",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
  "290": {
   "mark": "293017e8fcaa",
   "page": 13,
@@ -50,6 +133,150 @@
     "severity": "unclear"
    }
   ]
+ },
+ "296": {
+  "mark": "ae2d7cab1a7e",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "297": {
+  "mark": "74674ac9075c",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "298": {
+  "mark": "cbf82e01397d",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "299": {
+  "mark": "2ec9f4dcf291",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "300": {
+  "mark": "77da7d0e9c97",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "301": {
+  "mark": "fde74aa602e9",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "302": {
+  "mark": "3210e0cd00c2",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "303": {
+  "mark": "ebffb9f65cfb",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "304": {
+  "mark": "37167ddf220b",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "305": {
+  "mark": "e94b89e94e3e",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "306": {
+  "mark": "8aea523d80c3",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "307": {
+  "mark": "88866ff9a25e",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "308": {
+  "mark": "f7495de53538",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "309": {
+  "mark": "430f3f81f2f9",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "310": {
+  "mark": "cc7838d13aa8",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "311": {
+  "mark": "c5f3975557c0",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "312": {
+  "mark": "ff8adea19b94",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "313": {
+  "mark": "60e33cfbbeac",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "314": {
+  "mark": "c4a53768d6ab",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "315": {
+  "mark": "5ce6f90379bc",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "316": {
+  "mark": "5d7f9bb42a67",
+  "page": 28,
+  "private": false,
+  "problems": []
+ },
+ "317": {
+  "mark": "a19ef06e25ba",
+  "page": 28,
+  "private": false,
+  "problems": []
+ },
+ "318": {
+  "mark": "cabccba395e2",
+  "page": 29,
+  "private": false,
+  "problems": []
+ },
+ "319": {
+  "mark": "aa85a5eb132d",
+  "page": 29,
+  "private": false,
+  "problems": []
  },
  "missing": []
 }

@@ -1,4 +1,70 @@
 {
+ "426": {
+  "mark": "045da52a103e",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "427": {
+  "mark": "f48bdf7d80fe",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "428": {
+  "mark": "5b157c1e550c",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "429": {
+  "mark": "2a37f50f471e",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "430": {
+  "mark": "220216655249",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "431": {
+  "mark": "4a11d109e293",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "432": {
+  "mark": "ef66c33529d7",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "433": {
+  "mark": "90de22ac1d04",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "434": {
+  "mark": "71919f7908b1",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "435": {
+  "mark": "cfa711833216",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "436": {
+  "mark": "63a7f94da500",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
  "437": {
   "mark": "aa9afb24e407",
   "page": 7,
@@ -14,6 +80,246 @@
  "439": {
   "mark": "887ee07eb286",
   "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "440": {
+  "mark": "a4856f5b6e8e",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "441": {
+  "mark": "a76a22fb1f8b",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "442": {
+  "mark": "bda14cbef752",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "443": {
+  "mark": "7fa3a01d2cad",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "444": {
+  "mark": "3e38e2baacb1",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "445": {
+  "mark": "487361ca3bf3",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "446": {
+  "mark": "8bb3080103e4",
+  "page": 12,
+  "private": false,
+  "problems": [
+   {
+    "field": "headline",
+    "site_says": "reply on fire services",
+    "pdf_says": "The item does not state the subject of the letter, the resolution or the reply. The only link to fire services is the outward reference number of the reply (मआ/अग्निशमन/२६५), so the subject is an inference, as the record's own summary admits.",
+    "correct_value": "Administration's reply to Standing Committee resolution on Suhas Tingre's June letter",
+    "severity": "unclear"
+   }
+  ]
+ },
+ "447": {
+  "mark": "20b26dca4c5d",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "448": {
+  "mark": "a78288355a73",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "449": {
+  "mark": "9ed58aa97371",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "450": {
+  "mark": "c46654afc8e1",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "451": {
+  "mark": "6279ec2f5a72",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "452": {
+  "mark": "7b772103eb84",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "453": {
+  "mark": "aff7a2f37631",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "454": {
+  "mark": "2375741b3671",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "455": {
+  "mark": "dbf62821a582",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "456": {
+  "mark": "380a20699db9",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "457": {
+  "mark": "c0fbf7928425",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "458": {
+  "mark": "7ca3f04b8d38",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "459": {
+  "mark": "d24c1381dfa0",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "460": {
+  "mark": "24afa8ceaa9e",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "461": {
+  "mark": "bbe58c7e29ff",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "462": {
+  "mark": "ad7ce1364c33",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "463": {
+  "mark": "3f2129aac98a",
+  "page": 19,
+  "private": false,
+  "problems": [
+   {
+    "field": "amount_rupees",
+    "site_says": "20000000.0",
+    "pdf_says": "The page contradicts itself. The introductory text says रुपये २,००,००,०००/- (दोनशे लक्ष), but the table moves only ₹60 lakh (50 lakh + 10 lakh out, ६०.०० लक्ष in). The record's details mention this, but its main amount uses the text figure, which the table does not support.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "464": {
+  "mark": "301cea368d67",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "465": {
+  "mark": "b0dd2f88d06d",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "466": {
+  "mark": "7ede8e42129b",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "467": {
+  "mark": "2548efbefb92",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "468": {
+  "mark": "63086c21eaca",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "469": {
+  "mark": "35b466061e0c",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "470": {
+  "mark": "ad5f3d0e3c82",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "471": {
+  "mark": "b0c3f9f8e7a2",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "472": {
+  "mark": "de255eb49c48",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "473": {
+  "mark": "4009b7fa41ac",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "474": {
+  "mark": "5378d3080c77",
+  "page": 22,
+  "private": false,
+  "problems": [
+   {
+    "field": "headline",
+    "site_says": "for up to a year",
+    "pdf_says": "The period is 12 months (365/366 days), 6 months (181 days), or a shorter or longer period (\"किंवा त्यापेक्षा कमी / जास्त कालावधीसाठी\"), so one year is not the upper limit.",
+    "correct_value": "Investment of ₹490 crore of Pune Municipal Corporation funds for 12 months, 6 months, or a shorter or longer period",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "475": {
+  "mark": "37ebe7d82cf0",
+  "page": 22,
   "private": false,
   "problems": []
  },

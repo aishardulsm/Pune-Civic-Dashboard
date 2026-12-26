@@ -1,0 +1,133 @@
+{
+ "506": {
+  "mark": "b5a0f600194b",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "507": {
+  "mark": "12c4d1c6f638",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "508": {
+  "mark": "44d908c381ad",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "509": {
+  "mark": "4b2c57688968",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "510": {
+  "mark": "689b02073ca5",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "511": {
+  "mark": "52694b01dbb7",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "512": {
+  "mark": "e96c42f18e67",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "513": {
+  "mark": "52a3f553c588",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "514": {
+  "mark": "74f01537da2b",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "515": {
+  "mark": "a6f0016fa63a",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "516": {
+  "mark": "60236742f1e2",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "517": {
+  "mark": "9f6938e93cf1",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "518": {
+  "mark": "4a5aa454d58c",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "519": {
+  "mark": "7f52129e70c9",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "520": {
+  "mark": "ddd191be62ae",
+  "page": 6,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "The item was held over to the next meeting on 16 July 2026.",
+    "pdf_says": "The note says that the meeting of 16 July 2026 decided to consider the item at the next meeting (सदरील विषयाचा विचार पुढील सभेत करण्यात यावा असे दि.१६/०७/२०२६ च्या सभेत ठरले होते). The record's wording can be read as if the next meeting was on 16 July.",
+    "correct_value": "The waste would be collected from the corporation's ramps, transfer stations or any other suitable location. It would be scientifically processed and disposed of at cement industries. Only one tender was received, from Bhumi Green Energy Envirocare LLP. The agenda calls the work essential and asks that it be done from 1 July 2026, a date before the commissioner's office letter. The committee is asked to allow the work up to the stated amount and an agreement with the firm. At its meeting on 16 July 2026, the committee put the item off to its next meeting.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "521": {
+  "mark": "f49821e6348b",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "522": {
+  "mark": "ad86d07b0d2b",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "523": {
+  "mark": "1b6adf595e33",
+  "page": 7,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "for the Palkhi procession",
+    "pdf_says": "The page mentions the Palkhi procession only to identify the temple area (पालखी सोहळ्याच्या विठोबा मंदिर परिसरातील, 'in the area of the Vithoba temple of the Palkhi procession'). It does not state that the properties are being acquired for the procession.",
+    "correct_value": "Acquire private property in the area of the Palkhi procession's Vithoba Mandir, Bhavani Peth (CTS 1226 and 1227), by agreement, and pay the owners compensation.",
+    "severity": "unclear"
+   }
+  ]
+ },
+ "524": {
+  "mark": "71c377c39bcb",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

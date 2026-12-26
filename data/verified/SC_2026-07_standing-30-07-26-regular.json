@@ -1,0 +1,238 @@
+{
+ "542": {
+  "mark": "9446ebc7dd2d",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "543": {
+  "mark": "35d3003a5c83",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "544": {
+  "mark": "a823462ec3d4",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "545": {
+  "mark": "d6d6f1be8f64",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "546": {
+  "mark": "cee3edc6b5b5",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "547": {
+  "mark": "d4764e804c15",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "548": {
+  "mark": "e58aa5f88101",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "549": {
+  "mark": "09949a0c3f7d",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "550": {
+  "mark": "fb84d8c0134c",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "551": {
+  "mark": "467fbb223002",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "552": {
+  "mark": "c9f2d271184a",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "553": {
+  "mark": "25d1e9aaa319",
+  "page": 6,
+  "private": false,
+  "problems": [
+   {
+    "field": "headline",
+    "site_says": "PMC to run its own recruitment, with priority for local youth",
+    "pdf_says": "This is only a request in a letter from three members: recruitment should be carried out at PMC level (\"पुढीलप्रमाणे कार्यवाही करण्यात यावी\") and a policy proposal on priority for local youth should be sent to the State. Nothing has been decided, but the headline can be read as a settled plan.",
+    "correct_value": "Proposal for PMC to run its own recruitment, with priority for local youth",
+    "severity": "minor"
+   }
+  ]
+ },
+ "554": {
+  "mark": "e559886388c2",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "555": {
+  "mark": "85001cc10795",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "556": {
+  "mark": "87e67d805418",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "557": {
+  "mark": "d7fc05c92962",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "558": {
+  "mark": "2b80df7c25d8",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "559": {
+  "mark": "d42eff82c8f8",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "560": {
+  "mark": "b16e4759b5d9",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "561": {
+  "mark": "8ba0ee083c6b",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "562": {
+  "mark": "855785c58ea4",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "563": {
+  "mark": "bd6747250271",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "564": {
+  "mark": "d4dd9eeaf2bd",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "565": {
+  "mark": "c1ad221c21d7",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "566": {
+  "mark": "a49d5271b9f2",
+  "page": 12,
+  "private": false,
+  "problems": [
+   {
+    "field": "wards",
+    "site_says": "19C",
+    "pdf_says": "The item says only Ward 19 (प्रभाग क्र. १९ कोंढवा खुर्द) throughout; no seat letter is given.",
+    "correct_value": "19",
+    "severity": "wrong"
+   },
+   {
+    "field": "summary",
+    "site_says": "a retaining wall at the Dashakriya ghat by Bhairoba Nala",
+    "pdf_says": "An R.C.C. boundary wall (R.C.C सीमाभिंत बांधणे) beside the Bhairoba Nala at the dashakriya vidhi ghat, not a retaining wall.",
+    "correct_value": "Move ₹1.70 crore from Zone 4 emergency sewerage work to a boundary wall at the Dashakriya ghat by Bhairoba Nala (₹1 crore) and larger sewer lines in Kondhwa Khurd (₹70 lakh).",
+    "severity": "wrong"
+   }
+  ]
+ },
+ "567": {
+  "mark": "000e4b211f08",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "568": {
+  "mark": "324b6857fd3f",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "569": {
+  "mark": "a29230ad9513",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "570": {
+  "mark": "4e5bb5b6372d",
+  "page": 14,
+  "private": false,
+  "problems": [
+   {
+    "field": "places",
+    "site_says": "Kandenagar",
+    "pdf_says": "Kanadenagar (कानडेनगर); the record's own summary spells it 'Kanadenagar'",
+    "correct_value": "Wadachiwadi, Yewalewadi, Undri, Pisoli, Kadnagar, Kanadenagar, Swargate",
+    "severity": "minor"
+   }
+  ]
+ },
+ "571": {
+  "mark": "a89efac233ca",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "572": {
+  "mark": "2a32f7aa92e1",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "573": {
+  "mark": "3efda1c77439",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "574": {
+  "mark": "fb4f0222f33c",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "575": {
+  "mark": "fdc062f40ef7",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

@@ -1,0 +1,89 @@
+{
+ "1": {
+  "mark": "a0b0b4bcdb78",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "2": {
+  "mark": "0788d5237f3f",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "3": {
+  "mark": "36c57d25f109",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "4": {
+  "mark": "eed24246db4b",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "5": {
+  "mark": "601f6441cb64",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "6": {
+  "mark": "2804a2f82f53",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "7": {
+  "mark": "0cbdb236e5c4",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "8": {
+  "mark": "d4960b9acded",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "9": {
+  "mark": "b92de12438b0",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "10": {
+  "mark": "e9715413ea36",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "11": {
+  "mark": "f2a43f640e92",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "12": {
+  "mark": "4d8fc13e63fc",
+  "page": 5,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Resolution No. 578 of 18 February 2026",
+    "pdf_says": "The note does print 'ठराव क्र. 578, दि.18/2/2026', so the record copies the page correctly. But the notes to item 11 (Resolution No. 577) and item 4 (Resolution No. 605) both give 23/3/2026, so the date printed for No. 578 is out of sequence and may be a misprint in the agenda.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "13": {
+  "mark": "c20e479bc945",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

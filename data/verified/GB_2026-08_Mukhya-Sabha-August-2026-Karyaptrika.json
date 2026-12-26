@@ -1,0 +1,212 @@
+{
+ "137": {
+  "mark": "63e4e9431e49",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "138": {
+  "mark": "417da5980f78",
+  "page": 2,
+  "private": false,
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Offer above PMC's amount: ₹19,63,928.778 (46.227%)",
+    "pdf_says": "The page does print 46.227% (४६.२२७%), but its own amounts do not give that figure: ₹19,63,928.778 over ₹42,43,855 is about 46.277%. The percentage looks like a misprint in the agenda. The same percentage is repeated in the summary.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "139": {
+  "mark": "583eb6ef92e2",
+  "page": 3,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "was suddenly pulled down one night",
+    "pdf_says": "The shop suddenly fell down one night (अचानक एका रात्रीत दुकान पडल्याने). The page says it collapsed and does not say that anyone pulled it down.",
+    "correct_value": "The properties are city survey numbers 1226 and 1227, to be acquired under Section 77 of the Maharashtra Municipal Corporations Act. The owners expect much more than the calculated compensation. The proposal therefore says the payable amount should be fixed close to either the average of the higher-value registered sales of the last three years in the area or the ready reckoner rate, as a one-time exception. PMC took preliminary possession on 3 July 2026. Before payment, the legal department would check ownership and a transfer deed would be registered in PMC's favour. The money would come from the building construction department's budget, and the site would be handed to that department for development. An amendment by two members says a family's hair-cutting shop had run there for three generations and suddenly collapsed one night. It asks for payments to three family members because their livelihood is affected. The Standing Committee has recommended the proposal to the General Body.",
+    "severity": "wrong"
+   },
+   {
+    "field": "details",
+    "site_says": "close to the higher-value registered sales of the last three years in the area or the ready reckoner average",
+    "pdf_says": "The average is that of the registered sale deeds, and the ready reckoner figure is a rate (शीघ्रसिध्दगणक दर व नोंदणीकृत खरेदी खतांच्या आधारे येणारी सरासरी रक्कम).",
+    "correct_value": "The properties are city survey numbers 1226 and 1227, to be acquired under Section 77 of the Maharashtra Municipal Corporations Act. The owners expect much more than the calculated compensation. The proposal therefore says the payable amount should be fixed close to either the average of the higher-value registered sales of the last three years in the area or the ready reckoner rate, as a one-time exception. PMC took preliminary possession on 3 July 2026. Before payment, the legal department would check ownership and a transfer deed would be registered in PMC's favour. The money would come from the building construction department's budget, and the site would be handed to that department for development. An amendment by two members says a family's hair-cutting shop had run there for three generations and suddenly collapsed one night. It asks for payments to three family members because their livelihood is affected. The Standing Committee has recommended the proposal to the General Body.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "140": {
+  "mark": "f3a8ffd6d48b",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "141": {
+  "mark": "6785b8d054fa",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "142": {
+  "mark": "e78c851fff66",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "143": {
+  "mark": "11c820b5b9b3",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "144": {
+  "mark": "3a76b21fa86d",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "145": {
+  "mark": "bf8e2724137c",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "146": {
+  "mark": "965caab5a3ed",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "147": {
+  "mark": "53169bb9d03a",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "148": {
+  "mark": "5068e96f6b1d",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "149": {
+  "mark": "078316991f0b",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "150": {
+  "mark": "cedc851a79c6",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "151": {
+  "mark": "51cb3d0c304f",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "152": {
+  "mark": "710e42b3b463",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "153": {
+  "mark": "12f973db67b9",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "154": {
+  "mark": "8b5120d46755",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "155": {
+  "mark": "e7d37ad93d88",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "156": {
+  "mark": "b7e29c1c1262",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "157": {
+  "mark": "d8da31e7e61b",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "158": {
+  "mark": "12f2f163a9e8",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "159": {
+  "mark": "3568160a42bb",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "160": {
+  "mark": "5138794d1b07",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "161": {
+  "mark": "af5c08eee15f",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "162": {
+  "mark": "d20f9d8957a9",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "163": {
+  "mark": "e94ffba5bf3e",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "164": {
+  "mark": "24520e7e3d8f",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "165": {
+  "mark": "b83fca715078",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "166": {
+  "mark": "1bddd3234df0",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "167": {
+  "mark": "2c5df274d08e",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}
