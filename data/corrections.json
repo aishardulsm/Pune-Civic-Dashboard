@@ -1,4 +1,732 @@
 {
- "GB-321": {"p": 1},
- "GB-594": {"p": 1}
+ "GB-321": {
+  "p": 1
+ },
+ "GB-594": {
+  "p": 1
+ },
+ "GB-23": {
+  "dt": "The proposal comes in a letter from the Municipal Commissioner. It relies on Rules 4 and 5 of the Maharashtra Municipal Corporation (Qualification and Appointment of Nominated Members) Rules, 2012. A note printed under the item says it was approved at the General Body meeting held on 20 April 2026."
+ },
+ "GB-35": {
+  "s": "The General Body is asked to commit future funds for developing the road from Lexicon School to Mhasoba Temple to Kesnand in Wagholi, because the funds now available cover only a small part of the cost."
+ },
+ "GB-49": {
+  "tm": "पुणे महानगरपालिकेच्या शाळांमधील विद्यार्थी व शिक्षण उपस्थिती (Attendance) डिजिटलायझेशन स्वरूपात करण्याबाबत"
+ },
+ "SC-474": {
+  "t": "Investment of ₹490 crore of Pune Municipal Corporation funds for 12 months, 6 months, or a shorter or longer period"
+ },
+ "GB-129": {
+  "t": "Additional Commissioner's reply on a modern fire hydrant network for the city"
+ },
+ "SC-711": {
+  "not": [
+   605
+  ]
+ },
+ "SC-772": {
+  "dt": "The proposal comes from a corporator's letter and concerns the 2026-27 budget. In Pashan, drainage lines would be repaired and cleaned, and concreting done. In the Sutarwadi and Sus Road area, drainage lines would be laid and repaired. At its meeting on 6 August 2026, the committee put the item off to its next meeting. It is now asked to decide on the transfer."
+ },
+ "SC-773": {
+  "dt": "The proposal comes from a letter by two corporators and concerns the 2026-27 budget. The agenda does not say which works would be done at the hospital. The benches are meant for the convenience of residents. The committee is asked to let further steps go ahead in anticipation of the General Body's approval. At its meeting on 6 August 2026, the committee put the item off to its next meeting."
+ },
+ "SC-774": {
+  "dt": "The proposal comes from a letter by two members and concerns Wards 7 and 12 in the Shivajinagar constituency. The money is in the 2026-27 budget. The new drainage line would be laid at Survey No. 68, Sangamwadi. The committee is asked to let further steps go ahead in anticipation of the General Body's approval. At its meeting on 6 August 2026, the committee put the item off to its next meeting."
+ },
+ "SC-775": {
+  "dt": "The proposal comes from a corporator's letter and concerns the 2026-27 budget. Blocked drainage lines would be cleaned and chambers repaired in Gujarat Colony and other places. Drainage lines whose contents mix with drinking water would be cleaned and laid anew, and broken chambers repaired. At its meeting on 6 August 2026, the committee put the item off to its next meeting. It is now asked to decide on the transfer."
+ },
+ "SC-793": {
+  "not": [
+   606
+  ]
+ },
+ "SC-813": {
+  "dt": "The appeal comes from an employee of the building design (Bhavan Rachana) department. It challenges the decision taken after a departmental inquiry and the order the Municipal Commissioner gave at an appeal hearing. The inquiry concerned TDR on land at survey numbers 143 and 144, Kothrud. The appeal application is dated 31 July 2026. The agenda does not state the findings of the inquiry or the content of the order."
+ },
+ "GB-183": {
+  "s": "Two members propose moving ₹30 lakh within the budget to pay for various development works in Ward 40. The circular does not say which works would lose or receive the money."
+ },
+ "GB-184": {
+  "s": "Two members propose moving ₹250 lakh (₹2.5 crore) within the budget to pay for various development works in Ward 38. The circular does not say which works would lose or receive the money."
+ },
+ "GB-209": {
+  "dt": "The proposal comes from a letter by corporator Mahesh Wable. Items 210, 213 and 214 are separate transfers for the same ward, from letters of the same date. The body is asked to consider the transfer."
+ },
+ "GB-210": {
+  "dt": "The proposal comes from a letter by corporator Mahesh Wable. Items 209, 213 and 214 are separate transfers for the same ward, from letters of the same date. The body is asked to consider the transfer."
+ },
+ "GB-213": {
+  "dt": "The proposal comes from a letter by corporator Mahesh Wable. Items 209, 210 and 214 are separate transfers for the same ward, from letters of the same date. The body is asked to consider the transfer."
+ },
+ "GB-214": {
+  "dt": "The proposal comes from a letter by corporator Mahesh Wable. Items 209, 210 and 213 are separate transfers for the same ward, from letters of the same date. Item 210 is for the same amount. The body is asked to consider the transfer."
+ },
+ "GB-233": {
+  "dt": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 234 and 235 are separate transfers for the same ward by the same corporator. The General Body is asked to consider the transfer proposed in the corporator's letter."
+ },
+ "GB-234": {
+  "dt": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 233 and 235 are separate transfers for the same ward by the same corporator. The General Body is asked to consider the transfer proposed in the corporator's letter."
+ },
+ "GB-235": {
+  "dt": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 233 and 234 are separate transfers for the same ward by the same corporator. The General Body is asked to consider the transfer proposed in the corporator's letter."
+ },
+ "GB-237": {
+  "dt": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 238 and 239 are separate transfers for the same ward by the same corporators. The General Body is asked to consider the transfer proposed in the corporators' letter."
+ },
+ "GB-238": {
+  "dt": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 237 and 239 are separate transfers for the same ward by the same corporators. The General Body is asked to consider the transfer proposed in the corporators' letter."
+ },
+ "GB-239": {
+  "dt": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 237 and 238 are separate transfers for the same ward by the same corporators. The General Body is asked to consider the transfer proposed in the corporators' letter."
+ },
+ "GB-242": {
+  "dt": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 243 and 244 carry the same wording, amount and letter date. The General Body is asked to consider the transfer proposed in the corporator's letter."
+ },
+ "GB-243": {
+  "dt": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 242 and 244 carry the same wording, amount and letter date. The General Body is asked to consider the transfer proposed in the corporator's letter."
+ },
+ "GB-244": {
+  "dt": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 242 and 243 carry the same wording, amount and letter date. The General Body is asked to consider the transfer proposed in the corporator's letter."
+ },
+ "SC-904": {
+  "s": "Two members ask to move money from water lines, anganwadi repairs, repairs to iron bridges over the canal and electrical works in Ward 28B to drain repairs and desilting, sewer cleaning in Janata Vasahat, and toilet repairs and cleaning."
+ },
+ "SC-918": {
+  "t": "Proposal to pay uniform money directly into municipal staff bank accounts"
+ },
+ "SC-996": {
+  "dt": "Kalagram stands at Parvati survey numbers 121 and 122. The firm had been doing the daily cleaning under section 67(3)(c) of the Maharashtra Municipal Corporations Act. The period of that work ended, but the corporation had work done in the period after that. The proposal is to pay the bill for the later period; no amount or dates are stated. The Standing Committee is asked for approval after the fact, and a report would go to the General Body for its information."
+ },
+ "GB-291": {
+  "t": "Seating, wheeled HDPE buckets and reading rooms in Dhankawadi-Katraj Dairy, Ward 37C"
+ },
+ "GB-320": {
+  "s": "Money would be taken from Mawale Dispensary, paving near Akhil Mandai Mandal, Omkareshwar and antique-style lights at Tulshibaug. It would go to repairs of municipal schools in Ward 25A, footpaths in Shukrawar, Sadashiv and Budhwar Peth, and drains and chambers in Budhwar Peth, Shukrawar Peth and Subhashnagar."
+ },
+ "GB-360": {
+  "s": "Money set aside for specific new roads, a storm drain, a library, waste buckets and tree planting would go to repairing existing roads and storm drains in Dhayari, Vadgaon and Narhe, waste collection carts (ghantagadi), and notice boards."
+ },
+ "SC-1291": {
+  "s": "The committee is asked to let a private firm run the parking lot at Rajarshi Shahu Maharaj Udyan in Somwar Peth for three years. Four bids came in; the firm offers a yearly fee 90% above the amount set by PMC."
+ },
+ "GB-382": {
+  "l": [
+   {
+    "x": "from",
+    "w": "Laying and repairing storm water line from the Lagad house in Nanded to the river and in other areas",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "CE20E101/SF1-229"
+   },
+   {
+    "x": "from",
+    "w": "Developing amenity space at Dhayari",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "CE22A548/SJ10-3359"
+   },
+   {
+    "x": "from",
+    "w": "Building a drinking water tank in Kirkatwadi village",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "CE22A548/SJ10-3363"
+   },
+   {
+    "x": "from",
+    "w": "Building a health club centre and multipurpose centre in the amenity space",
+    "d": "33A",
+    "a": 3000000.0,
+    "c": "CE22A548/SJ10-3695"
+   },
+   {
+    "x": "from",
+    "w": "Developing an open gym and providing benches",
+    "d": "33A",
+    "a": 500000.0,
+    "c": "CE22A704/SJ20-1582"
+   },
+   {
+    "x": "from",
+    "w": "Beautification and development works at Chhatrapati Shivaji Maharaj Park garden, Kirkatwadi",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "CE26A336/SU1-1731"
+   },
+   {
+    "x": "from",
+    "w": "Buying pushcarts",
+    "d": "33A",
+    "a": 500000.0,
+    "c": "FE17A277/SY1-320"
+   },
+   {
+    "x": "from",
+    "w": "Buying bell carts (ghanta gadi) for waste collection",
+    "d": "33A",
+    "a": 500000.0,
+    "c": "FE17A277/SY1-321"
+   },
+   {
+    "x": "from",
+    "w": "Water line and well works from Survey No. 25 to Survey No. 27, Nanded, and related works",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "ZE16A104/SP2-2589"
+   },
+   {
+    "x": "from",
+    "w": "Road repair and drainage improvement at Ganpatnagar (Sai Prestige to Swarup Heights), Kirkatwadi",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "ZE16B102/SD2-5144"
+   },
+   {
+    "x": "from",
+    "w": "Road repair and drainage works from Nananagar main road to Shri Darshan Society, Kirkatwadi",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "ZE16B102/SD2-5145"
+   },
+   {
+    "x": "from",
+    "w": "Repair of road, storm water and drainage lines from Sai Prestige to Swarup Heights, Kirkatwadi",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "ZE16B102/SD2-5150"
+   },
+   {
+    "x": "from",
+    "w": "Tar road repair and drainage works from Swarup Heights to Samarth Angan, Kirkatwadi",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "ZE16B102/SD2-5151"
+   },
+   {
+    "x": "from",
+    "w": "Road repair and drainage works from Audumbar Society to Urban Gram area, Kirkatwadi",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "ZE16B102/SD2-5152"
+   },
+   {
+    "x": "from",
+    "w": "Drainage, pothole repair and tarring from Gokhale Blossom to Rajmudra Complex, Kirkatwadi",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "CE20A102/SA2-2936"
+   },
+   {
+    "x": "from",
+    "w": "Building a water tank and water purification centre in the amenity space, and water supply works",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "ZE16A103/SP1-273"
+   },
+   {
+    "x": "from",
+    "w": "Civil works to repair the bore well at Khadakwasla Gaothan",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": "ZE16A103/SP1-275"
+   },
+   {
+    "x": "from",
+    "w": "Building a water tank and water purification centre in the amenity space, and water supply works",
+    "d": "33A",
+    "a": 7000000.0,
+    "c": "ZE16A103/SP1-291"
+   },
+   {
+    "x": "to",
+    "w": "Developing water lines in Dhayari, Kirkatwadi and Kolhewadi, and related works",
+    "d": "33A",
+    "a": 2000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Drainage works in Dhayari, Kirkatwadi, Kolhewadi and Khadakwasla",
+    "d": "33A",
+    "a": 2000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Installing and repairing CCTV cameras",
+    "d": "33A",
+    "a": 1500000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Repairs to crematoriums, government buildings and schools in Nanded, Kirkatwadi and other places",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Developing and repairing drainage lines in Khadakwasla, Dhayari and various places",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Drainage repairs in Dhayari and Kirkatwadi",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Drainage repairs and related works in Nanded and Khadakwasla",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Drainage repairs in Kondhwe-Dhawade, Shivane and other areas",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "New drainage line works in Kopare and Uttamnagar",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Drainage works in the ward",
+    "d": "33A",
+    "a": 2000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Developing water lines in Kolhewadi and related works",
+    "d": "33A",
+    "a": 2000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Laying and repairing drainage lines at various places in the ward",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Developing and repairing drainage lines in the merged villages",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Cleaning works and debris removal in the merged villages",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Debris removal at various places and related works",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Cleanliness works and cleanliness survey works",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Drainage repair and cleaning using hired labour",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Camera works and electrical works at DSK Dhayari and other places",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Road works and repairs in Kolhewadi",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Electrical works in Nanded village and other areas",
+    "d": "33A",
+    "a": 1000000.0,
+    "c": ""
+   }
+  ]
+ },
+ "GB-383": {
+  "dt": "The proposal comes from a joint letter by two corporators. The Standing Committee discussed it and recommends that the General Body give its consent to the transfer. ₹25 lakh would be taken from each of the two drainage lines listed for the new works. The agenda does not say whether that is their full budget, and it gives no reason for the change."
+ },
+ "GB-390": {
+  "s": "The General Body is asked to move ₹50 lakh from development works at Mahavir Udyan in Ward 39D. It would go to a health centre beside the garden, works at three other spots in the ward, and gym equipment.",
+  "t": "Health centre beside Mahavir Udyan and other development works, Ward 39D"
+ },
+ "SC-1379": {
+  "f": [
+   [
+    "Estimate",
+    "₹99,97,442"
+   ],
+   [
+    "Bids received",
+    "2"
+   ],
+   [
+    "Bid compared with estimate",
+    "0.25% below"
+   ],
+   [
+    "Bid amount",
+    "₹99,72,448.4"
+   ],
+   [
+    "GST",
+    "₹0"
+   ],
+   [
+    "Royalty charges",
+    "₹0"
+   ],
+   [
+    "Material charges",
+    "₹0"
+   ],
+   [
+    "Total payable",
+    "₹99,72,448.39"
+   ],
+   [
+    "Work starts from",
+    "Date of work order"
+   ]
+  ]
+ },
+ "SC-1380": {
+  "f": [
+   [
+    "Estimate",
+    "₹39,36,929"
+   ],
+   [
+    "Bids received",
+    "2"
+   ],
+   [
+    "Bid compared with estimate",
+    "8.00% below"
+   ],
+   [
+    "Bid amount",
+    "₹36,21,974.68"
+   ],
+   [
+    "Royalty charges",
+    "₹0"
+   ],
+   [
+    "Material charges",
+    "₹0"
+   ],
+   [
+    "Total payable",
+    "₹36,21,974.68"
+   ],
+   [
+    "Work starts from",
+    "7 July 2026 (opening of 'B' packet)"
+   ]
+  ]
+ },
+ "SC-1381": {
+  "f": [
+   [
+    "Plant capacity",
+    "50 million litres per day"
+   ],
+   [
+    "Period",
+    "1 year"
+   ],
+   [
+    "Estimate",
+    "₹1,96,35,106"
+   ],
+   [
+    "Bids received",
+    "2"
+   ],
+   [
+    "Bid compared with estimate",
+    "0.97% below"
+   ],
+   [
+    "Bid amount",
+    "₹1,94,44,645.47"
+   ],
+   [
+    "Royalty charges",
+    "₹0"
+   ],
+   [
+    "Material charges",
+    "₹0"
+   ],
+   [
+    "Total payable",
+    "₹1,94,44,645.47"
+   ],
+   [
+    "Work starts from",
+    "Work order"
+   ]
+  ]
+ },
+ "SC-1383": {
+  "f": [
+   [
+    "Estimate",
+    "₹1,69,48,845"
+   ],
+   [
+    "Bids received",
+    "4"
+   ],
+   [
+    "Bid compared with estimate",
+    "0.22% below"
+   ],
+   [
+    "Bid amount",
+    "₹1,69,11,557.54"
+   ],
+   [
+    "GST",
+    "₹30,44,080"
+   ],
+   [
+    "Royalty charges",
+    "₹0"
+   ],
+   [
+    "Material charges",
+    "₹0"
+   ],
+   [
+    "Total payable",
+    "₹1,99,55,637.54"
+   ],
+   [
+    "Work starts from",
+    "Work order"
+   ]
+  ]
+ },
+ "SC-1384": {
+  "f": [
+   [
+    "Estimate",
+    "₹99,97,442"
+   ],
+   [
+    "Bids received",
+    "2"
+   ],
+   [
+    "Bid compared with estimate",
+    "0.05% below"
+   ],
+   [
+    "Bid amount",
+    "₹99,92,443.28"
+   ],
+   [
+    "Royalty charges",
+    "₹0"
+   ],
+   [
+    "Material charges",
+    "₹0"
+   ],
+   [
+    "Total payable",
+    "₹99,92,443.28"
+   ],
+   [
+    "Work starts from",
+    "Work order"
+   ]
+  ]
+ },
+ "SC-1385": {
+  "f": [
+   [
+    "Estimate",
+    "₹2,50,18,100"
+   ],
+   [
+    "Bids received",
+    "8"
+   ],
+   [
+    "Bid compared with estimate",
+    "12.01% below"
+   ],
+   [
+    "Bid amount",
+    "₹2,20,13,426.19"
+   ],
+   [
+    "GST",
+    "₹39,62,417"
+   ],
+   [
+    "Royalty charges",
+    "₹0"
+   ],
+   [
+    "Material charges",
+    "₹0"
+   ],
+   [
+    "Total payable",
+    "₹2,59,75,843.19"
+   ],
+   [
+    "Work starts from",
+    "Work order"
+   ]
+  ]
+ },
+ "GB-456": {
+  "l": [
+   {
+    "x": "from",
+    "w": "Supplying iron benches at various places in Ward 37C and related work",
+    "d": "37C",
+    "a": 500000.0,
+    "c": "CE22A548/SJ10-3412"
+   },
+   {
+    "x": "from",
+    "w": "Supplying traffic safety barricades at various places in Ward 37C and related work",
+    "d": "37C",
+    "a": 500000.0,
+    "c": "CE22A548/SJ10-3415"
+   },
+   {
+    "x": "from",
+    "w": "Installing and repairing children's play equipment at various places in Dhankawadi and Ambegaon Pathar",
+    "d": "37C",
+    "a": 1000000.0,
+    "c": "CE22A548/SJ10-3407"
+   },
+   {
+    "x": "from",
+    "w": "Installing and repairing children's play equipment at various places in Dhankawadi, Bharati Vidyapeeth and Katraj Dairy area",
+    "d": "37C",
+    "a": 1000000.0,
+    "c": "CE22A548/SJ10-3408"
+   },
+   {
+    "x": "from",
+    "w": "Developing and repairing open gyms at various places in Dhankawadi and Ambegaon Pathar",
+    "d": "37C",
+    "a": 1000000.0,
+    "c": "CE22A704/Sj20-1609"
+   },
+   {
+    "x": "from",
+    "w": "Developing and repairing open gyms at various places in Dhankawadi, Bharati Vidyapeeth and Katraj Dairy area",
+    "d": "37C",
+    "a": 1000000.0,
+    "c": "CE22A704/Sj20-1610"
+   },
+   {
+    "x": "from",
+    "w": "Repairing the electric and gas line and exhaust system at Dhankawadi crematorium, and development and repair works on its premises",
+    "d": "37C",
+    "a": 1000000.0,
+    "c": "CE20C352/SB5-2835"
+   },
+   {
+    "x": "to",
+    "w": "Developing and repairing drainage lines in Dhankawadi, Mohannagar, Taljai Greens, Ganeshnagar, Rautbag Society, Urmila Society, Ramchandranagar, Sahyadrinagar, Adarshnagar, Ambegaon Pathar, Bharati Vidyapeeth, Katraj area and elsewhere in the ward",
+    "d": "37C",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Asphalting roads, installing bollards and cat's eyes, and road safety and repair works in Dhankawadi, Ambegaon Pathar, Bharati Vidyapeeth, Katraj Dairy area and elsewhere in the ward",
+    "d": "37C",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Laying and repairing interlocking blocks and chequered tiles in Dhankawadi, Chaitanyanagar, Mungale Annanagar, Mohannagar, Tanajinagar, Sambhajinagar, Ambegaon Pathar, Bharati Vidyapeeth, Katraj area and elsewhere in the ward",
+    "d": "37C",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Laying and repairing interlocking blocks and chequered tiles in Dhankawadi, Mohannagar, Ganeshnagar, Nityanand Society, Rakshalekha Society, Balkrishna Society, Akshaynagar, Rajmudra Society, Ambegaon Pathar, Bharati Vidyapeeth, Katraj area and elsewhere in the ward",
+    "d": "37C",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Laying and repairing interlocking blocks and chequered tiles in Dhankawadi, Sahyadrinagar, Adarshnagar, Navnath Nagar, Hill Top Society, Govindrao Patil Nagar, Keshavnagar, Ramchandra Nagar, Dhankawadi Gaothan, Ambegaon Pathar, Bharati Vidyapeeth, Katraj area and elsewhere in the ward",
+    "d": "37C",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Installing designer poles and new street lights, and repairs, in Dhankawadi, Ambegaon Pathar, Bharati Vidyapeeth, Katraj Dairy area and elsewhere in the ward",
+    "d": "37C",
+    "a": 1000000.0,
+    "c": ""
+   }
+  ]
+ },
+ "GB-492": {
+  "m": []
+ },
+ "GB-513": {
+  "t": "Proposal to move money for burying dangerous cables to electrical works, Ward 4D"
+ },
+ "GB-514": {
+  "t": "Proposal to move clinic, school and other funds to road and drain works, Ward 27B",
+  "dt": "The money would be taken from ten budget entries, several of them for completing half-finished buildings. These include the Balasaheb Thackeray clinic, Ambedkar Vidyalaya (School No. 72) and the blood bank at Hirabag Kothi. It would go to six new works. Most of the new works are described only as being at \"various places\" in the ward; Mitra Mandal, Parvati Darshan, Parvati Gaon and Laxminagar are named. The proposal follows a letter from the member and a discussion in the Standing Committee. The Standing Committee recommends that the General Body give its approval."
+ }
 }

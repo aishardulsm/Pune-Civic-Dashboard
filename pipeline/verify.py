@@ -1,27 +1,31 @@
 """Step 4. Have Claude check everything the website shows against the PDF pages, in a separate reading.
 
 The checker sees the PDF pages and the finished records, not how they were made. Its answers go in
-data/verified/. An item is checked again only when what the site says about it changes. build.py marks
-the items for which an error is still open.
+data/verified/. Corrections it can give go in data/corrections.json, and the corrected item is checked
+again. An item is otherwise checked again only when what the site says about it changes. build.py puts
+a note on every item for which a doubt remains.
 """
 import argparse
-import hashlib
+import csv
+import difflib
 import json
 import sys
-from typing import Literal, Optional
+from typing import Literal, Optional, get_args
 
 import anthropic
 from anthropic.types.message_create_params import MessageCreateParamsNonStreaming
 from anthropic.types.messages.batch_create_params import Request
 from pypdf import PdfReader
 
-from build import assemble
-from common import DATA, ROOT, SOURCES, VERIFIED, load, save
-from extract import (EXTRA, MODEL, PAGES, PRICE_IN, PRICE_OUT, Strict, cost, document, lists, retry, usable, wait)
+from build import assemble, clean_wards
+from claims import claims, mark
+from common import CORRECTIONS, DATA, ROOT, SOURCES, VERIFIED, load, save
+from extract import (EXTRA, MODEL, PAGES, PRICE_IN, PRICE_OUT, TOPICS, Strict, cost, document, lists, retry, usable, wait)
 from fetch import pdf_path
 
 PENDING = DATA / "pending_check.json"
-OUTPUT_GUESS = 7000
+OUTPUT_GUESS = 3500
+ROUNDS = 3        # check, correct, check the corrected items again
 
 
 class Problem(Strict):
@@ -30,6 +34,7 @@ class Problem(Strict):
     pdf_says: str
     correct_value: Optional[str]
     severity: Literal["wrong", "unclear", "minor"]
+    reader_note: Optional[str]
 
 
 class Check(Strict):
@@ -42,28 +47,6 @@ class Check(Strict):
 class Report(Strict):
     checks: list[Check]
     missing_items: list[int]
-
-
-def claims(matter, seen):
-    """What the website says about one appearance of a matter, in words the checker can follow."""
-    if seen is not matter["h"][-1]:
-        return dict(number=seen["n"], same_matter_as=dict(
-            headline=matter["t"], summary=matter["s"], amount_rupees=matter["a"], organisation=matter["v"]))
-    record = dict(
-        number=seen["n"], meeting_date=seen["d"], headline=matter["t"], marathi_subject=matter.get("tm"),
-        summary=matter["s"], details=matter.get("dt"), type=matter["k"], topic=matter["c"],
-        amount_rupees=matter["a"], amount_label=matter["al"], organisation=matter["v"], wards=matter["w"],
-        ward_note=matter.get("wn"), proposed_by=matter["m"], places=matter.get("pl"),
-        figures=[f"{label}: {value}" for label, value in matter.get("f") or []],
-        lines=[dict(direction=x["x"], work=x["w"], ward=x["d"], amount_rupees=x["a"], budget_code=x["c"])
-               for x in matter.get("l") or []])
-    if matter.get("sc"):
-        record["cites_committee_resolution"] = f"{matter['sc']['n']} of {matter['sc']['d']}"
-    return {k: v for k, v in record.items() if v not in (None, "", [])}
-
-
-def mark(claim, page):
-    return hashlib.sha256(json.dumps([claim, page], ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
 
 
 def open_checks(everything=False):
@@ -183,6 +166,91 @@ def collect(client):
           f"{skipped} items without an answer")
 
 
+FIELDS = dict(headline="t", marathi_subject="tm", summary="s", details="dt", amount_label="al", organisation="v",
+              ward_note="wn", topic="c", amount_rupees="a", wards="w", proposed_by="m", places="pl", figures="f", lines="l")
+
+
+def nearest(rows, text, words):
+    """Position of the row that the checker means, or None when that is not clear."""
+    scores = [difflib.SequenceMatcher(None, text.lower(), words(row).lower()).ratio() for row in rows]
+    best = max(range(len(rows)), key=scores.__getitem__, default=None)
+    return best if best is not None and scores[best] > 0.6 else None
+
+
+def fixed(matter, problem, members):
+    """The short field name and its corrected value, or None when it cannot be applied safely."""
+    name, value = FIELDS.get(problem["field"].split("[")[0].split(".")[0]), problem["correct_value"]
+    if not name or value is None:
+        return None
+    if name in ("t", "tm", "s", "dt", "al", "v", "wn"):
+        return name, value.strip()
+    if name == "c":
+        return (name, value) if value in get_args(TOPICS) else None
+    if name == "a":
+        digits = value.replace(",", "").replace("₹", "").strip()
+        return (name, float(digits)) if digits.replace(".", "", 1).isdigit() else None
+    if name in ("w", "m", "pl"):
+        try:
+            values = json.loads(value)
+        except ValueError:
+            values = value.split(",")
+        values = [str(v).strip() for v in (values if isinstance(values, list) else [values]) if str(v).strip()]
+        if name == "w":
+            return name, clean_wards(values)
+        # officials are not movers
+        return name, [v for v in values if v in members] if name == "m" else values
+    rows = [row for row in matter[name]]
+    if name == "f":
+        label, _, text = value.partition(": ")
+        i = nearest(rows, problem["site_says"], lambda r: f"{r[0]}: {r[1]}")
+        if i is None or not text:
+            return None
+        return name, rows[:i] + [[label, text]] + rows[i + 1:]
+    try:
+        new = json.loads(value)
+        row = dict(x=new["direction"], w=new["work"], d=next(iter(clean_wards([new.get("ward") or ""])), ""),
+                   a=new.get("amount_rupees"), c=new.get("budget_code") or "")
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return None
+    i = nearest(rows, row["x"] + row["w"], lambda r: r["x"] + r["w"])
+    return None if i is None else (name, rows[:i] + [row] + rows[i + 1:])
+
+
+def apply_corrections():
+    """Turn the checker's corrected values into data/corrections.json. Returns how many items changed."""
+    by_url = {s["url"]: s["key"] for s in load(SOURCES, [])}
+    members = {r["name"] for r in csv.DictReader(open(ROOT / "pipeline" / "corporators.csv", encoding="utf-8"))}
+    corrections, checks, changed = load(CORRECTIONS, {}), {}, set()
+    for matter in assemble()[0]:
+        latest = f"{matter['b']}-{matter['n']}"
+        for seen in matter["h"]:
+            key = by_url.get(seen.get("u"))
+            if key not in checks:
+                checks[key] = load(VERIFIED / f"{key}.json", {})
+            done = checks[key].get(str(seen["n"]))
+            if not done or done["mark"] != mark(claims(matter, seen), seen["p"]):
+                continue
+            here = f"{matter['b']}-{seen['n']}"
+            if done["page"] and done["page"] != seen["p"]:
+                corrections.setdefault(here, {})["p"] = done["page"]
+                changed.add(here)
+            for problem in done["problems"]:
+                if problem["field"] == "same_matter_as":
+                    if problem["severity"] == "wrong":
+                        apart = corrections.setdefault(latest, {}).setdefault("not", [])
+                        apart += [seen["n"]] if seen["n"] not in apart else []
+                        changed.add(latest)
+                    continue
+                fix = fixed(matter, problem, members) if seen is matter["h"][-1] else None
+                if fix and matter.get(fix[0]) != fix[1]:
+                    matter[fix[0]] = fix[1]          # so that a second corrected row keeps the first
+                    corrections.setdefault(latest, {})[fix[0]] = fix[1]
+                    changed.add(latest)
+    save(CORRECTIONS, corrections)
+    print(f"Corrected {len(changed)} items")
+    return len(changed)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=0, help="most requests to send (0 = everything unchecked)")
@@ -191,9 +259,13 @@ def main():
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
     client = None if args.dry_run else anthropic.Anthropic()
-    if PENDING.exists() and not args.dry_run or submit(client, args.limit, args.max_dollars, args.dry_run):
-        if wait(client, args.wait_minutes, PENDING):
+    for _ in range(ROUNDS):
+        if PENDING.exists() and not args.dry_run or submit(client, args.limit, args.max_dollars, args.dry_run):
+            if not wait(client, args.wait_minutes, PENDING):
+                return
             collect(client)
+        if args.dry_run or args.limit or not apply_corrections():
+            return
 
 
 if __name__ == "__main__":

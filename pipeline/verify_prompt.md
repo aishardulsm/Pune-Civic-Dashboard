@@ -9,6 +9,9 @@ Return one entry in `checks` for every record, in the same order, even when noth
 - `pdf_says`: what the page says, in English, with the Marathi words when a name or phrase is in question.
 - `correct_value`: the complete corrected value of that field, ready to replace the old one, in the same form and language. For `lines` and `figures`, give only the corrected row. Null when the page does not settle it.
 - `severity`: `wrong` when a reader would be misled about a fact: an amount, number, date, ward, place, person, firm, count, who asks for what, or a statement that the page does not support. `unclear` when the page is ambiguous, misprinted or unreadable, so that the record may be wrong. `minor` for spelling variants of the same name, or wording that is loose but not misleading.
+- `reader_note`: for `wrong` and `unclear`, one plain English sentence of at most 30 words for the website's readers that tells them what does not fit, such as "The agenda gives ₹2 crore in the text but ₹60 lakh in the table." Do not mention records, fields or the checker. Null for `minor`.
+
+When the agenda contradicts itself or has a misprint and the record's own summary, details or `reading_note` already says so, there is no problem to report.
 
 What is not an error: rounding that is stated as such, Marathi numerals written in Western digits, amounts converted from lakh or crore, a summary that leaves something out without misleading, an ordinary English spelling of a Marathi name, and leaving out the name of an employee or private landowner, which is done on purpose. The website lists proposals, so report any wording that says something was approved or decided when the agenda only asks for it.
 

@@ -14,7 +14,8 @@ from datetime import date
 
 import pypdfium2
 
-from common import DATA, EXTRACTED, REVIEW, ROOT, SEED, SOURCES, START, load
+from claims import claims, mark
+from common import CORRECTIONS, DATA, EXTRACTED, REVIEW, ROOT, SOURCES, START, VERIFIED, load
 from fetch import pdf_path
 
 DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
@@ -22,7 +23,7 @@ TITLE_DATE = re.compile(r"(?<!\d)(\d{1,2})[ ./_-]+(\d{1,2})[ ./_-]+(20)?(\d\d)(?
 
 
 SITE = ROOT / "site"
-DETAIL = ("tm", "dt", "l", "f", "uq")      # shown only on an item's own page
+DETAIL = ("tm", "dt", "l", "f", "uq", "q")      # shown only on an item's own page
 ALIAS = {   # printed in several ways by PMC
     "Pramod Oswal": "Bala Oswal", "Sayyad Fakrul": "Kashif Sayyad", "Vishwas Nanavare": "Vishwas Nanaware",
 }
@@ -143,6 +144,7 @@ def read_new(notes):
                 notes.append(f"- {source['key']}: numbers jump from {before} to {number}. Items may be missing.")
             before = number
             why = check(it, pages)
+            taken = [f"The agenda prints “{m}”, taken here to be {ALIAS[m]}." for m in it["movers"] if m in ALIAS]
             it["movers"] = [ALIAS.get(m, m) for m in it["movers"]]
             why += [f"{m} is not in the list of members" for m in it["movers"] if m not in members]
             if why:
@@ -157,7 +159,7 @@ def read_new(notes):
                 tm=it["title_marathi"], dt=it["details"],
                 l=[dict(x=x["direction"], w=x["work"], d=next(iter(clean_wards([x["ward"] or ""])), ""),
                         a=x["amount_rupees"], c=x["budget_code"] or "") for x in it["lines"]],
-                uq=it["unsure"] or "",
+                uq=" ".join(taken) or it["unsure"] or "",
                 f=[[f["label"], f["value"]] for f in it["facts"]],
                 chk=int(any("not in the PDF text" in w or "not on page" in w or "add up" in w for w in why)),
                 at=dict(n=number, d=day, u=source["url"], p=it["page"], dk=int(urgent)))
@@ -197,10 +199,13 @@ def closest(new, options):
     return options[ranked[0][1]]
 
 
-def link(matters, records, notes):
-    """Join each new record to the matter it continues, or start a new matter."""
+def link(records, corrections, notes):
+    """Join each record to the matter it continues, or start a new matter."""
+    matters = []
     for _, new in sorted(records.items(), key=lambda kv: (kv[1]["d"], kv[1]["n"])):
-        earlier = [m for m in matters if m["d"] < new["d"] and same_matter(m, new)]
+        apart = corrections.get(f"{new['b']}-{new['n']}", {}).get("not", [])
+        earlier = [m for m in matters if m["d"] < new["d"] and same_matter(m, new)
+                   and not any(h["n"] in apart for h in m["h"])]
         history = []
         old = closest(new, earlier) if earlier else None
         if old:
@@ -214,25 +219,6 @@ def link(matters, records, notes):
         matter = {k: v for k, v in new.items() if k not in ("at", "off")}
         matters.append(dict(matter, h=history + [new["at"]]))
     return matters
-
-
-def enrich(matters, records, notes):
-    """Give the hand-corrected matters the detail of the new reading, but keep their corrections."""
-    for m in matters:
-        numbers = [h["n"] for h in m["h"] if h["n"]]
-        found = [records.pop((m["b"], n), None) for n in numbers]
-        new = found[-1]
-        if not new:
-            continue
-        for field in ("t", "tm", "dt", "l", "f", "uq", "pl", "ln", "ld"):
-            m[field] = new[field]
-        if new["a"] and not new["chk"]:
-            if not m["a"] or abs(m["a"] - new["a"]) <= 1000:
-                m["a"], m["al"] = new["a"], m["al"] or new["al"]
-            else:
-                notes.append(f"- {m['b']} item {m['n']}: corrected list says {m['a']:,.0f}, new reading says {new['a']:,.0f}. Kept the first.")
-        if set(m["m"]) != set(new["m"]):
-            notes.append(f"- {m['b']} item {m['n']}: corrected list names {', '.join(m['m']) or 'nobody'}, new reading names {', '.join(new['m']) or 'nobody'}. Kept the first.")
 
 
 def same_firms(matters):
@@ -265,33 +251,55 @@ def join_bodies(matters):
             source.setdefault("g", []).append({k: m["h"][-1][k] for k in ("n", "d")})
 
 
-def correct(matters):
-    """Apply data/corrections.json, for example {"GB-594": {"p": 1, "a": 14383768}}. Keys are the short field
-    names used in this file. "p" is the PDF page of that appearance; everything else belongs to the matter."""
-    fixes = load(DATA / "corrections.json", {})
+def correct(matters, corrections):
+    """Apply data/corrections.json, for example {"GB-594": {"p": 1, "v": "Creative Enterprises"}}. Keys are the
+    short field names used in this file. "p" is the PDF page of that appearance; the rest belongs to the matter."""
     for m in matters:
         for seen in m["h"]:
-            fix = dict(fixes.get(f"{m['b']}-{seen['n']}", {}))
-            if "p" in fix:
-                seen["p"] = fix.pop("p")
+            fix = corrections.get(f"{m['b']}-{seen['n']}", {})
+            seen["p"] = fix.get("p", seen.get("p"))
             if seen is m["h"][-1]:
-                m.update({k: v for k, v in fix.items() if k != "why"})
+                m.update({k: v for k, v in fix.items() if k not in ("p", "not")})
+
+
+def second_reading(matters, notes):
+    """Note on each item what the check against the PDF left open."""
+    keys = {s["url"]: s["key"] for s in load(SOURCES, [])}
+    checks, unchecked = {}, 0
+    for m in matters:
+        seen = m["h"][-1]
+        key = keys[seen["u"]]
+        if key not in checks:
+            checks[key] = load(VERIFIED / f"{key}.json", {})
+        done = checks[key].get(str(m["n"]))
+        name = f"{m['b']} item {m['n']}"
+        if not done or done["mark"] != mark(claims(m, seen), seen["p"]):
+            unchecked += 1
+            notes.append(f"- {name}: not yet checked against the PDF in a second reading.")
+            continue
+        m["ck"] = 1
+        if done["private"]:
+            notes.append(f"- {name}: may name a private person.")
+        for p in done["problems"]:
+            if p["severity"] != "minor":
+                m.setdefault("q", []).append(p.get("reader_note") or f"The {p['field'].replace('_', ' ')} may not match the agenda, so check the PDF.")
+                notes.append(f"- {name}, {p['severity']}, {p['field']}: the site says “{p['site_says']}”. PDF: {p['pdf_says']}")
+    return unchecked
 
 
 # ---------- page ----------
 def assemble():
     """Every matter as the website shows it, and the notes for a person."""
     notes = []
-    matters = load(SEED, None)["matters"]
+    corrections = load(CORRECTIONS, {})
     records, moved = read_new(notes)
     read = len(records)
-    enrich(matters, records, notes)
-    matters = link(matters, records, notes)
+    matters = link(records, corrections, notes)
     for m in matters:
         for h in m["h"]:
             if (m["b"], h["d"]) in moved:
                 h["adj"] = moved[m["b"], h["d"]]
-    correct(matters)
+    correct(matters, corrections)
     same_firms(matters)
     join_bodies(matters)
     return matters, notes, read
@@ -299,6 +307,7 @@ def assemble():
 
 def main():
     matters, notes, read = assemble()
+    unchecked = second_reading(matters, notes)
     people, wards = [], {}
     for r in csv.DictReader(open(ROOT / "pipeline" / "corporators.csv", encoding="utf-8")):
         if r["seat"]:
@@ -324,7 +333,7 @@ def main():
         (SITE / f"{name}.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")), "utf-8")
     stamp = hashlib.sha256(json.dumps(files, sort_keys=True).encode()).hexdigest()[:8]
     data = dict(matters=light, wards=[[k, v, wards.get(k, [])] for k, v in names.items()], people=people, urls=urls,
-                checked=f"{today.day} {today:%B %Y}", stamp=stamp,
+                unverified=unchecked, checked=f"{today.day} {today:%B %Y}", stamp=stamp,
                 unread=sum(s["status"] == "new" for s in load(SOURCES, [])))
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = (ROOT / "pipeline" / "template.html").read_text("utf-8")
@@ -332,7 +341,7 @@ def main():
         sys.exit("template.html has no place for the data")
     (ROOT / "index.html").write_text(page.replace("/*DATA*/null", blob), "utf-8")
     REVIEW.write_text("# To check by hand\n\n" + ("\n".join(notes) if notes else "Nothing was flagged.") + "\n", "utf-8")
-    print(f"{len(matters)} matters ({read} items read), {len(notes)} notes in data/review.md")
+    print(f"{len(matters)} matters ({read} items read), {unchecked} not checked yet, {len(notes)} notes in data/review.md")
 
 
 if __name__ == "__main__":

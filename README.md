@@ -9,7 +9,8 @@ Shows what Pune's Standing Committee and General Body were asked to decide, from
 1. `pipeline/fetch.py` asks PMC's website for agenda PDFs it has not seen yet.
 2. `pipeline/extract.py` sends each new PDF to Claude, a few pages at a time, and stores one record per agenda item in `data/extracted/`.
 3. `pipeline/build.py` compares numbers, wards and amounts with the PDF's own text, links matters that came back, and writes `index.html` and the detail files in `site/`. Anything doubtful goes in `data/review.md`. An item number that PMC misprinted can be corrected in `data/misprints.json`.
-4. The job opens a pull request. **Nothing changes on the website until you merge it.**
+4. `pipeline/verify.py` has Claude compare everything the site shows with the PDF pages, in a separate reading that does not see how the text was made. Fixes go in `data/corrections.json` and are checked again. An open doubt becomes a note on the item's page.
+5. The job opens a pull request. **Nothing changes on the website until you merge it.**
 
 ## Setting it up
 
@@ -26,4 +27,4 @@ Shows what Pune's Standing Committee and General Body were asked to decide, from
 - The page's design and wording: `pipeline/template.html` (never edit `index.html`, it is rebuilt)
 - To have one PDF read again, set its `status` to `new` in `data/sources.json`.
 
-`data/seed.json` holds the items from April to July 2026 that were corrected by hand. They win over newly read ones.
+`data/corrections.json` holds fixes found by the second reading. You can also add your own there; the names of the fields are at the top of `correct` in `pipeline/build.py`.

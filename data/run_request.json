@@ -1,8 +1,8 @@
 {
  "limit": 0,
  "check_limit": 0,
- "test_checker": 14,
+ "test_checker": 0,
  "max_dollars": 60,
- "run": 5,
+ "run": 6,
  "note": "Changing this file on a branch starts a run there."
 }
