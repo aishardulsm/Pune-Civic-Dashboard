@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pune Civic Dashboard</title>
+<meta name="description" content="What Pune's Standing Committee and General Body were asked to decide, item by item, with links to PMC's own agenda. Unofficial.">
+<meta name="claude:search" content="Preview of a civic dashboard for Pune. It lists Standing Committee and General Body agenda items from April 2026, with search, ward, topic, corporator and meeting filters, amounts, and links to PMC agenda PDFs. Navy header on a paper-coloured page. Unofficial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Devanagari:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B2A4A;--paper:#EFEBE0;--paper-2:#E4DFCF;--paper-3:#F8F5ED;--seal:#A63D2F;--gold:#83590F;--sage:#3F5E42;--grey:#5C5B50;--line:#C9C2AC;--line-dark:#3A4C74;--mist:#C7CEDF}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 'IBM Plex Sans','IBM Plex Sans Devanagari',system-ui,sans-serif}
+h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;font-weight:600;margin:0;line-height:1.2;text-wrap:balance}
+a{color:inherit;text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #D9902F;outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+header{background:var(--ink);color:var(--paper)}
+.nav{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;justify-content:space-between;padding-top:20px}
+.brand{font:600 20px 'Zilla Slab',Georgia,serif}
+.brand span{font:500 15px 'IBM Plex Sans Devanagari',sans-serif;margin-left:8px;color:var(--mist)}
+.nav nav{display:flex;gap:22px;font-size:15px}
+.nav nav a{text-decoration:none;padding:6px 0}.nav nav a:hover{text-decoration:underline}
+.hero{padding-top:52px;padding-bottom:44px}
+.hero h1{font-size:clamp(30px,5vw,44px);max-width:19em}
+.hero p{max-width:40em;color:var(--mist);font-size:17px;margin:16px 0 0}
+.search{display:flex;gap:10px;max-width:640px;margin-top:28px}
+.search input{flex:1;min-width:0;padding:13px 16px;border:1px solid var(--paper);border-radius:4px;background:var(--paper-3);color:var(--ink)}
+.search button{padding:0 22px;border:0;border-radius:4px;background:#E4B36B;color:var(--ink);font-weight:600;cursor:pointer}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:40px 0 0;padding-top:24px;border-top:1px solid var(--line-dark)}
+.stats dt{font-size:14px;color:var(--mist);line-height:1.4}.stats dd{margin:0 0 2px;font:600 28px 'Zilla Slab',Georgia,serif}
+.stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.know{background:var(--paper-2);border-bottom:1px solid var(--line)}
+.know p{margin:0;padding:18px 0;max-width:62em}
+main section{padding:52px 0 0}
+h2{font-size:28px}
+.lead{color:var(--grey);margin:8px 0 22px;max-width:44em}
+.tabs{display:flex;gap:4px;margin:22px 0 20px;border-bottom:1px solid var(--ink)}
+.tabs button{padding:11px 20px;border:1px solid transparent;border-bottom:0;border-radius:4px 4px 0 0;background:none;font-weight:500;cursor:pointer}
+.tabs button:hover{background:var(--paper-2)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.name{background:none;border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}
+.filters{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.filters label{font-size:14px;font-weight:500}
+.filters select{display:block;width:100%;margin-top:4px;padding:10px;border:1px solid var(--grey);border-radius:4px;background:var(--paper-3)}
+.bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;margin:20px 0 0;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.bar p{margin:0}.bar select{padding:7px;border:1px solid var(--grey);border-radius:4px;background:var(--paper-3)}
+.link{background:none;border:0;padding:6px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.panel{background:var(--paper-3);border:1px solid var(--line);border-radius:4px;padding:20px 22px;margin-top:20px}
+.panel h3{font-size:22px}.panel p{margin:4px 0 12px;color:var(--grey)}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 22px}
+.people b{display:inline-block;min-width:2.6em}.people small{color:var(--grey);font-size:14px}
+.items{list-style:none;margin:0;padding:0}
+.items>li{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:6px 32px;padding:24px 0;border-bottom:1px solid var(--line)}
+.kind{font-size:14px;color:var(--grey);margin:0 0 4px}.kind b{color:var(--gold);font-weight:600}
+.sum{margin:0;font-size:17px;max-width:44em;overflow-wrap:anywhere}
+.who,.note{margin:8px 0 0;font-size:15px;color:var(--grey);max-width:46em;overflow-wrap:anywhere}
+.status{margin:10px 0 0;font-size:15px;font-weight:500}
+.status.off{color:var(--seal)}.status.info{color:var(--sage)}
+.amt{text-align:right}.amt strong{display:block;font:600 23px/1.2 'Zilla Slab',Georgia,serif;white-space:nowrap}
+.amt span{font-size:14px;color:var(--grey)}
+.src{grid-column:1/-1;font-size:15px}
+details{margin-top:8px;font-size:15px}summary{cursor:pointer;padding:4px 0}
+details ol{margin:4px 0 0;padding-left:22px}details li{padding:3px 0}
+.more{display:block;margin:26px auto 0;padding:12px 26px;border:1px solid var(--ink);border-radius:4px;background:none;font-weight:500;cursor:pointer}
+.more:hover{background:var(--ink);color:var(--paper)}
+.empty{padding:36px 0}
+.wards{display:grid;grid-template-columns:repeat(auto-fill,minmax(236px,1fr));gap:10px;padding:0;margin:0;list-style:none}
+.wards button{width:100%;height:100%;display:grid;grid-template-columns:2.2em 1fr;gap:2px 8px;align-items:baseline;text-align:left;padding:13px 14px;background:var(--paper-3);border:1px solid var(--line);border-radius:4px;cursor:pointer}
+.wards button:hover{border-color:var(--ink)}
+.wards b{font:600 22px 'Zilla Slab',Georgia,serif}.wards small{grid-column:2;color:var(--grey);font-size:14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:26px 48px;margin-top:22px}
+.about h3{font-size:19px;margin-bottom:6px}.about p{margin:0;max-width:36em}
+footer{margin-top:64px;background:var(--ink);color:var(--mist);padding:30px 0;font-size:15px}footer p{margin:0 0 8px;max-width:50em}
+@media(max-width:1000px){.filters{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.tabs button{flex:1;padding:11px 8px}.wrap{padding:0 18px}.hero{padding-top:34px;padding-bottom:30px}.stats,.filters{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}
+.items>li{grid-template-columns:1fr}.amt{text-align:left}.amt strong{display:inline;margin-right:8px}.nav nav{gap:18px}main section{padding-top:40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">Pune Civic Dashboard<span lang="mr">पुणे सिव्हिक डॅशबोर्ड</span></div>
+    <nav aria-label="Page"><a href="#items">Items</a><a href="#wards">Wards</a><a href="#about">About the data</a></nav>
+  </div>
+  <div class="wrap hero">
+    <h1>What Pune’s city council was asked to decide</h1>
+    <p>The Standing Committee and the General Body consider contracts, budget changes and corporators’ proposals. Search their agendas for your ward, a road, a contractor or a corporator.</p>
+    <form class="search" id="searchForm" role="search">
+      <label class="sr" for="q">Search the agenda items</label>
+      <input id="q" type="search" placeholder="Try Wagholi or drainage" autocomplete="off">
+      <button>Search</button>
+    </form>
+    <dl class="stats" id="stats"></dl>
+  </div>
+</header>
+<div class="know"><div class="wrap"><p><strong>These are agenda items, not confirmed minutes.</strong> An agenda lists what the council was asked to approve. PMC’s site had no 2026 minutes when we last looked, on 25 December 2026.</p></div></div>
+<main class="wrap">
+  <section id="items" aria-labelledby="ih">
+    <h2 id="ih">Agenda items</h2>
+    <p class="lead">When the same matter came back at a later meeting, it is shown once, with its history.</p>
+    <div class="tabs" id="tabs" role="group" aria-label="Meeting body"><button type="button" data-b="SC">Standing Committee</button><button type="button" data-b="GB">General Body</button></div>
+    <div class="filters">
+      <label>Corporator<select id="person"></select></label>
+      <label>Ward<select id="ward"></select></label>
+      <label>Topic<select id="topic"></select></label>
+      <label>Type<select id="kind"></select></label>
+      <label>Meeting<select id="meeting"></select></label>
+    </div>
+    <div id="wardPanel"></div>
+    <div class="bar">
+      <p id="count" role="status"></p>
+      <button class="link" id="clear" type="button" hidden>Clear search and filters</button>
+      <label>Sort by <select id="sort"><option value="new">Newest first</option><option value="big">Largest amount</option></select></label>
+    </div>
+    <ul class="items" id="list"></ul>
+    <button class="more" id="more" type="button" hidden>Show more</button>
+  </section>
+  <section id="wards" aria-labelledby="wh">
+    <h2 id="wh">Find your ward</h2>
+    <p class="lead">Many items name an area but no ward number, so also search for your area’s name.</p>
+    <ul class="wards" id="wardGrid"></ul>
+  </section>
+  <section id="about" aria-labelledby="ah">
+    <h2 id="ah">About the data</h2>
+    <div class="about">
+      <div><h3>What is covered</h3><p><span id="cover"></span> PMC does not publish every agenda, so some item numbers are missing.</p></div>
+      <div><h3>The two bodies</h3><p>The Standing Committee meets about once a week. The General Body, made up of all corporators, meets monthly. When a General Body agenda cites a Standing Committee resolution, we link the two items.</p></div>
+      <div><h3>How amounts work</h3><p>Amounts are what the agenda states. A budget transfer moves money already in the budget; it is not new spending. A matter that came back is counted once.</p></div>
+      <div><h3>Ward numbers</h3><p>Some tenders print a ward number that does not fit the place today, probably from before the ward boundaries changed. Those items carry a note and are not filed under today’s ward.</p></div>
+      <div><h3>How the summaries were made</h3><p>They are short English summaries made with AI from PMC’s Marathi agendas. Item numbers, wards and amounts are compared with the PDF’s own text, and an item that does not match carries a note. Names and descriptions may still be wrong, so open the PDF before relying on one.</p></div>
+      <div><h3>People who are not named</h3><p>Items about one employee’s discipline, pay or transfer, and about private landowners, are summarised without the person’s name.</p></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><p>This is an independent project. It is not an official site of the Pune Municipal Corporation.</p><p lang="mr">हे पुणे महानगरपालिकेचे अधिकृत संकेतस्थळ नाही.</p><p>Source: <a href="https://www.pmc.gov.in/en/k/committee_decisions?name=standing-committee">PMC committee decisions page</a>. Last checked <span class="checked"></span>.</p></div></footer>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id), ALL=DATA.matters;
+const KIND={transfer:'Budget transfer',contract:'Contract to award',member:'Corporator’s proposal',admin:'Administration’s proposal',report:'Report for information',opinion:'Commissioner’s reply',audit:'Audit report'};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const day=(d,y=true)=>{const [a,b,c]=d.split('-');return +c+' '+['Jan','Feb','Mar','Apr','May','June','July','Aug','Sept','Oct','Nov','Dec'][b-1]+(y?' '+a:'')};
+const money=a=>{const f=n=>n.toLocaleString('en-IN',{maximumFractionDigits:2});return a>=1e7?'₹'+f(a/1e7)+' crore':a>=1e5?'₹'+f(a/1e5)+' lakh':'₹'+f(a)};
+const num=w=>w.replace(/\D/g,'');
+const plural=(n,s)=>n.toLocaleString('en-IN')+' '+s+(n===1?'':'s');
+const wardName=Object.fromEntries(DATA.wards.map(w=>[w[0],w[1]]));
+const seat=Object.fromEntries(DATA.people.map(p=>[p[0],p]));
+ALL.forEach(m=>{m.last=m.h[m.h.length-1];m.text=[m.s,m.v,m.c,KIND[m.k],m.m.map(n=>n+' '+(seat[n]?seat[n][3]:'')).join(' '),m.w.map(w=>'ward '+w+' '+(wardName[num(w)]||'')).join(' '),m.wn||'',m.h.map(h=>h.n||'').join(' ')].join(' ').toLowerCase()});
+const NAME={SC:'Standing Committee',GB:'General Body'},of=b=>ALL.filter(m=>m.b===b);
+const itemCount=l=>l.reduce((t,m)=>t+m.h.filter(h=>h.n).length,0),days=l=>[...new Set(l.flatMap(m=>m.h.filter(h=>h.n).map(h=>h.d)))].sort();
+let body='SC',M=of(body);
+
+document.querySelectorAll('.checked').forEach(e=>e.textContent=DATA.checked);
+const everyDay=days(ALL),sum=k=>of('SC').filter(m=>m.k===k&&m.a&&(k!=='contract'||m.al==='contract value')).reduce((t,m)=>t+m.a,0);
+$('stats').innerHTML=[[itemCount(ALL).toLocaleString('en-IN'),'agenda items, '+day(everyDay[0],false)+' to '+day(everyDay[everyDay.length-1])],[ALL.filter(m=>m.h.length>1).length,'matters that came back at a later meeting'],[money(Math.round(sum('contract')/1e7)*1e7),'in contracts put to the Standing Committee'],[money(Math.round(sum('transfer')/1e7)*1e7),'in budget transfers put to the Standing Committee']].map(([n,l])=>`<div><dt>${l}</dt><dd>${n}</dd></div>`).join('');
+$('cover').textContent=['SC','GB'].filter(b=>of(b).length).map(b=>{const l=of(b),d=days(l);return `${itemCount(l).toLocaleString('en-IN')} ${NAME[b]} items from ${d.length} meetings, ${day(d[0])} to ${day(d[d.length-1])}.`}).join(' ')+(DATA.unread?` ${DATA.unread} more agenda PDFs are waiting to be read.`:'');
+$('tabs').hidden=!of('GB').length;
+
+const opts=(id,first,rows)=>$(id).innerHTML=`<option value="">${first}</option>`+rows.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join('');
+opts('ward','All wards',[['none','City-wide, or no ward given'],...DATA.wards.map(([n,t])=>[n,n+' '+t])]);
+opts('topic','All topics',[...new Set(ALL.map(m=>m.c))].sort().map(c=>[c,c]));
+opts('kind','All types',Object.entries(KIND));
+const active=new Set(ALL.flatMap(m=>m.m));
+opts('person','All corporators',DATA.people.filter(p=>active.has(p[0])).sort((a,b)=>a[0].replace(/^(Adv|Dr)\. /,'').localeCompare(b[0].replace(/^(Adv|Dr)\. /,''))).map(p=>[p[0],p[0]+(p[1]?` (${p[1]})`:'')]));
+
+let shown=20;const F=['person','ward','topic','kind','meeting'];
+function status(m){
+  const l=m.last,out=[],n=m.h.filter(x=>x.off).length,off=m.h.filter(x=>x.off).map(x=>x.off).sort().pop();
+  let c='';
+  if(m.g){c='info';out.push(m.g.map(g=>pdf(g,`Item ${g.n} of the General Body, ${day(g.d)}`)).join(' and ')+', cites the committee’s resolution on this.')}
+  if(m.sc)out.push(`Cites Standing Committee resolution ${m.sc.u?pdf(m.sc,m.sc.n):m.sc.n} of ${day(m.sc.d)}.`);
+  if(m.k==='report'){c=c||'info';out.push(m.b==='SC'?'For the committee’s information.':'For information.')}
+  else if(n){c=c||'off';out.push(`Put off ${n===1?'once':n===2?'twice':n+' times'}, last on ${day(off)}. Then on the agenda of ${day(m.d)}.`)}
+  else out.push(`On the agenda of ${day(m.d)}.`);
+  if(l.adj)out.push(`This meeting was adjourned to ${day(l.adj)}.`);
+  if(m.chk)out.push('Some details could not be matched with the PDF’s text, so check the PDF.');
+  return [c,out.join(' ')];
+}
+const pdf=(h,t)=>`<a href="${esc(h.u)}#page=${h.p}" target="_blank" rel="noopener">${t}</a>`;
+const person=n=>`<button type="button" class="name" data-p="${esc(n)}">${esc(n)}</button>`;
+function card(m){
+  const [c,s]=status(m),wards=m.w.map(w=>'Ward '+w+(wardName[num(w)]?', '+wardName[num(w)]:'')).join(' and ');
+  return `<li><div><p class="kind"><b>${KIND[m.k]}</b> · ${esc(m.c)}${wards?' · '+esc(wards):''}</p><p class="sum">${esc(m.s)}</p>`+
+  (m.v?`<p class="who">${m.k==='contract'?'Bidder named in the agenda':'Organisation named'}: ${esc(m.v)}</p>`:'')+
+  (m.m.length?`<p class="who">Proposed by ${m.m.map(person).join(', ')}</p>`:'')+
+  (m.wn?`<p class="note">${esc(m.wn)}</p>`:'')+`<p class="status ${c}">${s}</p></div>`+
+  (m.a?`<div class="amt"><strong>${money(m.a)}</strong><span>${esc(m.al)}</span></div>`:'<div></div>')+
+  `<div class="src">Item ${m.n}, meeting of ${day(m.d)}. ${pdf(m.last,`Open PMC’s PDF at page ${m.last.p}<span class="sr"> for item ${m.n}</span>`)}`+
+  (m.h.length>1?`<details><summary>See its ${m.h.length} appearances</summary><ol>${m.h.map(h=>`<li>${day(h.d)}${h.n?', '+pdf(h,'item '+h.n):' (agenda not held here)'}${h.off?', put off'+(h.off!==h.d&&h.n?' on '+day(h.off):''):''}</li>`).join('')}</ol></details>`:'')+`</div></li>`;
+}
+function render(){
+  const q=$('q').value.trim().toLowerCase(),v=Object.fromEntries(F.map(f=>[f,$(f).value]));
+  const words=q.split(/\s+/).filter(Boolean),numeric=/^\d+$/.test(q);
+  const fits=m=>(!v.person||m.m.includes(v.person))&&(!v.ward||(v.ward==='none'?!m.w.length:m.w.some(w=>num(w)===v.ward)))&&(!v.topic||m.c===v.topic)&&(!v.kind||m.k===v.kind)&&(!v.meeting||m.h.some(h=>h.d===v.meeting))&&
+    (numeric?m.h.some(h=>String(h.n)===q):words.every(w=>m.text.includes(w)));
+  const r=M.filter(fits);
+  document.querySelectorAll('#tabs button').forEach(t=>t.textContent=`${NAME[t.dataset.b]} (${of(t.dataset.b).filter(fits).length.toLocaleString('en-IN')})`);
+  const late=(a,b)=>b.d.localeCompare(a.d)||b.n-a.n;
+  r.sort($('sort').value==='big'?(a,b)=>(b.a||0)-(a.a||0)||late(a,b):late);
+  $('count').textContent=r.length?`${plural(r.length,'matter')}${r.length>shown?`, showing ${shown}`:''}`:'';
+  $('list').innerHTML=r.slice(0,shown).map(card).join('')||'<li class="empty"><p class="sum">No items match. Try an area name, or clear the filters.</p></li>';
+  $('more').hidden=r.length<=shown;$('clear').hidden=!(q||F.some(f=>v[f]));
+  const w=DATA.wards.find(x=>x[0]===v.ward);
+  $('wardPanel').innerHTML=w?`<div class="panel"><h3>Ward ${w[0]}, ${esc(w[1])}</h3><p>Corporators. Select a name to see their proposals. Spellings may differ from PMC’s.</p><ul class="people">${w[2].map(c=>`<li><b>${esc(c[0])}</b>${active.has(c[1])?person(c[1]):esc(c[1])} <small>${esc(c[2])}</small></li>`).join('')}</ul></div>`:'';
+  const p=new URLSearchParams();if(body!=='SC')p.set('body',body);if(q)p.set('q',$('q').value.trim());F.forEach(f=>v[f]&&p.set(f,v[f]));
+  try{history.replaceState(null,'',p.toString()?'?'+p:location.pathname)}catch(e){}
+}
+const reset=()=>{shown=20;render()};
+function openBody(b){
+  body=b;M=of(b);const keep=$('meeting').value;
+  opts('meeting','All meetings',days(M).reverse().map(d=>[d,day(d)]));$('meeting').value=days(M).includes(keep)?keep:'';
+  document.querySelectorAll('#tabs button').forEach(t=>t.setAttribute('aria-pressed',t.dataset.b===b));
+}
+$('tabs').onclick=e=>{const t=e.target.closest('button');if(t){openBody(t.dataset.b);reset()}};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-p]');if(!t)return;F.forEach(f=>$(f).value='');$('q').value='';$('person').value=t.dataset.p;reset();$('items').scrollIntoView();$('person').focus({preventScroll:true})});
+const byWard={};ALL.forEach(m=>new Set(m.w.map(num)).forEach(w=>(byWard[w]=byWard[w]||[]).push(m)));
+$('wardGrid').innerHTML=DATA.wards.map(([n,t])=>`<li><button type="button" data-w="${n}"><b>${n}</b><span>${esc(t)}</span><small>${byWard[n]?plural(byWard[n].length,'matter'):'None in these agendas'}</small></button></li>`).join('');
+$('wardGrid').onclick=e=>{const b=e.target.closest('button');if(!b)return;F.forEach(f=>$(f).value='');$('q').value='';$('ward').value=b.dataset.w;reset();$('items').scrollIntoView();$('ward').focus({preventScroll:true})};
+$('searchForm').onsubmit=e=>{e.preventDefault();reset();$('items').scrollIntoView()};
+$('q').oninput=reset;F.concat('sort').forEach(f=>$(f).onchange=reset);
+$('more').onclick=()=>{const i=shown;shown+=20;render();const a=$('list').children[i]?.querySelector('a');a&&a.focus({preventScroll:true})};
+$('clear').onclick=()=>{F.forEach(f=>$(f).value='');$('q').value='';reset();$('q').focus()};
+const init=new URLSearchParams(location.search);openBody(init.get('body')==='GB'&&of('GB').length?'GB':'SC');if(init.get('q'))$('q').value=init.get('q');F.forEach(f=>{if(init.get(f))$(f).value=init.get(f)});
+render();
+</script>
+</body>
+</html>

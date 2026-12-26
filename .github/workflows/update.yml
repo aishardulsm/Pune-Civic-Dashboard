@@ -1,0 +1,107 @@
+name: Update agendas
+
+on:
+  schedule:
+    - cron: "30 2 * * *"   # every day at 8:00 AM in Pune
+  push:
+    branches-ignore: [main]
+    paths: [data/run_request.json]   # lets a branch be filled and checked before it is merged
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Most requests to send to Claude (about 4 agenda pages each). 0 means everything new."
+        default: "10"
+      max_dollars:
+        description: "Stop before spending if the estimate is above this many dollars."
+        default: "5"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: update-agendas
+
+jobs:
+  update:
+    # The daily run starts only after you add a repository variable AUTO_UPDATE with the value "on".
+    if: github.event_name != 'schedule' || vars.AUTO_UPDATE == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BASE: ${{ github.event.repository.default_branch }}
+      LIMIT: ${{ inputs.limit || '0' }}
+      MAX_DOLLARS: ${{ inputs.max_dollars || '3' }}
+      BRANCH: ${{ github.event_name == 'push' && github.ref_name || 'agenda-update' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'push' && github.ref || github.event.repository.default_branch }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/cache@v4
+        with:
+          path: .cache/pdfs
+          key: pdfs-${{ github.run_id }}
+          restore-keys: pdfs-
+      - run: pip install -r requirements.txt
+
+      - name: Continue the open update, or start a new one
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            echo "LIMIT=$(jq -r .limit data/run_request.json)" >> "$GITHUB_ENV"
+            echo "MAX_DOLLARS=$(jq -r .max_dollars data/run_request.json)" >> "$GITHUB_ENV"
+          elif [ "$(gh pr list --head agenda-update --state open --json number --jq length)" != "0" ]; then
+            git checkout agenda-update
+            git merge --no-edit "origin/$BASE"
+          else
+            git checkout -B agenda-update
+          fi
+
+      - name: Look for new agendas
+        run: |
+          set -o pipefail
+          python pipeline/fetch.py 2>&1 | tee data/last_run.txt
+      - name: Read them with Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          set -o pipefail
+          python pipeline/extract.py --limit "$LIMIT" --max-dollars "$MAX_DOLLARS" --wait-minutes 300 2>&1 | tee -a data/last_run.txt
+      - name: Check and rebuild the page
+        run: |
+          set -o pipefail
+          python pipeline/build.py 2>&1 | tee -a data/last_run.txt
+
+      - name: Save the result
+        if: always()
+        run: |
+          git add -A data index.html site
+          # a new "last checked" date alone is not worth a review
+          if git diff --cached --quiet -- data ':!data/last_run.txt' && [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            echo "Nothing new."
+            exit 0
+          fi
+          git commit -m "Update agendas" || exit 0
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            git pull --rebase origin "$BRANCH"
+            git push origin "HEAD:$BRANCH"
+            exit 0
+          fi
+          git push --force-with-lease origin "$BRANCH"
+          {
+            echo "New agenda items, read by Claude. **Merging this puts them on the website.**"
+            echo
+            if [ -f data/pending_batch.json ]; then echo "Claude is still reading some agendas. The next run adds them."; echo; fi
+            head -c 50000 data/review.md
+          } > "$RUNNER_TEMP/body.md"
+          if [ "$(gh pr list --head "$BRANCH" --state open --json number --jq length)" = "0" ]; then
+            gh pr create --base "$BASE" --head "$BRANCH" --title "New agenda items" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/body.md"
+          fi
