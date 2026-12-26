@@ -1,0 +1,41 @@
+{
+ "408": {
+  "mark": "bdba8291e328",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "409": {
+  "mark": "7d06188b04c8",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "410": {
+  "mark": "ec7375dbd550",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "411": {
+  "mark": "4438d13faec2",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "412": {
+  "mark": "b47160614aba",
+  "page": 21,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Nearby land at Survey No. 135/1, Pashan (Plots A and B)",
+    "pdf_says": "The page only says land at Mauje Pashan, Survey No. 135/1 (मौजे पाषाण स.नं.१३५/१ पैकी), Plots A and B. It does not say that the land is near the school or how the two sites relate.",
+    "correct_value": "There are three primary schools on the premises, and Class 8 enrolment keeps rising, so pupil numbers are expected to grow. Land at Survey No. 135/1, Pashan (Plots A and B) is reserved for a primary school and high school (PM and HS-53). On 3 March 2023 the commissioner agreed to develop that reservation under the Accommodation Reservation principle. Under it, an open plot and a built-up school building are reserved for municipal primary and secondary schools. The commissioner's opinion is that it would therefore not be appropriate to reserve one floor for a junior college. The body is asked both to accept that opinion and to agree to start the junior college at Sant Tukaram Secondary School.",
+    "severity": "minor"
+   }
+  ]
+ },
+ "missing": []
+}

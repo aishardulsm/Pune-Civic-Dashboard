@@ -1,0 +1,55 @@
+{
+ "290": {
+  "mark": "293017e8fcaa",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
+ "291": {
+  "mark": "e66ad0d0c9b8",
+  "page": 13,
+  "private": false,
+  "problems": [
+   {
+    "field": "headline",
+    "site_says": "waste buckets",
+    "pdf_says": "HDPE buckets with wheels (एचडीपीई (HDPE) बकेट व्हीलसह). The page does not say that they are for waste.",
+    "correct_value": "Seating, wheeled HDPE buckets and reading rooms in Dhankawadi-Katraj Dairy, Ward 37C",
+    "severity": "minor"
+   }
+  ]
+ },
+ "292": {
+  "mark": "79a8dd548459",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "293": {
+  "mark": "1156cda5d2a6",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "294": {
+  "mark": "53d2d14660df",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "295": {
+  "mark": "353c99b72ccc",
+  "page": 15,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "The source work is on page 65 of part 1 of the budget.",
+    "pdf_says": "The entry reads \"...दुरूस्ती विषयक कामे करणे.भाग-१,बजेट कोड-ZE16B102/SD2-5083, पान क्र.६५\". \"Part 1\" (भाग-१) follows the name of the work and comes before the budget code, so it may mean part 1 of the work and not part 1 of the budget. Only page number 65 is clear.",
+    "correct_value": null,
+    "severity": "unclear"
+   }
+  ]
+ },
+ "missing": []
+}

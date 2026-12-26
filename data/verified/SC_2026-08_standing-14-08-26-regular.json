@@ -1,0 +1,42 @@
+{
+ "781": {
+  "mark": "188ffcd4cc40",
+  "page": 40,
+  "private": false,
+  "problems": [
+   {
+    "field": "lines",
+    "site_says": "Buckets for disposal of wet and dry waste across the ward",
+    "pdf_says": "The page prints \"ओला व सुका कचऱ्याचे विल्हेवाट लावणेसाठी बँकेत वापरणे\", literally \"use in bank\" for disposing of wet and dry waste. \"बँकेत\" is probably a misprint for \"बकेट\" (bucket), but the page does not say buckets, so the record's wording is a guess.",
+    "correct_value": null,
+    "severity": "unclear"
+   },
+   {
+    "field": "lines",
+    "site_says": "PMC School No. 1, Sitaram Abaji Bibwe Primary School",
+    "pdf_says": "The school number is printed as \"मनपा शाळा क्र १जी\" (No. 1G), not plain No. 1.",
+    "correct_value": "{\"direction\": \"from\", \"work\": \"Building repairs and new toilets at PMC School No. 1G, Sitaram Abaji Bibwe Primary School, Bibwewadi\", \"ward\": \"20D\", \"amount_rupees\": 1000000.0, \"budget_code\": \"CE12A422/SJ2-1379\"}",
+    "severity": "minor"
+   }
+  ]
+ },
+ "782": {
+  "mark": "395f5fd21659",
+  "page": 41,
+  "private": false,
+  "problems": []
+ },
+ "783": {
+  "mark": "59311f85feab",
+  "page": 42,
+  "private": false,
+  "problems": []
+ },
+ "784": {
+  "mark": "99b52e91adf6",
+  "page": 42,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}
