@@ -10,7 +10,7 @@ Shows what Pune's Standing Committee and General Body were asked to decide, from
 2. `pipeline/extract.py` sends each new PDF to Claude, a few pages at a time, and stores one record per agenda item in `data/extracted/`.
 3. `pipeline/build.py` compares numbers, wards and amounts with the PDF's own text, links matters that came back, and writes `index.html` and the detail files in `site/`. Anything doubtful goes in `data/review.md`. An item number that PMC misprinted can be corrected in `data/misprints.json`.
 4. `pipeline/verify.py` has Claude compare everything the site shows with the PDF pages, in a separate reading that does not see how the text was made. Fixes go in `data/corrections.json` and are checked again. An open doubt becomes a note on the item's page.
-5. `pipeline/crosscheck.py` repeats that check with Google's Gemini, if the repository secret `GEMINI_PMCDASHBOARD` exists. Its objections are listed for you and noted on the item's page, never applied by themselves.
+5. `pipeline/crosscheck.py` repeats that check with Google's Gemini, if the repository secret `GEMINI_PMCDASHBOARD` exists. Its objections are listed for you and noted on the item's page, never applied by themselves. On Google's free plan each run stops at the daily limit and the next run goes on from there.
 6. The job opens a pull request. **Nothing changes on the website until you merge it.**
 
 ## Setting it up

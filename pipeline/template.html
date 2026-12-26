@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pune Civic Dashboard</title>
 <meta name="description" content="What Pune's Standing Committee and General Body were asked to decide, item by item, with links to PMC's own agenda. Unofficial.">
+<meta name="robots" content="noindex">
 <meta name="claude:search" content="Preview of a civic dashboard for Pune. It lists Standing Committee and General Body agenda items from April 2026, with a page for every item, meeting, ward, corporator and contractor, plus search and filters, amounts, and links to PMC agenda PDFs. Navy header on a paper-coloured page. Unofficial.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,6 +22,7 @@ button,select,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid #D9902F;outline-offset:2px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pilot{margin:0;padding:10px 28px;background:#E4B36B;color:var(--ink);font-size:15px;text-align:center}
 header{background:var(--ink);color:var(--paper)}
 .nav{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;justify-content:space-between;padding-top:20px}
 .brand{font:600 20px 'Zilla Slab',Georgia,serif}
@@ -114,6 +116,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
 </style>
 </head>
 <body>
+<p class="pilot"><strong>Pilot version, shared with a small group.</strong> If something looks wrong, check the linked PMC document and tell the person who sent you this link.</p>
 <header>
   <div class="wrap nav">
     <a class="brand" href="#/">Pune Civic Dashboard<span lang="mr">पुणे सिव्हिक डॅशबोर्ड</span></a>
