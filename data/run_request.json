@@ -3,9 +3,10 @@
  "check_limit": 0,
  "test_checker": 0,
  "max_dollars": 60,
- "run": 12,
+ "run": 13,
  "note": "Changing this file on a branch starts a run there.",
- "gemini_limit": 2,
- "gemini_test": 0,
- "gemini_model": "gemini-4-hydrogen"
+ "gemini_limit": -1,
+ "gemini_test": 4,
+ "gemini_model": "gemini-4-hydrogen",
+ "gemini_compare": "gemini-4-neon,gemini-3.8-flash"
 }

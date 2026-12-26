@@ -59,6 +59,7 @@ jobs:
             echo "TEST_CHECKER=$(jq -r .test_checker data/run_request.json)" >> "$GITHUB_ENV"
             echo "GEMINI_LIMIT=$(jq -r .gemini_limit data/run_request.json)" >> "$GITHUB_ENV"
             echo "GEMINI_TEST=$(jq -r .gemini_test data/run_request.json)" >> "$GITHUB_ENV"
+            echo "GEMINI_COMPARE=$(jq -r '.gemini_compare // ""' data/run_request.json)" >> "$GITHUB_ENV"
             echo "GEMINI_MODEL=$(jq -r .gemini_model data/run_request.json)" >> "$GITHUB_ENV"
             echo "CHECK_LIMIT=$(jq -r .check_limit data/run_request.json)" >> "$GITHUB_ENV"
           elif [ "$(gh pr list --head agenda-update --state open --json number --jq length)" != "0" ]; then
@@ -90,7 +91,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_PMCDASHBOARD }}
         run: |
           set -o pipefail
-          python pipeline/crosscheck.py --limit "${GEMINI_LIMIT:-0}" --test "${GEMINI_TEST:-0}" --model "${GEMINI_MODEL:-gemini-4-hydrogen}" 2>&1 | tee -a data/last_run.txt
+          python pipeline/crosscheck.py --limit "${GEMINI_LIMIT:-0}" --test "${GEMINI_TEST:-0}" --model "${GEMINI_MODEL:-gemini-4-hydrogen}" --compare "${GEMINI_COMPARE:-}" 2>&1 | tee -a data/last_run.txt
       - name: Check and rebuild the page
         run: |
           set -o pipefail

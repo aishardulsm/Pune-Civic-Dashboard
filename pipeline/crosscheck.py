@@ -37,22 +37,23 @@ def ask(model, params):
     began = time.time()
     for wait in (15, 60, 120, 0):
         try:
-            with urllib.request.urlopen(request, timeout=600) as reply:
+            with urllib.request.urlopen(request, timeout=400) as reply:
                 answer = json.load(reply)
             break
         except urllib.error.HTTPError as error:
             why = error.read().decode(errors="replace")
             why = " ".join(why.split())[:1500]
-            print(f"Gemini answered {error.code} after {time.time() - began:.0f} s: {why[:300]}", flush=True)
+            print(f"{model} answered {error.code} after {time.time() - began:.0f} s: {why[:300]}", flush=True)
             if error.code not in (429, 500, 503) or not wait:
                 print(f"Gemini refused a request: {error.code} {why}")
                 return None, 0, 0
         except OSError as error:
+            print(f"{model}: {error} after {time.time() - began:.0f} s", flush=True)
             if not wait:
-                print(f"Gemini could not be reached: {error}")
+                print(f"{model} could not be reached: {error}")
                 return None, 0, 0
         time.sleep(wait)
-    print(f"Gemini took {time.time() - began:.0f} s", flush=True)
+    print(f"{model} took {time.time() - began:.0f} s", flush=True)
     used = answer.get("usageMetadata", {})
     spent = used.get("promptTokenCount", 0), used.get("candidatesTokenCount", 0) + used.get("thoughtsTokenCount", 0)
     try:
@@ -69,14 +70,20 @@ def main():
     parser.add_argument("--limit", type=int, default=0, help="most requests to send (0 = everything unchecked)")
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--test", type=int, default=0, help="requests with planted errors, to see how many it finds")
+    parser.add_argument("--compare", default="", help="with --test: other models to test as well, separated by commas")
     args = parser.parse_args()
     if not os.environ.get("GEMINI_API_KEY"):
         print("No GEMINI_API_KEY, so the check by a second company's model is skipped.")
         return
     if args.test:
         trial = verify_test.prepare(args.test)
-        with ThreadPoolExecutor(args.workers) as pool:
-            verify_test.score(args.model, trial, [r[0] for r in pool.map(lambda w: ask(args.model, w[0]), trial)])
+        models = [args.model, *filter(None, args.compare.split(","))]
+        with ThreadPoolExecutor(args.workers * len(models)) as pool:
+            answers = {m: [pool.submit(ask, m, w[0]) for w in trial] for m in models}
+            for m in models:
+                verify_test.score(m, trial, [a.result()[0] for a in answers[m]])
+    if args.limit < 0:
+        return
     work = verify.plan(folder=CROSSCHECKED)
     work = work[:: max(1, len(work) // args.limit)][:args.limit] if args.limit else work
     total_in = total_out = failed = items = 0
