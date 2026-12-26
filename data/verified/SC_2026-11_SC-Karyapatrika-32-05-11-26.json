@@ -18,7 +18,7 @@
   "problems": []
  },
  "1524": {
-  "mark": "2c32dd05a220",
+  "mark": "03368a659ae5",
   "page": 1,
   "private": false,
   "problems": []
@@ -36,7 +36,7 @@
   "problems": []
  },
  "1527": {
-  "mark": "101fadcf5e09",
+  "mark": "888c176a8099",
   "page": 3,
   "private": false,
   "problems": []
@@ -66,7 +66,7 @@
   "problems": []
  },
  "1532": {
-  "mark": "1d9e2bbd3191",
+  "mark": "8e187f17cf0f",
   "page": 4,
   "private": false,
   "problems": []
@@ -108,16 +108,17 @@
   "problems": []
  },
  "1539": {
-  "mark": "135a9addedeb",
+  "mark": "36a4bd7811a8",
   "page": 5,
   "private": false,
   "problems": [
    {
     "field": "figures",
     "site_says": "Work starts from: 3 July 2026 (date the B packet was opened)",
-    "pdf_says": "The page asks for approval to make an agreement and have the work done 'from the date the B packet was opened (03-07-2026)' (ब पाकीट उघडलेचे दिनांक (०३-०७-२०२६) पासून त्यांचेशी करारनामा करून काम करून घेणेस). It does not clearly say that work starts or started on that date; the wording may refer to the agreement.",
-    "correct_value": "B packet opened: 3 July 2026 (the agreement is to count from this date)",
-    "severity": "unclear"
+    "pdf_says": "The page gives 03-07-2026 only as the date the B packet was opened, and asks for approval to make an agreement and get the work done from that date (ब पाकीट उघडलेचे दिनांक (०३-०७-२०२६) पासून त्यांचेशी करारनामा करून काम करून घेणेस मान्यता). It does not say that work starts or started on that day.",
+    "correct_value": "B packet opened: 3 July 2026 (the agreement is counted from this date)",
+    "severity": "unclear",
+    "reader_note": "The agenda gives 3 July 2026 as the date the B packet was opened; it does not clearly say that work starts on that day."
    }
   ]
  },
@@ -169,5 +170,26 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  1521,
+  1522,
+  1523,
+  1525,
+  1526,
+  1528,
+  1529,
+  1530,
+  1531,
+  1533,
+  1534,
+  1535,
+  1536,
+  1537,
+  1538,
+  1540,
+  1541,
+  1542,
+  1543,
+  1544
+ ]
 }

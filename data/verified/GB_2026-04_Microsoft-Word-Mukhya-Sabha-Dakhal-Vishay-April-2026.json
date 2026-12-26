@@ -6,7 +6,7 @@
   "problems": []
  },
  "15": {
-  "mark": "55559dbac509",
+  "mark": "1b09ab2446c8",
   "page": 1,
   "private": false,
   "problems": []
@@ -24,39 +24,25 @@
   "problems": []
  },
  "18": {
-  "mark": "295bd8c68b6b",
+  "mark": "cdd3d427b5b5",
   "page": 2,
   "private": false,
   "problems": [
    {
     "field": "ward_note",
-    "site_says": "PMC's agenda says Ward 20C. That does not fit the places named, so it is probably an old ward number, and the item is not filed under that ward.",
-    "pdf_says": "The new works are in \"प्रभाग क्र.२०क, बिबवेवाडी\" (Ward 20C, Bibwewadi). Today's Ward 20 is Shankar Maharaj-Bibwewadi, so 20C does fit the place named. The number that does not fit today's wards is 22C, given for the budget lines being cut. The item belongs under Ward 20C.",
-    "correct_value": "PMC's agenda lists the budget lines to be cut under Ward 22C and the new works under Ward 20C. Bibwewadi is in today's Ward 20 (Shankar Maharaj-Bibwewadi), so 20C fits the place named; 22C does not match today's wards.",
-    "severity": "wrong"
+    "site_says": "That does not fit the places named, so it is probably an old ward number, and the item is not filed under that ward.",
+    "pdf_says": "The item is for Ward 20C, Bibwewadi (प्रभाग क्र.२०क, बिबवेवाडी). Today's Ward 20 is Shankar Maharaj-Bibwewadi, so the ward number fits the place named. Only the 22C printed in the source budget lines does not fit.",
+    "correct_value": "PMC's agenda says Ward 20C, which fits Bibwewadi: today's Ward 20 is Shankar Maharaj-Bibwewadi. The budget lines the money is taken from are printed under Ward 22C, which does not fit Bibwewadi today.",
+    "severity": "wrong",
+    "reader_note": "Ward 20C does fit Bibwewadi, which lies in today's Ward 20; only the Ward 22C printed beside the source budget lines does not match."
    }
   ]
  },
  "19": {
-  "mark": "bb19d4bfa8e8",
+  "mark": "c84736d17f2d",
   "page": 3,
   "private": false,
-  "problems": [
-   {
-    "field": "figures",
-    "site_says": "Subtotal for Ward 33D works: ₹2,80,00,000",
-    "pdf_says": "The printed subtotal of 280 lakh covers only the first seven Ward 33D works on page 3. A further Ward 33D line of 20 lakh for drainage lines stands separately on page 4, after the Ward 16C subtotals, so the Ward 33D works listed add up to 300 lakh.",
-    "correct_value": "Subtotal for Ward 33D works, not counting a separate ₹20,00,000 for drainage lines: ₹2,80,00,000",
-    "severity": "minor"
-   },
-   {
-    "field": "summary",
-    "site_says": "citywide electrical, building, IT and drainage budgets",
-    "pdf_says": "The electrical budget line is for \"नगरसचिव कार्यालयाकडील विद्युत विषयक कामे\" (electrical works of the Municipal Secretary's office), not citywide electrical works.",
-    "correct_value": "The General Body is asked to move money from the Municipal Secretary's office electrical works budget, from PMC building, IT and drainage budgets, and from Bavdhan Budruk works, to roads, drainage, grounds and other works in Dhayari, Hadapsar, Balewadi, Baner, Bavdhan and Ward 6D.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "20": {
   "mark": "29fefc9c7a09",
@@ -71,24 +57,20 @@
   "problems": []
  },
  "22": {
-  "mark": "a8535624ad30",
+  "mark": "5b11e73c01d4",
   "page": 10,
   "private": false,
   "problems": []
  },
  "23": {
-  "mark": "bfbb0e6adf20",
+  "mark": "6298a55359b8",
   "page": 11,
   "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "A note printed under the item says it was already dealt with at the General Body meeting held on 20 April 2026.",
-    "pdf_says": "The note says the item has been approved (\"मान्य करणेत आलेला आहे\") at the General Body meeting held on 20/4/2026, not merely dealt with.",
-    "correct_value": "The proposal comes in a letter from the Municipal Commissioner. It relies on Rules 4 and 5 of the Maharashtra Municipal Corporation (Qualification and Appointment of Nominated Members) Rules, 2012. A note printed under the item says it was approved at the General Body meeting held on 20 April 2026.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
- "missing": []
+ "missing": [
+  14,
+  16,
+  17
+ ]
 }

@@ -30,19 +30,19 @@
   "problems": []
  },
  "1334": {
-  "mark": "a42579f2c8f9",
+  "mark": "3684dd3fca0a",
   "page": 4,
   "private": false,
   "problems": []
  },
  "1335": {
-  "mark": "ea32200aa6ed",
+  "mark": "28bd33fd29f1",
   "page": 5,
   "private": false,
   "problems": []
  },
  "1336": {
-  "mark": "922ad38cc09c",
+  "mark": "4f88d5c2764a",
   "page": 5,
   "private": false,
   "problems": []
@@ -54,7 +54,7 @@
   "problems": []
  },
  "1338": {
-  "mark": "8709caddde65",
+  "mark": "3e056bb118fe",
   "page": 6,
   "private": false,
   "problems": []
@@ -108,16 +108,28 @@
   "problems": []
  },
  "1347": {
-  "mark": "3affad79518a",
+  "mark": "14a36eb35429",
   "page": 10,
   "private": false,
-  "problems": []
+  "problems": [
+   {
+    "field": "marathi_subject",
+    "site_says": "पत्रा मांडप, मांडप विषयक कामे",
+    "pdf_says": "The page prints the word for pavilion as मंडप: \"पत्रा मंडप, मंडप विषयक कामे\".",
+    "correct_value": "प्र.क्र. २४ ड येथे पालखी सोहळ्यामधील वारकरी व भाविकांसाठी पत्रा मंडप, मंडप विषयक कामे आणि इतर व्यवस्था करणे",
+    "severity": "minor",
+    "reader_note": null
+   }
+  ]
  },
  "1348": {
-  "mark": "cd995ed6a4bd",
+  "mark": "fc83ec1cea3a",
   "page": 10,
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  1337,
+  1346
+ ]
 }

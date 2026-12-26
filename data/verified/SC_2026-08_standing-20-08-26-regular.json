@@ -6,16 +6,17 @@
   "problems": []
  },
  "874": {
-  "mark": "ebdbe568f307",
+  "mark": "cd6c0a69b3f3",
   "page": 2,
   "private": false,
   "problems": [
    {
     "field": "summary",
     "site_says": "These would be urgent, unforeseen and regular jobs under ₹3 lakh each",
-    "pdf_says": "Point 2 attaches the ₹3 lakh limit to the regular works only: along with urgent and unforeseen work, regular works but within ₹3 lakh (तातडीचे व आकस्मित कामाबरोबरच नियमित परंतू ३ लाखाच्या आतील कामे). The record's own figure, 'Limit per regular work', reads it this way.",
+    "pdf_says": "Along with urgent and unforeseen works, regular works but under ₹3 lakh (तातडीचे व आकस्मित कामाबरोबरच नियमित परंतू ३ लाखाच्या आतील कामे); the limit is attached to the regular works.",
     "correct_value": "A corporator proposes that two self-employment cooperatives, Adarsh and Shram, be given municipal works without tender. These would be urgent and unforeseen jobs, as well as regular jobs under ₹3 lakh each, with a yearly limit on the number of works.",
-    "severity": "minor"
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
@@ -32,43 +33,43 @@
   "problems": []
  },
  "877": {
-  "mark": "8cbf5ae92f6e",
+  "mark": "c8b7cb7f901f",
   "page": 4,
   "private": false,
   "problems": []
  },
  "878": {
-  "mark": "0af1beacb6e0",
+  "mark": "7f8b90c969f2",
   "page": 5,
   "private": false,
   "problems": []
  },
  "879": {
-  "mark": "ebcd5b00de78",
+  "mark": "c1405ad7993e",
   "page": 5,
   "private": false,
   "problems": []
  },
  "880": {
-  "mark": "2d502ce4be0d",
+  "mark": "d89fd915a9a9",
   "page": 5,
   "private": false,
   "problems": []
  },
  "881": {
-  "mark": "a2381ec327a5",
+  "mark": "8640c6861395",
   "page": 5,
   "private": false,
   "problems": []
  },
  "882": {
-  "mark": "14acc2b5526f",
+  "mark": "997c90430ace",
   "page": 5,
   "private": false,
   "problems": []
  },
  "883": {
-  "mark": "6245af7340fb",
+  "mark": "c9d6d7fbafb1",
   "page": 5,
   "private": false,
   "problems": []
@@ -110,7 +111,7 @@
   "problems": []
  },
  "890": {
-  "mark": "51f7bbd05ba9",
+  "mark": "fe7e65f90aee",
   "page": 7,
   "private": false,
   "problems": []
@@ -158,7 +159,7 @@
   "problems": []
  },
  "898": {
-  "mark": "f38acc4322c8",
+  "mark": "83ccdfa44a60",
   "page": 9,
   "private": false,
   "problems": []
@@ -182,7 +183,7 @@
   "problems": []
  },
  "902": {
-  "mark": "cab40503cec3",
+  "mark": "46ec9b6ca226",
   "page": 10,
   "private": false,
   "problems": []
@@ -194,16 +195,17 @@
   "problems": []
  },
  "904": {
-  "mark": "977aeff49e48",
+  "mark": "5b489f841537",
   "page": 11,
   "private": false,
   "problems": [
    {
-    "field": "summary",
-    "site_says": "canal footbridge repairs",
-    "pdf_says": "Repair of iron bridges over the canal (कॅनेल वरील लोखंडी पुलांची दुरुस्ती करणे); the page does not say they are footbridges",
-    "correct_value": "Two members ask to move money from water lines, anganwadi repairs, repairs to iron bridges over the canal and electrical works in Ward 28B to drain repairs and desilting, sewer cleaning in Janata Vasahat, and toilet repairs and cleaning.",
-    "severity": "minor"
+    "field": "details",
+    "site_says": "The item was put off to the next meeting on 14 August 2026.",
+    "pdf_says": "The note says it was decided at the meeting of 14/08/2026 that the item be considered at the next meeting (सदर विषयाचा विचार पुढील सभेत करण्यात यावा असे दि.१४/०८/२०२६ च्या सभेत ठरले होते). The site's wording can be read as if the next meeting was on 14 August.",
+    "correct_value": "The money would come from five works in the 2026-27 budget, all in Ward 28B. It would go to three newly suggested works in the same ward. The sewer cleaning and upkeep would cover the main sewer in lanes 1 to 108 of Janata Vasahat. The committee is asked to approve the transfer. At its meeting on 14 August 2026, the committee put the item off to the next meeting.",
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
@@ -220,7 +222,7 @@
   "problems": []
  },
  "907": {
-  "mark": "cf54e3ce7e55",
+  "mark": "5db26fc42cfe",
   "page": 12,
   "private": false,
   "problems": []
@@ -280,32 +282,48 @@
   "problems": []
  },
  "917": {
-  "mark": "ab7c31df3910",
+  "mark": "5269c2a4f844",
   "page": 15,
   "private": false,
-  "problems": [
-   {
-    "field": "headline",
-    "site_says": "BRC vehicles",
-    "pdf_says": "The page says only 'purchase of BRC' (बीआरसी खरेदी करणे) for secondary waste transport. It does not say that BRCs are vehicles, and the record's own details say the abbreviation is not explained.",
-    "correct_value": "Extra funds to buy BRCs for transporting waste",
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "918": {
-  "mark": "f92cb76d7786",
+  "mark": "45ceebe812cb",
   "page": 15,
   "private": false,
-  "problems": [
-   {
-    "field": "headline",
-    "site_says": "Uniform allowance paid in cash to municipal staff bank accounts",
-    "pdf_says": "The item only asks for approval (अदा करणेस मान्यता मिळणेबाबत) to pay the money due for uniforms and other items into bank accounts. It does not say that the money has been paid or the payment approved.",
-    "correct_value": "Proposal to pay uniform money directly into municipal staff bank accounts",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
- "missing": []
+ "missing": [
+  873,
+  875,
+  876,
+  884,
+  885,
+  886,
+  887,
+  888,
+  889,
+  891,
+  892,
+  893,
+  894,
+  895,
+  896,
+  897,
+  899,
+  900,
+  901,
+  903,
+  905,
+  906,
+  908,
+  909,
+  910,
+  911,
+  912,
+  913,
+  914,
+  915,
+  916
+ ]
 }

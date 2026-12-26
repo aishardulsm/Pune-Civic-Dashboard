@@ -30,18 +30,10 @@
   "problems": []
  },
  "1753": {
-  "mark": "1379f2645552",
+  "mark": "689dafa12ecf",
   "page": 3,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "The committee is asked to move ₹1 crore",
-    "pdf_says": "The letter asks for ₹1 crore (१ कोटी रुपये) and the three reductions add up to ₹1 crore (50 + 25 + 25 lakh), but the eight new works add up to only ₹85 lakh (seven at 10 lakh and one at 15 lakh). The record copies the page correctly, but the page does not account for the remaining ₹15 lakh, so one of the printed amounts may be a misprint.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "1754": {
   "mark": "7a6d48e91b58",
@@ -50,25 +42,25 @@
   "problems": []
  },
  "1755": {
-  "mark": "979104cb7acf",
+  "mark": "a5eaea2bd960",
   "page": 5,
   "private": false,
   "problems": []
  },
  "1756": {
-  "mark": "e96ffde86da1",
+  "mark": "da281ed7f5c7",
   "page": 6,
   "private": false,
   "problems": []
  },
  "1757": {
-  "mark": "7d932d24cac0",
+  "mark": "ddf0cedc6ef0",
   "page": 7,
   "private": false,
   "problems": []
  },
  "1758": {
-  "mark": "f88f57327c03",
+  "mark": "35ff35634a2a",
   "page": 7,
   "private": false,
   "problems": []
@@ -86,18 +78,10 @@
   "problems": []
  },
  "1761": {
-  "mark": "4e14795649b2",
+  "mark": "feb1e8e11076",
   "page": 8,
   "private": false,
-  "problems": [
-   {
-    "field": "figures",
-    "site_says": "GST: ₹0",
-    "pdf_says": "The page does print GST as र.रु. ०/-, but its own figures do not add up: ₹84,74,162 plus zero GST, royalty and testing charges is not the printed total of ₹99,99,511. The difference of ₹15,25,349 is exactly 18% of the bid, so the zero for GST looks like a misprint. The record repeats it without a note.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "1762": {
   "mark": "a0800e8708b6",
@@ -106,7 +90,7 @@
   "problems": []
  },
  "1763": {
-  "mark": "b12a5ef44838",
+  "mark": "bf8d1a523c68",
   "page": 8,
   "private": false,
   "problems": []
@@ -135,5 +119,19 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  1748,
+  1749,
+  1750,
+  1751,
+  1752,
+  1754,
+  1759,
+  1760,
+  1762,
+  1764,
+  1765,
+  1766,
+  1767
+ ]
 }

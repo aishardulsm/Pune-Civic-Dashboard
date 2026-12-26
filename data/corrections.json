@@ -22,7 +22,8 @@
  },
  "SC-711": {
   "not": [
-   605
+   605,
+   606
   ]
  },
  "SC-772": {
@@ -91,7 +92,8 @@
   "dt": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 242 and 243 carry the same wording, amount and letter date. The General Body is asked to consider the transfer proposed in the corporator's letter."
  },
  "SC-904": {
-  "s": "Two members ask to move money from water lines, anganwadi repairs, repairs to iron bridges over the canal and electrical works in Ward 28B to drain repairs and desilting, sewer cleaning in Janata Vasahat, and toilet repairs and cleaning."
+  "s": "Two members ask to move money from water lines, anganwadi repairs, repairs to iron bridges over the canal and electrical works in Ward 28B to drain repairs and desilting, sewer cleaning in Janata Vasahat, and toilet repairs and cleaning.",
+  "dt": "The money would come from five works in the 2026-27 budget, all in Ward 28B. It would go to three newly suggested works in the same ward. The sewer cleaning and upkeep would cover the main sewer in lanes 1 to 108 of Janata Vasahat. The committee is asked to approve the transfer. At its meeting on 14 August 2026, the committee put the item off to the next meeting."
  },
  "SC-918": {
   "t": "Proposal to pay uniform money directly into municipal staff bank accounts"
@@ -727,6 +729,495 @@
  },
  "GB-514": {
   "t": "Proposal to move clinic, school and other funds to road and drain works, Ward 27B",
-  "dt": "The money would be taken from ten budget entries, several of them for completing half-finished buildings. These include the Balasaheb Thackeray clinic, Ambedkar Vidyalaya (School No. 72) and the blood bank at Hirabag Kothi. It would go to six new works. Most of the new works are described only as being at \"various places\" in the ward; Mitra Mandal, Parvati Darshan, Parvati Gaon and Laxminagar are named. The proposal follows a letter from the member and a discussion in the Standing Committee. The Standing Committee recommends that the General Body give its approval."
+  "dt": "The money would be taken from ten budget entries, several of them for completing half-finished buildings. These include the Balasaheb Thackeray clinic, Ambedkar Vidyalaya (School No. 72) and the blood bank at Hirabag Kothi. It would go to six new works. Most of the new works are described only as being at \"various places\" in the ward; Mitra Mandal, Parvati Darshan, Parvati Gaon and Laxminagar are named. The proposal follows a letter from the member and a discussion in the Standing Committee. The Standing Committee recommends that the General Body give its approval.",
+  "s": "The General Body is asked to move ₹1.40 crore within Ward 27B. Money for unfinished work at a clinic, school and blood bank, and for works at a study room, among others, would go to traffic, road, paving and drain-chamber works."
+ },
+ "SC-36": {
+  "t": "Repair of sunken road to PA Inamdar School, Vadgaon Sheri"
+ },
+ "SC-39": {
+  "s": "A corporator asks that two pay increments, stopped earlier for a municipal employee, be restored."
+ },
+ "SC-46": {
+  "s": "A member asks for urgent work before the monsoon to clear standing water and silt from low-lying areas and to clean the city's drains, using workers and machines, so that residents are spared trouble from waterlogging."
+ },
+ "SC-74": {
+  "s": "The chief auditor tells the committee that the licence and sky-sign department has not said how much it has collected of ₹404.54 crore recoverable for advertising hoardings, up to the end of February 2026."
+ },
+ "GB-18": {
+  "wn": "PMC's agenda says Ward 20C, which fits Bibwewadi: today's Ward 20 is Shankar Maharaj-Bibwewadi. The budget lines the money is taken from are printed under Ward 22C, which does not fit Bibwewadi today."
+ },
+ "SC-181": {
+  "s": "A member asks that part of the vacant PMPML bus depot land in Balewadi be given to the waste collection centre next to it, so that waste is no longer collected on the highway service road."
+ },
+ "SC-185": {
+  "t": "Proposal to develop Lohegaon-Wagholi Road as a \"world-class\" road"
+ },
+ "SC-192": {
+  "t": "Proposal to give closed public dispensary in Lohegaon to two organisations"
+ },
+ "SC-281": {
+  "dt": "The letter says the administration has prepared a proposal to approve the tender for a tree census across the municipal area. It says the last census began in 2017 and was completed in 2024. It argues that the tree authority department already holds records of tree-felling permissions and new plantings from 2017 to 2026, so only villages merged after 2017 need counting. The movers allege that the company made 88% errors in GIS mapping work for the property tax department. They also state that PMC filed a police case against two of the company's employees over forged signatures, blacklisted the company and seized ₹12 crore from it. The committee is asked to cancel the tender and invite new bids for the merged villages only. Consideration was earlier put off until after the election code of conduct."
+ },
+ "SC-520": {
+  "dt": "The waste would be collected from the corporation's ramps, transfer stations or any other suitable location. It would be scientifically processed and disposed of at cement industries. Only one tender was received, from Bhumi Green Energy Envirocare LLP. The agenda calls the work essential and asks that it be done from 1 July 2026, a date before the commissioner's office letter. The committee is asked to allow the work up to the stated amount and an agreement with the firm. At its meeting on 16 July 2026, the committee held the item over to the next meeting."
+ },
+ "SC-553": {
+  "t": "Proposal for PMC to run its own recruitment and seek priority for local youth"
+ },
+ "SC-758": {
+  "s": "The committee is asked to move ₹2.5 crore from nominated member Vishwas Nanavare's citywide development fund to 25 works of ₹10 lakh each, including drainage, debris removal, repairs and benches, in places such as Sahakarnagar, Janata Vasahat and Ghorpade Peth."
+ },
+ "SC-777": {
+  "dt": "The transfer is within the 2026-27 budget. The money would come from the budget list for developing city roads in concrete. The streams (nallas) would be cleaned with a spider machine, and narrow ones would be deepened and widened. The women's schemes with health camps and the stream works are each split into two parts. At its meeting on 6 August 2026, the committee put the item off to its next meeting. It is now asked to approve the transfer."
+ },
+ "SC-779": {
+  "s": "Two members ask to move ₹45 lakh from educational in-built hardware at Thorve School and drainage chamber repairs in Dhankawadi-Katraj Dairy to hiring labourers for ward depots and for cleaning drains and removing silt.",
+  "dt": "The school work that would lose funds is the installation of educational in-built hardware at Thorve School No. 162. The other is levelling and repairing chambers at various places in the ward. Labourers would be supplied to the various depots (kothis) in the ward and for drain cleaning and silt removal. The committee is asked to agree to the transfer in anticipation of the General Body's approval. At its meeting on 6 August 2026, the committee put the item off to its next meeting."
+ },
+ "SC-780": {
+  "dt": "The road is in Ward 38B. The whole amount would stay on the same road, but the surface would change from concrete to asphalt. The agenda gives no reason for the change. At its meeting on 6 August 2026, the committee put the item off to its next meeting. It is now asked to agree to the transfer."
+ },
+ "SC-781": {
+  "l": [
+   {
+    "x": "from",
+    "w": "Mahavir Park to Gururaj Society on Satara Road, Bibwewadi (type of work not stated)",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": "CE20A884/SA10-669"
+   },
+   {
+    "x": "from",
+    "w": "Marathi-letter sign boards in Bibwewadi Ota",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": "CE20B102/512-1784"
+   },
+   {
+    "x": "from",
+    "w": "Building repairs and new toilets at PMC School No. 1G, Sitaram Abaji Bibwe Primary School, Bibwewadi",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": "CE12A422/SJ2-1379"
+   },
+   {
+    "x": "from",
+    "w": "E-learning school at Chintamanrao Deshmukh Primary School, PMC School No. 61 (Urdu), and school building works in the ward",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": "CE12A422/SJ2-1381"
+   },
+   {
+    "x": "from",
+    "w": "Cultural hall at Datta Mandir on Bibwewadi Gaothan land",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": "CE22A704/SJ20-1617"
+   },
+   {
+    "x": "from",
+    "w": "Recreation centre for senior citizens near Gagan Vihar and Gagan Galaxy Society, Gangadham area",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": "CE22A704/SJ20-1618"
+   },
+   {
+    "x": "from",
+    "w": "Buckets for disposal of wet and dry waste across the ward",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": "CE19A154/SH1-418"
+   },
+   {
+    "x": "from",
+    "w": "Self-employment funds for women in self-help groups",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": "FE14C125/SM1-384"
+   },
+   {
+    "x": "from",
+    "w": "Large-diameter line for all societies from Gangadham area to Shankar Maharaj Society",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": "ZE168102/SD2-5388"
+   },
+   {
+    "x": "from",
+    "w": "Waste collection vehicles (ghanta gadi) for the health depot",
+    "d": "",
+    "a": 1000000.0,
+    "c": "FE17A277/SVL-294 323"
+   },
+   {
+    "x": "to",
+    "w": "Upkeep and repair of cultural halls, recreation centres and buildings in the Shankar Maharaj Math-Bibwewadi area",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Drainage works at Indiranagar, Shankar Maharaj Math-Bibwewadi area",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Developing drainage and related works at various places in the Shankar Maharaj Math-Bibwewadi area",
+    "d": "20D",
+    "a": 2000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Drainage and road works in the Bibwewadi Ota area",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Drainage repairs in the 276 Ota area and other places, Shankar Maharaj Math-Bibwewadi",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "New drainage line and chamber works in the Shankar Maharaj Math-Bibwewadi area",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Supplying labourers to various depots in the ward",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Drainage cleaning and silt removal by labourers",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Various development works in the Shankar Maharaj Math and Bibwewadi area",
+    "d": "20D",
+    "a": 1000000.0,
+    "c": ""
+   }
+  ]
+ },
+ "SC-785": {
+  "dt": "The proposal comes from a corporator's letter. ₹30 lakh would be taken from the Undri culvert work; the agenda does not say whether this is its whole budget. The drainage work is listed as two separate entries with the same description. The agenda does not name the villages or the exact spots. The committee is asked to approve the budget transfer."
+ },
+ "GB-139": {
+  "dt": "The properties are city survey numbers 1226 and 1227, to be acquired under Section 77 of the Maharashtra Municipal Corporations Act. The owners expect much more than the calculated compensation. The proposal therefore says the payable amount should be fixed close to the higher-value registered sales of the last three years in the area or the ready reckoner average, as a one-time exception. PMC took preliminary possession on 3 July 2026. Before payment, the legal department would check ownership and a transfer deed would be registered in PMC's favour. The money would come from the building construction department's budget, and the site would be handed to that department for development. An amendment by two members says a family's hair-cutting shop had run there for three generations and suddenly collapsed one night. It asks for payments to three family members because their livelihood is affected. The Standing Committee has recommended the proposal to the General Body."
+ },
+ "SC-874": {
+  "s": "A corporator proposes that two self-employment cooperatives, Adarsh and Shram, be given municipal works without tender. These would be urgent and unforeseen jobs, as well as regular jobs under ₹3 lakh each, with a yearly limit on the number of works."
+ },
+ "GB-284": {
+  "t": "Batch mix plant for PMC land at Shindewadi"
+ },
+ "GB-339": {
+  "pl": [
+   "Pushpak Park",
+   "Mangesh Sosa",
+   "Kumar Classic",
+   "Pinak Kanchanganga",
+   "Silvan Height",
+   "Manaji Baug",
+   "Sanewadi"
+  ],
+  "l": [
+   {
+    "x": "from",
+    "w": "Asphalting the road at Pushpak Park, Mangesh Sosa, Kumar Classic, Pinak Kanchanganga, Silvan Height and Manaji Baug",
+    "d": "8B",
+    "a": 3000000.0,
+    "c": "CE20A102/SA2-2748"
+   },
+   {
+    "x": "to",
+    "w": "Scabbling of concrete roads in the ward",
+    "d": "8B",
+    "a": 2000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Footpath repairs and asphalt road repairs in the Sanewadi area",
+    "d": "8B",
+    "a": 1000000.0,
+    "c": ""
+   }
+  ]
+ },
+ "GB-362": {
+  "t": "Badminton hall, amenity building and sanitation depot works in Ward 38E",
+  "s": "Money set aside for a PMC office building and Shivaji Maharaj memorial at Gujar Nimbalkarwadi would go instead to a badminton hall at a Katraj-area swimming pool, a multipurpose building in Katraj, and repairs to sanitation staff depots (arogya kothi).",
+  "dt": "The Standing Committee recommends that the General Body approve this budget transfer for development works in Ward 38E. The badminton hall and civil works would be at the late Shankarrao Kadam swimming pool, S.No. 8/1+2/1 to 65. In Katraj, the money would pay for construction of the P+2 floors of a multipurpose building on the amenity space of the Seratech housing complex, Survey No. 45/2. Sanitation staff depots (arogya kothi) at Gujar Nimbalkarwadi and various other places would be repaired and developed. The General Body is asked to approve the transfer.",
+  "l": [
+   {
+    "x": "from",
+    "w": "PMC administrative building, Shri Chhatrapati Shivaji Maharaj memorial and related works at Gujar Nimbalkarwadi Gaothan",
+    "d": "38E",
+    "a": 10000000.0,
+    "c": "CE17A227/SJ12-684"
+   },
+   {
+    "x": "to",
+    "w": "Badminton hall and civil works at the late Shankarrao Kadam swimming pool, S.No. 8/1+2/1 to 65",
+    "d": "38E",
+    "a": 5000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Construction of P+2 floors of the multipurpose building on the amenity space at Seratech housing complex, Katraj Survey No. 45/2, and related works",
+    "d": "38E",
+    "a": 2500000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Repair and development of sanitation staff depots (arogya kothi) at Gujar Nimbalkarwadi and various places",
+    "d": "38E",
+    "a": 2500000.0,
+    "c": ""
+   }
+  ]
+ },
+ "GB-372": {
+  "dt": "The property is at City Survey Nos. 1226 and 1227 and would be acquired by agreement under Section 77 of the Maharashtra Municipal Corporation Act. The Standing Committee was to fix a reasonable compensation under that section. The payment would come from the Building Construction department's budget. PMC would separately bear stamp duty, registration, document search, public notice, income tax and other related charges. If the owners or tenants later claim back income tax, PMC would pay the amount shown on their tax receipts. An amendment by Vishal Dhanawade and Rupali Dhadwe says a hairdressing shop run there for three generations suddenly fell in one night. It asks for payments to three members of the family that ran it, for their loss of livelihood. The Standing Committee recommends these points to the General Body."
+ },
+ "SC-1155": {
+  "dt": "The money now set aside is for developing the road through Kirkatwadi, Nandoshi and Sanaswadi, including land acquisition. The new Sinhagad Road ward office would be built at Vadgaon Budruk on land already in the corporation's possession. The agenda lists this land under old and new survey numbers that are parts of 17 and 18. The road works are described as scabbling work (roughening the surface) and traffic safety works along with road development. The wardens could be traffic, security or cleanliness wardens. The agenda notes that funds for wardens usually sit in ward-level funds or under the road, traffic planning or security departments. The committee is asked to agree to the transfer.",
+  "l": [
+   {
+    "x": "from",
+    "w": "Developing the road through Kirkatwadi, Nandoshi and Sanaswadi, including land acquisition, in Khadakwasla constituency",
+    "d": "",
+    "a": 50000000.0,
+    "c": "CE20A102/SA2-3661"
+   },
+   {
+    "x": "to",
+    "w": "Building a new Sinhagad Road ward office on corporation-held land at Vadgaon Budruk",
+    "d": "",
+    "a": 15000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Road development with scabbling and traffic safety works in the Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar area",
+    "d": "33A",
+    "a": 10000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Appointing wardens (such as traffic, security or cleanliness wardens) in Khadakwasla constituency",
+    "d": "",
+    "a": 10000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Road development with scrabbling and traffic safety works in the Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar area",
+    "d": "33A",
+    "a": 10000000.0,
+    "c": ""
+   }
+  ]
+ },
+ "SC-1279": {
+  "t": "Commissioner's reply to committee resolution on Ratnamala Satav's letter"
+ },
+ "SC-1347": {
+  "tm": "प्र.क्र. २४ ड येथे पालखी सोहळ्यामधील वारकरी व भाविकांसाठी पत्रा मंडप, मंडप विषयक कामे आणि इतर व्यवस्था करणे"
+ },
+ "GB-403": {
+  "dt": "The road that would lose the money was to be developed together with land acquisition. The new Sinhagad Road ward office would stand on land in the Municipal Corporation's possession at Vadgaon Budruk, old survey numbers 17/1+2+3+5+6+7+8+18/2+18/10/2+18/10/3. The road works include scabbling work (roughening the road surface) and traffic safety works. The wardens could be traffic, security or cleanliness wardens; the agenda says such provision is mainly included under ward-level funds, the road department, traffic planning or the security department. The Standing Committee has recommended the transfer, and the General Body is asked to approve it.",
+  "l": [
+   {
+    "x": "from",
+    "w": "Developing the road through Kirkatwadi, Nandoshi and Sanaswadi, including land acquisition, in Khadakwasla constituency",
+    "d": "",
+    "a": 50000000.0,
+    "c": "CE20A102/SA2-3661"
+   },
+   {
+    "x": "to",
+    "w": "New building for the Sinhagad Road ward office on municipal land at Vadgaon Budruk",
+    "d": "",
+    "a": 15000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Developing roads, with scabbling work and traffic safety works, in Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar",
+    "d": "33A",
+    "a": 10000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Appointing wardens (such as traffic, security or cleanliness wardens) in Khadakwasla constituency",
+    "d": "",
+    "a": 10000000.0,
+    "c": ""
+   },
+   {
+    "x": "to",
+    "w": "Developing roads, with scrabbling work and traffic safety works, in Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar",
+    "d": "33A",
+    "a": 10000000.0,
+    "c": ""
+   }
+  ]
+ },
+ "GB-412": {
+  "dt": "There are three primary schools on the premises, and Class 8 enrolment keeps rising, so pupil numbers are expected to grow. Land at Survey No. 135/1, Pashan (Plots A and B) is reserved for a primary school and high school (PM and HS-53). On 3 March 2023 the commissioner agreed to develop that reservation under the Accommodation Reservation principle. Under it, an open plot and a built-up school building are reserved for municipal primary and secondary schools. The commissioner's opinion is that it would therefore not be appropriate to reserve one floor for a junior college. The body is asked both to accept that opinion and to agree to start the junior college at Sant Tukaram Secondary School."
+ },
+ "SC-1357": {
+  "dt": "The school stands at Survey No. 76/87, New Ahire, Warje Popular Nagar. ₹10 lakh would be taken from each of two 2026-27 budget entries in the same ward. The agenda does not say what the civil works would consist of. The committee is asked to recommend the transfer to the General Body for approval."
+ },
+ "SC-1378": {
+  "f": [
+   [
+    "Estimate",
+    "₹72,01,666"
+   ],
+   [
+    "Bids received",
+    "2"
+   ],
+   [
+    "Bid compared with estimate",
+    "11.00% below"
+   ],
+   [
+    "Bid amount",
+    "₹64,09,482.74"
+   ],
+   [
+    "GST",
+    "₹11,53,707"
+   ],
+   [
+    "Royalty charges",
+    "₹0"
+   ],
+   [
+    "Material charges",
+    "₹0"
+   ],
+   [
+    "Total payable",
+    "₹75,63,189.74"
+   ],
+   [
+    "Work starts from",
+    "Date of work order"
+   ]
+  ]
+ },
+ "SC-1539": {
+  "f": [
+   [
+    "Bids received",
+    "5"
+   ],
+   [
+    "Estimate",
+    "₹84,74,454"
+   ],
+   [
+    "Bid compared with estimate",
+    "34.520% below"
+   ],
+   [
+    "Bid amount",
+    "₹55,49,072.48"
+   ],
+   [
+    "GST",
+    "Up to ₹9,98,833"
+   ],
+   [
+    "Royalty charges",
+    "₹0"
+   ],
+   [
+    "Material testing",
+    "₹0"
+   ],
+   [
+    "Total payable",
+    "₹65,47,905.48"
+   ],
+   [
+    "B packet opened",
+    "3 July 2026 (the agreement is counted from this date)"
+   ]
+  ]
+ },
+ "GB-422": {
+  "f": [
+   [
+    "Tender rate",
+    "9.95% below (the agenda does not say below what)"
+   ],
+   [
+    "Rate",
+    "₹1,710.95 per toilet per day"
+   ],
+   [
+    "Total payable",
+    "₹70,60,912"
+   ],
+   [
+    "Budget provision",
+    "₹275 lakh (budget code RE19A129A)"
+   ],
+   [
+    "Payable for work done",
+    "90% of the bill"
+   ],
+   [
+    "Payable after informing the General Body",
+    "10% of the bill"
+   ]
+  ]
+ },
+ "GB-489": {
+  "l": [
+   {
+    "x": "from",
+    "w": "Installing speed breakers and 'revlars' (as printed), painting stripes and putting up traffic improvement boards in Ambegaon Gaothan",
+    "d": "38D",
+    "a": 500000.0,
+    "c": "CE20B102/ST2-1819"
+   },
+   {
+    "x": "to",
+    "w": "Road concreting in the Bholenagar and Mahadevnagar areas",
+    "d": "38D",
+    "a": 500000.0,
+    "c": ""
+   }
+  ]
+ },
+ "GB-490": {
+  "t": "Developing amenity spaces near four housing societies in Ward 38D"
  }
 }

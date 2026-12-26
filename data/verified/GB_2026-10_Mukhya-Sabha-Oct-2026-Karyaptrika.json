@@ -6,7 +6,7 @@
   "problems": []
  },
  "377": {
-  "mark": "b09e6397c086",
+  "mark": "ffbbc2571b60",
   "page": 2,
   "private": false,
   "problems": []
@@ -18,7 +18,7 @@
   "problems": []
  },
  "379": {
-  "mark": "abe367b3c7a7",
+  "mark": "de9b43c63280",
   "page": 3,
   "private": false,
   "problems": []
@@ -36,32 +36,16 @@
   "problems": []
  },
  "382": {
-  "mark": "a54195699765",
+  "mark": "d39e9653fe0f",
   "page": 4,
   "private": false,
-  "problems": [
-   {
-    "field": "lines",
-    "site_says": "Laying and repairing storm water line from the Lagad house at Nanded Vikas to the river and in other areas",
-    "pdf_says": "From the house of Vikas Lagad in Nanded to the river, and in other areas (नांदेड विकास लगड यांचे घर ते नदीपर्यंत व इतर परिसरात). \"Vikas\" is the first name of the house owner, not part of a place name; there is no place called \"Nanded Vikas\" on the page.",
-    "correct_value": "{\"direction\": \"from\", \"work\": \"Laying and repairing storm water line from the Lagad house in Nanded to the river and in other areas\", \"ward\": \"33A\", \"amount_rupees\": 1000000.0, \"budget_code\": \"CE20E101/SF1-229\"}",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "383": {
-  "mark": "af3e4572088e",
+  "mark": "242897ecd9c0",
   "page": 6,
   "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "The full amount for both drainage lines listed would be taken for the new works.",
-    "pdf_says": "The table only shows a reduction (कमी) of ₹25 lakh for each of the two drainage lines. It does not give the total budget of either work, so the page does not support saying that the full amount would be taken.",
-    "correct_value": "The proposal comes from a joint letter by two corporators. The Standing Committee discussed it and recommends that the General Body give its consent to the transfer. ₹25 lakh would be taken from each of the two drainage lines listed for the new works. The agenda does not say whether that is their full budget, and it gives no reason for the change.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "384": {
   "mark": "48eb37190208",
@@ -76,7 +60,7 @@
   "problems": []
  },
  "386": {
-  "mark": "42524c0c8d65",
+  "mark": "e38de634f692",
   "page": 8,
   "private": false,
   "problems": []
@@ -94,31 +78,16 @@
   "problems": []
  },
  "389": {
-  "mark": "7a91ab99acdc",
+  "mark": "499d9e4af2fa",
   "page": 9,
   "private": false,
   "problems": []
  },
  "390": {
-  "mark": "ab10e330f2ea",
+  "mark": "b36ff8f4d791",
   "page": 10,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "works at three nearby spots",
-    "pdf_says": "The page places the works in front of Khamkar Garden, Khadke Chawl and Badhai Bakery in Ward 39D (प्रभाग क्र.३९ड). It does not say that these spots are near Mahavir Udyan; only the health centre is on adjoining land (महावीर उद्यान लगत जागेमध्ये).",
-    "correct_value": "The General Body is asked to move ₹50 lakh from development works at Mahavir Udyan in Ward 39D. It would go to a health centre beside the garden, works at three other spots in the ward, and gym equipment.",
-    "severity": "minor"
-   },
-   {
-    "field": "headline",
-    "site_says": "Health centre and development works near Mahavir Udyan, Ward 39D",
-    "pdf_says": "Only the health centre (आरोग्य मंदिर) is described as next to Mahavir Udyan. The other works are simply in Ward 39D.",
-    "correct_value": "Health centre beside Mahavir Udyan and other development works, Ward 39D",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "391": {
   "mark": "35397366cc08",
@@ -133,7 +102,7 @@
   "problems": []
  },
  "393": {
-  "mark": "fd1d0094a8e6",
+  "mark": "a38ad81a251e",
   "page": 11,
   "private": false,
   "problems": []
@@ -151,7 +120,7 @@
   "problems": []
  },
  "396": {
-  "mark": "a197440349b7",
+  "mark": "881c415fe178",
   "page": 12,
   "private": false,
   "problems": []
@@ -175,7 +144,7 @@
   "problems": []
  },
  "400": {
-  "mark": "edfc88710714",
+  "mark": "bd31ce9411a9",
   "page": 14,
   "private": false,
   "problems": []
@@ -193,10 +162,35 @@
   "problems": []
  },
  "403": {
-  "mark": "dedaf54e55c3",
+  "mark": "9c23ffe0bf3f",
   "page": 16,
   "private": false,
-  "problems": []
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "scrabbling work",
+    "pdf_says": "The page has \"स्कॅब्लिंग वर्क\", which is scabbling work (roughening a road surface), not \"scrabbling\".",
+    "correct_value": "The road that would lose the money was to be developed together with land acquisition. The new Sinhagad Road ward office would stand on land in the Municipal Corporation's possession at Vadgaon Budruk, old survey numbers 17/1+2+3+5+6+7+8+18/2+18/10/2+18/10/3. The road works include scabbling work (roughening the road surface) and traffic safety works. The wardens could be traffic, security or cleanliness wardens; the agenda says such provision is mainly included under ward-level funds, the road department, traffic planning or the security department. The Standing Committee has recommended the transfer, and the General Body is asked to approve it.",
+    "severity": "minor",
+    "reader_note": null
+   },
+   {
+    "field": "lines",
+    "site_says": "Developing roads, with scrabbling work and traffic safety works (ward 34C)",
+    "pdf_says": "The page has \"स्कॅब्लिंग वर्क\", which is scabbling work, in the row for ward 34C (प्रभाग क्र.३४क).",
+    "correct_value": "{\"direction\": \"to\", \"work\": \"Developing roads, with scabbling work and traffic safety works, in Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar\", \"ward\": \"34C\", \"amount_rupees\": 15000000.0, \"budget_code\": \"\"}",
+    "severity": "minor",
+    "reader_note": null
+   },
+   {
+    "field": "lines",
+    "site_says": "Developing roads, with scrabbling work and traffic safety works (ward 33A)",
+    "pdf_says": "The page has \"स्कॅब्लिंग वर्क\", which is scabbling work, in the row for ward 33A (प्रभाग क्र.३३अ).",
+    "correct_value": "{\"direction\": \"to\", \"work\": \"Developing roads, with scabbling work and traffic safety works, in Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar\", \"ward\": \"33A\", \"amount_rupees\": 10000000.0, \"budget_code\": \"\"}",
+    "severity": "minor",
+    "reader_note": null
+   }
+  ]
  },
  "404": {
   "mark": "42ae2cfe1bb3",
@@ -229,7 +223,7 @@
   "problems": []
  },
  "409": {
-  "mark": "7d06188b04c8",
+  "mark": "935972429854",
   "page": 19,
   "private": false,
   "problems": []
@@ -241,22 +235,31 @@
   "problems": []
  },
  "411": {
-  "mark": "4438d13faec2",
+  "mark": "f61d86d177c9",
   "page": 20,
   "private": false,
   "problems": []
  },
  "412": {
-  "mark": "b47160614aba",
+  "mark": "a07ecd34e825",
   "page": 21,
   "private": false,
   "problems": [
    {
+    "field": "figures",
+    "site_says": "Open plot (40% of net area): 2,002.96 sq m; Built-up school area (50% of net area): 2,485.68 sq m",
+    "pdf_says": "The page prints both figures as shares of the net area (निव्वळ क्षेत्र): 40% = 2002.96 sq m and 50% = 2485.68 sq m. The first implies a net area of about 5,007 sq m, the second about 4,971 sq m, so the two do not agree.",
+    "correct_value": null,
+    "severity": "unclear",
+    "reader_note": "The agenda gives 2,002.96 sq m as 40% and 2,485.68 sq m as 50% of the net area, but these imply slightly different net areas."
+   },
+   {
     "field": "details",
     "site_says": "Nearby land at Survey No. 135/1, Pashan (Plots A and B)",
-    "pdf_says": "The page only says land at Mauje Pashan, Survey No. 135/1 (मौजे पाषाण स.नं.१३५/१ पैकी), Plots A and B. It does not say that the land is near the school or how the two sites relate.",
+    "pdf_says": "The page says only \"तसेच मौजे पाषाण स.नं.१३५/१ पैकी\" (also, out of Survey No. 135/1, Mauje Pashan); it does not say how near the land is to the school.",
     "correct_value": "There are three primary schools on the premises, and Class 8 enrolment keeps rising, so pupil numbers are expected to grow. Land at Survey No. 135/1, Pashan (Plots A and B) is reserved for a primary school and high school (PM and HS-53). On 3 March 2023 the commissioner agreed to develop that reservation under the Accommodation Reservation principle. Under it, an open plot and a built-up school building are reserved for municipal primary and secondary schools. The commissioner's opinion is that it would therefore not be appropriate to reserve one floor for a junior college. The body is asked both to accept that opinion and to agree to start the junior college at Sant Tukaram Secondary School.",
-    "severity": "minor"
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
@@ -278,5 +281,29 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  376,
+  378,
+  380,
+  381,
+  384,
+  385,
+  387,
+  388,
+  391,
+  392,
+  394,
+  395,
+  397,
+  398,
+  399,
+  401,
+  402,
+  404,
+  405,
+  406,
+  407,
+  408,
+  410
+ ]
 }

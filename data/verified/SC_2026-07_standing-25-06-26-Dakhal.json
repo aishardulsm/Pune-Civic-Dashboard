@@ -1,61 +1,45 @@
 {
  "332": {
-  "mark": "564f9d3c5ba5",
+  "mark": "06272a7191b5",
   "page": 1,
   "private": false,
   "problems": []
  },
  "333": {
-  "mark": "9972d1fb3af7",
+  "mark": "31dd3c18561e",
   "page": 1,
   "private": false,
   "problems": []
  },
  "334": {
-  "mark": "eb11a003971f",
+  "mark": "c5d2d0b6c0e1",
   "page": 1,
   "private": false,
   "problems": []
  },
  "335": {
-  "mark": "be5fcdb19f0e",
+  "mark": "ec91e4c8c4b6",
   "page": 2,
   "private": false,
   "problems": []
  },
  "336": {
-  "mark": "ac1cc644755f",
+  "mark": "835e248c039c",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "S.No. 35 to 40 (Pata)",
-    "pdf_says": "Survey numbers 35 to 40 (part): स.नं.३५ ते ४०(पार्ट). The word is the English 'part', not a place called 'Pata'.",
-    "correct_value": "Award the tender for fire fighting and prevention works at Shri Chhatrapati Shivaji Raje Bhosale Cultural Hall and Kalamandir on land at S.No. 35 to 40 (part), Vadgaon Budruk, Sinhagad Road in Ward 35 to lowest bidder LOGITECH FIRE TECHNOLOGY (16.250% below estimate) at total cost of ₹1,17,24,801.53 (base ₹99,36,272.53 + GST ₹17,88,529), with price escalation provisions, and executing contract agreement.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "337": {
-  "mark": "793b54315e58",
+  "mark": "013bb1b6953d",
   "page": 2,
   "private": false,
   "problems": []
  },
  "338": {
-  "mark": "5df777a722e8",
+  "mark": "3cfcae2249b1",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "under Section 5(2)(2) of MMC Act 1949",
-    "pdf_says": "Contract provision 5(2)(2) in the Maharashtra Municipal Corporations Act 1949 (अधिनियम १९४९ मधील संविदा ५ (२)(२)). The page says संविदा (contract), not 'section' (कलम).",
-    "correct_value": "Approve, after the event, under contract rule 5(2)(2) under the MMC Act 1949, renovation and beautification civil works at PMC Main Building executed by contractor Shri Tejas Mandlecha at 5.50% below estimated cost of ₹1,29,51,064 for a total amount of ₹1,44,61,173 (base ₹1,22,38,755 + GST ₹22,02,977 + material testing ₹19,440), and payment of bills as per actual measurements without executing contract agreement.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "339": {
   "mark": "74af2703d021",
@@ -64,100 +48,54 @@
   "problems": []
  },
  "340": {
-  "mark": "222a468f3708",
+  "mark": "3c93734605a3",
   "page": 3,
   "private": false,
   "problems": []
  },
  "341": {
-  "mark": "aff3a73e0e2c",
+  "mark": "9e82890849d8",
   "page": 4,
-  "private": true,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "from existing entrance wall in S.No. 54 to boundary wall behind Amit Shelar's house",
-    "pdf_says": "The stretch starts at the bridge before the existing entrance gate in S.No. 54 (अस्तित्वातील प्रवेशद्वारा अगोदरील ब्रिज ते ... घराच्या मागील सिमाभिंती पर्यंत), not at an entrance wall.",
-    "correct_value": "Under Section 210 of MMC Act 1949 to widen the 18m DP road by 9 meters from the bridge before the existing entrance gate in S.No. 54 to the boundary wall behind a private house (including bridge extension over stream) in Pune Peth Wanawadi S.No. 53 & 54, acquire land, and develop the road as SRPF campus has restricted public access.",
-    "severity": "wrong"
-   }
-  ]
+  "private": false,
+  "problems": []
  },
  "342": {
-  "mark": "9c42b3c390d5",
+  "mark": "5fbd8c7876d9",
   "page": 4,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "for safe and smooth public transit",
-    "pdf_says": "To give citizens safe and smooth traffic facilities (सुरक्षित व सुरळीत वाहतूक सुविधा); public transit is not mentioned.",
-    "correct_value": "Under Section 210(1)(b) of MMC Act 1949 to widen the existing 8m road to 9 meters from Ora Solis Society to Gurukrupa Nivas in Azad Nagar, S.No. 57, Pune Peth Wanawadi, for safe and smooth traffic.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "343": {
-  "mark": "cba264371af2",
+  "mark": "ee21adcb918d",
   "page": 4,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "corporator 'C' list budget funds",
-    "pdf_says": "The corporators' \"स\" (S) list (नगरसेवकांच्या \"स\" यादीतील तरतूदीतुन). The record's own details call it the \"S\" (स) list.",
-    "correct_value": "Activate groundwater hand-pump extraction centers across all municipal wards using corporator \"S\" (स) list budget funds to supply non-drinking water during severe city-wide water scarcity and dam depletion.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "344": {
-  "mark": "882194b7ba51",
+  "mark": "6f41e40e1fd1",
   "page": 5,
   "private": false,
   "problems": []
  },
  "345": {
-  "mark": "5cf2a5422d7f",
+  "mark": "8369348b8a9c",
   "page": 6,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "because the owners refuse TDR as compensation",
-    "pdf_says": "The letter says the corporation had shown readiness to compensate through TDR, but the owners are seen making unrealistic demands (अवास्तविकपणे मागणी). It does not say that they refused TDR.",
-    "correct_value": "Start compulsory acquisition of private land at S.No. 26, Mohammadwadi, to complete the 18 m and 24 m DP roads, because, according to the letter, the owners are making unrealistic demands although the corporation was ready to compensate them through TDR.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "346": {
-  "mark": "d4ce635529f7",
+  "mark": "c535afbd47dd",
   "page": 6,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "(direct purchase, TDR, DRC, FSI)",
-    "pdf_says": "Direct purchase, DRC, FSI or other applicable lawful means (थेट खरेदी, डीआरसी, एफएसआय, किंवा लागू असलेल्या इतर कायदेशीर माध्यमांचा). TDR is not listed separately.",
-    "correct_value": "Initiate land acquisition (direct purchase, DRC, FSI or other lawful means), conduct survey, and utilize budget provisions of ₹2.55 crore and ₹5 crore (total ₹755 lakh) for developing the 1997 RP 24m road from S.No. 52, 49 to 214 in Sus, Ward 9, connecting towards Mulshi/Hinjawadi.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "347": {
-  "mark": "8e1a6d288c2b",
+  "mark": "9ef158328c64",
   "page": 7,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "direct Chief Accountant and Vigilance department to submit detailed administrative proposal to Standing Committee",
-    "pdf_says": "The detailed proposal is to be submitted to the Standing Committee after obtaining administrative approval from the Chief Accountant and the Vigilance Department (मुख्य लेखापाल व दक्षता विभागाकडून प्रशासकीय मान्यता घेऊन स्थायी समितीस सादर करावे). These two give the approval; the page does not tell them to submit the proposal. The page also refers to the currently working security agency in the singular (सद्या कार्यरत असलेल्या सुरक्षा एजेन्सीकडून).",
-    "correct_value": "Sanction 500 new security guards, through the security agency currently in service, for looking after primary schools, crematoriums, water tanks, playgrounds, and cultural centers in villages merged into PMC, and have a detailed proposal submitted to the Standing Committee after obtaining administrative approval from the Chief Accountant and the Vigilance Department.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
- "missing": []
+ "missing": [
+  339
+ ]
 }

@@ -48,7 +48,7 @@
   "problems": []
  },
  "979": {
-  "mark": "655c4ee19068",
+  "mark": "2f7d68747a00",
   "page": 4,
   "private": false,
   "problems": []
@@ -72,19 +72,19 @@
   "problems": []
  },
  "983": {
-  "mark": "27b867c7b174",
+  "mark": "5d4e0c4fa2f9",
   "page": 5,
   "private": false,
   "problems": []
  },
  "984": {
-  "mark": "952e3049362d",
+  "mark": "5e40a42f6709",
   "page": 5,
   "private": false,
   "problems": []
  },
  "985": {
-  "mark": "a999c8250019",
+  "mark": "e1dbca848766",
   "page": 5,
   "private": false,
   "problems": []
@@ -114,7 +114,7 @@
   "problems": []
  },
  "990": {
-  "mark": "75a414e20ad6",
+  "mark": "8996014f492b",
   "page": 7,
   "private": false,
   "problems": []
@@ -150,18 +150,10 @@
   "problems": []
  },
  "996": {
-  "mark": "a5f3f7d3b283",
+  "mark": "dbf83b711a5a",
   "page": 8,
   "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "but the firm was asked to continue",
-    "pdf_says": "The page says only that the work's term had expired and that the bill is for work the corporation had done in the period after that (त्यापुढील कालावधीत करून घेणेत आलेल्या कामाचे बिल). It does not mention a request to the firm to continue.",
-    "correct_value": "Kalagram stands at Parvati survey numbers 121 and 122. The firm had been doing the daily cleaning under section 67(3)(c) of the Maharashtra Municipal Corporations Act. The period of that work ended, but the corporation had work done in the period after that. The proposal is to pay the bill for the later period; no amount or dates are stated. The Standing Committee is asked for approval after the fact, and a report would go to the General Body for its information.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "997": {
   "mark": "388b294e5d36",
@@ -169,5 +161,19 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  980,
+  981,
+  982,
+  986,
+  987,
+  988,
+  989,
+  991,
+  992,
+  993,
+  994,
+  995,
+  997
+ ]
 }

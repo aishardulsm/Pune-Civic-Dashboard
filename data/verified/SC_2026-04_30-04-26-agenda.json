@@ -1,44 +1,45 @@
 {
  "111": {
-  "mark": "73e82fe3160f",
+  "mark": "dfcc8bb367a2",
   "page": 1,
   "private": false,
   "problems": []
  },
  "112": {
-  "mark": "920d4380fccd",
+  "mark": "95094d1c1d16",
   "page": 1,
   "private": false,
   "problems": []
  },
  "113": {
-  "mark": "bcbdcaace8be",
+  "mark": "1398d2114189",
   "page": 1,
   "private": false,
   "problems": []
  },
  "114": {
-  "mark": "faa9251d9bd8",
+  "mark": "56224fca2cc8",
   "page": 1,
   "private": false,
   "problems": []
  },
  "115": {
-  "mark": "eac22f6dbca6",
+  "mark": "65ffe5c03204",
   "page": 2,
   "private": false,
   "problems": [
    {
     "field": "figures",
     "site_says": "Offer above PMC's figure: ₹19,63,928.778 (46.227%)",
-    "pdf_says": "The page does print 46.227% (४६.२२७ % ने जास्त), but this does not match its own amounts: ₹19,63,928.778 over ₹42,43,855 is exactly 46.277%. The percentage looks like a misprint in the agenda, which the record repeats.",
-    "correct_value": "Offer above PMC's figure: ₹19,63,928.778 (46.277% by calculation; the agenda prints 46.227%)",
-    "severity": "unclear"
+    "pdf_says": "The page does print 46.227% (४६.२२७ %), but its own amounts, ₹19,63,928.778 over ₹42,43,855, work out to about 46.277%, so the printed percentage looks like a small misprint.",
+    "correct_value": null,
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
  "116": {
-  "mark": "a6b44f548590",
+  "mark": "2884bc75a702",
   "page": 2,
   "private": false,
   "problems": []

@@ -1,20 +1,12 @@
 {
  "320": {
-  "mark": "57eb6f6e47a7",
+  "mark": "ad1aa40b6a19",
   "page": 1,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "drains and chambers in Shukrawar, Sadashiv and Budhwar Peth",
-    "pdf_says": "Drainage and chamber repairs are listed for Budhwar Peth, Shukrawar Peth and Subhashnagar (बुधवार पेठ, शुक्रवार पेठ, सुभाषनगर). Sadashiv Peth appears only in the footpath repair line.",
-    "correct_value": "Money would be taken from Mawale Dispensary, paving near Akhil Mandai Mandal, Omkareshwar and antique-style lights at Tulshibaug. It would go to repairs of municipal schools in Ward 25A, footpaths in Shukrawar, Sadashiv and Budhwar Peth, and drains and chambers in Budhwar Peth, Shukrawar Peth and Subhashnagar.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "321": {
-  "mark": "a47ca1bf82a1",
+  "mark": "cc9e75174c82",
   "page": 1,
   "private": false,
   "problems": []
@@ -50,18 +42,10 @@
   "problems": []
  },
  "327": {
-  "mark": "d55ec0a4f7d3",
+  "mark": "627c9793ea4a",
   "page": 4,
   "private": false,
-  "problems": [
-   {
-    "field": "lines",
-    "site_says": "Painting side strips in thermoplastic paint at various places",
-    "pdf_says": "The page prints 'thermometer paint' side strips (थर्मामीटर पेंट साईडपट्ट्या मारणे). This is probably a misprint for thermoplastic, but the word 'thermoplastic' does not appear on the page. The summary makes the same silent correction.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "328": {
   "mark": "88514ad41dd9",
@@ -88,7 +72,7 @@
   "problems": []
  },
  "332": {
-  "mark": "539f2282dbf0",
+  "mark": "067783a81a48",
   "page": 6,
   "private": false,
   "problems": []
@@ -130,23 +114,25 @@
   "problems": []
  },
  "339": {
-  "mark": "5d6bb7b0c9e9",
+  "mark": "3433d2d03186",
   "page": 10,
   "private": false,
   "problems": [
    {
     "field": "places",
     "site_says": "Silver Height",
-    "pdf_says": "The page has \"सिल्व्हन हाईट\", which is Sylvan Height, not Silver Height. \"मंगेश सोसा\" is also an abbreviation for Mangesh Society.",
-    "correct_value": "[\"Pushpak Park\", \"Mangesh Society\", \"Kumar Classic\", \"Pinak Kanchanganga\", \"Sylvan Height\", \"Manaji Baug\", \"Sanewadi\"]",
-    "severity": "wrong"
+    "pdf_says": "The page prints 'सिल्व्हन हाईट' (Silvan Height), not 'Silver'.",
+    "correct_value": "[\"Pushpak Park\", \"Mangesh Sosa\", \"Kumar Classic\", \"Pinak Kanchanganga\", \"Silvan Height\", \"Manaji Baug\", \"Sanewadi\"]",
+    "severity": "minor",
+    "reader_note": null
    },
    {
     "field": "lines",
     "site_says": "Asphalting the road at Pushpak Park, Mangesh Sosa, Kumar Classic, Pinak Kanchanganga, Silver Height and Manaji Baug",
-    "pdf_says": "The page has \"सिल्व्हन हाईट\" (Sylvan Height), not Silver Height; \"मंगेश सोसा\" is short for Mangesh Society.",
-    "correct_value": "{\"direction\": \"from\", \"work\": \"Asphalting the road at Pushpak Park, Mangesh Society, Kumar Classic, Pinak Kanchanganga, Sylvan Height and Manaji Baug\", \"ward\": \"8B\", \"amount_rupees\": 3000000.0, \"budget_code\": \"CE20A102/SA2-2748\"}",
-    "severity": "wrong"
+    "pdf_says": "The page prints 'सिल्व्हन हाईट' (Silvan Height), not 'Silver'.",
+    "correct_value": "{\"direction\": \"from\", \"work\": \"Asphalting the road at Pushpak Park, Mangesh Sosa, Kumar Classic, Pinak Kanchanganga, Silvan Height and Manaji Baug\", \"ward\": \"8B\", \"amount_rupees\": 3000000.0, \"budget_code\": \"CE20A102/SA2-2748\"}",
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
@@ -181,7 +167,7 @@
   "problems": []
  },
  "345": {
-  "mark": "3a10b28d27da",
+  "mark": "f8d7ae32a138",
   "page": 12,
   "private": false,
   "problems": []
@@ -193,7 +179,7 @@
   "problems": []
  },
  "347": {
-  "mark": "8a8e1524b5cb",
+  "mark": "110278770b44",
   "page": 13,
   "private": false,
   "problems": []
@@ -211,13 +197,13 @@
   "problems": []
  },
  "350": {
-  "mark": "e336a7cb9c01",
+  "mark": "1a171fd1f2e8",
   "page": 14,
   "private": false,
   "problems": []
  },
  "351": {
-  "mark": "8a6bc19e8aea",
+  "mark": "4d8d19b65da2",
   "page": 15,
   "private": false,
   "problems": []
@@ -253,18 +239,10 @@
   "problems": []
  },
  "357": {
-  "mark": "e054ea4fd8f8",
+  "mark": "3b4fb7910e8c",
   "page": 19,
   "private": false,
-  "problems": [
-   {
-    "field": "amount_rupees",
-    "site_says": "4500000.0",
-    "pdf_says": "The text of the item says Rs 45 lakh (र.रू.४५ लक्ष), and the new works add up to 45 lakh. But the two reductions in the table are printed as 25 lakh each, which makes 50 lakh. The page contradicts itself, so one of the reductions or the total is misprinted. The record copies the printed figures correctly but does not mention the mismatch.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "358": {
   "mark": "c88b33d1d038",
@@ -279,18 +257,10 @@
   "problems": []
  },
  "360": {
-  "mark": "17c3b8dbd463",
+  "mark": "8e54a0aa8ecd",
   "page": 20,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "handcarts for waste",
-    "pdf_says": "The page says only 'buying ghantagadi' (घंटागाडी खरेदी करणे), meaning waste collection carts or vehicles. It does not say that they are handcarts.",
-    "correct_value": "Money set aside for specific new roads, a storm drain, a library, waste buckets and tree planting would go to repairing existing roads and storm drains in Dhayari, Vadgaon and Narhe, waste collection carts (ghantagadi), and notice boards.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "361": {
   "mark": "46988cf5edbf",
@@ -299,37 +269,41 @@
   "problems": []
  },
  "362": {
-  "mark": "e67c288d2d57",
+  "mark": "f2b60f15357c",
   "page": 22,
   "private": false,
   "problems": [
    {
     "field": "headline",
     "site_says": "health centre works",
-    "pdf_says": "The page says 'आरोग्य कोठी' (arogya kothi), the PMC's local post for sanitation staff, not a health centre or clinic (आरोग्य केंद्र / दवाखाना).",
-    "correct_value": "Badminton hall, amenity building and sanitation staff post (arogya kothi) works in Ward 38E",
-    "severity": "wrong"
+    "pdf_says": "Repair and development of 'आरोग्य कोठी' (arogya kothi), the PMC's local depots for sanitation staff, not health centres (आरोग्य केंद्र).",
+    "correct_value": "Badminton hall, amenity building and sanitation depot works in Ward 38E",
+    "severity": "wrong",
+    "reader_note": "The agenda proposes repairs to \"arogya kothi\", which are depots for sanitation staff, not health centres or clinics."
    },
    {
     "field": "summary",
     "site_says": "health centre repairs",
-    "pdf_says": "Repair and development of 'आरोग्य कोठी' (arogya kothi, sanitation staff posts), not health centres.",
-    "correct_value": "Money set aside for a PMC office building and Shivaji Maharaj memorial at Gujar Nimbalkarwadi would go instead to a badminton hall at a Katraj-area swimming pool, a multipurpose building in Katraj, and repairs to sanitation staff posts (arogya kothi).",
-    "severity": "wrong"
+    "pdf_says": "'आरोग्य कोठी दुरूस्ती करणे व विकसित करणे': repair and development of arogya kothi (sanitation staff depots), not health centres.",
+    "correct_value": "Money set aside for a PMC office building and Shivaji Maharaj memorial at Gujar Nimbalkarwadi would go instead to a badminton hall at a Katraj-area swimming pool, a multipurpose building in Katraj, and repairs to sanitation staff depots (arogya kothi).",
+    "severity": "wrong",
+    "reader_note": "The agenda proposes repairs to \"arogya kothi\", which are depots for sanitation staff, not health centres or clinics."
    },
    {
     "field": "details",
     "site_says": "Health centres at Gujar Nimbalkarwadi and various other places would be repaired and developed.",
-    "pdf_says": "'गुजर निंबाळकरवाडी व विविध ठिकाणी आरोग्य कोठी दुरूस्ती करणे व विकसित करणे': repair and development of arogya kothi (sanitation staff posts) at Gujar Nimbalkarwadi and various places.",
-    "correct_value": "The Standing Committee recommends that the General Body approve this budget transfer for development works in Ward 38E. The badminton hall and civil works would be at the late Shankarrao Kadam swimming pool, S.No. 8/1+2/1 to 65. In Katraj, the money would pay for construction of the P+2 floors of a multipurpose building on the amenity space of the Seratech housing complex, Survey No. 45/2. Sanitation staff posts (arogya kothi) at Gujar Nimbalkarwadi and various other places would be repaired and developed. The General Body is asked to approve the transfer.",
-    "severity": "wrong"
+    "pdf_says": "'गुजर निंबाळकरवाडी व विविध ठिकाणी आरोग्य कोठी दुरूस्ती करणे व विकसित करणे': arogya kothi (sanitation staff depots) at Gujar Nimbalkarwadi and various places are to be repaired and developed.",
+    "correct_value": "The Standing Committee recommends that the General Body approve this budget transfer for development works in Ward 38E. The badminton hall and civil works would be at the late Shankarrao Kadam swimming pool, S.No. 8/1+2/1 to 65. In Katraj, the money would pay for construction of the P+2 floors of a multipurpose building on the amenity space of the Seratech housing complex, Survey No. 45/2. Sanitation staff depots (arogya kothi) at Gujar Nimbalkarwadi and various other places would be repaired and developed. The General Body is asked to approve the transfer.",
+    "severity": "wrong",
+    "reader_note": "The agenda proposes repairs to \"arogya kothi\", which are depots for sanitation staff, not health centres or clinics."
    },
    {
     "field": "lines",
     "site_says": "Repair and development of health centres at Gujar Nimbalkarwadi and various places",
-    "pdf_says": "'आरोग्य कोठी दुरूस्ती करणे व विकसित करणे': repair and development of arogya kothi (sanitation staff posts), ₹25 lakh.",
-    "correct_value": "{\"direction\": \"to\", \"work\": \"Repair and development of sanitation staff posts (arogya kothi) at Gujar Nimbalkarwadi and various places\", \"ward\": \"38E\", \"amount_rupees\": 2500000.0, \"budget_code\": \"\"}",
-    "severity": "wrong"
+    "pdf_says": "'आरोग्य कोठी दुरूस्ती करणे व विकसित करणे': repair and development of arogya kothi (sanitation staff depots) at Gujar Nimbalkarwadi and various places, ₹25 lakh.",
+    "correct_value": "{\"direction\": \"to\", \"work\": \"Repair and development of sanitation staff depots (arogya kothi) at Gujar Nimbalkarwadi and various places\", \"ward\": \"38E\", \"amount_rupees\": 2500000.0, \"budget_code\": \"\"}",
+    "severity": "wrong",
+    "reader_note": "The ₹25 lakh is for \"arogya kothi\", which are depots for sanitation staff, not health centres or clinics."
    }
   ]
  },
@@ -346,7 +320,7 @@
   "problems": []
  },
  "365": {
-  "mark": "01af240d64da",
+  "mark": "98d89b092388",
   "page": 23,
   "private": false,
   "problems": []
@@ -370,7 +344,7 @@
   "problems": []
  },
  "369": {
-  "mark": "3ded279befab",
+  "mark": "6f72dc56c404",
   "page": 25,
   "private": false,
   "problems": []
@@ -388,16 +362,25 @@
   "problems": []
  },
  "372": {
-  "mark": "b3603af8c2ee",
+  "mark": "c0b850a86656",
   "page": 27,
   "private": false,
   "problems": [
    {
     "field": "details",
     "site_says": "a hairdressing shop run there for three generations was demolished overnight",
-    "pdf_says": "The amendment says the shop suddenly fell down (collapsed) in one night: \"अचानक एका रात्रीत दुकान पडल्याने\". The word is पडल्याने (fell), not पाडल्याने (was demolished); the page does not say that anyone demolished it.",
-    "correct_value": "The property is at City Survey Nos. 1226 and 1227 and would be acquired by agreement under Section 77 of the Maharashtra Municipal Corporation Act. The Standing Committee was to fix a reasonable compensation under that section. The payment would come from the Building Construction department's budget. PMC would separately bear stamp duty, registration, document search, public notice, income tax and other related charges. If the owners or tenants later claim back income tax, PMC would pay the amount shown on their tax receipts. An amendment by Vishal Dhanawade and Rupali Dhadwe says a hairdressing shop run there for three generations suddenly came down in one night. It asks for payments to three members of the family that ran it, for their loss of livelihood. The Standing Committee recommends these points to the General Body.",
-    "severity": "wrong"
+    "pdf_says": "The shop suddenly fell in one night ('अचानक एका रात्रीत दुकान पडल्याने'). The page prints 'पडल्याने' (fell), not 'पाडल्याने' (was demolished), and does not say that anyone pulled it down.",
+    "correct_value": "The property is at City Survey Nos. 1226 and 1227 and would be acquired by agreement under Section 77 of the Maharashtra Municipal Corporation Act. The Standing Committee was to fix a reasonable compensation under that section. The payment would come from the Building Construction department's budget. PMC would separately bear stamp duty, registration, document search, public notice, income tax and other related charges. If the owners or tenants later claim back income tax, PMC would pay the amount shown on their tax receipts. An amendment by Vishal Dhanawade and Rupali Dhadwe says a hairdressing shop run there for three generations suddenly fell in one night. It asks for payments to three members of the family that ran it, for their loss of livelihood. The Standing Committee recommends these points to the General Body.",
+    "severity": "wrong",
+    "reader_note": "The agenda says the shop suddenly fell in one night; it does not say that anyone demolished it."
+   },
+   {
+    "field": "proposed_by",
+    "site_says": "Vishal Dhanawade, Rupali Dhadwe",
+    "pdf_says": "The acquisition and compensation proposal comes from the Municipal Commissioner (letter मआ/माव्य/558 of 3/9/2026). The two members moved only the amendment (उपसूचना) about payments to the shop family.",
+    "correct_value": null,
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
@@ -414,10 +397,41 @@
   "problems": []
  },
  "375": {
-  "mark": "70c7920375e3",
+  "mark": "58fe5fb1dc86",
   "page": 29,
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  322,
+  323,
+  324,
+  325,
+  326,
+  328,
+  329,
+  330,
+  331,
+  340,
+  341,
+  342,
+  343,
+  344,
+  346,
+  348,
+  349,
+  352,
+  358,
+  359,
+  361,
+  363,
+  364,
+  366,
+  367,
+  368,
+  370,
+  371,
+  373,
+  374
+ ]
 }

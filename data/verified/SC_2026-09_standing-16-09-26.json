@@ -42,18 +42,10 @@
   "problems": []
  },
  "1151": {
-  "mark": "92a1a44b736a",
+  "mark": "bc69a2c9a0ce",
   "page": 5,
   "private": false,
-  "problems": [
-   {
-    "field": "marathi_subject",
-    "site_says": "विविध विकास कामे करण्यासाठी र.रु. २ कोटीचे वर्गीकरण करून मिळणेबाबत",
-    "pdf_says": "The subject line begins with a ward number that the record drops: \"प्र.क्र. ३ड मध्ये\" (in Ward 3D). This conflicts with three of the new entries in the table, which say Ward 35C (प्रभाग क्र. ३५ क), so \"३ड\" is probably a misprint. The record does not mention the discrepancy.",
-    "correct_value": "प्र.क्र. ३ड मध्ये विविध विकास कामे करण्यासाठी र.रु. २ कोटीचे वर्गीकरण करून मिळणेबाबत",
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "1152": {
   "mark": "5ad91f53d7c3",
@@ -68,41 +60,52 @@
   "problems": []
  },
  "1154": {
-  "mark": "c043be1bf044",
+  "mark": "a9a27b842a20",
   "page": 7,
   "private": false,
   "problems": []
  },
  "1155": {
-  "mark": "a446877d29e0",
+  "mark": "581ddb0925d2",
   "page": 7,
   "private": false,
   "problems": [
    {
     "field": "details",
     "site_says": "scrabbling work",
-    "pdf_says": "The page has 'स्कॅब्लिंग वर्क', which is scabbling work (roughening a surface), not 'scrabbling'.",
-    "correct_value": "The money now set aside is for developing the road through Kirkatwadi, Nandoshi and Sanaswadi, including land acquisition. The new Sinhagad Road ward office would be built at Vadgaon Budruk on land already in the corporation's possession. The agenda lists this land under old and new survey numbers that are parts of 17 and 18. The road works are described as scabbling work and traffic safety works along with road development. The wardens could be traffic, security or cleanliness wardens. The agenda notes that funds for wardens usually sit in ward-level funds or under the road, traffic planning or security departments. The committee is asked to agree to the transfer.",
-    "severity": "minor"
+    "pdf_says": "\"Scabbling work\" (स्कॅब्लिंग वर्क), the usual term for roughening a hard surface such as concrete; there is no \"r\" sound after the \"k\" in the Marathi.",
+    "correct_value": "The money now set aside is for developing the road through Kirkatwadi, Nandoshi and Sanaswadi, including land acquisition. The new Sinhagad Road ward office would be built at Vadgaon Budruk on land already in the corporation's possession. The agenda lists this land under old and new survey numbers that are parts of 17 and 18. The road works are described as scabbling work (roughening the surface) and traffic safety works along with road development. The wardens could be traffic, security or cleanliness wardens. The agenda notes that funds for wardens usually sit in ward-level funds or under the road, traffic planning or security departments. The committee is asked to agree to the transfer.",
+    "severity": "minor",
+    "reader_note": null
    },
    {
     "field": "lines",
     "site_says": "Road development with scrabbling and traffic safety works (34C)",
-    "pdf_says": "The page has 'स्कॅब्लिंग वर्क', which is scabbling work, in new work no. 2 for Ward 34C.",
+    "pdf_says": "\"Scabbling work\" (स्कॅब्लिंग वर्क) and traffic safety works, Ward 34C",
     "correct_value": "{\"direction\": \"to\", \"work\": \"Road development with scabbling and traffic safety works in the Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar area\", \"ward\": \"34C\", \"amount_rupees\": 15000000.0, \"budget_code\": \"\"}",
-    "severity": "minor"
+    "severity": "minor",
+    "reader_note": null
    },
    {
     "field": "lines",
     "site_says": "Road development with scrabbling and traffic safety works (33A)",
-    "pdf_says": "The page has 'स्कॅब्लिंग वर्क', which is scabbling work, in new work no. 4 for Ward 33A.",
+    "pdf_says": "\"Scabbling work\" (स्कॅब्लिंग वर्क) and traffic safety works, Ward 33A",
     "correct_value": "{\"direction\": \"to\", \"work\": \"Road development with scabbling and traffic safety works in the Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar area\", \"ward\": \"33A\", \"amount_rupees\": 10000000.0, \"budget_code\": \"\"}",
-    "severity": "minor"
+    "severity": "minor",
+    "reader_note": null
+   },
+   {
+    "field": "reading_note",
+    "site_says": "The term printed as \"scrabbling work\" is unclear",
+    "pdf_says": "The printed term is स्कॅब्लिंग वर्क, \"scabbling work\"",
+    "correct_value": "The survey numbers are printed irregularly.",
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
  "1156": {
-  "mark": "782c8565cb90",
+  "mark": "eea48d08f05b",
   "page": 8,
   "private": false,
   "problems": []
@@ -144,7 +147,7 @@
   "problems": []
  },
  "1163": {
-  "mark": "1b5cc79b19cf",
+  "mark": "e61c9c287b7c",
   "page": 10,
   "private": false,
   "problems": []
@@ -198,13 +201,13 @@
   "problems": []
  },
  "1172": {
-  "mark": "5d9203344406",
+  "mark": "47b2989a29cd",
   "page": 12,
   "private": false,
   "problems": []
  },
  "1173": {
-  "mark": "40e221078cf8",
+  "mark": "3ad671700d93",
   "page": 12,
   "private": false,
   "problems": []
@@ -216,7 +219,7 @@
   "problems": []
  },
  "1175": {
-  "mark": "923382ed1e2b",
+  "mark": "99d30c68677f",
   "page": 13,
   "private": false,
   "problems": []
@@ -281,5 +284,35 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  1149,
+  1150,
+  1152,
+  1153,
+  1157,
+  1158,
+  1159,
+  1160,
+  1161,
+  1162,
+  1164,
+  1165,
+  1166,
+  1167,
+  1168,
+  1169,
+  1170,
+  1171,
+  1174,
+  1176,
+  1177,
+  1178,
+  1179,
+  1180,
+  1181,
+  1182,
+  1183,
+  1184,
+  1185
+ ]
 }

@@ -12,93 +12,94 @@
   "problems": []
  },
  "508": {
-  "mark": "44d908c381ad",
+  "mark": "e3bfad06d1d2",
   "page": 4,
   "private": false,
   "problems": []
  },
  "509": {
-  "mark": "4b2c57688968",
+  "mark": "39770b6cedb4",
   "page": 4,
   "private": false,
   "problems": []
  },
  "510": {
-  "mark": "689b02073ca5",
+  "mark": "adca18afda29",
   "page": 4,
   "private": false,
   "problems": []
  },
  "511": {
-  "mark": "52694b01dbb7",
+  "mark": "c62ad1c1dea7",
   "page": 4,
   "private": false,
   "problems": []
  },
  "512": {
-  "mark": "e96c42f18e67",
+  "mark": "cc1dfe1efbf7",
   "page": 5,
   "private": false,
   "problems": []
  },
  "513": {
-  "mark": "52a3f553c588",
+  "mark": "5e34ab860508",
   "page": 5,
   "private": false,
   "problems": []
  },
  "514": {
-  "mark": "74f01537da2b",
+  "mark": "b2832cd61236",
   "page": 5,
   "private": false,
   "problems": []
  },
  "515": {
-  "mark": "a6f0016fa63a",
+  "mark": "517ea294afcd",
   "page": 5,
   "private": false,
   "problems": []
  },
  "516": {
-  "mark": "60236742f1e2",
+  "mark": "5846c942de01",
   "page": 5,
   "private": false,
   "problems": []
  },
  "517": {
-  "mark": "9f6938e93cf1",
+  "mark": "615fdc8570d3",
   "page": 6,
   "private": false,
   "problems": []
  },
  "518": {
-  "mark": "4a5aa454d58c",
+  "mark": "5389b87c84c4",
   "page": 6,
   "private": false,
   "problems": []
  },
  "519": {
-  "mark": "7f52129e70c9",
+  "mark": "c928a4e04fa3",
   "page": 6,
   "private": false,
   "problems": []
  },
  "520": {
-  "mark": "ddd191be62ae",
+  "mark": "55dd42e57b6c",
   "page": 6,
   "private": false,
   "problems": [
    {
     "field": "details",
     "site_says": "The item was held over to the next meeting on 16 July 2026.",
-    "pdf_says": "The note says that the meeting of 16 July 2026 decided to consider the item at the next meeting (सदरील विषयाचा विचार पुढील सभेत करण्यात यावा असे दि.१६/०७/२०२६ च्या सभेत ठरले होते). The record's wording can be read as if the next meeting was on 16 July.",
-    "correct_value": "The waste would be collected from the corporation's ramps, transfer stations or any other suitable location. It would be scientifically processed and disposed of at cement industries. Only one tender was received, from Bhumi Green Energy Envirocare LLP. The agenda calls the work essential and asks that it be done from 1 July 2026, a date before the commissioner's office letter. The committee is asked to allow the work up to the stated amount and an agreement with the firm. At its meeting on 16 July 2026, the committee put the item off to its next meeting.",
-    "severity": "minor"
+    "pdf_says": "The note says that the meeting of 16 July 2026 decided to consider the item at the next meeting (पुढील सभेत करण्यात यावा असे दि.१६/०७/२०२६ च्या सभेत ठरले होते). The site's wording can be read as if the next meeting was on 16 July.",
+    "correct_value": "The waste would be collected from the corporation's ramps, transfer stations or any other suitable location. It would be scientifically processed and disposed of at cement industries. Only one tender was received, from Bhumi Green Energy Envirocare LLP. The agenda calls the work essential and asks that it be done from 1 July 2026, a date before the commissioner's office letter. The committee is asked to allow the work up to the stated amount and an agreement with the firm. At its meeting on 16 July 2026, the committee held the item over to the next meeting.",
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
  "521": {
-  "mark": "f49821e6348b",
+  "mark": "e567b6487d16",
   "page": 7,
   "private": false,
   "problems": []
@@ -110,24 +111,18 @@
   "problems": []
  },
  "523": {
-  "mark": "1b6adf595e33",
-  "page": 7,
-  "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "for the Palkhi procession",
-    "pdf_says": "The page mentions the Palkhi procession only to identify the temple area (पालखी सोहळ्याच्या विठोबा मंदिर परिसरातील, 'in the area of the Vithoba temple of the Palkhi procession'). It does not state that the properties are being acquired for the procession.",
-    "correct_value": "Acquire private property in the area of the Palkhi procession's Vithoba Mandir, Bhavani Peth (CTS 1226 and 1227), by agreement, and pay the owners compensation.",
-    "severity": "unclear"
-   }
-  ]
- },
- "524": {
-  "mark": "71c377c39bcb",
+  "mark": "0c65ea0d1e22",
   "page": 7,
   "private": false,
   "problems": []
  },
- "missing": []
+ "524": {
+  "mark": "85cd494f2470",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "missing": [
+  522
+ ]
 }

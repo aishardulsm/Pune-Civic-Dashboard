@@ -12,7 +12,7 @@
   "problems": []
  },
  "3": {
-  "mark": "36c57d25f109",
+  "mark": "e31a25b54349",
   "page": 2,
   "private": false,
   "problems": []
@@ -24,13 +24,13 @@
   "problems": []
  },
  "5": {
-  "mark": "601f6441cb64",
+  "mark": "450d28300558",
   "page": 3,
   "private": false,
   "problems": []
  },
  "6": {
-  "mark": "2804a2f82f53",
+  "mark": "3c39e985bd84",
   "page": 4,
   "private": false,
   "problems": []
@@ -66,18 +66,10 @@
   "problems": []
  },
  "12": {
-  "mark": "4d8fc13e63fc",
+  "mark": "201760adab6d",
   "page": 5,
   "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "Resolution No. 578 of 18 February 2026",
-    "pdf_says": "The note does print 'ठराव क्र. 578, दि.18/2/2026', so the record copies the page correctly. But the notes to item 11 (Resolution No. 577) and item 4 (Resolution No. 605) both give 23/3/2026, so the date printed for No. 578 is out of sequence and may be a misprint in the agenda.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "13": {
   "mark": "c20e479bc945",
@@ -85,5 +77,15 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  1,
+  2,
+  4,
+  7,
+  8,
+  9,
+  10,
+  11,
+  13
+ ]
 }

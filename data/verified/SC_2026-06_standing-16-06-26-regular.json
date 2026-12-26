@@ -1,6 +1,6 @@
 {
  "262": {
-  "mark": "da404f81e7be",
+  "mark": "698e6e429743",
   "page": 1,
   "private": false,
   "problems": []
@@ -12,33 +12,25 @@
   "problems": []
  },
  "264": {
-  "mark": "c02540a80823",
+  "mark": "e851d67db011",
   "page": 2,
   "private": false,
   "problems": []
  },
  "265": {
-  "mark": "b2a582d2d195",
+  "mark": "499144fe236e",
   "page": 3,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "(Item 194 on that date was a transfer of ₹40 lakh in Ward 36D.)",
-    "pdf_says": "The item only asks that the resolution approved as Standing Committee Resolution No. 194 of 14/05/2026 be cancelled (ठराव क्र. १९४ दि.१४/०५/२०२६ अन्वये मान्य करण्यात आलेला ठराव रद्द करण्यात यावा). It gives no subject, amount or ward, and it refers to a resolution number (ठराव क्र.), not an agenda item number. Nothing on the page supports the ₹40 lakh or Ward 36D statement.",
-    "correct_value": "Cancel committee Resolution No. 194 of 14 May 2026.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "266": {
-  "mark": "11481c1120fc",
+  "mark": "1c7ecb679e88",
   "page": 3,
   "private": false,
   "problems": []
  },
  "267": {
-  "mark": "78bc9ce96d0a",
+  "mark": "28687a7bdfa5",
   "page": 3,
   "private": false,
   "problems": []
@@ -68,127 +60,112 @@
   "problems": []
  },
  "272": {
-  "mark": "bca0f7af5f81",
+  "mark": "fb676120b9af",
   "page": 7,
   "private": false,
   "problems": []
  },
  "273": {
-  "mark": "6bfcc596c6ed",
+  "mark": "388929566b4d",
   "page": 8,
   "private": false,
   "problems": []
  },
  "274": {
-  "mark": "8af51a49792b",
+  "mark": "3d9d098d23b1",
   "page": 8,
   "private": false,
   "problems": []
  },
  "275": {
-  "mark": "65ca12309900",
+  "mark": "a70fa4911515",
   "page": 8,
   "private": false,
   "problems": []
  },
  "276": {
-  "mark": "1efed8c11186",
+  "mark": "3cdaa14c51b3",
   "page": 8,
   "private": false,
   "problems": []
  },
  "277": {
-  "mark": "4cf401fde71d",
+  "mark": "884d648d60ae",
   "page": 8,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "the Municipal Commissioner's opinion",
-    "pdf_says": "The opinion is from the Additional Municipal Commissioner (E) (मा.अति.महा.आयुक्त (इ) यांचा ... अभिप्राय), not the Municipal Commissioner. The record's own details field has this right.",
-    "correct_value": "Consider the Additional Municipal Commissioner's opinion regarding entering into a 20-year agreement with San Ads Pune for constructing modern toilets free of cost at 50 places along major roads in exchange for advertising rights.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "278": {
-  "mark": "a6d51b05961f",
+  "mark": "c3a292059c0e",
   "page": 9,
   "private": false,
   "problems": []
  },
  "279": {
-  "mark": "36b80ff2e4e6",
+  "mark": "a92f87e205c7",
   "page": 9,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "road works/repairs in Puja Nursing Home area (₹20 lakh)",
-    "pdf_says": "For the Pooja Nursing Home area the page says 'various and repair works' (विविध विषयक व दुरुस्ती विषयक कामे), without mentioning roads. Only the Sahakarnagar 2 work is described as road works (रस्ते विषयक कामे), and it also covers various other places.",
-    "correct_value": "Move ₹40 lakh in Ward 36D from Puja Nursing Home road concretization to various works and repairs in the Puja Nursing Home area (₹20 lakh) and road works and repairs in Sahakarnagar 2 and at various places (₹20 lakh).",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "280": {
-  "mark": "845dd1b56aea",
+  "mark": "836304f8beef",
   "page": 9,
   "private": false,
   "problems": []
  },
  "281": {
-  "mark": "7752b10a437b",
+  "mark": "ed73ac2f9619",
   "page": 10,
   "private": false,
-  "problems": []
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "PMC filed a police case over forged signatures involving two of its employees",
+    "pdf_says": "The case was filed against two employees of the company, not of PMC: \"या कंपनीच्या २ कर्मचारी यांच्या वर बनावट स्वाक्षरी प्रकरणी मनपाने गुन्हा दाखल केलेला आहे\".",
+    "correct_value": "The letter says the administration has prepared a proposal to approve the tender for a tree census across the municipal area. It says the last census began in 2017 and was completed in 2024. It argues that the tree authority department already holds records of tree-felling permissions and new plantings from 2017 to 2026, so only villages merged after 2017 need counting. The movers allege that the company made 88% errors in GIS mapping work for the property tax department. They also state that PMC filed a police case against two of the company's employees over forged signatures, blacklisted the company and seized ₹12 crore from it. The committee is asked to cancel the tender and invite new bids for the merged villages only. Consideration was earlier put off until after the election code of conduct.",
+    "severity": "wrong",
+    "reader_note": "The letter says the forged-signature case was filed against two employees of the company, not employees of PMC."
+   }
+  ]
  },
  "282": {
-  "mark": "e5a20269050e",
+  "mark": "853d5cddd9cb",
   "page": 10,
   "private": false,
   "problems": []
  },
  "283": {
-  "mark": "c01671d5d245",
+  "mark": "32c79f61d13c",
   "page": 11,
   "private": false,
   "problems": []
  },
  "284": {
-  "mark": "9dea5f2576ea",
+  "mark": "5e007797dc12",
   "page": 11,
   "private": false,
   "problems": []
  },
  "285": {
-  "mark": "f1d51721a87d",
+  "mark": "6eca1b96f997",
   "page": 11,
   "private": false,
   "problems": []
  },
  "286": {
-  "mark": "720331f74f19",
+  "mark": "a61f70dd9f6f",
   "page": 11,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "Demolish the old multi-level parking lot at Chhatrapati Sambhaji Maharaj Garden, J.M. Road, and construct",
-    "pdf_says": "The letter says the administration is already planning to demolish the old car park (पाडण्याचा प्रशासन नियोजन करत आहे); the members themselves only call for a new modern multi-level car park on the site under the PPP policy.",
-    "correct_value": "Build a new modern multi-level car park on a PPP basis at Chhatrapati Sambhaji Maharaj Garden, J.M. Road, where the administration is planning to demolish the old, unusable multi-level car park.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "287": {
-  "mark": "0e83d113cce3",
+  "mark": "99d20fb907cf",
   "page": 12,
   "private": false,
   "problems": []
  },
  "288": {
-  "mark": "d354c4f1aaef",
+  "mark": "dbd4eb93d74b",
   "page": 12,
   "private": false,
   "problems": []
@@ -200,10 +177,14 @@
   "problems": []
  },
  "290": {
-  "mark": "8d78e125d2df",
+  "mark": "212ef5254bc1",
   "page": 12,
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  263,
+  271,
+  289
+ ]
 }

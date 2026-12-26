@@ -1,12 +1,12 @@
 {
  "1037": {
-  "mark": "2c526251c30a",
+  "mark": "b4353c0863a6",
   "page": 1,
   "private": false,
   "problems": []
  },
  "1038": {
-  "mark": "139bd35bf642",
+  "mark": "f061c7a89057",
   "page": 1,
   "private": false,
   "problems": []
@@ -24,7 +24,7 @@
   "problems": []
  },
  "1041": {
-  "mark": "a0b17996f8c7",
+  "mark": "64cca7e20046",
   "page": 2,
   "private": false,
   "problems": []
@@ -42,18 +42,10 @@
   "problems": []
  },
  "1044": {
-  "mark": "e932075ac853",
+  "mark": "0b19a5570aab",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "figures",
-    "site_says": "Total payable: ₹2,63,26,234.39",
-    "pdf_says": "The agenda does print this total (एकूण र.रु.२६३२६२३४=३९), but its own parts do not add up to it: ₹2,15,48,105.39 + GST ₹38,78,659 + royalty ₹0 + material testing ₹2,25,183 = ₹2,56,51,947.39, which is ₹6,74,287 less. One of the printed figures seems to be a misprint or a component is missing, and the page does not show which. The same doubt applies to amount_rupees.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "1045": {
   "mark": "8397743470f0",
@@ -133,5 +125,14 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  1039,
+  1040,
+  1042,
+  1043,
+  1045,
+  1046,
+  1047,
+  1048
+ ]
 }

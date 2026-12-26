@@ -42,30 +42,23 @@
   "problems": []
  },
  "605": {
-  "mark": "cfbe9d694fb5",
+  "mark": "2017ca0657b6",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "606": {
+  "mark": "b26d01fac8a7",
   "page": 6,
   "private": false,
   "problems": [
    {
     "field": "same_matter_as",
     "site_says": "Two members ask to move ₹50 lakh from building a community hall at 276 Ota, Bibwewadi. It would go to repairs at the recreation centre in the badminton hall and a sports complex behind Anandnagar.",
-    "pdf_says": "A different transfer, in the opposite direction: ₹50 lakh is taken from the sports complex (क्रीडा संकुल) behind the Anandnagar slum, survey no. 579 (CE27A241/SJ24-1159), and given to works at the badminton hall (₹25 lakh) and to building a community hall (समाज मंदिर) at 276 Ota (₹25 lakh). The community hall receives money and the sports complex loses it. The earlier matter that fits this item is the one now attached to record 606 ('Badminton hall works and community hall in Ward 20C').",
+    "pdf_says": "Item 606 is a different matter: Mansi Deshpande and Manisha Chorbele ask to move ₹50 lakh from laying a large-diameter line from Gangadham Chowk to Zala Complex (गंगाधाम चौक ते झाला कॉम्प्लेक्स पर्यंत मोठ्या व्यासाची लाईन टाकणे, ZE16B102/SD2-4882). ₹25 lakh would go to drainage lines around Zala Complex and ₹25 lakh to drainage line repairs in the Anandnagar slum area. It mentions no community hall, badminton hall or sports complex.",
     "correct_value": null,
-    "severity": "wrong"
-   }
-  ]
- },
- "606": {
-  "mark": "7d45aed1e935",
-  "page": 6,
-  "private": false,
-  "problems": [
-   {
-    "field": "same_matter_as",
-    "site_says": "Money set aside for a sports complex behind the Anandnagar slum would go instead to works at the badminton hall and to building a community hall at 276 Ota, both in Ward 20C.",
-    "pdf_says": "A different matter, about drainage: ₹50 lakh is taken from laying a large-diameter line from Gangadham Chowk to Jhala Complex (गंगाधाम चौक ते झाला कॉम्प्लेक्स, ZE16B102/SD2-4882) and given to drainage lines at various places around Jhala Complex (₹25 lakh) and drainage line repairs in the Anandnagar slum area (₹25 lakh). The matter described in the record is item 605 on the same page.",
-    "correct_value": null,
-    "severity": "wrong"
+    "severity": "wrong",
+    "reader_note": "Item 606 on this agenda is about moving ₹50 lakh between drainage works in Ward 20C, not about a community hall, badminton hall or sports complex."
    }
   ]
  },
@@ -106,7 +99,7 @@
   "problems": []
  },
  "613": {
-  "mark": "5a9f157b524f",
+  "mark": "1d1e5a295b9c",
   "page": 9,
   "private": false,
   "problems": []
@@ -178,18 +171,10 @@
   "problems": []
  },
  "625": {
-  "mark": "4a75d27d9950",
+  "mark": "a879e6fffc31",
   "page": 13,
   "private": false,
-  "problems": [
-   {
-    "field": "figures",
-    "site_says": "Work starts from: 2026-05-05",
-    "pdf_says": "The sentence is garbled: 'करारनामा करून, या दिनांका (०५-०५-२०२६) काम करून घेणेस' (having made an agreement, 'this date' (05-05-2026), to have the work done). The word 'from' (पासून) is not printed, and the page does not say that this is the day work starts. The details field reads the date the same way.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "626": {
   "mark": "1934d3da7236",
@@ -475,5 +460,21 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  601,
+  602,
+  603,
+  604,
+  607,
+  608,
+  609,
+  610,
+  611,
+  612,
+  626,
+  627,
+  628,
+  629,
+  630
+ ]
 }

@@ -1,323 +1,234 @@
 {
  "166": {
-  "mark": "8b276614343c",
+  "mark": "b5342fc6edab",
   "page": 1,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "on the tripled property tax for flood-affected residents of Gokhalenagar and Janwadi",
-    "pdf_says": "The item gives only the members' letter of 06/04/2026, Standing Committee Resolution No. 43 of 09/04/2026 and the Commissioner's opinion (अभिप्राय) of 13/05/2026. It does not state the subject: no property tax, flood, Gokhalenagar or Janwadi is mentioned. The record's own details also say the subject is not printed.",
-    "correct_value": "Commissioner's reply to Standing Committee Resolution No. 43 of 9 April 2026, which was passed on a letter from members Dattatray Bahirat and Anjali Orse. The agenda does not say what the matter is about.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "167": {
-  "mark": "2d7cd1708f99",
+  "mark": "ef056d0fe553",
   "page": 1,
   "private": false,
   "problems": []
  },
  "168": {
-  "mark": "39a0e68da16d",
+  "mark": "2fa8d3697cd5",
   "page": 1,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "₹74,79,786.03",
-    "pdf_says": "The total is printed as र.रु.७४७९७८६=३, which is ₹74,79,786.30. The bid of ₹63,15,154.30 plus GST, royalty and testing charges adds up to this, and the record's own amount and figures also give .3.",
-    "correct_value": "Award the tender to contractor S B Kale (lowest of 7 bids, 25.270% below estimate) for various improvement works at Vaikunth Crematorium, at a total cost of ₹74,79,786.30, including price escalation provisions, and executing a contract agreement.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "169": {
-  "mark": "bb3853c5513a",
+  "mark": "bea9a7491dd1",
   "page": 1,
   "private": false,
   "problems": []
  },
  "170": {
-  "mark": "e78840e822e3",
+  "mark": "cccd5e0aae9d",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "Ambil Nala Colony",
-    "pdf_says": "Ambil Odha Colony (आंबिल ओढा कॉलनी)",
-    "correct_value": "Award the tender to contractor Nikhil Construction Group Private Limited (lowest of 3 bids, 3.10% below estimate) for Phase-2 reconstruction of Sane Guruji Nagar Ambil Odha Colony, Parvati Final Plot No. 29, Sadashiv Peth, at a total cost of ₹8,96,56,290.91, including price escalation provisions, and executing agreement.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "171": {
-  "mark": "2fdc9e7badb9",
+  "mark": "1feee6f58d1b",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "ward_note",
-    "site_says": "the Dhankawadi area is not in that ward today, so this is probably an old ward number",
-    "pdf_says": "The item says only \"प्रभाग क्र.३९ मधील तपकीर STD परिसर\" (Tapkir STD area in Ward No. 39). Dhankawadi is not mentioned, so the page does not support placing the work there.",
-    "correct_value": "Ward number as printed by PMC. It may be an old number, so check the place.",
-    "severity": "wrong"
-   },
-   {
-    "field": "summary",
-    "site_says": "Dharmaveer Chhatrapati Sambhaji Maharaj Playground in Tapkir STD area",
-    "pdf_says": "The Tapkir STD area and the Dharmaveer Chhatrapati Sambhaji Maharaj sports ground (तपकीर STD परिसर व धर्मवीर छत्रपती संभाजी महाराज क्रीडांगण), named as two places joined by \"and\"",
-    "correct_value": "Award the tender to contractor S and J Buildcon Pvt Ltd (lowest of 3 bids, 10.110% below estimate) for developing lawn in the Tapkir STD area and Dharmaveer Chhatrapati Sambhaji Maharaj sports ground, Ward No. 39, and completing the remaining works of the sports ground, at a total cost of ₹67,89,823.33, including price escalation provisions, and executing agreement.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "172": {
-  "mark": "14dd6b6b7fc5",
+  "mark": "f98a72698e0a",
   "page": 2,
   "private": false,
   "problems": []
  },
  "173": {
-  "mark": "33bf88e82823",
+  "mark": "427c50dd54f7",
   "page": 3,
   "private": false,
   "problems": []
  },
  "174": {
-  "mark": "be321bfd019d",
+  "mark": "2ba1ae90201c",
   "page": 3,
   "private": false,
   "problems": []
  },
  "175": {
-  "mark": "0adc4f687aa9",
+  "mark": "671ccc9d2b0e",
   "page": 3,
   "private": false,
   "problems": []
  },
  "176": {
-  "mark": "9263c0612b4f",
+  "mark": "a7c7ddb7d98d",
   "page": 4,
   "private": false,
   "problems": []
  },
  "177": {
-  "mark": "a97c61368c20",
+  "mark": "277cc7a05b5a",
   "page": 4,
   "private": false,
-  "problems": [
-   {
-    "field": "organisation",
-    "site_says": "Sumit Cateners",
-    "pdf_says": "The firm is Mit Caterers: \"तक्त्यातील क्र.१ चे मित केटरर्स, नागपूर चाळ, येरवडा, पुणे\" (No. 1 in the table, Mit Caterers, Nagpur Chawl, Yerawada, Pune).",
-    "correct_value": "Mit Caterers, Nagpur Chawl, Yerwada, Pune",
-    "severity": "wrong"
-   },
-   {
-    "field": "summary",
-    "site_says": "Sumit Cateners (Yerwada, Pune)",
-    "pdf_says": "The lowest quotation came from Mit Caterers (\"मित केटरर्स\"), Nagpur Chawl, Yerawada, Pune.",
-    "correct_value": "Approve paying the late-received bill of ₹1,69,575 submitted by lowest quotationer Mit Caterers (Yerwada, Pune) for tea/refreshment arrangements for invited guests on PMC Foundation Day, by charging it to budget head RE11A103A (Previous Bills Payment) for FY 2026-27.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "178": {
-  "mark": "54e9a7e937c4",
+  "mark": "ba23cf716c8e",
   "page": 4,
   "private": false,
   "problems": []
  },
  "179": {
-  "mark": "47c9c48b84a5",
+  "mark": "81e53a85be77",
   "page": 5,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "from 2% per month to 1% per month",
-    "pdf_says": "The page says only that a penalty of 2% is charged on the overdue bill (\"थकीत बिलावर २ % इतकी रक्कम शास्ती\") and that only 1% should be charged in future (\"थकीत बिलावर १% एवढीच\"). It does not say \"per month\".",
-    "correct_value": "Request State Government approval to reduce the penalty on overdue property tax bills, charged under Rule 41, Chapter 8 (Taxation Rules) of MMC Act 1949, from 2% to 1% of the overdue bill, and implement the revised rate.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "180": {
-  "mark": "1fe1188bf679",
+  "mark": "9f346106ee74",
   "page": 5,
   "private": false,
   "problems": []
  },
  "181": {
-  "mark": "30ef70dcc62c",
+  "mark": "8449bc6aed78",
   "page": 5,
   "private": false,
-  "problems": []
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "so that waste is no longer sorted on the highway service road",
+    "pdf_says": "The letter speaks of waste being collected (कचरा संकलन) on the road, and of collection and fallen waste no longer being visible to highway travellers; it does not mention sorting.",
+    "correct_value": "A member asks that part of the vacant PMPML bus depot land in Balewadi be given to the waste collection centre next to it, so that waste is no longer collected on the highway service road.",
+    "severity": "minor",
+    "reader_note": null
+   }
+  ]
  },
  "182": {
-  "mark": "54574429c190",
+  "mark": "a11c99d196e4",
   "page": 5,
   "private": false,
   "problems": []
  },
  "183": {
-  "mark": "3f26164ff5f5",
+  "mark": "cd40519e6829",
   "page": 6,
   "private": false,
   "problems": []
  },
  "184": {
-  "mark": "719beb2bdad1",
+  "mark": "e19bdaa6a4e2",
   "page": 6,
   "private": false,
   "problems": []
  },
  "185": {
-  "mark": "8b0703be1f6e",
+  "mark": "d4f25f8e04b9",
   "page": 7,
   "private": false,
   "problems": [
    {
-    "field": "summary",
-    "site_says": "to resolve traffic congestion and monsoon flooding",
-    "pdf_says": "The page does not mention flooding. It says there are traffic jams, accidents and large-scale inconvenience in the monsoon (\"वाहतूक कोंडी, अपघात तसेच पावसाळ्यात मोठ्या प्रमाणात गैरसोयी\").",
-    "correct_value": "Grant administrative approval and allocate budget to develop the key connecting Lohegaon-Wagholi Road in Ward 3D as a world-class road, in view of traffic congestion, accidents and serious inconvenience during the monsoon.",
-    "severity": "wrong"
+    "field": "headline",
+    "site_says": "Lohegaon-Wagholi Road to be developed as a \"world-class\" road",
+    "pdf_says": "The letter only asks that the road be developed as a \"world-class\" road (\"विकसित करण्यात यावा\") and that administrative approval be given; nothing is decided yet.",
+    "correct_value": "Proposal to develop Lohegaon-Wagholi Road as a \"world-class\" road",
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
  "186": {
-  "mark": "bc257be45b66",
+  "mark": "6a7985e0e3c2",
   "page": 7,
   "private": false,
   "problems": []
  },
  "187": {
-  "mark": "5589d8c7bd7f",
+  "mark": "ceb5635a2abf",
   "page": 8,
   "private": false,
   "problems": []
  },
  "188": {
-  "mark": "1d01f169f5a8",
+  "mark": "d9547bec6a59",
   "page": 8,
   "private": false,
-  "problems": [
-   {
-    "field": "amount_label",
-    "site_says": "budget asked for",
-    "pdf_says": "The letter does not ask for ₹50 lakh. It says a provision of 50 lakh has already become available in the 2026-27 budget (\"सन २०२६-२७ च्या अंदाजपत्रकात ५० लाख तरतूद उपलब्ध झालेली आहे\").",
-    "correct_value": "budget already available",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "189": {
-  "mark": "3cd499989101",
+  "mark": "d0bfe87f050c",
   "page": 8,
   "private": false,
   "problems": []
  },
  "190": {
-  "mark": "7747509597df",
+  "mark": "ba0e7395f975",
   "page": 9,
   "private": false,
   "problems": []
  },
  "191": {
-  "mark": "d681a6a8cc2d",
+  "mark": "c5d54ea95001",
   "page": 9,
   "private": false,
   "problems": []
  },
  "192": {
-  "mark": "ca84572ff788",
+  "mark": "20a7680a7451",
   "page": 9,
   "private": false,
-  "problems": []
+  "problems": [
+   {
+    "field": "headline",
+    "site_says": "Closed public dispensary in Lohegaon to be given to two organisations",
+    "pdf_says": "The letter only asks that the dispensary premises be made available to the two organisations (\"उपलब्ध करून द्यावी\"); nothing is decided yet.",
+    "correct_value": "Proposal to give closed public dispensary in Lohegaon to two organisations",
+    "severity": "minor",
+    "reader_note": null
+   }
+  ]
  },
  "193": {
-  "mark": "ce72b8299d75",
+  "mark": "6e6ac4687137",
   "page": 10,
   "private": false,
   "problems": []
  },
  "194": {
-  "mark": "c844e9feab68",
+  "mark": "52b894e4c8fc",
   "page": 10,
   "private": false,
   "problems": []
  },
  "195": {
-  "mark": "6ad8c5d7ceb4",
+  "mark": "b5473a6f84f9",
   "page": 11,
   "private": false,
   "problems": []
  },
  "196": {
-  "mark": "10e7f24766da",
+  "mark": "f06f2ec68127",
   "page": 11,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "works suggested by co-opted members: general development works of ₹2.5 crore each for two members, and named works in Wards 31D and 39D",
-    "pdf_says": "The table is headed only 'newly suggested works' (नविन सुचविलेली कामे) in Sandip Beldare's letter. Co-opted members (स्वीकृत सदस्य) are named only against three citywide entries: ₹250 lakh, ₹250 lakh and ₹50 lakh. The 15 works in Wards 31D and 39D, ₹200 lakh in all, are not attributed to any co-opted member.",
-    "correct_value": "Move ₹7.5 crore from modernising PMC's IT systems to newly suggested works: general development works across Pune listed under three co-opted members (₹2.5 crore each for two, ₹50 lakh for the third), and 15 named works in Wards 31D and 39D totalling ₹2 crore.",
-    "severity": "wrong"
-   },
-   {
-    "field": "wards",
-    "site_says": "39D",
-    "pdf_says": "The page does print प्रभाग क्र. ३९ (ड) for entries 7, 8, 9, 13 and 15, so the record copies it correctly. But Shastrinagar (शास्त्रीनगर) is under 31(ड) in entry 2 and under 39(ड) in entry 15, and the 39(ड) entries are mixed into one numbered list with Kothrud works in 31(ड). '39' may be a misprint for '31'; the page does not settle it.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "197": {
-  "mark": "540b7f2b83e0",
+  "mark": "a3a3462a2eba",
   "page": 13,
   "private": false,
   "problems": []
  },
  "198": {
-  "mark": "211b3b27777f",
+  "mark": "5c5f1140bd20",
   "page": 13,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "Immediately reopen all closed PMC swimming pools",
-    "pdf_says": "The page does not say \"immediately\" or \"all\". It says various PMC pools (मनपाचे विविध जलतरण तलाव) have been closed, which inconveniences children of ordinary families, and asks that these pools be started ३० जूनपर्यंत (until/by 30 June).",
-    "correct_value": "Start PMC's various closed swimming pools in Pune city again \"up to 30 June\" (३० जूनपर्यंत), run by PMC or by the old organisations. The proposal says the closure is inconveniencing children from ordinary families.",
-    "severity": "wrong"
-   },
-   {
-    "field": "summary",
-    "site_says": "by June 30th",
-    "pdf_says": "\"३० जूनपर्यंत ... सदर जलतरण तलाव सुरु करणे बाबत\" can mean keeping the pools running until 30 June or starting them by 30 June. The summary treats it as a deadline, while the record's own headline, details and figures treat it as a period (\"until 30 June\"). The page does not settle which is meant.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "199": {
-  "mark": "683c8f365439",
+  "mark": "04634c80d36e",
   "page": 13,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "to provide employment for women, needy, disabled, and elderly citizens",
-    "pdf_says": "The page says the trust provides employment to poor women and needy people (गोर गरिब महिला व गरजू लोकांना रोजगार). Separately, it says the trust works for Dalit, poor, blind, disabled and elderly citizens (दिन दलित, गोरगरीब, अंध अपंग व वृद्ध नागरिकांकरिता काम करते). It does not say that disabled or elderly citizens are given employment.",
-    "correct_value": "Give Vasundhara Charitable Trust municipal works valued under ₹3 lakh that are given out without tender. The proposal says the trust provides employment to poor women and needy people, and works for Dalit, poor, blind, disabled and elderly citizens.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "missing": []
 }

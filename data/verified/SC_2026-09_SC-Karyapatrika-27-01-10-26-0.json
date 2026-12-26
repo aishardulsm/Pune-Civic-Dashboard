@@ -12,7 +12,7 @@
   "problems": []
  },
  "1273": {
-  "mark": "413ccae9ce73",
+  "mark": "0f7eb24c0964",
   "page": 2,
   "private": false,
   "problems": []
@@ -36,7 +36,7 @@
   "problems": []
  },
  "1277": {
-  "mark": "20763b666913",
+  "mark": "7c646b09620f",
   "page": 4,
   "private": false,
   "problems": []
@@ -48,23 +48,17 @@
   "problems": []
  },
  "1279": {
-  "mark": "43c553b30675",
+  "mark": "737d8fae1c41",
   "page": 5,
   "private": false,
   "problems": [
    {
     "field": "headline",
     "site_says": "Ratnamala Satav's proposal to the electrical department",
-    "pdf_says": "The page mentions only a letter (पत्र) by Ratnamala Satav dated 23/07/2026, on which the Standing Committee passed resolution no. 555. It does not say the letter was a proposal to the electrical department. The word 'विद्युत' (electrical) appears only in the reference number of the Commissioner's reply (मआ/विद्युत/६२९).",
-    "correct_value": "Commissioner's reply to Standing Committee resolution on Ratnamala Satav's letter",
-    "severity": "wrong"
-   },
-   {
-    "field": "topic",
-    "site_says": "Street lighting",
-    "pdf_says": "The page does not mention street lighting or state the subject of the letter. The only hint is 'विद्युत' (electrical) in the reply's reference number, which could concern any electrical matter.",
-    "correct_value": null,
-    "severity": "unclear"
+    "pdf_says": "The item mentions only Ratnamala Satav's letter (पत्र) of 23/07/2026, on which the Standing Committee passed resolution no. 555. It does not say the letter was a proposal to the electrical department. The word विद्युत appears only in the reference number of the Commissioner's reply (मआ/विद्युत/६२९).",
+    "correct_value": "Commissioner's reply to committee resolution on Ratnamala Satav's letter",
+    "severity": "wrong",
+    "reader_note": "The agenda does not say the corporator made a proposal to the electrical department; that department appears only in the reference number of the Commissioner's reply."
    }
   ]
  },
@@ -75,7 +69,7 @@
   "problems": []
  },
  "1281": {
-  "mark": "3dc58dab4594",
+  "mark": "e7ca831fc647",
   "page": 5,
   "private": false,
   "problems": []
@@ -99,7 +93,7 @@
   "problems": []
  },
  "1285": {
-  "mark": "acfb552ba811",
+  "mark": "ce663e4fe8ea",
   "page": 6,
   "private": false,
   "problems": []
@@ -129,24 +123,16 @@
   "problems": []
  },
  "1290": {
-  "mark": "8ab29821bdcb",
+  "mark": "08d862dda31e",
   "page": 8,
   "private": false,
   "problems": []
  },
  "1291": {
-  "mark": "3ea5bc7bfe32",
+  "mark": "6229137407d7",
   "page": 8,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "90% above the municipal minimum",
-    "pdf_says": "90% above the amount set by PMC (मनपा निर्धारित रक्कम रुपये ५४,७५०/-); the page does not call it a minimum",
-    "correct_value": "The committee is asked to let a private firm run the parking lot at Rajarshi Shahu Maharaj Udyan in Somwar Peth for three years. Four bids came in; the firm offers a yearly fee 90% above the amount set by PMC.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "1292": {
   "mark": "f4098e0c1454",
@@ -215,7 +201,7 @@
   "problems": []
  },
  "1303": {
-  "mark": "87729243a588",
+  "mark": "86c3ad1e46d7",
   "page": 11,
   "private": false,
   "problems": []
@@ -232,5 +218,33 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  1271,
+  1272,
+  1274,
+  1275,
+  1276,
+  1278,
+  1280,
+  1282,
+  1283,
+  1284,
+  1286,
+  1287,
+  1288,
+  1289,
+  1292,
+  1293,
+  1294,
+  1295,
+  1296,
+  1297,
+  1298,
+  1299,
+  1300,
+  1301,
+  1302,
+  1304,
+  1305
+ ]
 }

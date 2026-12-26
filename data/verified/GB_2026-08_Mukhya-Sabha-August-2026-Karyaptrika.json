@@ -20,23 +20,17 @@
   ]
  },
  "139": {
-  "mark": "583eb6ef92e2",
+  "mark": "0c0de2b53c1f",
   "page": 3,
   "private": false,
   "problems": [
    {
     "field": "details",
     "site_says": "was suddenly pulled down one night",
-    "pdf_says": "The shop suddenly fell down one night (अचानक एका रात्रीत दुकान पडल्याने). The page says it collapsed and does not say that anyone pulled it down.",
-    "correct_value": "The properties are city survey numbers 1226 and 1227, to be acquired under Section 77 of the Maharashtra Municipal Corporations Act. The owners expect much more than the calculated compensation. The proposal therefore says the payable amount should be fixed close to either the average of the higher-value registered sales of the last three years in the area or the ready reckoner rate, as a one-time exception. PMC took preliminary possession on 3 July 2026. Before payment, the legal department would check ownership and a transfer deed would be registered in PMC's favour. The money would come from the building construction department's budget, and the site would be handed to that department for development. An amendment by two members says a family's hair-cutting shop had run there for three generations and suddenly collapsed one night. It asks for payments to three family members because their livelihood is affected. The Standing Committee has recommended the proposal to the General Body.",
-    "severity": "wrong"
-   },
-   {
-    "field": "details",
-    "site_says": "close to the higher-value registered sales of the last three years in the area or the ready reckoner average",
-    "pdf_says": "The average is that of the registered sale deeds, and the ready reckoner figure is a rate (शीघ्रसिध्दगणक दर व नोंदणीकृत खरेदी खतांच्या आधारे येणारी सरासरी रक्कम).",
-    "correct_value": "The properties are city survey numbers 1226 and 1227, to be acquired under Section 77 of the Maharashtra Municipal Corporations Act. The owners expect much more than the calculated compensation. The proposal therefore says the payable amount should be fixed close to either the average of the higher-value registered sales of the last three years in the area or the ready reckoner rate, as a one-time exception. PMC took preliminary possession on 3 July 2026. Before payment, the legal department would check ownership and a transfer deed would be registered in PMC's favour. The money would come from the building construction department's budget, and the site would be handed to that department for development. An amendment by two members says a family's hair-cutting shop had run there for three generations and suddenly collapsed one night. It asks for payments to three family members because their livelihood is affected. The Standing Committee has recommended the proposal to the General Body.",
-    "severity": "minor"
+    "pdf_says": "The shop suddenly fell down (collapsed) in one night: \"अचानक एका रात्रीत दुकान पडल्याने\". The word is \"पडल्याने\" (fell), not \"पाडल्याने\" (was pulled down). The page does not say that anyone demolished it.",
+    "correct_value": "The properties are city survey numbers 1226 and 1227, to be acquired under Section 77 of the Maharashtra Municipal Corporations Act. The owners expect much more than the calculated compensation. The proposal therefore says the payable amount should be fixed close to the higher-value registered sales of the last three years in the area or the ready reckoner average, as a one-time exception. PMC took preliminary possession on 3 July 2026. Before payment, the legal department would check ownership and a transfer deed would be registered in PMC's favour. The money would come from the building construction department's budget, and the site would be handed to that department for development. An amendment by two members says a family's hair-cutting shop had run there for three generations and suddenly collapsed one night. It asks for payments to three family members because their livelihood is affected. The Standing Committee has recommended the proposal to the General Body.",
+    "severity": "wrong",
+    "reader_note": "The agenda says the family's shop suddenly fell down one night; it does not say that anyone pulled it down."
    }
   ]
  },
@@ -47,7 +41,7 @@
   "problems": []
  },
  "141": {
-  "mark": "6785b8d054fa",
+  "mark": "f272e761c9ca",
   "page": 5,
   "private": false,
   "problems": []
@@ -65,7 +59,7 @@
   "problems": []
  },
  "144": {
-  "mark": "3a76b21fa86d",
+  "mark": "5ac5588307d8",
   "page": 7,
   "private": false,
   "problems": []
@@ -101,7 +95,7 @@
   "problems": []
  },
  "150": {
-  "mark": "cedc851a79c6",
+  "mark": "90643a1219d8",
   "page": 11,
   "private": false,
   "problems": []
@@ -125,7 +119,7 @@
   "problems": []
  },
  "154": {
-  "mark": "8b5120d46755",
+  "mark": "ca58c002f649",
   "page": 13,
   "private": false,
   "problems": []
@@ -137,7 +131,7 @@
   "problems": []
  },
  "156": {
-  "mark": "b7e29c1c1262",
+  "mark": "b79c320cc1dc",
   "page": 14,
   "private": false,
   "problems": []
@@ -161,7 +155,7 @@
   "problems": []
  },
  "160": {
-  "mark": "5138794d1b07",
+  "mark": "b30f8f7bbfa1",
   "page": 16,
   "private": false,
   "problems": []
@@ -208,5 +202,27 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  137,
+  138,
+  140,
+  142,
+  143,
+  145,
+  146,
+  147,
+  148,
+  149,
+  151,
+  152,
+  153,
+  155,
+  157,
+  158,
+  159,
+  161,
+  162,
+  163,
+  164
+ ]
 }

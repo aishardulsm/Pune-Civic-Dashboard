@@ -1,6 +1,6 @@
 {
  "593": {
-  "mark": "9a3402b6c492",
+  "mark": "74eadc4d6043",
   "page": 1,
   "private": false,
   "problems": []
@@ -12,7 +12,7 @@
   "problems": []
  },
  "595": {
-  "mark": "89f87704dbdc",
+  "mark": "580b0400a48f",
   "page": 2,
   "private": false,
   "problems": []
@@ -36,7 +36,7 @@
   "problems": []
  },
  "599": {
-  "mark": "558a516ff379",
+  "mark": "536dc424f17b",
   "page": 5,
   "private": false,
   "problems": []
@@ -78,7 +78,7 @@
   "problems": []
  },
  "606": {
-  "mark": "d732d153ec4e",
+  "mark": "82010d6ef54a",
   "page": 9,
   "private": false,
   "problems": []
@@ -102,10 +102,19 @@
   "problems": []
  },
  "610": {
-  "mark": "0f70a1285206",
+  "mark": "11d7a07c2355",
   "page": 12,
   "private": false,
-  "problems": []
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "an MPG reservation",
+    "pdf_says": "The Yewalewadi entry prints the reservation two ways: \"एमपीजी आरक्षण\" (MPG) in the survey number column and \"एमजीपी\" (MGP) in the reservation type column.",
+    "correct_value": null,
+    "severity": "minor",
+    "reader_note": null
+   }
+  ]
  },
  "611": {
   "mark": "08ccd2ea4da1",
@@ -150,24 +159,16 @@
   "problems": []
  },
  "618": {
-  "mark": "0825a74374d0",
+  "mark": "2a00da08e522",
   "page": 15,
   "private": false,
   "problems": []
  },
  "619": {
-  "mark": "2037d5631900",
+  "mark": "967dd5311875",
   "page": 16,
   "private": false,
-  "problems": [
-   {
-    "field": "proposed_by",
-    "site_says": "Amar Awale",
-    "pdf_says": "The item prints 'मा.अमर आवळे' (Amar Awale). Item 618, on the previous page, has the same other proposers and the same date (30/7/2026) but prints 'मा.महेश आवळे' (Mahesh Awale), who is the sitting member for 27A. No Amar Awale is in the member list, so the name in item 619 may be a misprint in the agenda.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "620": {
   "mark": "1bb76871510f",
@@ -194,7 +195,7 @@
   "problems": []
  },
  "624": {
-  "mark": "e8638e3ae159",
+  "mark": "c7b2703a39d0",
   "page": 17,
   "private": false,
   "problems": []
@@ -224,7 +225,7 @@
   "problems": []
  },
  "629": {
-  "mark": "f711c09b649d",
+  "mark": "677791523402",
   "page": 19,
   "private": false,
   "problems": []
@@ -236,7 +237,7 @@
   "problems": []
  },
  "631": {
-  "mark": "1d5e4f99b472",
+  "mark": "03c7a8117ea9",
   "page": 20,
   "private": false,
   "problems": []
@@ -248,7 +249,7 @@
   "problems": []
  },
  "633": {
-  "mark": "b11df5488882",
+  "mark": "d81a01b6de71",
   "page": 21,
   "private": false,
   "problems": []
@@ -320,7 +321,7 @@
   "problems": []
  },
  "645": {
-  "mark": "1f9e3b0555c8",
+  "mark": "9bfdc767ccd7",
   "page": 26,
   "private": false,
   "problems": []
@@ -381,5 +382,44 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  594,
+  596,
+  597,
+  598,
+  600,
+  601,
+  602,
+  603,
+  604,
+  605,
+  607,
+  608,
+  609,
+  611,
+  612,
+  613,
+  614,
+  615,
+  616,
+  617,
+  620,
+  621,
+  622,
+  623,
+  625,
+  626,
+  627,
+  628,
+  630,
+  632,
+  641,
+  642,
+  643,
+  644,
+  646,
+  647,
+  648,
+  649
+ ]
 }

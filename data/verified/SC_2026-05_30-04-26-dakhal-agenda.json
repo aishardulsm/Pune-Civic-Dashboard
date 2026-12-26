@@ -1,202 +1,102 @@
 {
  "117": {
-  "mark": "9268a2edf05a",
+  "mark": "26d650343eec",
   "page": 1,
   "private": false,
-  "problems": [
-   {
-    "field": "amount_rupees",
-    "site_says": "15120000.0",
-    "pdf_says": "The total is ₹1,51,19,604.22 (एकूण र.रु.१,५१,१९,६०४=२२). The record gives a rounded figure without saying that it is rounded.",
-    "correct_value": "15119604.22",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "118": {
-  "mark": "0d61c4ba289b",
+  "mark": "b677cb51ade8",
   "page": 1,
   "private": false,
   "problems": []
  },
  "119": {
-  "mark": "bb5b8a0c7b61",
+  "mark": "5e0830aec63c",
   "page": 1,
   "private": false,
   "problems": []
  },
  "120": {
-  "mark": "a46b81a3a4a5",
+  "mark": "07d5c2b6d84a",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "installing it at Shardewadi",
-    "pdf_says": "The place is Shindewadi (शिंदेवाडी येथे प्लान्ट बसविण्याबाबत).",
-    "correct_value": "Consider the Municipal Commissioner's opinion regarding installing a plant at Shindewadi, under the work of purchasing two new batch mix plants of 160 TPH capacity on PMC land.",
-    "severity": "wrong"
-   },
-   {
-    "field": "summary",
-    "site_says": "a new 160 TPH capacity 2-batch mix plant",
-    "pdf_says": "Two batch mix plants of 160 TPH capacity (१६० TPH क्षमतेचे २ बॅच मिक्स प्लान्ट), not one \"2-batch\" plant.",
-    "correct_value": "Consider the Municipal Commissioner's opinion regarding installing a plant at Shindewadi, under the work of purchasing two new batch mix plants of 160 TPH capacity on PMC land.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "121": {
-  "mark": "88e268e2bbba",
+  "mark": "679f6693dea2",
   "page": 2,
   "private": false,
   "problems": []
  },
  "122": {
-  "mark": "c5429b287c81",
+  "mark": "2317c8475e7b",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "Hasoba Mandir to Kesianand Road",
-    "pdf_says": "Mhasoba Mandir to Kesnand road (म्हसोबा मंदिर ते केसनंद रस्ता). Both place names are garbled in the summary.",
-    "correct_value": "Recommend that the General Body agree under Section 72(b) of the MMC Act 1949 to accept a financial liability of ₹9.67 crore for developing the road from Lexicon School to Mhasoba Mandir to Kesnand Road in Wagholi.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "123": {
-  "mark": "aefbcba739e1",
+  "mark": "f8c792c6e74d",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "establishing a nursery project",
-    "pdf_says": "A sports nursery project (क्रीडा नर्सरी प्रकल्प). Without \"sports\", a reader would take it for a plant nursery or a nursery school.",
-    "correct_value": "Recommend that the General Body agree under Section 72(b) of the MMC Act 1949 to accept a future budget provision and financial liability of up to ₹11.61 crore for establishing a sports nursery project (civil and electrical works) on the reserved land for playground (PG-87) at S.No. 136/6 and 137/4, Magarpatta Road, Hadapsar.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "124": {
-  "mark": "70cc8e4aca01",
+  "mark": "fdddb262eea6",
   "page": 2,
   "private": false,
   "problems": []
  },
  "125": {
-  "mark": "f33f942966d4",
+  "mark": "81b3d8b68815",
   "page": 3,
   "private": false,
   "problems": []
  },
  "126": {
-  "mark": "2ff1a26aa8ed",
+  "mark": "313b7979aaeb",
   "page": 3,
   "private": false,
   "problems": []
  },
  "127": {
-  "mark": "9a2815adef0d",
+  "mark": "04952e11f23b",
   "page": 3,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "Immediately initiate land acquisition proceedings for the remaining land required for the 24m DP road widening",
-    "pdf_says": "The page speaks of land acquisition for a 24 m development plan road (२४ मी. विकास योजना रस्त्यासाठी भूसंपादन), already under way, and asks that the remaining land be acquired. It does not mention widening, and it asks for speed (लवकरात लवकर) only for the compensation.",
-    "correct_value": "Acquire the remaining land required for the 24m DP road from Vishrantwadi to the Dhanori Lohegaon border, and pay compensation as early as possible to the land owners whose land has already been acquired.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "128": {
-  "mark": "3e63ede8dca7",
+  "mark": "affa381cbe66",
   "page": 3,
   "private": false,
   "problems": []
  },
  "129": {
-  "mark": "0e79f886f829",
+  "mark": "77ec26260f58",
   "page": 4,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "Chauhannagar Ota Section",
-    "pdf_says": "The page has चव्हाणनगर ओटा विभाग, i.e. Chavannagar, as the record's own headline and places spell it.",
-    "correct_value": "Establish a policy and restart the transfer process of residential tenements and commercial units in Sambhajinagar and Chavannagar Ota Section (rehabilitated years ago under the PMC's slum department, ग.व.नी) to new buyers by charging appropriate transfer fees and executing new lease agreements.",
-    "severity": "minor"
-   },
-   {
-    "field": "summary",
-    "site_says": "under GWM/slum rehabilitation",
-    "pdf_says": "The page says the resettlement was done under the ग.व.नी department (ग.व.नी खात्या अंतर्गत). The abbreviation 'GWM' does not appear on the page.",
-    "correct_value": "Establish a policy and restart the transfer process of residential tenements and commercial units in Sambhajinagar and Chavannagar Ota Section (rehabilitated years ago under the PMC's slum department, ग.व.नी) to new buyers by charging appropriate transfer fees and executing new lease agreements.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "130": {
-  "mark": "7f5e8bb55f20",
+  "mark": "d1dc7d9092f6",
   "page": 4,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "Uruli",
-    "pdf_says": "The village is Undri (उंड्री), listed with Pisoli: 'उंड्री व पिसोळी'. Uruli is a different village and is not mentioned.",
-    "correct_value": "Assess property tax of properties in newly merged villages of Ward 41 (Holkarwadi, Handewadi, Autadewadi, Wadachiwadi, Undri, and Pisoli) based on their individual ready reckoner rates rather than using adjacent municipal area ready reckoner rates, and seek General Body approval.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "131": {
-  "mark": "e32f81f978c0",
+  "mark": "073a2896a125",
   "page": 5,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "Uruli",
-    "pdf_says": "The village is Undri (उंड्री), listed with Pisoli: 'उंड्री व पिसोळी'. Uruli is a different village and is not mentioned.",
-    "correct_value": "Initiate a permanent piped water supply, on the lines of the 24x7 water supply scheme in the old PMC limits, for the newly merged villages of Ward 41 (Holkarwadi, Handewadi, Autadewadi, Wadachiwadi, Undri, and Pisoli) to relieve residents from water scarcity and tanker reliance.",
-    "severity": "wrong"
-   },
-   {
-    "field": "summary",
-    "site_says": "under the 24x7 Water Supply Project",
-    "pdf_says": "The letter asks for a permanent solution like the 24x7 scheme running in the old PMC limits (२४x७ पाणीपुरवठा योजनेप्रमाणे), not for work under that scheme.",
-    "correct_value": "Initiate a permanent piped water supply, on the lines of the 24x7 water supply scheme in the old PMC limits, for the newly merged villages of Ward 41 (Holkarwadi, Handewadi, Autadewadi, Wadachiwadi, Undri, and Pisoli) to relieve residents from water scarcity and tanker reliance.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "132": {
-  "mark": "443656f9786d",
+  "mark": "04576e067c8b",
   "page": 5,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "in the newly merged 23 villages",
-    "pdf_says": "The letter covers the merged villages generally, 11 plus 23, and asks for new zones for all 34 merged villages (समाविष्ट ३४ गावासाठी). Only point 2, a lower tax percentage until amenities are in place, is limited to the 23 newer villages.",
-    "correct_value": "Formulate a relaxed property tax policy for properties registered under 'Namuna No. 8' in the 34 merged villages (11 and later 23), including 20% to 100% gradual tax billing over five years starting from FY 2023-24, a lower tax percentage for the 23 newer villages until amenities are in place, 25-30% area deductions from Built-Up to Carpet area, and establishing separate new zones for the merged villages instead of using adjacent old municipal zone rates.",
-    "severity": "wrong"
-   },
-   {
-    "field": "summary",
-    "site_says": "'Namanu No. 8'",
-    "pdf_says": "The page has नमुना नं ८, i.e. Namuna (Form) No. 8.",
-    "correct_value": "Formulate a relaxed property tax policy for properties registered under 'Namuna No. 8' in the 34 merged villages (11 and later 23), including 20% to 100% gradual tax billing over five years starting from FY 2023-24, a lower tax percentage for the 23 newer villages until amenities are in place, 25-30% area deductions from Built-Up to Carpet area, and establishing separate new zones for the merged villages instead of using adjacent old municipal zone rates.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "133": {
-  "mark": "afbcad3c3afb",
+  "mark": "feaacb969754",
   "page": 6,
   "private": false,
   "problems": []

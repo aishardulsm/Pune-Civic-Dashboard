@@ -1,96 +1,72 @@
 {
  "1": {
-  "mark": "7397187ecb3d",
+  "mark": "a0435008d756",
   "page": 1,
   "private": false,
   "problems": []
  },
  "2": {
-  "mark": "246803df751c",
+  "mark": "09d501e160bf",
   "page": 1,
   "private": false,
   "problems": []
  },
  "3": {
-  "mark": "7070773290a1",
+  "mark": "c5ba474bf609",
   "page": 1,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "signed by Deputy Commissioner Zone 4",
-    "pdf_says": "Contracts and related information for works under the Deputy Commissioner, Zone 4 (उप आयुक्त, परिमंडळ विभाग क्र.४ यांच्या अंतर्गत असणाऱ्या कामांच्या); the page does not say who signed them",
-    "correct_value": "Report: details of contracts and related information for works under the Deputy Commissioner, Zone 4, under Section 73(d) of MMC Act.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "4": {
-  "mark": "f3385ceb297f",
+  "mark": "4fb6c66eb715",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "signed by Deputy Commissioner Zone 4",
-    "pdf_says": "Contracts and related information for works under the Deputy Commissioner, Zone 4 (उप आयुक्त, परिमंडळ विभाग क्र.४ यांच्या अंतर्गत असणाऱ्या कामांच्या); the page does not say who signed them",
-    "correct_value": "Report: details of contracts and related information for works under the Deputy Commissioner, Zone 4, under Section 73(d) of MMC Act.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "5": {
-  "mark": "4f6d1db65d57",
+  "mark": "150ff4e45b3f",
   "page": 2,
   "private": false,
   "problems": []
  },
  "6": {
-  "mark": "fadf0a62003b",
+  "mark": "861e574adabc",
   "page": 2,
   "private": false,
   "problems": []
  },
  "7": {
-  "mark": "babd7898b77e",
+  "mark": "fb5d009d4d93",
   "page": 2,
   "private": false,
   "problems": []
  },
  "8": {
-  "mark": "7f623593c548",
+  "mark": "6ae72fcb876d",
   "page": 2,
   "private": false,
   "problems": []
  },
  "9": {
-  "mark": "1b99032b94df",
+  "mark": "7c7420ae1c6c",
   "page": 3,
   "private": false,
   "problems": []
  },
  "10": {
-  "mark": "de8531a24095",
+  "mark": "db9107ec8341",
   "page": 3,
   "private": false,
   "problems": []
  },
  "11": {
-  "mark": "f4049066b3b1",
+  "mark": "95327c0ce480",
   "page": 3,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "road concretization",
-    "pdf_says": "Only concreting (काँक्रीटीकरण करणे) at PMC Colony No. 6; no road is mentioned",
-    "correct_value": "Down-take pipe repairs, concreting, debris removal, and other allied works at PMC Colony No. 6 in Lokshahir Annabhau Sathe Nagar, Bhavani Peth.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "12": {
-  "mark": "9598fdf7ae3d",
+  "mark": "1a167ae96b23",
   "page": 4,
   "private": false,
   "problems": []

@@ -1,207 +1,177 @@
 {
  "60": {
-  "mark": "60247f7a794d",
+  "mark": "f9000a45d8e9",
   "page": 1,
   "private": false,
   "problems": []
  },
  "61": {
-  "mark": "adecf04205db",
+  "mark": "04a889ea332e",
   "page": 1,
   "private": false,
   "problems": []
  },
  "62": {
-  "mark": "fd17769c5b3f",
+  "mark": "6d2324aebcb8",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "Lease municipal buildings to the Postal Department",
-    "pdf_says": "The letter asks that rent for all post office premises located in PMC-owned buildings (इमारतींमधील पोस्ट ऑफिस ... च्या सर्व जागांचे भाडे) be charged at a concessional 0.5% rate, and that the leases be renewed at that rate. It does not propose leasing whole buildings.",
-    "correct_value": "Charge the Postal Department a concessional rate of 0.5% for post office premises in city-owned buildings and renew the lease agreements at the same rate.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "63": {
-  "mark": "7eb6740653f0",
+  "mark": "904f30582d05",
   "page": 2,
   "private": false,
   "problems": []
  },
  "64": {
-  "mark": "95c63dd68500",
+  "mark": "40fa6c4cdbae",
   "page": 2,
   "private": false,
   "problems": []
  },
  "65": {
-  "mark": "86f3e8e7accf",
+  "mark": "59fc59b1e260",
   "page": 3,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "for development works across the city",
-    "pdf_says": "The item says only 'for various development works' (विविध विकासकामांसाठी). It names no area and does not say the works are across the city.",
-    "correct_value": "Move ₹31.25 crore between budget heads for various development works. The agenda gives no list of works or places.",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "66": {
-  "mark": "2add737f0637",
+  "mark": "4700f0b849f5",
   "page": 3,
   "private": false,
   "problems": []
  },
  "67": {
-  "mark": "194e476c586e",
+  "mark": "3132e9ad3dbb",
   "page": 3,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "garden lighting improvements",
-    "pdf_says": "Electrical improvements in gardens (गार्डनमध्ये विद्युत सुधारणा करणे); lighting is not specifically mentioned.",
-    "correct_value": "Move ₹10 lakh in Ward 34C from electrical improvements in gardens to high-mast pole installation.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "68": {
-  "mark": "b597c4cadfbd",
+  "mark": "20a6b667acba",
   "page": 4,
   "private": false,
   "problems": []
  },
  "69": {
-  "mark": "cc85b19c6992",
+  "mark": "d95647440536",
   "page": 4,
   "private": false,
   "problems": []
  },
  "70": {
-  "mark": "6827a81b206a",
+  "mark": "57ded7989eb6",
   "page": 4,
   "private": false,
   "problems": []
  },
  "71": {
-  "mark": "0f0bccf49d51",
+  "mark": "08c2fae5d87a",
   "page": 4,
   "private": false,
   "problems": []
  },
  "72": {
-  "mark": "c177fe12a618",
+  "mark": "52c9a173775e",
   "page": 4,
   "private": false,
   "problems": []
  },
  "73": {
-  "mark": "3227de7f649f",
+  "mark": "bcba0dc29159",
   "page": 5,
   "private": false,
   "problems": []
  },
  "74": {
-  "mark": "433a66d1d3d8",
+  "mark": "02fa20875913",
   "page": 6,
   "private": false,
   "problems": [
    {
-    "field": "amount_rupees",
-    "site_says": "4045350000.0",
-    "pdf_says": "The total recoverable amount is Rs 404,53,53,596 (एकूण वसूलपात्र र.रु. ४०४,५३,५३,५९६/-). The record's figure is rounded down by Rs 3,596 without saying so.",
-    "correct_value": "4045353596.0",
-    "severity": "minor"
-   },
-   {
-    "field": "amount_label",
-    "site_says": "unpaid dues",
-    "pdf_says": "The page calls the sum the total recoverable amount (एकूण वसूलपात्र) and asks how much of it had actually been recovered by the end of February 2026. It does not say that the whole sum is still unpaid.",
-    "correct_value": "recoverable dues",
-    "severity": "minor"
+    "field": "summary",
+    "site_says": "₹404.53 crore",
+    "pdf_says": "The total is ₹404,53,53,596, which rounds to ₹404.54 crore; the summary cuts the figure off instead of rounding it.",
+    "correct_value": "The chief auditor tells the committee that the licence and sky-sign department has not said how much it has collected of ₹404.54 crore recoverable for advertising hoardings, up to the end of February 2026.",
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
  "75": {
-  "mark": "4fefccb34ad0",
+  "mark": "08438d4c8c9d",
   "page": 6,
   "private": false,
   "problems": []
  },
  "76": {
-  "mark": "7db427ee5e20",
+  "mark": "685ae9068187",
   "page": 6,
   "private": false,
   "problems": []
  },
  "77": {
-  "mark": "b84e64c7a865",
+  "mark": "1f8967f512ff",
   "page": 7,
   "private": false,
   "problems": []
  },
  "78": {
-  "mark": "043360fd75f5",
+  "mark": "ed0d6b4ceb06",
   "page": 7,
   "private": false,
   "problems": []
  },
  "79": {
-  "mark": "551722454b9c",
+  "mark": "958b5f07cc9b",
   "page": 7,
   "private": false,
   "problems": []
  },
  "80": {
-  "mark": "c189555e5f27",
+  "mark": "ad7797ced758",
   "page": 7,
   "private": false,
   "problems": []
  },
  "81": {
-  "mark": "0bf2b3d558df",
+  "mark": "d59faf056977",
   "page": 7,
   "private": false,
   "problems": []
  },
  "82": {
-  "mark": "9752c69650a4",
+  "mark": "47fc42abdc03",
   "page": 7,
   "private": false,
   "problems": []
  },
  "83": {
-  "mark": "9a6ae83bf293",
+  "mark": "bf1721dc7d4a",
   "page": 7,
   "private": false,
   "problems": []
  },
  "84": {
-  "mark": "a9f9586812d4",
+  "mark": "37ea441b6495",
   "page": 8,
   "private": false,
   "problems": []
  },
  "85": {
-  "mark": "caa145bde986",
+  "mark": "6937f251fc93",
   "page": 8,
   "private": false,
   "problems": []
  },
  "86": {
-  "mark": "8ce5553d55fa",
+  "mark": "e2806c1832d8",
   "page": 8,
   "private": false,
   "problems": []
  },
  "87": {
-  "mark": "4ad13a5a3ad1",
+  "mark": "d86299ff8197",
   "page": 8,
   "private": false,
   "problems": []

@@ -30,16 +30,25 @@
   "problems": []
  },
  "421": {
-  "mark": "c1827c39ad2a",
+  "mark": "3fce34321449",
   "page": 3,
   "private": false,
   "problems": []
  },
  "422": {
-  "mark": "de03868e281f",
+  "mark": "ae198fde9768",
   "page": 4,
   "private": false,
-  "problems": []
+  "problems": [
+   {
+    "field": "figures",
+    "site_says": "Rate compared with estimate: 9.95% below",
+    "pdf_says": "The page says the work was done at the firm's tender rate, 'म्हणजेच ९.९५% कमी दराने' (that is, at a 9.95% lower rate). It does not say what the rate is lower than, and no estimate is mentioned.",
+    "correct_value": "Tender rate: 9.95% below (the agenda does not say below what)",
+    "severity": "minor",
+    "reader_note": null
+   }
+  ]
  },
  "423": {
   "mark": "c3f75fe3c4e0",
@@ -48,7 +57,7 @@
   "problems": []
  },
  "424": {
-  "mark": "2de651317592",
+  "mark": "cf5a2d0ffec2",
   "page": 5,
   "private": false,
   "problems": []
@@ -72,7 +81,7 @@
   "problems": []
  },
  "428": {
-  "mark": "83b273d1c485",
+  "mark": "e3db53ba75eb",
   "page": 7,
   "private": false,
   "problems": []
@@ -102,7 +111,7 @@
   "problems": []
  },
  "433": {
-  "mark": "b2c289df2c11",
+  "mark": "acefa9390ff2",
   "page": 9,
   "private": false,
   "problems": []
@@ -150,19 +159,19 @@
   "problems": []
  },
  "441": {
-  "mark": "d45b59510893",
+  "mark": "773762995b3f",
   "page": 13,
   "private": false,
   "problems": []
  },
  "442": {
-  "mark": "aa6b2c6d5f4d",
+  "mark": "bd871644a803",
   "page": 14,
   "private": false,
   "problems": []
  },
  "443": {
-  "mark": "9c8826b6fb29",
+  "mark": "4b516c136352",
   "page": 15,
   "private": false,
   "problems": []
@@ -240,18 +249,10 @@
   "problems": []
  },
  "456": {
-  "mark": "204f8fdaa2c1",
+  "mark": "879c0cc3f688",
   "page": 22,
   "private": false,
-  "problems": [
-   {
-    "field": "lines",
-    "site_says": "Repairing the electric and gas cremation system and exhaust system at Dhankawadi crematorium",
-    "pdf_says": "The page prints \"विद्युत गॅस वाहिनी व एक्झॉस्ट प्रणाली दुरूस्ती\", literally repair of the electric/gas line (वाहिनी) and exhaust system. \"Cremation system\" assumes a misprint for दाहिनी, which the page does not say.",
-    "correct_value": "{\"direction\": \"from\", \"work\": \"Repairing the electric and gas line and exhaust system at Dhankawadi crematorium, and development and repair works on its premises\", \"ward\": \"37C\", \"amount_rupees\": 1000000.0, \"budget_code\": \"CE20C352/SB5-2835\"}",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "457": {
   "mark": "e29eaf945474",
@@ -266,7 +267,7 @@
   "problems": []
  },
  "459": {
-  "mark": "2b722ae95ac3",
+  "mark": "d711d0dd2a73",
   "page": 27,
   "private": false,
   "problems": []
@@ -320,7 +321,7 @@
   "problems": []
  },
  "468": {
-  "mark": "ef58b9518faa",
+  "mark": "875b6bb44141",
   "page": 33,
   "private": false,
   "problems": []
@@ -344,7 +345,7 @@
   "problems": []
  },
  "472": {
-  "mark": "f2577046784f",
+  "mark": "e6bcfbb5e51e",
   "page": 35,
   "private": false,
   "problems": []
@@ -386,7 +387,7 @@
   "problems": []
  },
  "479": {
-  "mark": "0023fee08430",
+  "mark": "7d7f34424785",
   "page": 38,
   "private": false,
   "problems": []
@@ -410,7 +411,7 @@
   "problems": []
  },
  "483": {
-  "mark": "d9f0ccc6bd9f",
+  "mark": "2d170c06813f",
   "page": 40,
   "private": false,
   "problems": []
@@ -446,24 +447,34 @@
   "problems": []
  },
  "489": {
-  "mark": "196d67ccddab",
+  "mark": "1abb54cb2643",
   "page": 42,
   "private": false,
   "problems": [
    {
     "field": "lines",
     "site_says": "'revals' (as printed)",
-    "pdf_says": "The printed word is रेवलर्स, which reads 'revalars', not 'revals'",
-    "correct_value": "{\"direction\": \"from\", \"work\": \"Installing speed breakers and 'revalars' (as printed), painting stripes and putting up traffic improvement boards in Ambegaon Gaothan\", \"ward\": \"38D\", \"amount_rupees\": 500000.0, \"budget_code\": \"CE20B102/ST2-1819\"}",
-    "severity": "minor"
+    "pdf_says": "The printed word is 'रेवलर्स', which reads 'revlars', not 'revals'.",
+    "correct_value": "{\"direction\": \"from\", \"work\": \"Installing speed breakers and 'revlars' (as printed), painting stripes and putting up traffic improvement boards in Ambegaon Gaothan\", \"ward\": \"38D\", \"amount_rupees\": 500000.0, \"budget_code\": \"CE20B102/ST2-1819\"}",
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
  "490": {
-  "mark": "a57d732bd6c8",
+  "mark": "aac28d630469",
   "page": 43,
   "private": false,
-  "problems": []
+  "problems": [
+   {
+    "field": "headline",
+    "site_says": "three housing societies",
+    "pdf_says": "The table names four societies: Nirman Aura (निर्माण औरा सोसायटी), Vishwa Vihar (विश्व विहार सोसायटी), Balaji Housing Society (बालाजी गृहरचना संस्था मर्यादित) and Meriton (मेरीटॉन सोसायटी). There are three budget rows, but the third covers two societies.",
+    "correct_value": "Developing amenity spaces near four housing societies in Ward 38D",
+    "severity": "wrong",
+    "reader_note": "The agenda names four housing societies, not three; Balaji and Meriton share one of the three budget rows."
+   }
+  ]
  },
  "491": {
   "mark": "7816cc911c50",
@@ -472,18 +483,10 @@
   "problems": []
  },
  "492": {
-  "mark": "4e5da2714f69",
+  "mark": "5a9e9ffb5204",
   "page": 44,
   "private": false,
-  "problems": [
-   {
-    "field": "proposed_by",
-    "site_says": "Ujwala Jangle, Rohini Chimate",
-    "pdf_says": "The proposal comes from the Municipal Commissioner's letter No. मआ/माध्यमिक/443 of 13/8/2026 (मा.महापालिका आयुक्त यांचेकडील पत्र). Ujwala Jangle and Rohini Chimate are cited only for an amendment (उपसूचना) dated 30/10/2026, not as proposers of the junior college.",
-    "correct_value": "Municipal Commissioner",
-    "severity": "wrong"
-   }
-  ]
+  "problems": []
  },
  "493": {
   "mark": "82520a48addd",
@@ -492,7 +495,7 @@
   "problems": []
  },
  "494": {
-  "mark": "a32ff13c12a7",
+  "mark": "374d2cadb19b",
   "page": 44,
   "private": false,
   "problems": []
@@ -504,7 +507,7 @@
   "problems": []
  },
  "496": {
-  "mark": "af5fe0acd288",
+  "mark": "bba87ba50a09",
   "page": 45,
   "private": false,
   "problems": []
@@ -522,7 +525,7 @@
   "problems": []
  },
  "499": {
-  "mark": "97740bc293f7",
+  "mark": "d3ff02f83b3f",
   "page": 47,
   "private": false,
   "problems": []
@@ -600,43 +603,29 @@
   "problems": []
  },
  "512": {
-  "mark": "7bba7127100e",
+  "mark": "2eec9f8a91c2",
   "page": 54,
   "private": false,
   "problems": []
  },
  "513": {
-  "mark": "f52ec09f7754",
+  "mark": "126a75889c5e",
   "page": 55,
   "private": false,
-  "problems": [
-   {
-    "field": "headline",
-    "site_says": "moved to electrical works",
-    "pdf_says": "The Standing Committee only recommends that the General Body approve the transfer (मान्यता द्यावी, अशी मा. मुख्य सभेकडे शिफारस करण्यात येत आहे); 'moved' can be read as already done.",
-    "correct_value": "Proposal to move money for burying dangerous cables to electrical works, Ward 4D",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "514": {
-  "mark": "95addb368c82",
+  "mark": "c5f27b74042d",
   "page": 55,
   "private": false,
   "problems": [
    {
-    "field": "headline",
-    "site_says": "moved to road works",
-    "pdf_says": "The Standing Committee only recommends that the General Body approve the transfer (मान्यता द्यावी, अशी मा. मुख्य सभेकडे शिफारस करण्यात येत आहे); 'moved' can be read as already done. The new works also include ₹40 lakh for cleaning and repairing drain chambers, not only road works.",
-    "correct_value": "Proposal to move clinic, school and other funds to road and drain works, Ward 27B",
-    "severity": "minor"
-   },
-   {
-    "field": "details",
-    "site_says": "the blood bank at the Hirabag health office",
-    "pdf_says": "The page says only 'Hirabag Kothi' (हिराबाग कोठी येथील अर्धवट असलेली ब्लड बँकेचे काम); it does not call it a health office (आरोग्य कोठी).",
-    "correct_value": "The money would be taken from ten budget entries, several of them for completing half-finished buildings. These include the Balasaheb Thackeray clinic, Ambedkar Vidyalaya (School No. 72) and the blood bank at Hirabag Kothi. It would go to six new works. Most of the new works are described only as being at \"various places\" in the ward; Mitra Mandal, Parvati Darshan, Parvati Gaon and Laxminagar are named. The proposal follows a letter from the member and a discussion in the Standing Committee. The Standing Committee recommends that the General Body give its approval.",
-    "severity": "unclear"
+    "field": "summary",
+    "site_says": "Money for unfinished work at a clinic, school, blood bank and study room, among others",
+    "pdf_says": "The clinic, school and blood bank entries are described as unfinished (अर्धवट), but the study room entry says only \"works at the study room in Laxminagar\" (लक्ष्मीनगर येथील अभ्यासिकेची कामे करणे).",
+    "correct_value": "The General Body is asked to move ₹1.40 crore within Ward 27B. Money for unfinished work at a clinic, school and blood bank, and for works at a study room, among others, would go to traffic, road, paving and drain-chamber works.",
+    "severity": "minor",
+    "reader_note": null
    }
   ]
  },
@@ -659,7 +648,7 @@
   "problems": []
  },
  "518": {
-  "mark": "629e5c67be75",
+  "mark": "e9a657ae8821",
   "page": 59,
   "private": false,
   "problems": []
@@ -694,5 +683,60 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  416,
+  417,
+  418,
+  419,
+  420,
+  423,
+  425,
+  426,
+  427,
+  429,
+  430,
+  431,
+  432,
+  440,
+  444,
+  457,
+  458,
+  465,
+  466,
+  467,
+  469,
+  470,
+  471,
+  473,
+  474,
+  475,
+  476,
+  477,
+  478,
+  480,
+  481,
+  482,
+  484,
+  485,
+  486,
+  487,
+  488,
+  491,
+  493,
+  495,
+  497,
+  498,
+  500,
+  501,
+  506,
+  507,
+  508,
+  509,
+  510,
+  511,
+  515,
+  516,
+  517,
+  519
+ ]
 }

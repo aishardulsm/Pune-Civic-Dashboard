@@ -12,7 +12,7 @@
   "problems": []
  },
  "428": {
-  "mark": "5b157c1e550c",
+  "mark": "fdeb40cd231d",
   "page": 2,
   "private": false,
   "problems": []
@@ -54,13 +54,13 @@
   "problems": []
  },
  "435": {
-  "mark": "cfa711833216",
+  "mark": "731687329be6",
   "page": 5,
   "private": false,
   "problems": []
  },
  "436": {
-  "mark": "63a7f94da500",
+  "mark": "eb5d07434e22",
   "page": 5,
   "private": false,
   "problems": []
@@ -78,7 +78,7 @@
   "problems": []
  },
  "439": {
-  "mark": "887ee07eb286",
+  "mark": "a1e9982b97f8",
   "page": 9,
   "private": false,
   "problems": []
@@ -120,21 +120,13 @@
   "problems": []
  },
  "446": {
-  "mark": "8bb3080103e4",
+  "mark": "3a0e2a91d823",
   "page": 12,
   "private": false,
-  "problems": [
-   {
-    "field": "headline",
-    "site_says": "reply on fire services",
-    "pdf_says": "The item does not state the subject of the letter, the resolution or the reply. The only link to fire services is the outward reference number of the reply (मआ/अग्निशमन/२६५), so the subject is an inference, as the record's own summary admits.",
-    "correct_value": "Administration's reply to Standing Committee resolution on Suhas Tingre's June letter",
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "447": {
-  "mark": "20b26dca4c5d",
+  "mark": "2d58e07e57aa",
   "page": 12,
   "private": false,
   "problems": []
@@ -146,7 +138,7 @@
   "problems": []
  },
  "449": {
-  "mark": "9ed58aa97371",
+  "mark": "d46a2d2f313f",
   "page": 12,
   "private": false,
   "problems": []
@@ -158,7 +150,7 @@
   "problems": []
  },
  "451": {
-  "mark": "6279ec2f5a72",
+  "mark": "9c1138dca0ee",
   "page": 13,
   "private": false,
   "problems": []
@@ -176,7 +168,7 @@
   "problems": []
  },
  "454": {
-  "mark": "2375741b3671",
+  "mark": "78bc77be1026",
   "page": 14,
   "private": false,
   "problems": []
@@ -230,18 +222,10 @@
   "problems": []
  },
  "463": {
-  "mark": "3f2129aac98a",
+  "mark": "dc16147a867a",
   "page": 19,
   "private": false,
-  "problems": [
-   {
-    "field": "amount_rupees",
-    "site_says": "20000000.0",
-    "pdf_says": "The page contradicts itself. The introductory text says रुपये २,००,००,०००/- (दोनशे लक्ष), but the table moves only ₹60 lakh (50 lakh + 10 lakh out, ६०.०० लक्ष in). The record's details mention this, but its main amount uses the text figure, which the table does not support.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
+  "problems": []
  },
  "464": {
   "mark": "301cea368d67",
@@ -256,7 +240,7 @@
   "problems": []
  },
  "466": {
-  "mark": "7ede8e42129b",
+  "mark": "d5d8caaf7ba7",
   "page": 20,
   "private": false,
   "problems": []
@@ -268,13 +252,13 @@
   "problems": []
  },
  "468": {
-  "mark": "63086c21eaca",
+  "mark": "e335cef84968",
   "page": 20,
   "private": false,
   "problems": []
  },
  "469": {
-  "mark": "35b466061e0c",
+  "mark": "8000ebadecef",
   "page": 21,
   "private": false,
   "problems": []
@@ -304,24 +288,47 @@
   "problems": []
  },
  "474": {
-  "mark": "5378d3080c77",
-  "page": 22,
-  "private": false,
-  "problems": [
-   {
-    "field": "headline",
-    "site_says": "for up to a year",
-    "pdf_says": "The period is 12 months (365/366 days), 6 months (181 days), or a shorter or longer period (\"किंवा त्यापेक्षा कमी / जास्त कालावधीसाठी\"), so one year is not the upper limit.",
-    "correct_value": "Investment of ₹490 crore of Pune Municipal Corporation funds for 12 months, 6 months, or a shorter or longer period",
-    "severity": "wrong"
-   }
-  ]
- },
- "475": {
-  "mark": "37ebe7d82cf0",
+  "mark": "e40006976e01",
   "page": 22,
   "private": false,
   "problems": []
  },
- "missing": []
+ "475": {
+  "mark": "adecca389688",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "missing": [
+  426,
+  427,
+  429,
+  430,
+  431,
+  432,
+  433,
+  434,
+  437,
+  438,
+  440,
+  441,
+  442,
+  443,
+  444,
+  445,
+  448,
+  450,
+  452,
+  453,
+  455,
+  456,
+  457,
+  464,
+  465,
+  467,
+  470,
+  471,
+  472,
+  473
+ ]
 }

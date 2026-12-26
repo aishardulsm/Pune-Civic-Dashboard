@@ -1,126 +1,102 @@
 {
  "94": {
-  "mark": "4a873d2f2459",
+  "mark": "e2444a0d5de3",
   "page": 1,
   "private": false,
   "problems": []
  },
  "95": {
-  "mark": "42330c5a9a6b",
+  "mark": "62ab759ceb55",
   "page": 1,
   "private": false,
   "problems": []
  },
  "96": {
-  "mark": "a91112b555fc",
+  "mark": "ec8f8894c776",
   "page": 1,
   "private": false,
   "problems": []
  },
  "97": {
-  "mark": "3136859c3552",
+  "mark": "1c75c6bcf8f6",
   "page": 1,
   "private": false,
   "problems": []
  },
  "98": {
-  "mark": "cbe8dde75c29",
+  "mark": "8732637b18ef",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "marathi_subject",
-    "site_says": "समाविष्ट करून करून घेणे",
-    "pdf_says": "The page reads 'समाविष्ट करून छपाई करून घेणेस' (include the logo and have the printing done). The record repeats the word 'करून' by mistake.",
-    "correct_value": "मिळकतकराची देयके, नोटीस, वॉरंट इ. छपाई प्रायोजक बँकेचा लोगो समाविष्ट करून घेणे",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "99": {
-  "mark": "18124cc1dc6a",
+  "mark": "fc2b114c7176",
   "page": 2,
   "private": false,
   "problems": []
  },
  "100": {
-  "mark": "0368b796c790",
+  "mark": "b010d2e26440",
   "page": 2,
   "private": false,
   "problems": []
  },
  "101": {
-  "mark": "608cc9c440f4",
+  "mark": "72d17289574a",
   "page": 2,
   "private": false,
   "problems": []
  },
  "102": {
-  "mark": "68eb3dba8d65",
+  "mark": "c6186d8a1a0c",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "65 primary schools",
-    "pdf_says": "The page says only '65 schools' in the 23 merged villages (२३ गावातील ६५ शाळांमध्ये). 'Primary' appears only in the name of the Primary Education Department (प्राथमिक शिक्षण विभाग), not as a description of the 65 schools.",
-    "correct_value": "Recommend to the General Body to establish computer labs and provide E-learning education in 65 schools in the newly merged 23 villages under PMC, to be cleared before the start of academic year 2026-27.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "103": {
-  "mark": "645789f3cc6f",
+  "mark": "0be031b04494",
   "page": 3,
   "private": false,
   "problems": []
  },
  "104": {
-  "mark": "426d7373bb42",
+  "mark": "86676dcdf053",
   "page": 3,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "Kesenand Phata to Dubey Nagar Phata",
-    "pdf_says": "केसनंद फाटा ते दुबे नगर फाटा, spelled 'Kesnand Phata' and 'Dube Nagar Phata' in the record's own headline and places.",
-    "correct_value": "Develop the road and footpaths in Wagholi from Kesnand Phata to Dube Nagar Phata (State Highway No. 68) as a 'Model / World-Class Road'.",
-    "severity": "minor"
-   }
-  ]
+  "problems": []
  },
  "105": {
-  "mark": "b40b516ba767",
+  "mark": "75ef5377c951",
   "page": 3,
   "private": false,
   "problems": []
  },
  "106": {
-  "mark": "e58907245ffe",
+  "mark": "83b47c4ebde0",
   "page": 4,
   "private": false,
   "problems": []
  },
  "107": {
-  "mark": "a04976451b85",
+  "mark": "fb14bc010624",
   "page": 4,
   "private": false,
   "problems": []
  },
  "108": {
-  "mark": "cd41cd6e4005",
+  "mark": "a82d05b4782b",
   "page": 6,
   "private": false,
   "problems": []
  },
  "109": {
-  "mark": "ed3a54bf3838",
+  "mark": "2e511bd8143a",
   "page": 6,
   "private": false,
   "problems": []
  },
  "110": {
-  "mark": "af9f3a10d403",
+  "mark": "0c9a81c71943",
   "page": 6,
   "private": false,
   "problems": []
