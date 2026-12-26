@@ -34,13 +34,16 @@ def ask(model, params):
     request = urllib.request.Request(
         f"{BASE}/v1beta/models/{model}:generateContent", json.dumps(body).encode(),
         {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+    began = time.time()
     for wait in (15, 60, 120, 0):
         try:
-            with urllib.request.urlopen(request, timeout=1200) as reply:
+            with urllib.request.urlopen(request, timeout=600) as reply:
                 answer = json.load(reply)
             break
         except urllib.error.HTTPError as error:
-            why = error.read().decode(errors="replace")[:300]
+            why = error.read().decode(errors="replace")
+            why = " ".join(why.split())[:1500]
+            print(f"Gemini answered {error.code} after {time.time() - began:.0f} s: {why[:300]}", flush=True)
             if error.code not in (429, 500, 503) or not wait:
                 print(f"Gemini refused a request: {error.code} {why}")
                 return None, 0, 0
@@ -49,12 +52,14 @@ def ask(model, params):
                 print(f"Gemini could not be reached: {error}")
                 return None, 0, 0
         time.sleep(wait)
+    print(f"Gemini took {time.time() - began:.0f} s", flush=True)
     used = answer.get("usageMetadata", {})
     spent = used.get("promptTokenCount", 0), used.get("candidatesTokenCount", 0) + used.get("thoughtsTokenCount", 0)
     try:
         parts = answer["candidates"][0]["content"]["parts"]
         return verify.Report.model_validate_json("".join(p.get("text", "") for p in parts if not p.get("thought"))), *spent
-    except (KeyError, IndexError, ValueError):
+    except (KeyError, IndexError, ValueError) as error:
+        print(f"Unusable answer: {str(error)[:200]}", flush=True)
         return None, *spent
 
 
