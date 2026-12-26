@@ -24,7 +24,7 @@ from fetch import pdf_path
 
 MODEL = "claude-opus-5-6"
 PRICE_IN, PRICE_OUT = 4.00, 20.00      # dollars per million tokens, before the 50% batch discount
-PAGES, EXTRA = 3, 2                    # pages covered by one request, and pages added to finish the last item
+PAGES, EXTRA = 3, 3                    # pages covered by one request, and pages added to finish the last item
 OUTPUT_GUESS = 7000                    # tokens per request, only for the estimate shown before sending
 
 TOPICS = Literal["Administration & policy", "Culture & heritage", "Drainage & flooding", "Education",
@@ -62,6 +62,7 @@ class Item(Strict):
     kind: Literal["transfer", "contract", "member", "admin", "report", "opinion", "audit"]
     topic: TOPICS
     wards: list[str]
+    old_ward_number: bool
     places: list[str]
     movers: list[str]
     amount_rupees: Optional[float]
@@ -91,8 +92,9 @@ class Excerpt(Strict):
 def system_prompt():
     rows = csv.DictReader(open(ROOT / "pipeline" / "corporators.csv", encoding="utf-8"))
     members = "\n".join(f"{r['marathi']} = {r['name']}" + (f" ({r['seat']})" if r["seat"] else "") for r in rows)
+    wards = "\n".join(f"{n} = {name}" for n, name in load(ROOT / "pipeline" / "ward_names.json", {}).items())
     text = (ROOT / "pipeline" / "prompt.md").read_text("utf-8")
-    return [{"type": "text", "text": f"{text}\nMembers (Marathi = English, seat):\n{members}\n",
+    return [{"type": "text", "text": f"{text}\nToday's wards:\n{wards}\n\nMembers (Marathi = English, seat):\n{members}\n",
              "cache_control": {"type": "ephemeral"}}]
 
 

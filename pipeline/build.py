@@ -9,6 +9,7 @@ import hashlib
 import json
 import re
 import sys
+from collections import Counter
 from datetime import date
 
 import pypdfium2
@@ -21,7 +22,8 @@ TITLE_DATE = re.compile(r"(?<!\d)(\d{1,2})[ ./_-]+(\d{1,2})[ ./_-]+(20)?(\d\d)(?
 
 
 SITE = ROOT / "site"
-DETAIL = ("tm", "dt", "l", "f")      # shown only on an item's own page
+DETAIL = ("tm", "dt", "l", "f", "uq")      # shown only on an item's own page
+ALIAS = {"Pramod Oswal": "Bala Oswal"}  # printed both ways by PMC
 LINKING = ("ln", "ld", "rn", "rd")   # used here, not on the page
 
 
@@ -133,6 +135,7 @@ def read_new(notes):
                 notes.append(f"- {source['key']}: numbers jump from {before} to {number}. Items may be missing.")
             before = number
             why = check(it, pages)
+            it["movers"] = [ALIAS.get(m, m) for m in it["movers"]]
             why += [f"{m} is not in the list of members" for m in it["movers"] if m not in members]
             if why:
                 notes.append(f"- {source['key']} item {number}, page {it['page']}: " + "; ".join(why))
@@ -146,9 +149,14 @@ def read_new(notes):
                 tm=it["title_marathi"], dt=it["details"],
                 l=[dict(x=x["direction"], w=x["work"], d=next(iter(clean_wards([x["ward"] or ""])), ""),
                         a=x["amount_rupees"], c=x["budget_code"] or "") for x in it["lines"]],
+                uq=it["unsure"] or "",
                 f=[[f["label"], f["value"]] for f in it["facts"]],
-                chk=int(any("not in the PDF text" in w or "not on page" in w or "unsure" in w or "add up" in w for w in why)),
+                chk=int(any("not in the PDF text" in w or "not on page" in w or "add up" in w for w in why)),
                 at=dict(n=number, d=day, u=source["url"], p=it["page"], dk=int(urgent)))
+            if it["old_ward_number"] and record["w"]:
+                record["wn"] = (f"PMC's agenda says Ward {', '.join(record['w'])}. That does not fit the places named, "
+                                "so it is probably an old ward number, and the item is not filed under that ward.")
+                record["w"] = []
             if (source["body"], number) in records:
                 notes.append(f"- {source['key']}: item {number} appears twice. Kept the first.")
                 continue
@@ -208,7 +216,7 @@ def enrich(matters, records, notes):
         new = found[-1]
         if not new:
             continue
-        for field in ("t", "tm", "dt", "l", "f", "pl", "ln", "ld"):
+        for field in ("t", "tm", "dt", "l", "f", "uq", "pl", "ln", "ld"):
             m[field] = new[field]
         if new["a"] and not new["chk"]:
             if not m["a"] or abs(m["a"] - new["a"]) <= 1000:
@@ -217,6 +225,22 @@ def enrich(matters, records, notes):
                 notes.append(f"- {m['b']} item {m['n']}: corrected list says {m['a']:,.0f}, new reading says {new['a']:,.0f}. Kept the first.")
         if set(m["m"]) != set(new["m"]):
             notes.append(f"- {m['b']} item {m['n']}: corrected list names {', '.join(m['m']) or 'nobody'}, new reading names {', '.join(new['m']) or 'nobody'}. Kept the first.")
+
+
+def same_firms(matters):
+    """PMC prints a firm's name in several ways. Use one spelling, so that a firm has one page."""
+    def plain(name):
+        name = re.sub(r"^\s*(m/s\.?|messrs\.?|me\.)\s*", "", name.lower())
+        name = re.sub(r"\b(private|pvt)\b\.?", "pvt", re.sub(r"\b(limited|ltd)\b\.?", "ltd", name))
+        return re.sub(r"[^a-z0-9]+", "", name.replace("&", "and"))
+    spellings = {}
+    for m in matters:
+        if m["v"]:
+            spellings.setdefault(plain(m["v"]), Counter())[m["v"]] += 1
+    for m in matters:
+        if m["v"]:
+            # the most frequent spelling, and rather "Shree Works" than "SHREE WORKS"
+            m["v"] = max(spellings[plain(m["v"])].items(), key=lambda kv: (kv[1], not kv[0].isupper(), kv[0]))[0]
 
 
 def join_bodies(matters):
@@ -245,6 +269,7 @@ def main():
         for h in m["h"]:
             if (m["b"], h["d"]) in moved:
                 h["adj"] = moved[m["b"], h["d"]]
+    same_firms(matters)
     join_bodies(matters)
 
     people, wards = [], {}

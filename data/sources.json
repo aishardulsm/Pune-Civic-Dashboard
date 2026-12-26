@@ -533,7 +533,7 @@
   "listed": "2026-11-18",
   "url": "https://webadmin.pmc.gov.in/sites/default/files/2026-11/SC%20Karyapatrika%2034%20%2818-11-26%29%20.pdf",
   "key": "SC_2026-11_SC-Karyapatrika-34-18-11-26",
-  "status": "read"
+  "status": "new"
  },
  {
   "body": "SC",
@@ -549,7 +549,7 @@
   "listed": "2026-12-09",
   "url": "https://webadmin.pmc.gov.in/sites/default/files/2026-12/SC%20Karyapatrika%2037%20%2810-12-26%29%20.pdf",
   "key": "SC_2026-12_SC-Karyapatrika-37-10-12-26",
-  "status": "read"
+  "status": "new"
  },
  {
   "body": "GB",
@@ -557,7 +557,7 @@
   "listed": "2026-12-11",
   "url": "https://webadmin.pmc.gov.in/sites/default/files/2026-12/Mukhya%20Sabha%20Dec%202026%20Karyaptrika.pdf",
   "key": "GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika",
-  "status": "read"
+  "status": "new"
  },
  {
   "body": "SC",
@@ -565,6 +565,6 @@
   "listed": "2026-12-16",
   "url": "https://webadmin.pmc.gov.in/sites/default/files/2026-12/SC%20Karyapatrika%2038%20%2817-12-26%29%20.pdf",
   "key": "SC_2026-12_SC-Karyapatrika-38-17-12-26",
-  "status": "read"
+  "status": "new"
  }
 ]
