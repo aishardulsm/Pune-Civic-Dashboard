@@ -1,49 +1,24 @@
 0 new agenda PDFs, 71 known
 Nothing new to read.
-212 requests, 655 items to check
-About 26,525 input tokens per request. Estimated cost $18.67
-Sent batch msgbatch_01DcfnGhAtdy5E7LAub1DkNR
-Cost of this check: $10.81 for 212 requests, 0 repeated, 0 items without an answer
-Corrected 37 items
-36 requests, 40 items to check
-About 29,269 input tokens per request. Estimated cost $3.37
-Sent batch msgbatch_013M4QfYFzYVeLVNyTua6Nct
-Could not check SC_2026-05_Standing-Committee-dakhal-Agenda-09-04-2026 from page 1: 400
-Could not check GB_2026-09_GB-Sept-2026-Agenda-0 from page 4: 400
-Could not check SC_2026-08_standing-20-08-26-regular from page 10: 400
-Could not check SC_2026-08_standing-06-08-26-regular from page 4: 400
-Could not check GB_2026-11_Mukhya-Sabha-Nov-2026-Karyaptrika from page 55: 400
-Could not check SC_2026-08_standing-14-08-26-regular from page 25: 400
-Could not check GB_2026-11_Mukhya-Sabha-Nov-2026-Karyaptrika from page 43: 400
-Could not check SC_2026-08_standing-14-08-26-regular from page 43: 400
-Could not check SC_2026-10_SC-Karyapatrika-29-15-10-26 from page 10: 400
-Could not check SC_2026-06_Standing-Dakhal-Agenda-14-05-2026 from page 7: 400
-Could not check SC_2026-11_SC-Karyapatrika-32-05-11-26 from page 4: 400
-Could not check GB_2026-11_Mukhya-Sabha-Nov-2026-Karyaptrika from page 40: 400
-Could not check SC_2026-06_Standing-Dakhal-Agenda-14-05-2026 from page 4: 400
-Could not check GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay from page 25: 400
-Could not check GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay from page 10: 400
-Could not check SC_2026-06_standing-16-06-26-regular from page 10: 400
-Could not check GB_2026-10_Mukhya-Sabha-Oct-2026-Karyaptrika from page 19: 400
-Could not check SC_2026-10_SC-Karyapatrika-30-22-10-26 from page 7: 400
-Could not check GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay from page 22: 400
-Could not check SC_2026-07_standing-30-07-26-regular from page 4: 400
-Could not check SC_2026-05_Standing-Committee-dakhal-Agenda-09-04-2026 from page 4: 400
-Could not check SC_2026-08_standing-20-08-26-regular from page 1: 400
-Could not check SC_2026-08_standing-14-08-26-regular from page 37: 400
-Could not check SC_2026-07_standing-30-07-26-regular from page 7: 400
-Could not check SC_2026-07_standing-23-07-26-regular from page 4: 400
-Could not check SC_2026-08_standing-14-08-26-regular from page 40: 400
-Could not check GB_2026-08_Mukhya-Sabha-August-2026-Karyaptrika from page 1: 400
-Could not check SC_2026-08_standing-06-08-26-regular from page 19: 400
-Could not check GB_2026-11_Mukhya-Sabha-Nov-2026-Karyaptrika from page 4: 400
-Could not check SC_2026-09_SC-Karyapatrika-27-01-10-26-0 from page 4: 400
-Could not check SC_2026-09_standing-16-09-26 from page 7: 400
-Could not check GB_2026-04_Microsoft-Word-Mukhya-Sabha-Dakhal-Vishay-April-2026 from page 1: 400
-Could not check SC_2026-05_Standing-Committee-Agenda-dakhal-16-04-2026 from page 4: 400
-Could not check GB_2026-10_Mukhya-Sabha-Oct-2026-Karyaptrika from page 16: 400
-Could not check SC_2026-10_SC-Karyapatrika-30-22-10-26 from page 4: 400
-Could not check SC_2026-08_standing-06-08-26-regular from page 34: 400
-Cost of this check: $0.00 for 36 requests, 36 repeated, 0 items without an answer
-Corrected 0 items
-1474 matters (1795 items read), 36 not checked yet, 441 notes in data/review.md
+39 requests, 44 items to check
+Traceback (most recent call last):
+  File "/home/runner/work/Pune-Civic-Dashboard/Pune-Civic-Dashboard/pipeline/verify.py", line 272, in <module>
+    main()
+  File "/home/runner/work/Pune-Civic-Dashboard/Pune-Civic-Dashboard/pipeline/verify.py", line 263, in main
+    if PENDING.exists() and not args.dry_run or submit(client, args.limit, args.max_dollars, args.dry_run):
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Pune-Civic-Dashboard/Pune-Civic-Dashboard/pipeline/verify.py", line 108, in submit
+    counted = [client.messages.count_tokens(model=p["model"], system=p["system"], messages=p["messages"],
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/resources/messages/messages.py", line 1678, in count_tokens
+    return self._post(
+           ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1845, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1367, in request
+    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1472, in _request
+    raise self._make_status_error_from_response(response) from None
+anthropic.BadRequestError: 400 You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC. (request_id: req_011CiPnbWwcmk3fz8nJD9PNC, path: /v1/messages/count_tokens, type: invalid_request_error)
