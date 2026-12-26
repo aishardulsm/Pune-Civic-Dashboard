@@ -66,7 +66,7 @@ def mark(claim, page):
     return hashlib.sha256(json.dumps([claim, page], ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
 
 
-def open_checks():
+def open_checks(everything=False):
     """Claims per PDF that were never checked, or have changed since: {key: [(page, claim, mark)]}."""
     by_url = {s["url"]: s["key"] for s in load(SOURCES, [])}
     todo = {}
@@ -77,7 +77,7 @@ def open_checks():
                 continue
             claim = claims(matter, seen)
             done = load(VERIFIED / f"{key}.json", {}).get(str(seen["n"]))
-            if not done or done["mark"] != mark(claim, seen["p"]):
+            if everything or not done or done["mark"] != mark(claim, seen["p"]):
                 todo.setdefault(key, []).append((seen["p"], claim, mark(claim, seen["p"])))
     return todo
 
@@ -107,9 +107,9 @@ def requests_for(source, rows):
         yield first, start, {str(c["number"]): sign for c, sign in mine}, params
 
 
-def plan():
+def plan(everything=False):
     sources = {s["key"]: s for s in load(SOURCES, [])}
-    return [(key, *request) for key, rows in sorted(open_checks().items()) for request in requests_for(sources[key], rows)]
+    return [(key, *request) for key, rows in sorted(open_checks(everything).items()) for request in requests_for(sources[key], rows)]
 
 
 def submit(client, limit, max_dollars, dry_run):

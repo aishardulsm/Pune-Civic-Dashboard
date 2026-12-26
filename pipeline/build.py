@@ -265,6 +265,19 @@ def join_bodies(matters):
             source.setdefault("g", []).append({k: m["h"][-1][k] for k in ("n", "d")})
 
 
+def correct(matters):
+    """Apply data/corrections.json, for example {"GB-594": {"p": 1, "a": 14383768}}. Keys are the short field
+    names used in this file. "p" is the PDF page of that appearance; everything else belongs to the matter."""
+    fixes = load(DATA / "corrections.json", {})
+    for m in matters:
+        for seen in m["h"]:
+            fix = dict(fixes.get(f"{m['b']}-{seen['n']}", {}))
+            if "p" in fix:
+                seen["p"] = fix.pop("p")
+            if seen is m["h"][-1]:
+                m.update({k: v for k, v in fix.items() if k != "why"})
+
+
 # ---------- page ----------
 def assemble():
     """Every matter as the website shows it, and the notes for a person."""
@@ -278,6 +291,7 @@ def assemble():
         for h in m["h"]:
             if (m["b"], h["d"]) in moved:
                 h["adj"] = moved[m["b"], h["d"]]
+    correct(matters)
     same_firms(matters)
     join_bodies(matters)
     return matters, notes, read
