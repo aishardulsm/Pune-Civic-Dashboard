@@ -2,3 +2,5 @@
 Nothing new to read.
 Everything on the site has been checked already.
 Corrected 0 items
+Gemini answered 503 after 2 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+Gemini answered 503 after 26 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
