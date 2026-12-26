@@ -3,7 +3,9 @@
  "check_limit": 0,
  "test_checker": 0,
  "max_dollars": 60,
- "run": 9,
+ "run": 10,
  "note": "Changing this file on a branch starts a run there.",
- "gemini_limit": 0
+ "gemini_limit": 10,
+ "gemini_test": 8,
+ "gemini_model": "gemini-4-hydrogen"
 }

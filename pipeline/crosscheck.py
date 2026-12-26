@@ -15,6 +15,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 import verify
+import verify_test
 from common import CROSSCHECKED, load, save
 
 BASE = os.environ.get("GEMINI_BASE_URL", "https://generativelanguage.googleapis.com")
@@ -62,10 +63,15 @@ def main():
     parser.add_argument("--model", default="gemini-4-hydrogen")
     parser.add_argument("--limit", type=int, default=0, help="most requests to send (0 = everything unchecked)")
     parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--test", type=int, default=0, help="requests with planted errors, to see how many it finds")
     args = parser.parse_args()
     if not os.environ.get("GEMINI_API_KEY"):
         print("No GEMINI_API_KEY, so the check by a second company's model is skipped.")
         return
+    if args.test:
+        trial = verify_test.prepare(args.test)
+        with ThreadPoolExecutor(args.workers) as pool:
+            verify_test.score(args.model, trial, [r[0] for r in pool.map(lambda w: ask(args.model, w[0]), trial)])
     work = verify.plan(folder=CROSSCHECKED)
     work = work[:: max(1, len(work) // args.limit)][:args.limit] if args.limit else work
     total_in = total_out = failed = items = 0
@@ -77,10 +83,10 @@ def main():
                 continue
             items += len(marks)
             verify.store(dict(key=key, start=start, marks=marks), report, CROSSCHECKED)
+    if work and failed == len(work):
+        sys.exit("Gemini answered none of the requests.")
     print(f"{args.model} checked {items} items in {len(work)} requests, {failed} failed, "
           f"{total_in:,} tokens in, {total_out:,} out")
-    if work and failed == len(work):
-        sys.exit(1)
 
 
 if __name__ == "__main__":

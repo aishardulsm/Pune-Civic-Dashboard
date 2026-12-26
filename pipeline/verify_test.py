@@ -36,16 +36,11 @@ def plant(claim, dice, names):
     return kind
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--requests", type=int, default=0)
-    count = parser.parse_args().requests
-    if not count:
-        return
-    dice, client = random.Random(26), anthropic.Anthropic()
+def prepare(count):
+    """Real requests in which every second record holds one planted error: [(params, {item: kind of error})]."""
+    dice, work = random.Random(26), []
     names = [r["name"] for r in csv.DictReader(open(ROOT / "pipeline" / "corporators.csv", encoding="utf-8"))]
-    work = []
-    for _, _, _, _, params in dice.sample(verify.plan(everything=True), count):
+    for *_, params in dice.sample(verify.plan(everything=True), count):
         text = params["messages"][0]["content"][1]
         intro, records = text["text"].split("\n\n", 1)
         records, planted = json.loads(records), {}
@@ -54,21 +49,38 @@ def main():
                 planted[claim["number"]] = plant(claim, dice, names)
         text["text"] = intro + "\n\n" + json.dumps(records, ensure_ascii=False, indent=1)
         work.append((params, planted))
-    made, found, spent = Counter(), Counter(), 0
+    return work
+
+
+def score(who, work, reports):
+    """Count the planted errors that were found, and the untouched records that were flagged."""
+    made, found, calm, alarms = Counter(), Counter(), 0, 0
+    for (_, planted), report in zip(work, reports):
+        if not report:
+            continue
+        flagged = {c.number for c in report.checks if any(p.severity != "minor" for p in c.problems)}
+        for number, kind in planted.items():
+            made[kind] += 1
+            found[kind] += number in flagged
+            if number not in flagged:
+                print(f"Missed: item {number}, {kind}")
+        untouched = {c.number for c in report.checks} - set(planted)
+        calm, alarms = calm + len(untouched), alarms + len(untouched & flagged)
+    print(f"{who} found {sum(found.values())} of {sum(made.values())} planted errors ("
+          + ", ".join(f"{k} {found[k]}/{made[k]}" for k in made) + f") and flagged {alarms} of {calm} untouched records")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--requests", type=int, default=0)
+    count = parser.parse_args().requests
+    if not count:
+        return
+    client, work = anthropic.Anthropic(), prepare(count)
     with ThreadPoolExecutor(4) as pool:
-        for (_, planted), message in zip(work, pool.map(lambda w: retry(client, w[0]), work)):
-            spent += cost(message.usage, 1.0)
-            report = usable(message, verify.Report)
-            if not report:
-                continue
-            flagged = {c.number for c in report.checks if any(p.severity != "minor" for p in c.problems)}
-            for number, kind in planted.items():
-                made[kind] += 1
-                found[kind] += number in flagged
-                if number not in flagged:
-                    print(f"Missed: item {number}, {kind}")
-    print(f"Planted {sum(made.values())} errors, the checker found {sum(found.values())}: "
-          + ", ".join(f"{k} {found[k]}/{made[k]}" for k in made) + f". Cost ${spent:.2f}")
+        messages = list(pool.map(lambda w: retry(client, w[0]), work))
+    score("Claude", work, [usable(m, verify.Report) for m in messages])
+    print(f"Cost ${sum(cost(m.usage, 1.0) for m in messages):.2f}")
 
 
 if __name__ == "__main__":
