@@ -176,20 +176,6 @@
   "private": false,
   "problems": []
  },
- "626": {
-  "mark": "1934d3da7236",
-  "page": 13,
-  "private": false,
-  "problems": [
-   {
-    "field": "figures",
-    "site_says": "Work starts from: 2026-05-07",
-    "pdf_says": "The sentence is garbled: 'करारनामा करून, या दिनांका (०७-०५-२०२६) काम करून घेणेस' (having made an agreement, 'this date' (07-05-2026), to have the work done). The word 'from' (पासून) is not printed, and the page does not say that this is the day work starts. The details field reads the date the same way.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
- },
  "627": {
   "mark": "161e9944e642",
   "page": 13,

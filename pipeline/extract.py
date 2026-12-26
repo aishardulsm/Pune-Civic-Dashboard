@@ -226,7 +226,7 @@ def collect(client):
         try:
             message = retry(client, params)
         except anthropic.APIStatusError as error:
-            print(f"Could not read {key} from page {first + 1}: {error.status_code}")
+            print(f"Could not read {key} from page {first + 1}: {error.status_code} {error.message[:300]}")
             continue
         spent += cost(message.usage, 1.0)
         reply = usable(message)

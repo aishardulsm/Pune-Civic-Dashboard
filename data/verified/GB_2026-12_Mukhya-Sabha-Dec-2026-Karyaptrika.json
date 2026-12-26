@@ -344,20 +344,6 @@
   "private": false,
   "problems": []
  },
- "649": {
-  "mark": "31206dd8b5f8",
-  "page": 27,
-  "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "Bal Gandharva Rangmandir would host the opening, a book exhibition, plays, film shows and costume and rangoli contests.",
-    "pdf_says": "The page contradicts itself on the book exhibition (row 3 of the table). The event column says it is to be held at Ganesh Kala Krida Kendra (गणेश कला क्रीडा केंद्र येथे ... पुस्तकांचे प्रदर्शन), while the venue column says Bal Gandharva Rangmandir (बालगंधर्व रंगमंदिर).",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
- },
  "650": {
   "mark": "79d8f134393a",
   "page": 30,

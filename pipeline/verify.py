@@ -155,7 +155,7 @@ def collect(client):
             try:
                 message = retry(client, params)
             except anthropic.APIStatusError as error:
-                print(f"Could not check {request['key']} from page {request['first'] + 1}: {error.status_code}")
+                print(f"Could not check {request['key']} from page {request['first'] + 1}: {error.status_code} {error.message[:300]}")
                 continue
             spent += cost(message.usage, 1.0)
             report = usable(message, Report)

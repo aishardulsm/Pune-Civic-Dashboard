@@ -5,20 +5,6 @@
   "private": false,
   "problems": []
  },
- "138": {
-  "mark": "417da5980f78",
-  "page": 2,
-  "private": false,
-  "problems": [
-   {
-    "field": "figures",
-    "site_says": "Offer above PMC's amount: ₹19,63,928.778 (46.227%)",
-    "pdf_says": "The page does print 46.227% (४६.२२७%), but its own amounts do not give that figure: ₹19,63,928.778 over ₹42,43,855 is about 46.277%. The percentage looks like a misprint in the agenda. The same percentage is repeated in the summary.",
-    "correct_value": null,
-    "severity": "unclear"
-   }
-  ]
- },
  "139": {
   "mark": "0c0de2b53c1f",
   "page": 3,
