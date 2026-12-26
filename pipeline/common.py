@@ -10,6 +10,7 @@ PDFS = ROOT / ".cache" / "pdfs"          # not committed; downloaded again when 
 EXTRACTED = DATA / "extracted"           # one JSON file per PDF, as returned by Claude
 SOURCES = DATA / "sources.json"          # every agenda PDF we know about
 SEED = DATA / "seed.json"                # the 406 items corrected by hand in December 2026
+VERIFIED = DATA / "verified"             # one JSON file per PDF, from the second reading
 PENDING = DATA / "pending_batch.json"    # exists only while a batch is running
 REVIEW = DATA / "review.md"              # what a person should look at
 

@@ -56,6 +56,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = "push" ]; then
             echo "LIMIT=$(jq -r .limit data/run_request.json)" >> "$GITHUB_ENV"
             echo "MAX_DOLLARS=$(jq -r .max_dollars data/run_request.json)" >> "$GITHUB_ENV"
+            echo "CHECK_LIMIT=$(jq -r .check_limit data/run_request.json)" >> "$GITHUB_ENV"
           elif [ "$(gh pr list --head agenda-update --state open --json number --jq length)" != "0" ]; then
             git checkout agenda-update
             git merge --no-edit "origin/$BASE"
@@ -73,6 +74,12 @@ jobs:
         run: |
           set -o pipefail
           python pipeline/extract.py --limit "$LIMIT" --max-dollars "$MAX_DOLLARS" --wait-minutes 300 2>&1 | tee -a data/last_run.txt
+      - name: Check everything on the site against the PDFs, in a second reading
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.CLAUDE_PMCDASHBOARD }}
+        run: |
+          set -o pipefail
+          python pipeline/verify.py --limit "${CHECK_LIMIT:-0}" --max-dollars "$MAX_DOLLARS" --wait-minutes 300 2>&1 | tee -a data/last_run.txt
       - name: Check and rebuild the page
         run: |
           set -o pipefail

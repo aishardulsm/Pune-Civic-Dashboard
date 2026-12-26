@@ -89,17 +89,33 @@ class Excerpt(Strict):
     items: list[Item]
 
 
-def system_prompt():
+def lists():
+    """Wards and members, so that names are spelled the same everywhere."""
     rows = csv.DictReader(open(ROOT / "pipeline" / "corporators.csv", encoding="utf-8"))
     members = "\n".join(f"{r['marathi']} = {r['name']}" + (f" ({r['seat']})" if r["seat"] else "") for r in rows)
     wards = "\n".join(f"{n} = {name}" for n, name in load(ROOT / "pipeline" / "ward_names.json", {}).items())
+    return f"\nToday's wards:\n{wards}\n\nMembers (Marathi = English, seat):\n{members}\n"
+
+
+def system_prompt():
     text = (ROOT / "pipeline" / "prompt.md").read_text("utf-8")
-    return [{"type": "text", "text": f"{text}\nToday's wards:\n{wards}\n\nMembers (Marathi = English, seat):\n{members}\n",
-             "cache_control": {"type": "ephemeral"}}]
+    return [{"type": "text", "text": text + lists(), "cache_control": {"type": "ephemeral"}}]
 
 
 def output_format():
     return {"type": "json_schema", "schema": anthropic.transform_schema(Excerpt)}
+
+
+def document(reader, start, stop):
+    """Pages start+1 to stop of a PDF, as a document block."""
+    writer = PdfWriter()
+    for page in reader.pages[start:stop]:
+        writer.add_page(page)
+    writer.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+    buffer = io.BytesIO()
+    writer.write(buffer)
+    return {"type": "document", "source": {"type": "base64", "media_type": "application/pdf",
+                                           "data": base64.b64encode(buffer.getvalue()).decode()}}
 
 
 def requests_for(source):
@@ -108,33 +124,26 @@ def requests_for(source):
     total = len(reader.pages)
     for first in range(0, total, PAGES):
         last = min(first + PAGES, total)
-        writer = PdfWriter()
-        for page in reader.pages[first:min(last + EXTRA, total)]:
-            writer.add_page(page)
-        writer.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
-        buffer = io.BytesIO()
-        writer.write(buffer)
         body = "Standing Committee" if source["body"] == "SC" else "General Body"
         params = MessageCreateParamsNonStreaming(
             model=MODEL, max_tokens=48000, system=system_prompt(),
             thinking={"type": "adaptive"},
             output_config={"effort": "medium", "format": output_format()},
             messages=[{"role": "user", "content": [
-                {"type": "document", "source": {"type": "base64", "media_type": "application/pdf",
-                                                "data": base64.b64encode(buffer.getvalue()).decode()}},
+                document(reader, first, min(last + EXTRA, total)),
                 {"type": "text", "text": f"{body} agenda, listed by PMC as “{source['title']}”. "
                                          f"Return the items whose headings start on pages 1 to {last - first} of this excerpt."},
             ]}])
         yield first, params
 
 
-def usable(message):
-    """The parsed excerpt, or None when the reply cannot be used."""
+def usable(message, shape=Excerpt):
+    """The parsed reply, or None when the reply cannot be used."""
     if message.stop_reason != "end_turn":
         return None
     text = next((b.text for b in reversed(message.content) if b.type == "text"), "")
     try:
-        return Excerpt.model_validate_json(text)
+        return shape.model_validate_json(text)
     except ValidationError:
         return None
 
@@ -179,9 +188,9 @@ def submit(client, limit, max_dollars, dry_run):
     return True
 
 
-def wait(client, minutes):
+def wait(client, minutes, pending=PENDING):
     """True when the batch has ended within the given time."""
-    batch_id = load(PENDING, None)["id"]
+    batch_id = load(pending, None)["id"]
     stop = time.time() + minutes * 60
     while client.messages.batches.retrieve(batch_id).processing_status != "ended":
         if time.time() > stop:

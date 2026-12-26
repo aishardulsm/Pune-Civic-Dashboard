@@ -266,7 +266,8 @@ def join_bodies(matters):
 
 
 # ---------- page ----------
-def main():
+def assemble():
+    """Every matter as the website shows it, and the notes for a person."""
     notes = []
     matters = load(SEED, None)["matters"]
     records, moved = read_new(notes)
@@ -279,7 +280,11 @@ def main():
                 h["adj"] = moved[m["b"], h["d"]]
     same_firms(matters)
     join_bodies(matters)
+    return matters, notes, read
 
+
+def main():
+    matters, notes, read = assemble()
     people, wards = [], {}
     for r in csv.DictReader(open(ROOT / "pipeline" / "corporators.csv", encoding="utf-8")):
         if r["seat"]:
