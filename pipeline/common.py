@@ -11,6 +11,7 @@ EXTRACTED = DATA / "extracted"           # one JSON file per PDF, as returned by
 SOURCES = DATA / "sources.json"          # every agenda PDF we know about
 CORRECTIONS = DATA / "corrections.json"  # fixes found by the second reading, or added by hand
 VERIFIED = DATA / "verified"             # one JSON file per PDF, from the second reading
+CROSSCHECKED = DATA / "crosschecked"     # the same, from another company's model
 PENDING = DATA / "pending_batch.json"    # exists only while a batch is running
 REVIEW = DATA / "review.md"              # what a person should look at
 

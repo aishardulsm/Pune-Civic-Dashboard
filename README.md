@@ -10,7 +10,8 @@ Shows what Pune's Standing Committee and General Body were asked to decide, from
 2. `pipeline/extract.py` sends each new PDF to Claude, a few pages at a time, and stores one record per agenda item in `data/extracted/`.
 3. `pipeline/build.py` compares numbers, wards and amounts with the PDF's own text, links matters that came back, and writes `index.html` and the detail files in `site/`. Anything doubtful goes in `data/review.md`. An item number that PMC misprinted can be corrected in `data/misprints.json`.
 4. `pipeline/verify.py` has Claude compare everything the site shows with the PDF pages, in a separate reading that does not see how the text was made. Fixes go in `data/corrections.json` and are checked again. An open doubt becomes a note on the item's page.
-5. The job opens a pull request. **Nothing changes on the website until you merge it.**
+5. `pipeline/crosscheck.py` repeats that check with Google's Gemini, if the repository secret `GEMINI_API_KEY` exists. Its objections are listed for you and noted on the item's page, never applied by themselves.
+6. The job opens a pull request. **Nothing changes on the website until you merge it.**
 
 ## Setting it up
 
@@ -28,3 +29,5 @@ Shows what Pune's Standing Committee and General Body were asked to decide, from
 - To have one PDF read again, set its `status` to `new` in `data/sources.json`.
 
 `data/corrections.json` holds fixes found by the second reading. You can also add your own there; the names of the fields are at the top of `correct` in `pipeline/build.py`.
+
+`pipeline/corporators.csv` holds the members. Seats, names and parties come from [PMC's list of elected members](https://www.pmc.gov.in/en/b/winning-candidate-list-2026), the ten nominated members from press reports of March 2026.

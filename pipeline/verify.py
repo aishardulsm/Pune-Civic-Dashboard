@@ -49,7 +49,7 @@ class Report(Strict):
     missing_items: list[int]
 
 
-def open_checks(everything=False):
+def open_checks(everything=False, folder=VERIFIED):
     """Claims per PDF that were never checked, or have changed since: {key: [(page, claim, mark)]}."""
     by_url = {s["url"]: s["key"] for s in load(SOURCES, [])}
     todo = {}
@@ -59,7 +59,7 @@ def open_checks(everything=False):
             if not key:
                 continue
             claim = claims(matter, seen)
-            done = load(VERIFIED / f"{key}.json", {}).get(str(seen["n"]))
+            done = load(folder / f"{key}.json", {}).get(str(seen["n"]))
             if everything or not done or done["mark"] != mark(claim, seen["p"]):
                 todo.setdefault(key, []).append((seen["p"], claim, mark(claim, seen["p"])))
     return todo
@@ -90,9 +90,9 @@ def requests_for(source, rows):
         yield first, start, {str(c["number"]): sign for c, sign in mine}, params
 
 
-def plan(everything=False):
+def plan(everything=False, folder=VERIFIED):
     sources = {s["key"]: s for s in load(SOURCES, [])}
-    return [(key, *request) for key, rows in sorted(open_checks(everything).items()) for request in requests_for(sources[key], rows)]
+    return [(key, *request) for key, rows in sorted(open_checks(everything, folder).items()) for request in requests_for(sources[key], rows)]
 
 
 def submit(client, limit, max_dollars, dry_run):
@@ -120,8 +120,8 @@ def submit(client, limit, max_dollars, dry_run):
     return True
 
 
-def store(request, report):
-    path = VERIFIED / f"{request['key']}.json"
+def store(request, report, folder=VERIFIED):
+    path = folder / f"{request['key']}.json"
     done = load(path, {})
     for check in report.checks:
         sign = request["marks"].get(str(check.number))
@@ -167,14 +167,17 @@ def collect(client):
 
 
 FIELDS = dict(headline="t", marathi_subject="tm", summary="s", details="dt", amount_label="al", organisation="v",
-              ward_note="wn", topic="c", amount_rupees="a", wards="w", proposed_by="m", places="pl", figures="f", lines="l")
+              ward_note="wn", reading_note="uq", topic="c", amount_rupees="a", wards="w", proposed_by="m", places="pl", figures="f", lines="l")
 
 
-def nearest(rows, text, words):
-    """Position of the row that the checker means, or None when that is not clear."""
+def nearest(rows, text, words, same=lambda row: True):
+    """Position of the row that the checker means, or None when that is not clear. Tables often hold
+    two rows with the same words, so rows that look alike are told apart by `same`, or left alone."""
     scores = [difflib.SequenceMatcher(None, text.lower(), words(row).lower()).ratio() for row in rows]
-    best = max(range(len(rows)), key=scores.__getitem__, default=None)
-    return best if best is not None and scores[best] > 0.6 else None
+    alike = [i for i, score in enumerate(scores) if score > 0.6 and score > max(scores) - 0.1]
+    if len(alike) > 1:
+        alike = [i for i in alike if same(rows[i])]
+    return alike[0] if len(alike) == 1 else None
 
 
 def fixed(matter, problem, members):
@@ -182,7 +185,7 @@ def fixed(matter, problem, members):
     name, value = FIELDS.get(problem["field"].split("[")[0].split(".")[0]), problem["correct_value"]
     if not name or value is None:
         return None
-    if name in ("t", "tm", "s", "dt", "al", "v", "wn"):
+    if name in ("t", "tm", "s", "dt", "al", "v", "wn", "uq"):
         return name, value.strip()
     if name == "c":
         return (name, value) if value in get_args(TOPICS) else None
@@ -212,7 +215,8 @@ def fixed(matter, problem, members):
                    a=new.get("amount_rupees"), c=new.get("budget_code") or "")
     except (ValueError, KeyError, TypeError, AttributeError):
         return None
-    i = nearest(rows, row["x"] + row["w"], lambda r: r["x"] + r["w"])
+    i = nearest(rows, row["x"] + row["w"], lambda r: r["x"] + r["w"],
+                lambda r: (r["x"], r["d"], r["a"]) == (row["x"], row["d"], row["a"]))
     return None if i is None else (name, rows[:i] + [row] + rows[i + 1:])
 
 

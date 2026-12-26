@@ -157,7 +157,7 @@ ALL.forEach(m=>{
   m.id=m.b+'-'+m.n;byId[m.id]=m;m.last=m.h[m.h.length-1];
   m.h.forEach(h=>{if(!h.n)return;byItem[m.b+'-'+h.n]=m;put(meetings,m.b+'/'+h.d,{m,h})});
   uniq(m.w.map(num)).forEach(w=>put(byWard,w,m));m.m.forEach(p=>put(byPerson,p,m));if(m.v)put(byFirm,m.v,m);
-  m.text=[m.t,m.s,m.v,m.c,KIND[m.k],...(m.pl||[]),...m.m.map(n=>n+' '+(people[n]?.[3]||'')),...m.w.map(w=>'ward '+w+' '+(wardName[num(w)]||'')),m.wn,...m.h.map(h=>h.n)].join(' ').toLowerCase();
+  m.text=[m.t,m.s,m.v,m.c,KIND[m.k],...(m.pl||[]),...m.m.map(n=>n+' '+(people[n]?.slice(3).join(' ')||'')),...m.w.map(w=>'ward '+w+' '+(wardName[num(w)]||'')),m.wn,...m.h.map(h=>h.n)].join(' ').toLowerCase();
 });
 const meetingList=b=>Object.keys(meetings).filter(k=>k.startsWith(b)).map(k=>k.slice(3)).sort().reverse();
 const itemCount=l=>l.reduce((t,m)=>t+m.h.filter(h=>h.n).length,0);
@@ -243,6 +243,7 @@ function table(rows,head){
 }
 
 // ---------- pages ----------
+const WINNERS='https://www.pmc.gov.in/en/b/winning-candidate-list-2026',PARTY={BJP:'Bharatiya Janata Party',NCP:'Nationalist Congress Party',INC:'Indian National Congress','NCP-SP':'Nationalist Congress Party (Sharadchandra Pawar)','SS (UBT)':'Shiv Sena (Uddhav Balasaheb Thackeray)'};
 const pages={
   ''(){
     const last=['SC','GB'].flatMap(b=>meetingList(b).slice(0,b==='SC'?4:2).map(d=>[b,d])).sort((a,b)=>b[1].localeCompare(a[1]));
@@ -262,7 +263,7 @@ const pages={
       <h2>History</h2><ol>${m.h.map(x=>`<li>${x.n?`${meetLink(b,x.d)}, item ${x.n}, ${pdf(x,`PDF page ${x.p}`)}`:day(x.d)+' (agenda not held here)'}${x.off?', put off'+(x.off!==x.d&&x.n?' on '+day(x.off):''):''}${x.adj?`, meeting adjourned to ${day(x.adj)}`:''}</li>`).join('')}${(m.g||[]).map(g=>`<li>${itemLink('GB',g.n,`General Body, ${day(g.d)}, item ${g.n}`)}</li>`).join('')}</ol></div>
       <aside class="side"><dl>${m.a?`<dt>${esc((m.al||'amount').replace(/^./,c=>c.toUpperCase()))}</dt><dd class="big">${money(m.a)}</dd><dd>₹${m.a.toLocaleString('en-IN')}</dd>`:''}<dt>Type</dt><dd>${KIND[m.k]}</dd><dt>Topic</dt><dd><a href="#/items?topic=${enc(m.c)}">${esc(m.c)}</a></dd>
       ${m.w.length?`<dt>Ward</dt>${m.w.map(w=>`<dd>${wardLink(w)}</dd>`).join('')}`:''}${m.m.length?`<dt>Proposed by</dt>${m.m.map(p=>`<dd>${personLink(p)}</dd>`).join('')}`:''}${m.v?`<dt>${m.k==='contract'?'Firm':'Organisation'}</dt><dd><a href="#/firm/${enc(m.v)}">${esc(m.v)}</a></dd>`:''}
-      ${(m.pl||[]).length?`<dt>Places named</dt><dd>${m.pl.map(p=>`<a href="#/items?q=${enc(p)}">${esc(p)}</a>`).join(', ')}</dd>`:''}<dt>Source</dt><dd>${pdf(h,`PMC’s agenda PDF, page ${h.p}`)}</dd><dt>Checked</dt><dd>${m.ck?'Compared with the PDF in a second AI reading':'Not yet compared with the PDF a second time'}</dd></dl></aside></div>
+      ${(m.pl||[]).length?`<dt>Places named</dt><dd>${m.pl.map(p=>`<a href="#/items?q=${enc(p)}">${esc(p)}</a>`).join(', ')}</dd>`:''}<dt>Source</dt><dd>${pdf(h,`PMC’s agenda PDF, page ${h.p}`)}</dd><dt>Checked</dt><dd>${m.ck===2?'Compared with the PDF by two different AI models':m.ck?'Compared with the PDF in a second AI reading':'Not yet compared with the PDF a second time'}</dd></dl></aside></div>
       <div class="pn">${near(row[i-1],'‹ Item')}${near(row[i+1],'Item')}</div>`;
     details(m).then(d=>{if(!$('more')||location.hash!=='#/item/'+id)return;d=d||{};if(d.tm)$('mr').textContent=d.tm;const L=d.l||[],from=L.filter(l=>l.x==='from'),to=L.filter(l=>l.x==='to');
       $('more').innerHTML=(d.q||[]).map(x=>`<p class="note">Second check: ${esc(x)}</p>`).join('')+(d.uq?`<p class="note">Reading note: ${esc(d.uq)}</p>`:'')+(d.dt?`<h2>In detail</h2><p style="max-width:46em">${esc(d.dt)}</p>`:'')+((d.f||[]).length?`<h2>Figures in the agenda</h2><div class="scroll"><table><tbody>${d.f.map(([a,b])=>`<tr><th scope="row" style="border-bottom:1px solid var(--line)">${esc(a)}</th><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>`:'')+(from.length?table(from,'Money taken from'):'')+(to.length?table(to,from.length?'Money moved to':'Works listed'):'')})
@@ -290,11 +291,11 @@ const pages={
   },
   people(){
     const rows=DATA.people.filter(p=>p[1]||byPerson[p[0]]);
-    main.innerHTML=title('Corporators','Elected and nominated members, with the items they proposed. Spellings may differ from PMC’s.')+finder('Find by name in English or Marathi, ward or party')+`<div class="scroll"><table><thead><tr><th scope="col">Name</th><th scope="col">Seat</th><th scope="col">Party</th><th scope="col" class="r">Matters</th></tr></thead><tbody data-find>${rows.map(p=>`<tr data-t="${esc([p[0],p[1],p[2],p[3],wardName[num(p[1])]||''].join(' ').toLowerCase())}"><td>${personLink(p[0])}${p[3]?` <span lang="mr" class="code">${esc(p[3].split(' / ')[0])}</span>`:''}</td><td>${p[1]?`<a href="#/ward/${num(p[1])}">${p[1]}</a>`:''}</td><td>${esc(p[2])}</td><td class="r">${(byPerson[p[0]]||[]).length}</td></tr>`).join('')}</tbody></table></div>`;find();
+    main.innerHTML=title('Corporators','Elected and nominated members, with the items they proposed. Seats, names and parties come from PMC’s list of elected members; the ten nominated members come from press reports. A party change since the election is not shown.')+finder('Find by name in English or Marathi, ward or party')+`<div class="scroll"><table><thead><tr><th scope="col">Name</th><th scope="col">Seat</th><th scope="col">Party</th><th scope="col" class="r">Matters</th></tr></thead><tbody data-find>${rows.map(p=>`<tr data-t="${esc([...p,wardName[num(p[1])]||''].join(' ').toLowerCase())}"><td>${personLink(p[0])}${p[3]?` <span lang="mr" class="code">${esc(p[3].split(' / ')[0])}</span>`:''}</td><td>${p[1]?`<a href="#/ward/${num(p[1])}">${p[1]}</a>`:''}</td><td>${esc(p[2])}</td><td class="r">${(byPerson[p[0]]||[]).length}</td></tr>`).join('')}</tbody></table></div>`;find();
   },
   person([name]){
     const p=people[name],l=byPerson[name]||[];if(!p)return pages.none();const sc=of('SC',l);
-    main.innerHTML=crumbs([['#/people','Corporators'],['',name]])+title(name,[p[1]?wardLink(p[1]):'No ward seat in our list',esc(p[2])].filter(Boolean).join(' · '))+(p[3]?`<p class="marathi" lang="mr">${esc(p[3])}</p>`:'')+
+    main.innerHTML=crumbs([['#/people','Corporators'],['',name]])+title(name,[p[1]?wardLink(p[1]):p[2]?'Nominated member':'Named in agendas, but not found in the lists of members',esc(p[2])].filter(Boolean).join(' · '))+(p[3]?`<p class="marathi" lang="mr">${esc(p[3])}</p>`:'')+(p[4]?`<p class="note">On <a href="${WINNERS}" target="_blank" rel="noopener">PMC’s list of elected members</a> as ${esc(p[4])}, ${esc(PARTY[p[2]]||p[2])}.</p>`:p[2]?'<p class="note">Name and party from press reports of March 2026.</p>':'')+
     figs([[of('SC',l).length,'matters in the Standing Committee'],[of('GB',l).length,'in the General Body'],add(sc,'transfer')&&[round(add(sc,'transfer')),'in budget transfers asked of the Standing Committee, some jointly']])+(l.length?LIST:'<p class="empty">No items found with this name as the proposer.</p>');
     if(l.length)list($('list'),l,{filters:['topic','kind','ward','meeting']});
   },

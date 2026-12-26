@@ -15,7 +15,7 @@ from datetime import date
 import pypdfium2
 
 from claims import claims, mark
-from common import CORRECTIONS, DATA, EXTRACTED, REVIEW, ROOT, SOURCES, START, VERIFIED, load
+from common import CORRECTIONS, CROSSCHECKED, DATA, EXTRACTED, REVIEW, ROOT, SOURCES, START, VERIFIED, load
 from fetch import pdf_path
 
 DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
@@ -24,9 +24,6 @@ TITLE_DATE = re.compile(r"(?<!\d)(\d{1,2})[ ./_-]+(\d{1,2})[ ./_-]+(20)?(\d\d)(?
 
 SITE = ROOT / "site"
 DETAIL = ("tm", "dt", "l", "f", "uq", "q")      # shown only on an item's own page
-ALIAS = {   # printed in several ways by PMC
-    "Pramod Oswal": "Bala Oswal", "Sayyad Fakrul": "Kashif Sayyad", "Vishwas Nanavare": "Vishwas Nanaware",
-}
 LINKING = ("ln", "ld", "rn", "rd")   # used here, not on the page
 
 
@@ -116,7 +113,9 @@ def read_new(notes):
     """New records in the format the page uses, plus notices of adjourned meetings."""
     records, moved = {}, {}
     misprint, corrections = load(DATA / "misprints.json", {}), load(CORRECTIONS, {})
-    members = {r["name"] for r in csv.DictReader(open(ROOT / "pipeline" / "corporators.csv", encoding="utf-8"))}
+    listed = list(csv.DictReader(open(ROOT / "pipeline" / "corporators.csv", encoding="utf-8")))
+    members = {r["name"] for r in listed}
+    also = {other: r["name"] for r in listed for other in r["also"].split(";") if other}   # other printed names
     for source in load(SOURCES, []):
         path = EXTRACTED / f"{source['key']}.json"
         if source["status"] != "read" or not path.exists():
@@ -145,8 +144,8 @@ def read_new(notes):
             before = number
             it["page"] = corrections.get(f"{source['body']}-{number}", {}).get("p", it["page"])
             why = check(it, pages)
-            taken = [f"The agenda prints “{m}”, taken here to be {ALIAS[m]}." for m in it["movers"] if m in ALIAS]
-            it["movers"] = [ALIAS.get(m, m) for m in it["movers"]]
+            taken = [f"The agenda prints the name as {m}, taken here to be {also[m]}." for m in it["movers"] if m in also]
+            it["movers"] = [also.get(m, m) for m in it["movers"]]
             why += [f"{m} is not in the list of members" for m in it["movers"] if m not in members]
             if why:
                 notes.append(f"- {source['key']} item {number}, page {it['page']}: " + "; ".join(why))
@@ -263,6 +262,23 @@ def correct(matters, corrections):
                 m.update({k: v for k, v in fix.items() if k not in ("p", "not")})
 
 
+def other_model(matters, notes):
+    """Objections from the check by another company's model that nobody has settled yet."""
+    keys = {s["url"]: s["key"] for s in load(SOURCES, [])}
+    settled = load(DATA / "settled.json", {})
+    for m in matters:
+        seen, name = m["h"][-1], f"{m['b']}-{m['n']}"
+        done = load(CROSSCHECKED / f"{keys[seen['u']]}.json", {}).get(str(m["n"]))
+        if not done or done["mark"] != mark(claims(m, seen), seen["p"]):
+            continue
+        m["ck"] = 2
+        problems = [p for p in done["problems"] if p["severity"] != "minor"]
+        if problems and name not in settled:
+            m["ck"] = 1
+            m.setdefault("q", []).append("Two AI readings disagree about part of this item, so check the PDF.")
+            notes += [f"- {name}, Gemini, {p['severity']}, {p['field']}: the site says “{p['site_says']}”. PDF: {p['pdf_says']}" for p in problems]
+
+
 def second_reading(matters, notes):
     """Note on each item what the check against the PDF left open."""
     keys = {s["url"]: s["key"] for s in load(SOURCES, [])}
@@ -309,13 +325,14 @@ def assemble():
 def main():
     matters, notes, read = assemble()
     unchecked = second_reading(matters, notes)
+    other_model(matters, notes)
     people, wards = [], {}
     for r in csv.DictReader(open(ROOT / "pipeline" / "corporators.csv", encoding="utf-8")):
         if r["seat"]:
             wards.setdefault(re.sub(r"\D", "", r["seat"]), []).append([r["seat"], r["name"], r["party"]])
-        people.append([r["name"], r["seat"], r["party"], r["marathi"]])
+        people.append([r["name"], r["seat"], r["party"], r["marathi"], r["official"], r["also"].replace(";", ", ")])
     listed = {p[0] for p in people}
-    people += [[name, "", "", ""] for name in sorted({n for m in matters for n in m["m"]} - listed)]
+    people += [[name, "", "", "", "", ""] for name in sorted({n for m in matters for n in m["m"]} - listed)]
     names = load(ROOT / "pipeline" / "ward_names.json", {})
     today = date.today()
     urls = list(dict.fromkeys(h["u"] for m in matters for h in m["h"] if h.get("u")))

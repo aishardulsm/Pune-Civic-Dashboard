@@ -57,6 +57,7 @@ jobs:
             echo "LIMIT=$(jq -r .limit data/run_request.json)" >> "$GITHUB_ENV"
             echo "MAX_DOLLARS=$(jq -r .max_dollars data/run_request.json)" >> "$GITHUB_ENV"
             echo "TEST_CHECKER=$(jq -r .test_checker data/run_request.json)" >> "$GITHUB_ENV"
+            echo "GEMINI_LIMIT=$(jq -r .gemini_limit data/run_request.json)" >> "$GITHUB_ENV"
             echo "CHECK_LIMIT=$(jq -r .check_limit data/run_request.json)" >> "$GITHUB_ENV"
           elif [ "$(gh pr list --head agenda-update --state open --json number --jq length)" != "0" ]; then
             git checkout agenda-update
@@ -82,6 +83,12 @@ jobs:
           set -o pipefail
           python pipeline/verify.py --limit "${CHECK_LIMIT:-0}" --max-dollars "$MAX_DOLLARS" --wait-minutes 300 2>&1 | tee -a data/last_run.txt
           python pipeline/verify_test.py --requests "${TEST_CHECKER:-0}" 2>&1 | tee -a data/last_run.txt
+      - name: Check again with another company's model, if there is a key for it
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set -o pipefail
+          python pipeline/crosscheck.py --limit "${GEMINI_LIMIT:-0}" 2>&1 | tee -a data/last_run.txt
       - name: Check and rebuild the page
         run: |
           set -o pipefail
