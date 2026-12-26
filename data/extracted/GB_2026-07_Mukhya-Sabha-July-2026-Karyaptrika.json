@@ -1,0 +1,1238 @@
+{
+ "key": "GB_2026-07_Mukhya-Sabha-July-2026-Karyaptrika",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-07-20",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 84,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Choosing three corporators for local government institute's electoral college",
+   "title_marathi": "ऑल इंडिया इन्स्टिट्यूट ऑफ लोकल सेल्फ गव्हर्नमेंट, मुंबई यांच्या नियामक मंडळ निवडणुकीकरिता तीन नगरसेवकांची प्रतिनिधी म्हणून निवड",
+   "summary": "The General Body is asked to choose three sitting corporators as PMC's representatives. They would join the electoral college that elects the governing board of the All India Institute of Local Self Government, Mumbai.",
+   "details": "The institute is forming an electoral college for the election of its governing board. PMC is to send three serving corporators as its representatives. The proposal comes in a letter from the Municipal Secretary. The General Body is asked to select the three members.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "All India Institute of Local Self Government, Mumbai",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Representatives to be chosen",
+     "value": "3 sitting corporators"
+    }
+   ],
+   "letter_number": "1781",
+   "letter_date": "2026-06-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 85,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Rehabilitation policy for joining and expanding the Phule memorials",
+   "title_marathi": "महात्मा फुले स्मारक व क्रांतीज्योती सावित्रीबाई फुले स्मारक एकत्रीकरण व विस्तारीकरणाबाबतचा प्राथमिक अहवाल व पुनर्वसन धोरण",
+   "summary": "The General Body is asked to accept the preliminary report and rehabilitation policy for joining and expanding the Mahatma Phule and Savitribai Phule memorials. Affected owners would get cash or PMC flats, and tenants would be offered PMC flats on rent.",
+   "details": "Owners who hand over their property by agreement before land acquisition under the 2013 Act is completed (the item prints the date 10 September 2025) would get twice the value at 2025-26 ready reckoner rates in cash. PMC would separately refund income tax paid by those owners on this money. Owners who prefer a flat would get ownership of PMC flats worth the compensation fixed at ready reckoner rates. Affected tenants and occupants would get PMC flats on lease, and eligible ones could be permanently rehoused with priority under the Pradhan Mantri Awas Yojana if they pay their own share. Flats obtained from the Slum Rehabilitation Authority near the project would also be used for rehousing. The valuations are estimates from a preliminary site survey, so the Municipal Commissioner would be given the power to fix the final compensation. The item follows a Standing Committee recommendation and several earlier General Body resolutions. The General Body is asked to approve these terms.",
+   "kind": "admin",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Mahatma Phule Memorial",
+    "Savitribai Phule Memorial"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Cash compensation",
+     "value": "Twice the value at 2025-26 ready reckoner rates"
+    },
+    {
+     "label": "Rent rate for tenants",
+     "value": "0.5% a year of the ready reckoner value"
+    },
+    {
+     "label": "Usual rent, depending on location",
+     "value": "₹700 to ₹1,400"
+    }
+   ],
+   "letter_number": "554",
+   "letter_date": "2025-09-03",
+   "committee_resolution_number": 548,
+   "committee_resolution_date": "2025-09-04",
+   "put_off_on": "2026-06-30",
+   "unsure": null
+  },
+  {
+   "number": 86,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Ten-year lease of Warje multipurpose hall to Sky Foundation",
+   "title_marathi": "वारजे (शहीद भगतसिंग ग्रंथालय) येथील वसंत कमल विहार सोसायटीचा अमेनिटी स्पेस मधील मल्टीपर्पज हॉल स्काय फाउंडेशन संस्थेस भाडेतत्वावर देणे",
+   "summary": "The General Body is asked to let Sky Foundation rent a PMC multipurpose hall in Warje for ten years. The hall stands on the amenity space of Vasant Kamal Vihar Society, at the Shahid Bhagat Singh Library.",
+   "details": "The hall is at S. No. 18, Hissa No. 3 D 4 and 39/2, Warje, and the project involves PMC's Social Development Department. Sky Foundation would sign an agreement and manage, repair and furnish the hall, and supply equipment and trained staff. It would also pay for electricity, water arrangements and other bills. The Social Development Department could use the hall when it needs to. The foundation would submit a yearly report and be fully responsible for any improper incident. PMC would take the space back if the work is not satisfactory. The lease relies on the 2023 state rules on leasing municipal property and a public notice of 22 November 2025. The General Body is asked to approve these terms.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Warje",
+    "Vasant Kamal Vihar Society",
+    "Shahid Bhagat Singh Library",
+    "Popular Nagar"
+   ],
+   "movers": [],
+   "amount_rupees": 21400.0,
+   "amount_label": "monthly rent",
+   "organisation": "Sky Foundation",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Area",
+     "value": "157.30 sq m"
+    },
+    {
+     "label": "Period",
+     "value": "10 years"
+    },
+    {
+     "label": "Rent",
+     "value": "₹21,400 per month"
+    },
+    {
+     "label": "Deposit",
+     "value": "Three months' rent"
+    },
+    {
+     "label": "Rent increase",
+     "value": "5% every three years"
+    }
+   ],
+   "letter_number": "21",
+   "letter_date": "2026-04-17",
+   "committee_resolution_number": 93,
+   "committee_resolution_date": "2026-04-23",
+   "put_off_on": "2026-06-30",
+   "unsure": null
+  },
+  {
+   "number": 87,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Archery ground on reserved playground land in Karvenagar, Ward 31",
+   "title_marathi": "प्रभाग क्र.३१ मधील स.नं.९ कर्वेनगर मधील प्ले ग्राऊंड आरक्षित जागेवर अर्चरीचे मैदान विकसित करणे",
+   "summary": "The General Body is asked to commit money from the 2027-28 budget to develop an archery ground in Karvenagar, Ward 31. The site is reserved for a playground.",
+   "details": "The ground would be developed at S. No. 9, Karvenagar. The future funding would cover civil and electrical work and is in addition to this year's money. Approval is sought under Section 72(b) of the Maharashtra Municipal Corporations Act, 1949, to accept liability for the spending. The Standing Committee has recommended the proposal to the General Body.",
+   "kind": "admin",
+   "topic": "Parks & sports",
+   "wards": [
+    "31"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Karvenagar"
+   ],
+   "movers": [],
+   "amount_rupees": 49250000.0,
+   "amount_label": "2027-28 budget commitment",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Funds in the current year",
+     "value": "₹82.50 lakh"
+    },
+    {
+     "label": "Funds to be provided in 2027-28",
+     "value": "Up to ₹492.50 lakh"
+    }
+   ],
+   "letter_number": "105",
+   "letter_date": "2026-05-14",
+   "committee_resolution_number": 329,
+   "committee_resolution_date": "2026-06-25",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 88,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Changing the legal status of a road in Lohegaon",
+   "title_marathi": "लोहगाव स.नं.२०६/३ मधून जाणाऱ्या कलम २०५ अन्वये आखलेल्या ९.१४ मी. रुंदीच्या रस्त्यास अंतर्गत रस्ता म्हणून दर्जा देणे",
+   "summary": "The General Body is asked to let PMC start the process of removing a Lohegaon road's status as an officially marked municipal road. The 9.14-metre-wide road would again be classed as an internal road.",
+   "details": "The road passes through S. No. 206/3, C.T.S. No. 97, Lohegaon. It was marked out under Section 205, and that status would be removed so that it becomes an internal road as before. The change would be processed under Section 37 of the MRTP Act, 1966. The City Improvement Committee's resolution 139 of 31 July 2019 is cited, along with later General Body resolutions. The General Body is asked to approve starting the Section 37 procedure.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Lohegaon"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Road width",
+     "value": "9.14 m"
+    }
+   ],
+   "letter_number": "140",
+   "letter_date": "2019-07-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-06-22",
+   "unsure": null
+  },
+  {
+   "number": 89,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Changing recorded names for two Shivajinagar plots",
+   "title_marathi": "भांबुर्डा, शिवाजीनगर, अंतिम भूखंड क्र.४७८/१ए व ४७८/१ब यांची नावे बी फॉर्ममध्ये नमूद करणेसाठी फेरबदलाचा प्रस्ताव",
+   "summary": "The General Body is asked to let PMC send the state government a proposal to change the official record for two plots in Bhamburda, Shivajinagar. The landowners' names would be entered in the record known as Form B.",
+   "details": "The plots are Final Plots 478/1A and 478/1B, and one landowner's name would be entered for each. The change would be made under Section 91 of the MRTP Act, 1966. The request began with a February 2024 proposal from Shakuntala Apartment and Ashish Apartment. The City Improvement Committee and General Body gave earlier approvals in 2025, and a public notice was published in two newspapers on 6 January 2026. The City Improvement Committee's latest resolution is No. 22 of 10 April 2026. The General Body is asked to approve sending the proposal to the state government.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Bhamburda",
+    "Shivajinagar",
+    "Shakuntala Apartment",
+    "Ashish Apartment"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Final plots",
+     "value": "478/1A and 478/1B"
+    }
+   ],
+   "letter_number": "1983",
+   "letter_date": "2026-03-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-06-30",
+   "unsure": null
+  },
+  {
+   "number": 90,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Development rights given for road and garden land in Dhanori",
+   "title_marathi": "धानोरी येथील जागा संपादनापोटी मे २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: the city gave seven certificates of transferable development rights (extra building rights in place of cash) in May 2026 for land in Dhanori needed for three planned roads and a nala garden.",
+   "details": "The land is at Survey No. 32/6A, 32/6B, 32/6C and 28/3/3 in Dhanori (old Survey No. 32/1+2+3+4+5+6). It is reserved for 30 m, 18 m and 12 m development plan roads and a nala garden. The certificates were issued to Ramrajya Housing Limited, for some of the plots together with private co-holders. The land is in the sparsely populated TDR zone. The City Improvement Committee dealt with the matter in its resolution no. 45 of 16 June 2026. The information is placed before the General Body for its perusal.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhanori"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Ramrajya Housing Limited",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Land area, 30 m road",
+     "value": "17,688.83 sq m"
+    },
+    {
+     "label": "TDR, 30 m road (certificate 006557)",
+     "value": "21,193.16 sq m"
+    },
+    {
+     "label": "TDR, 30 m road (certificate 006558)",
+     "value": "7,091.79 sq m"
+    },
+    {
+     "label": "Land area, 18 m road",
+     "value": "811.38 sq m"
+    },
+    {
+     "label": "TDR, 18 m road (certificate 006559)",
+     "value": "628.42 sq m"
+    },
+    {
+     "label": "TDR, 18 m road (certificate 006560)",
+     "value": "497.17 sq m"
+    },
+    {
+     "label": "Land area, 12 m road",
+     "value": "1,703.90 sq m"
+    },
+    {
+     "label": "TDR, 12 m road (certificate 006561)",
+     "value": "3,362.74 sq m"
+    },
+    {
+     "label": "Land area, nala garden",
+     "value": "3,896.35 sq m"
+    },
+    {
+     "label": "TDR, nala garden (certificate 006562)",
+     "value": "1,124.55 sq m"
+    },
+    {
+     "label": "TDR, nala garden (certificate 006563)",
+     "value": "2,549.39 sq m"
+    },
+    {
+     "label": "Certificates issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "110",
+   "letter_date": "2026-05-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The table has merged cells, so which survey numbers belong to each certificate is partly unclear."
+  },
+  {
+   "number": 91,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Development rights given for primary school land in Hadapsar",
+   "title_marathi": "हडपसर येथील प्रायमरी स्कूल आरक्षणाच्या जागेपोटी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: the city gave a certificate of transferable development rights (extra building rights in place of cash) in May 2026 for land in Hadapsar reserved for a primary school.",
+   "details": "The land is part of Survey No. 35/4/2 in Hadapsar, reserved as primary school PS-85. The certificate was issued to private landowners through their power of attorney holder, Shiv Construction. The land is in the sparsely populated TDR zone. The City Improvement Committee dealt with the matter in its resolution no. 46 of 16 June 2026. The information is placed before the General Body for its perusal.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Hadapsar"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Shiv Construction",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Land area",
+     "value": "420.00 sq m"
+    },
+    {
+     "label": "TDR given",
+     "value": "420.00 sq m x 1.00 = 420.00 sq m"
+    },
+    {
+     "label": "Certificate number",
+     "value": "006519"
+    },
+    {
+     "label": "Certificate issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "113",
+   "letter_date": "2026-05-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 92,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Development rights given for 30 m road land in Pashan",
+   "title_marathi": "पाषाण येथील ३० मी. डी.पी. रस्त्याच्या जागेपोटी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: the city gave a landowner a certificate of transferable development rights (extra building rights in place of cash) in May 2026 for land in Pashan needed for a planned 30 m road.",
+   "details": "The land is at Survey No. 5/78 and 5/79, part of CTS No. 534, in Pashan. It is reserved for a 30 m development plan road. The land is in the sparsely populated TDR zone. The City Improvement Committee dealt with the matter in its resolution no. 47 of 16 June 2026. The information is placed before the General Body for its perusal.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Pashan"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Land area",
+     "value": "1,296.00 sq m"
+    },
+    {
+     "label": "TDR given",
+     "value": "1,294.76 sq m x 2.00 = 2,589.52 sq m"
+    },
+    {
+     "label": "Certificate number",
+     "value": "006532"
+    },
+    {
+     "label": "Certificate issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "114",
+   "letter_date": "2026-05-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 93,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Development rights given for 15 m road land in Bavdhan Khurd",
+   "title_marathi": "बावधन (खुर्द) येथील १५ मी. डी.पी. रस्त्याच्या जागेपोटी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: the city gave a landowner a certificate of transferable development rights (extra building rights in place of cash) in May 2026 for land in Bavdhan Khurd needed for a planned 15 m road.",
+   "details": "The land is at Survey No. 20/3/2/A in Bavdhan Khurd. It is reserved for a 15 m development plan road. The certificate was issued to the landowner through a power of attorney holder. The land is in the sparsely populated TDR zone. The City Improvement Committee dealt with the matter in its resolution no. 49 of 16 June 2026. The information is placed before the General Body for its perusal.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Bavdhan Khurd"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Land area",
+     "value": "114.00 sq m"
+    },
+    {
+     "label": "TDR given",
+     "value": "69.775 sq m x 2.00 = 139.55 sq m"
+    },
+    {
+     "label": "Certificate number",
+     "value": "006556"
+    },
+    {
+     "label": "Certificate issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "116",
+   "letter_date": "2026-05-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 94,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Development rights given for reserved land in Baner",
+   "title_marathi": "पुणे बाणेर स.नं.१०४/१/१०५/३ येथील जागा संपादनापोटी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the PMC issued transferable development rights (extra building rights given instead of cash) to a landowner for land in Baner reserved as amenity space and for ST-1.",
+   "details": "The land is at survey no. 104/1/105/3, Baner, and is listed as an amenity space and ST reservation. The rights were issued as four certificates, at twice the land area. The report cites City Improvement Committee resolution no. 50 of 16 June 2026. It is placed before the General Body for its information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Baner"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "TDR zone",
+     "value": "Sparsely populated"
+    },
+    {
+     "label": "Land area",
+     "value": "4,107.94 sq m"
+    },
+    {
+     "label": "Development rights",
+     "value": "4,107.94 sq m × 2.00 = 8,215.88 sq m"
+    },
+    {
+     "label": "Split across certificates",
+     "value": "2,000 + 2,000 + 2,000 + 2,215.88 sq m"
+    },
+    {
+     "label": "Certificate numbers",
+     "value": "006526, 006527, 006528, 006529"
+    },
+    {
+     "label": "Issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "117",
+   "letter_date": "2026-05-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 95,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Development rights given for slum rehabilitation scheme in Lohegaon",
+   "title_marathi": "मौजे लोहगाव स.नं.२०३ झोपडपट्टी पुनर्वसन योजनेसाठी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the PMC issued transferable development rights (extra building rights) to Raviraj Creative Associates for a slum rehabilitation scheme in Lohegaon.",
+   "details": "The property is at survey no. 203, hissa no. 2A (part), Lohegaon. The report cites City Improvement Committee resolution no. 52 of 16 June 2026. It is placed before the General Body for its information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Lohegaon"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Raviraj Creative Associates",
+   "lines": [],
+   "facts": [
+    {
+     "label": "TDR zone",
+     "value": "Zone C"
+    },
+    {
+     "label": "Area",
+     "value": "6,517.85 sq m"
+    },
+    {
+     "label": "Certificate number",
+     "value": "004813"
+    },
+    {
+     "label": "Issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "130",
+   "letter_date": "2026-05-26",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firm's name is abbreviated as \"Creative Aso.\" in the agenda; \"Associates\" is our reading."
+  },
+  {
+   "number": 96,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Development rights given for road land in Nana Peth",
+   "title_marathi": "नाना पेठ सि.स.नं.४९२ आणि ४९३ येथील २४ मी. डी.पी. रस्त्यासाठी अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the PMC issued transferable development rights (extra building rights given instead of cash) to Modern Group for land in Nana Peth needed for a 24-metre-wide planned road.",
+   "details": "The land is at city survey nos. 492 and 493, Nana Peth. The rights were given at three times the land area. The agenda notes that the development rights for 20% of the area have been held back. The report cites City Improvement Committee resolution no. 55 of 16 June 2026. It is placed before the General Body for its information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Nana Peth"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Modern Group",
+   "lines": [],
+   "facts": [
+    {
+     "label": "TDR zone",
+     "value": "Sparsely populated"
+    },
+    {
+     "label": "Land area",
+     "value": "24.72 sq m"
+    },
+    {
+     "label": "Development rights",
+     "value": "24.72 sq m × 3.00 = 74.16 sq m"
+    },
+    {
+     "label": "Certificate number",
+     "value": "006541"
+    },
+    {
+     "label": "Issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "133",
+   "letter_date": "2026-05-26",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 97,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Development rights given for road land in Kasba Peth",
+   "title_marathi": "कसबा पेठ सि.टी.एस नं.२६३ येथील १८ मी. डी.पी. रस्त्यासाठी अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the PMC issued transferable development rights (extra building rights given instead of cash) to a landowner for land in Kasba Peth needed for an 18-metre-wide planned road.",
+   "details": "The land is at CTS no. 263, Kasba Peth, and is described as residential and unbuildable. The rights were given at three times the land area. The report cites City Improvement Committee resolution no. 56 of 16 June 2026. It is placed before the General Body for its information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kasba Peth"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "TDR zone",
+     "value": "Densely populated"
+    },
+    {
+     "label": "Land area",
+     "value": "68.60 sq m"
+    },
+    {
+     "label": "Development rights",
+     "value": "68.60 sq m × 3 = 205.80 sq m"
+    },
+    {
+     "label": "Certificate number",
+     "value": "006518"
+    },
+    {
+     "label": "Issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "134",
+   "letter_date": "2026-05-26",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 98,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Development rights given for slum rehabilitation scheme in Bhavani Peth",
+   "title_marathi": "भवानी पेठ सि.स.नं.८०१ (जुना ८०२) झोपडपट्टी पुनर्वसन योजनेसाठी अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the PMC issued transferable development rights (extra building rights) to T.R.S. Infra for a slum rehabilitation scheme in Bhavani Peth, on completion of the plinth.",
+   "details": "The property is at city survey no. 801 (old no. 802), Bhavani Peth. This is the 25% share of the rights that is due when the plinth is complete. The report cites City Improvement Committee resolution no. 57 of 16 June 2026. It is placed before the General Body for its information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Bhavani Peth"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "T.R.S. Infra",
+   "lines": [],
+   "facts": [
+    {
+     "label": "TDR zone",
+     "value": "As per ready reckoner"
+    },
+    {
+     "label": "Area",
+     "value": "4,857.91 sq m"
+    },
+    {
+     "label": "Share of rights",
+     "value": "25%, for plinth completion"
+    },
+    {
+     "label": "Certificate number",
+     "value": "004820"
+    },
+    {
+     "label": "Issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "135",
+   "letter_date": "2026-05-26",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 99,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Development rights given for slum rehabilitation at Paud Phata, Erandwane",
+   "title_marathi": "पौड फाटा, एरंडवणे येथील झोपडपट्टी पुनर्वसन योजनेसाठी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the PMC issued transferable development rights (extra building rights) to Naman Enterprises and Developer for a slum rehabilitation scheme at Paud Phata, Erandwane, on completion of the plinth.",
+   "details": "The property is at city survey nos. 230 to 240 and 242, and 179 (part), Paud Phata, Erandwane. This is the 25% share of the rights that is due when the plinth is complete. The report cites City Improvement Committee resolution no. 58 of 16 June 2026. It is placed before the General Body for its information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Paud Phata",
+    "Erandwane"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Naman Enterprises and Developer",
+   "lines": [],
+   "facts": [
+    {
+     "label": "TDR zone",
+     "value": "As per ready reckoner"
+    },
+    {
+     "label": "Area",
+     "value": "1,035.08 sq m"
+    },
+    {
+     "label": "Share of rights",
+     "value": "25%, for plinth completion"
+    },
+    {
+     "label": "Certificate number",
+     "value": "004816"
+    },
+    {
+     "label": "Issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "136",
+   "letter_date": "2026-05-26",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 100,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Development rights given for slum rehabilitation in Lohiyanagar, Ghorpade Peth",
+   "title_marathi": "घोरपडे पेठ (लोहियानगर) येथील झोपडपट्टी पुनर्वसन योजनेसाठी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the PMC issued transferable development rights (extra building rights) to Samyak Gruhanirman Pvt. Ltd. for a slum rehabilitation scheme in Lohiyanagar, Ghorpade Peth, linked to the building's legal transfer.",
+   "details": "The property is at city survey nos. 362 and 363 (part), final plot no. 162, Ghorpade Peth (Lohiyanagar). This is the 10% share of the rights that is due for the conveyance of the building in the rehabilitation scheme. The report cites City Improvement Committee resolution no. 59 of 16 June 2026. It is placed before the General Body for its information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Ghorpade Peth",
+    "Lohiyanagar"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Samyak Gruhanirman Pvt. Ltd.",
+   "lines": [],
+   "facts": [
+    {
+     "label": "TDR zone",
+     "value": "As per ready reckoner"
+    },
+    {
+     "label": "Area",
+     "value": "2,443.35 sq m"
+    },
+    {
+     "label": "Share of rights",
+     "value": "10%, for conveyance of the building"
+    },
+    {
+     "label": "Certificate number",
+     "value": "004814"
+    },
+    {
+     "label": "Issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "137",
+   "letter_date": "2026-05-26",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 101,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Development rights given for road and playground land in Kharadi",
+   "title_marathi": "खराडी स.नं.६३/१/६ पैकी ३० मी. डी.पी. रस्ता आणि प्ले ग्राऊंडसाठी अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the PMC issued transferable development rights (extra building rights given instead of cash) to a landowner for land in Kharadi needed for a 30-metre-wide planned road and a playground.",
+   "details": "The land is part of survey no. 63/1/6, Kharadi, and the playground reservation is numbered PG-61. The rights were given at 2.10 times the area counted. The report cites City Improvement Committee resolution no. 60 of 16 June 2026. It is placed before the General Body for its information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kharadi"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "TDR zone",
+     "value": "Sparsely populated"
+    },
+    {
+     "label": "Land area in 7/12 record",
+     "value": "372.00 sq m"
+    },
+    {
+     "label": "Development rights",
+     "value": "371.61 sq m × 2.10 = 780.38 sq m"
+    },
+    {
+     "label": "Certificate number",
+     "value": "06120"
+    },
+    {
+     "label": "Issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "138",
+   "letter_date": "2026-05-26",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The certificate number is printed with five digits, while the others have six."
+  },
+  {
+   "number": 102,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Development rights given for garden land in Parvati",
+   "title_marathi": "पर्वती स.नं.६४/५ येथील गार्डन (जी-१२) आरक्षणासाठी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the PMC issued transferable development rights (extra building rights given instead of cash) to Asa Associates for land in Parvati reserved for a garden.",
+   "details": "The land is at survey no. 64/5, city survey nos. 3371/3377, Parvati. It is reserved as garden G-12 in the development plan sanctioned in 1987. The rights were given at twice the area counted. The report cites City Improvement Committee resolution no. 61 of 16 June 2026. It is placed before the General Body for its information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Parvati"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Asa Associates",
+   "lines": [],
+   "facts": [
+    {
+     "label": "TDR zone",
+     "value": "Sparsely populated"
+    },
+    {
+     "label": "Land area in 7/12 record",
+     "value": "657.00 sq m"
+    },
+    {
+     "label": "Development rights",
+     "value": "314.155 sq m × 2.00 = 628.31 sq m"
+    },
+    {
+     "label": "Certificate number",
+     "value": "006555"
+    },
+    {
+     "label": "Issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "139",
+   "letter_date": "2026-05-26",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 103,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Development rights given for slum rehabilitation at Gadi Adda, Nana Peth",
+   "title_marathi": "नाना पेठ, गाडी अड्डा येथील झोपडपट्टी पुनर्वसन योजनेसाठी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the PMC issued transferable development rights (extra building rights) to Winner Developers for a slum rehabilitation scheme at Gadi Adda, Nana Peth, on completion of the plinth.",
+   "details": "The property is at city survey nos. 1008 (part), 1009 and 1010, Gadi Adda, Nana Peth. This is the 25% share of the rights that is due when the plinth is complete. The report cites City Improvement Committee resolution no. 62 of 16 June 2026. It is placed before the General Body for its information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Nana Peth",
+    "Gadi Adda"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Winner Developers",
+   "lines": [],
+   "facts": [
+    {
+     "label": "TDR zone",
+     "value": "As per ready reckoner"
+    },
+    {
+     "label": "Area",
+     "value": "7,318.88 sq m"
+    },
+    {
+     "label": "Share of rights",
+     "value": "25%, for plinth completion"
+    },
+    {
+     "label": "Certificate number",
+     "value": "004818"
+    },
+    {
+     "label": "Issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "147",
+   "letter_date": "2026-05-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 104,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Development rights certificate for slum rehabilitation in Sadashiv Peth",
+   "title_marathi": "पेठ सदाशिव पेठ येथील झोपडपट्टी पुनर्वसन योजनेसाठी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the corporation issued a certificate of transferable building rights to Kedar Ventures for a slum rehabilitation scheme in Sadashiv Peth.",
+   "details": "The report covers a development rights certificate (DRC) issued in May 2026, under the corporation's process of acquiring land for various purposes. The property is Final Plot No. 28 (Survey No. 135), Sadashiv Peth. The rights are the 35% due on completion of the reinforced concrete and brick work of Building C in the rehabilitation scheme. The City Improvement Committee's resolution no. 63 of 16 June 2026 is cited. The report is placed before the General Body for its perusal.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Sadashiv Peth"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Kedar Ventures",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Property",
+     "value": "Final Plot No. 28 (Survey No. 135), Sadashiv Peth"
+    },
+    {
+     "label": "Type of reservation",
+     "value": "Slum rehabilitation scheme"
+    },
+    {
+     "label": "Certificate holder",
+     "value": "Kedar Ventures"
+    },
+    {
+     "label": "TDR zone",
+     "value": "As per ready reckoner"
+    },
+    {
+     "label": "Area",
+     "value": "16,894.99 sq m"
+    },
+    {
+     "label": "Share of TDR",
+     "value": "35%"
+    },
+    {
+     "label": "DRC number",
+     "value": "004817"
+    },
+    {
+     "label": "DRC issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "146",
+   "letter_date": "2026-05-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 105,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Development rights certificate for slum rehabilitation in Guruwar Peth",
+   "title_marathi": "गुरूवार पेठ येथील झोपडपट्टी पुनर्वसन योजनेसाठी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the corporation issued a certificate of transferable building rights to Sahyadri Properties for a slum rehabilitation scheme in Guruwar Peth.",
+   "details": "The report covers a development rights certificate (DRC) issued in May 2026, under the corporation's process of acquiring land for various purposes. The property covers several city survey numbers in Guruwar Peth. The rights are the 25% due on completion of the plinth. The City Improvement Committee's resolution no. 64 of 16 June 2026 is cited. The report is placed before the General Body for its perusal.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Guruwar Peth"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Sahyadri Properties",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Property",
+     "value": "City Survey Nos. 219, 220/1, 220/2, 220/3, 220/4A, 220/4B, 221, 222/A, 222/B, 223, 233, 234, Guruwar Peth"
+    },
+    {
+     "label": "Type of reservation",
+     "value": "Slum rehabilitation scheme"
+    },
+    {
+     "label": "Certificate holder",
+     "value": "Sahyadri Properties"
+    },
+    {
+     "label": "TDR zone",
+     "value": "As per ready reckoner"
+    },
+    {
+     "label": "Area",
+     "value": "10,079.52 sq m"
+    },
+    {
+     "label": "Share of TDR",
+     "value": "25%"
+    },
+    {
+     "label": "DRC number",
+     "value": "004819"
+    },
+    {
+     "label": "DRC issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "145",
+   "letter_date": "2026-05-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 106,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Development rights certificate for slum rehabilitation in Erandwane",
+   "title_marathi": "मौजे एरंडवणा येथील झोपडपट्टी पुनर्वसन योजनेसाठी मे २०२६ मध्ये अदा केलेल्या डी.आर.सी.ची माहिती",
+   "summary": "For information: in May 2026 the corporation issued a certificate of transferable building rights to Varad Vinayak Developers for a slum rehabilitation scheme in Erandwane.",
+   "details": "The report covers a development rights certificate (DRC) issued in May 2026, under the corporation's process of acquiring land for various purposes. The property lies in Town Planning Scheme 1, Erandwane. The rights are the 25% due on completion of the plinth of the rehabilitation building. The City Improvement Committee's resolution no. 71 of 16 June 2026 is cited. The report is placed before the General Body for its perusal.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Erandwane"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Varad Vinayak Developers",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Property",
+     "value": "TP Scheme 1, Final Plot Nos. 2/1, 2/4 and 3/1, City Survey No. 1/1 (Survey No. 88), Erandwane"
+    },
+    {
+     "label": "Type of reservation",
+     "value": "Slum rehabilitation scheme"
+    },
+    {
+     "label": "Certificate holder",
+     "value": "Varad Vinayak Developers"
+    },
+    {
+     "label": "TDR zone",
+     "value": "As per ready reckoner"
+    },
+    {
+     "label": "Area",
+     "value": "1,890.27 sq m"
+    },
+    {
+     "label": "Share of TDR",
+     "value": "25%"
+    },
+    {
+     "label": "DRC number",
+     "value": "004810"
+    },
+    {
+     "label": "DRC issued",
+     "value": "May 2026"
+    }
+   ],
+   "letter_number": "149",
+   "letter_date": "2026-06-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 107,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "Full-length statue of Dr. Babasaheb Ambedkar at Vishrantwadi",
+   "title_marathi": "विश्रांतवाडी येथील मुकुंदराव आंबेडकर चौक येथे भारतरत्न डॉ.बाबासाहेब आंबेडकर यांचा पूर्णाकृती पुतळा उभारण्यास पुनश्च मान्यता",
+   "summary": "The General Body is asked to give fresh approval for putting up a full-length statue of Dr. Babasaheb Ambedkar at Mukundrao Ambedkar Chowk in Vishrantwadi.",
+   "details": "The proposal comes from the Municipal Commissioner. It asks the General Body to approve the statue once again. The agenda does not say why a fresh approval is needed, and gives no cost.",
+   "kind": "admin",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Vishrantwadi",
+    "Mukundrao Ambedkar Chowk"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "217",
+   "letter_date": "2026-06-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 108,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "Reconsidering the Sus-Nande road widening resolution at Sunny's World",
+   "title_marathi": "सुस नांदे आर.पी.रस्त्यावरील सनीज वर्ल्ड येथे रस्त्याचा चढ उतार कमी करून रुंदीकरण करणे – ठरावाचा फेरविचार",
+   "summary": "Two members ask the General Body to reconsider its March 2026 resolution on widening and easing the slope of the Sus-Nande road at Sunny's World. The new version drops the instruction to invite fresh tenders for the remaining work.",
+   "details": "General Body resolution no. 602 of 23 March 2026 included an amendment by Rohini Chimate and Prithviraj Sutar. It said that work done so far should be paid for and tenders quickly invited for the rest. The proposed replacement text leaves out that instruction. It would have Siddhivinayak Construction do the work at par rate, with Creation Engineers as consultant, under section 67(3)(c) of the Maharashtra Municipal Corporation Act. Under section 72(b), the corporation would accept liability for the cost, find funds this financial year by a budget transfer and propose a provision in the next budget. Under section 89, the money would be spent in Nande village, outside the corporation's limits. The papers cite work orders issued to the contractor on 24 October 2025 and to the consultant on 6 November 2025. The General Body is asked to reconsider the earlier resolution and pass the new text.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Sus",
+    "Nande",
+    "Sus-Nande RP Road",
+    "Sunny's World"
+   ],
+   "movers": [
+    "Baburao Chandere",
+    "Amol Balwadkar"
+   ],
+   "amount_rupees": 503300000.0,
+   "amount_label": "project cost",
+   "organisation": "Siddhivinayak Construction India Pvt. Ltd.",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Expected cost",
+     "value": "₹50.33 crore"
+    },
+    {
+     "label": "Contractor's rate",
+     "value": "At par"
+    },
+    {
+     "label": "Consultant",
+     "value": "Creation Engineers Pvt. Ltd."
+    },
+    {
+     "label": "Consultant's fee",
+     "value": "2% of project cost"
+    },
+    {
+     "label": "Earlier General Body resolution",
+     "value": "No. 602, 23 March 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-25",
+   "committee_resolution_number": 1651,
+   "committee_resolution_date": "2026-02-06",
+   "put_off_on": null,
+   "unsure": "The contractor's name is printed both with and without the word \"India\"."
+  }
+ ]
+}

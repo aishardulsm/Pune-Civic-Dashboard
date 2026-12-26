@@ -1,0 +1,524 @@
+{
+ "key": "GB_2026-04_Mukhya-Sabha-April-2026",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-04-20",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 1,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Rehabilitation policy for joining and expanding the Phule memorials",
+   "title_marathi": "महात्मा फुले स्मारक व क्रांतीज्योती सावित्रीबाई फुले स्मारक एकत्रीकरण व विस्तारीकरणाबाबतचा प्राथमिक अहवाल व पुनर्वसन धोरण",
+   "summary": "The General Body is asked to accept a preliminary report and a rehabilitation policy for joining and expanding the Mahatma Phule and Savitribai Phule memorials. The policy sets out cash, flats or rented homes for affected owners and tenants.",
+   "details": "Land acquisition under the 2013 Act is stated to be in its final stage. Owners who hand over their property by agreement before 10 September 2025 would get double the 2025-26 ready reckoner valuation in cash, and the corporation would refund any income tax they pay on it. Owners who prefer a home would get ownership of corporation flats worth the compensation fixed for their property at ready reckoner rates. Affected tenants and occupants would get corporation flats on lease, with rent based on the ready reckoner valuation. Eligible tenants who wish and who pay their own share would get priority for permanent rehabilitation under the Pradhan Mantri Awas Yojana. Flats obtained nearby from the Slum Rehabilitation Authority would also be used for rehousing. The valuations are estimates from a preliminary survey, so the Municipal Commissioner would be given the power to fix the final compensation. The Standing Committee recommends the proposal, and General Body resolution 569 of 23 March 2026 placed it on the April 2026 agenda.",
+   "kind": "admin",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Mahatma Phule Memorial",
+    "Savitribai Phule Memorial"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Cash compensation",
+     "value": "Double the 2025-26 ready reckoner valuation"
+    },
+    {
+     "label": "Handover deadline for cash offer",
+     "value": "10 September 2025"
+    },
+    {
+     "label": "Rent rate for tenants",
+     "value": "0.5% a year of the ready reckoner valuation"
+    },
+    {
+     "label": "Usual rent",
+     "value": "₹700 to ₹1,400, depending on location"
+    }
+   ],
+   "letter_number": "554",
+   "letter_date": "2025-09-03",
+   "committee_resolution_number": 548,
+   "committee_resolution_date": "2025-09-04",
+   "put_off_on": "2026-03-23",
+   "unsure": null
+  },
+  {
+   "number": 2,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Acquiring reserved land in Baner for PMT and parking",
+   "title_marathi": "पेठ बाणेर स.नं. 104/1, 105/3 येथील पी.एम.टी.-1 व पार्किंग (पी-7) आरक्षित जागेचे भूसंपादन",
+   "summary": "The General Body is asked to allow the start of land acquisition for two plots in Baner reserved for PMT (city bus) use and parking. The landowner has served a purchase notice on the corporation.",
+   "details": "The land is at survey numbers 104/1 and 105/3, Baner. It carries two reservations, PMT-1 and Parking (P-7). The landowner served the purchase notice under section 127 of the Maharashtra Regional and Town Planning Act. The item cites an amendment of 18 February 2026 by Shrinath Bhimale and Prithviraj Sutar, and General Body resolution 487 of the same date. General Body resolution 574 of 23 March 2026 placed the item on the April 2026 agenda. The body is asked to consent to starting the acquisition process.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Baner"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Area reserved for PMT-1",
+     "value": "7,115.00 sq m"
+    },
+    {
+     "label": "Area reserved for parking (P-7)",
+     "value": "4,000.00 sq m"
+    }
+   ],
+   "letter_number": "1340",
+   "letter_date": "2019-02-11",
+   "committee_resolution_number": 1500,
+   "committee_resolution_date": "2019-11-19",
+   "put_off_on": "2026-03-23",
+   "unsure": null
+  },
+  {
+   "number": 3,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Demolition of the small-animal slaughterhouse at Kondhwa for rebuilding",
+   "title_marathi": "कोंढवा येथील छोट्या जनावरांचा संपूर्ण कत्तलखाना पाडून नव्याने नूतनीकरण करणेसाठी जुने बांधकाम निर्लेखित करणे",
+   "summary": "The General Body is asked to allow the corporation's old small-animal slaughterhouse at Kondhwa to be written off and demolished so that it can be renewed. World Bank money received through the state's SMART project would be used.",
+   "details": "The whole small-animal slaughterhouse at Kondhwa would be pulled down and newly renovated. The funds come from the World Bank through the Maharashtra government's SMART project. The Standing Committee recommends that the General Body consent to writing off the old structure. General Body resolution 604 of 23 March 2026 placed the item on the April 2026 agenda.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa",
+    "Kondhwa slaughterhouse"
+   ],
+   "movers": [],
+   "amount_rupees": 2100000.0,
+   "amount_label": "approximate cost",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Approximate cost",
+     "value": "₹21 lakh"
+    },
+    {
+     "label": "Source of funds",
+     "value": "World Bank, through the SMART project"
+    }
+   ],
+   "letter_number": "1684",
+   "letter_date": "2026-02-05",
+   "committee_resolution_number": 1698,
+   "committee_resolution_date": "2026-02-06",
+   "put_off_on": "2026-03-23",
+   "unsure": "The text does not make clear whether the ₹21 lakh covers only the demolition or also the renovation."
+  },
+  {
+   "number": 4,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Direct recruitment to vacant Class 1 to 3 municipal posts",
+   "title_marathi": "पुणे महानगरपालिकेच्या आस्थापनेवरील वर्ग-1 ते वर्ग-3 या संवर्गातील रिक्त पदे सरळसेवेने भरणे",
+   "summary": "The General Body is asked to allow direct recruitment to vacant Class 1 to Class 3 posts, including doctors, fire officers and an information officer. The banking recruitment institute IBPS would run the process, paid from candidates' exam fees.",
+   "details": "The 13 kinds of post include skin specialist, neurosurgeon, urosurgeon, blood transfusion officer, anaesthetist, biologist, three grades of fire officer, protocol officer, assistant information and public relations officer, and aquarium supervisor. IBPS would be engaged under state government decisions of 21 November 2022 and 14 February 2023. The Additional Municipal Commissioner (J) would sign the agreement with IBPS, take decisions during the recruitment and chair the staff selection committee. Exam fees would be deposited in a Bank of Maharashtra account and used to pay IBPS in two parts, before and after the exam. The remaining fees would cover GST, honoraria for staff and related costs. Other recruitment costs would be met from the budget of the recruitment and examination control department. The Standing Committee recommends the proposal, and General Body resolution 605 of 23 March 2026 placed it on the April 2026 agenda.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "IBPS (Institute of Banking Personnel Selection)",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Kinds of post",
+     "value": "13"
+    },
+    {
+     "label": "Exam fee, open category",
+     "value": "₹1,000"
+    },
+    {
+     "label": "Exam fee, backward classes",
+     "value": "₹900"
+    },
+    {
+     "label": "Payment to IBPS before the exam",
+     "value": "90% plus GST"
+    },
+    {
+     "label": "Payment to IBPS after the exam",
+     "value": "10% plus GST"
+    }
+   ],
+   "letter_number": "1695",
+   "letter_date": "2026-02-06",
+   "committee_resolution_number": 1708,
+   "committee_resolution_date": "2026-02-06",
+   "put_off_on": "2026-03-23",
+   "unsure": null
+  },
+  {
+   "number": 5,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Closing the proposal on property tax for underground cables",
+   "title_marathi": "भूमिगत केबलसाठी आकारणी करावयाच्या मालमत्ता कराच्या धोरणाबाबतचा विषय दफ्तरी दाखल करणे",
+   "summary": "The General Body is asked to file away, without further action, a proposal for a policy on charging property tax on underground cables.",
+   "details": "The Standing Committee, on the Municipal Commissioner's recommendation, asks the General Body to consent to filing the subject. The references include two Bharti Airtel cases from 2003 against the Chhattisgarh urban administration department in the High Court at Bilaspur. They also include information from the corporation's roads department and an email from Bhilai Municipal Corporation, both from May 2021. The agenda does not state the reasons for closing the subject.",
+   "kind": "admin",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "422",
+   "letter_date": "2021-08-10",
+   "committee_resolution_number": 2040,
+   "committee_resolution_date": "2026-03-27",
+   "put_off_on": null,
+   "unsure": "The commissioner's letter number 422 is printed with two dates, 10 July 2021 and 10 August 2021."
+  },
+  {
+   "number": 6,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Water supply scheme for Keshavnagar, Mundhwa",
+   "title_marathi": "समान पाणीपुरवठा योजनेअंतर्गत पॅकेज-१० मधील केशवनगर (मुंढवा) येथे पाणी पुरवठा करणे",
+   "summary": "The General Body is asked to commit funds over three years for supplying water to Keshavnagar in Mundhwa, one of the villages newly merged into the city, under the equal water supply scheme.",
+   "details": "The work is part of Package 10 of the equal water supply scheme for the newly merged villages. The money would be made available in stages over three financial years, 2026-27, 2027-28 and 2028-29. The body is asked to accept this liability under Section 72(b) of the Maharashtra Municipal Corporation Act. The item refers to a site visit to Keshavnagar by Deputy Chief Minister Ajitdada Pawar on 14 September 2025. It also cites a detailed project report submitted through the Lashkar water supply department on 16 September 2025. The Standing Committee's resolution of 27 March 2026 is cited, and the proposal is recommended to the General Body for approval.",
+   "kind": "admin",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Keshavnagar",
+    "Mundhwa"
+   ],
+   "movers": [],
+   "amount_rupees": 1355731325.0,
+   "amount_label": "funds over three years",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Funds required",
+     "value": "₹1,35,57,31,325"
+    },
+    {
+     "label": "Period",
+     "value": "3 years (2026-27, 2027-28, 2028-29)"
+    }
+   ],
+   "letter_number": "2010",
+   "letter_date": "2026-03-18",
+   "committee_resolution_number": 2044,
+   "committee_resolution_date": "2026-03-27",
+   "put_off_on": null,
+   "unsure": "The item gives the number of newly merged villages as 32 in one place and 34 in another."
+  },
+  {
+   "number": 7,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Report on development rights given for land in Dhayari",
+   "title_marathi": "जागा संपादन करताना मार्च २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती (धायरी स.नं. १४८/३५)",
+   "summary": "For information: the corporation reports that it issued a development rights certificate in March 2026, in return for land in Dhayari reserved for an 18-metre road and a maternity hospital.",
+   "details": "The land is at Survey No. 148/35, Dhayari, and is reserved for an 18-metre development plan road and a maternity hospital (MH-17). Transferable development rights (TDR) are building rights given to landowners in place of cash when the corporation acquires land. The land is in the sparsely populated TDR zone, and the rights were calculated at twice the land area. The City Improvement Committee's Resolution No. 143 of 20 March 2026 is cited. The report is placed before the General Body for its perusal.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhayari"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Land area",
+     "value": "900 sq m"
+    },
+    {
+     "label": "Development rights given",
+     "value": "1,800 sq m (900 × 2.00)"
+    },
+    {
+     "label": "Certificate number",
+     "value": "006510"
+    },
+    {
+     "label": "Certificate issued",
+     "value": "March 2026"
+    }
+   ],
+   "letter_number": "1899",
+   "letter_date": "2026-03-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 8,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Report on development rights given for road land in Erandwane",
+   "title_marathi": "जागा संपादन करताना मार्च २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती (एरंडवणे सि.स.नं. १८)",
+   "summary": "For information: the corporation reports that it issued a development rights certificate in March 2026, in return for a small piece of land in Erandwane needed for a 30-foot road.",
+   "details": "The land is at City Survey No. 18, Erandwane, and is for a 30-foot road under Section 210(1)(a) of the Maharashtra Municipal Corporation Act. Transferable development rights (TDR) are building rights given to landowners in place of cash when the corporation acquires land. The land is in the densely populated TDR zone, and the rights were calculated at 3.10 times the land area. The City Improvement Committee's Resolution No. 144 of 20 March 2026 is cited. The report is placed before the General Body for its perusal.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Erandwane"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Land area",
+     "value": "26.43 sq m"
+    },
+    {
+     "label": "Development rights given",
+     "value": "81.93 sq m (26.43 × 3.10)"
+    },
+    {
+     "label": "Certificate number",
+     "value": "006481"
+    },
+    {
+     "label": "Certificate issued",
+     "value": "March 2026"
+    }
+   ],
+   "letter_number": "1898",
+   "letter_date": "2026-03-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 9,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Report on development rights given for land in Dhankawadi",
+   "title_marathi": "जागा संपादन करताना मार्च २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती (धनकवडी स.नं. १३/२/१ब/२/१)",
+   "summary": "For information: the corporation reports that it issued three development rights certificates to Goel Ganga Construction LLP in March 2026, for land in Dhankawadi reserved for an 18-metre road and EWS (economically weaker section) use.",
+   "details": "The land is at Survey No. 13/2/1B/2/1, City Survey No. 381, Dhankawadi. It is reserved for an 18-metre development plan road and EWS. Transferable development rights (TDR) are building rights given to landowners in place of cash when the corporation acquires land. The land is in the sparsely populated TDR zone, and the rights were calculated at twice an area of 7,533.15 sq m. The City Improvement Committee's Resolution No. 145 of 20 March 2026 is cited. The report is placed before the General Body for its perusal.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhankawadi"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Goel Ganga Construction LLP",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Area in 7/12 column",
+     "value": "13,546.54 sq m"
+    },
+    {
+     "label": "Area counted for development rights",
+     "value": "7,533.15 sq m"
+    },
+    {
+     "label": "Development rights given",
+     "value": "15,066.30 sq m (7,533.15 × 2.00)"
+    },
+    {
+     "label": "Split between certificates",
+     "value": "5,000.00, 5,000.00 and 5,066.30 sq m"
+    },
+    {
+     "label": "Certificate numbers",
+     "value": "006506, 006507, 006508"
+    },
+    {
+     "label": "Certificates issued",
+     "value": "March 2026"
+    }
+   ],
+   "letter_number": "1897",
+   "letter_date": "2026-03-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 10,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Extending the Swargate-Katraj metro to Shivapur toll plaza",
+   "title_marathi": "स्वारगेट ते कात्रज या मेट्रो मार्गाचा विस्तार शिवापूर टोल नाका परिसर, प्रस्तावित रिंग रोड पर्यंत करणे",
+   "summary": "Two corporators propose extending the Swargate-Katraj metro line to the Shivapur toll plaza area, up to the proposed ring road, to ease traffic on the Katraj Ghat road.",
+   "details": "The proposal says the Katraj Ghat road is an important link from Pune to Satara, Kolhapur and southern Maharashtra. It says heavy daily traffic there causes serious congestion. The metro extension is expected to give residents of the area convenient, fast and safe public transport. It is also expected to reduce congestion and pollution. The City Improvement Committee's Resolution No. 147 of 20 March 2026 is cited. The General Body is asked to approve the extension.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Swargate",
+    "Katraj",
+    "Katraj Ghat",
+    "Shivapur toll plaza",
+    "Proposed ring road"
+   ],
+   "movers": [
+    "Varsha Tapkir",
+    "Tejashree Badak"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-03-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 11,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Reply on land for 24-metre Vishrantwadi-Dhanori-Lohegaon road",
+   "title_marathi": "मौजे धानोरी येथील २४ मी. विकास योजना रस्त्यासाठी संपादन (विश्रांतवाडी ते धानोरी लोहगाव हद्दीपर्यंत) करणेबाबत अभिप्राय",
+   "summary": "The General Body is asked to consider the administration's reply on acquiring land in Dhanori for a 24-metre development plan road from Vishrantwadi to the Dhanori-Lohegaon boundary.",
+   "details": "The land is in Dhanori, Haveli taluka, within the corporation's extended limits. It covers parts of Survey Nos. 48, 90, 52, 51, 55, 67A, 82, 22, 20, 1, 18, 16 and 17, and part of the old village settlement (gaothan). The reply follows the corporation's Resolution No. 997 of 22 March 2017 about acquiring this land. It was sent by the Additional Municipal Commissioner (Special) on 19 April 2017. A note says that Resolution No. 577 of 23 March 2026 put the item off to the April 2026 agenda.",
+   "kind": "opinion",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhanori",
+    "Vishrantwadi",
+    "Lohegaon"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Road width",
+     "value": "24 metres"
+    }
+   ],
+   "letter_number": "30",
+   "letter_date": "2017-04-19",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-03-23",
+   "unsure": null
+  },
+  {
+   "number": 12,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Acquiring land in Baner reserved for PMT and parking",
+   "title_marathi": "पेठ बाणेर स.नं. १०४/१, १०५/३ येथील पी.एम.टी.-१ व पार्किंग (पी-७) आरक्षित जागेच्या भूसंपादनाची कार्यवाही सुरू करणे",
+   "summary": "The General Body is asked to allow land acquisition to begin for a site in Baner reserved for PMT (city bus) use and parking, after the landowner served a purchase notice on the corporation.",
+   "details": "The site is at Survey Nos. 104/1 and 105/3, Baner, and carries the reservations PMT-1 and Parking (P-7). The landowner served the purchase notice under Section 127 of the Maharashtra Regional and Town Planning Act. The acquisition would be started under Section 126 of the same Act of 1966. A note says that Resolution No. 578 of 18 February 2026 put the item off to the April 2026 agenda.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Baner"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "218",
+   "letter_date": "2019-08-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-02-18",
+   "unsure": "The note dates Resolution No. 578 to 18 February 2026, but No. 577 in the previous item is dated 23 March 2026, so one date may be a misprint."
+  },
+  {
+   "number": 13,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Bust of Shahajiraje Bhosale at Lal Mahal",
+   "title_marathi": "लालमहाल येथील राजमाता जिजाऊ यांच्या पुतळ्याच्या शेजारी छत्रपती शहाजीराजे भोसले यांचा अर्धाकृती पुतळा बसविणेस पुनश्च मान्यता",
+   "summary": "The General Body is asked to give fresh approval for installing a bust of Chhatrapati Shahajiraje Bhosale at Lal Mahal, next to the statue of Rajmata Jijau.",
+   "details": "The item cites the General Body's earlier Resolution No. 145 of 28 June 2018. Corporator Vishal Dhanawade wrote about the matter on 20 March 2019 and again on 12 March 2026. The item also cites a state government resolution of 2 May 2017 with a statue (putala) reference number, and a letter from the District Collector's office of 12 September 2023. The Municipal Commissioner's recommendation is placed before the General Body for renewed approval.",
+   "kind": "admin",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Lal Mahal"
+   ],
+   "movers": [
+    "Vishal Dhanawade"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "2044",
+   "letter_date": "2026-03-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

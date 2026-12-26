@@ -1,0 +1,1270 @@
+{
+ "key": "GB_2026-05_Mukhya-Sabha-May-2026-Karyaptrika",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-05-18",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 24,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Appointing seven members to the city's Tree Authority",
+   "title_marathi": "सात मा. सभासदांची एक वृक्ष संरक्षण व संवर्धन प्राधिकरणाची (ट्री ॲथॉरिटी) नियुक्ती करून मिळणेबाबत",
+   "summary": "The General Body is asked to appoint seven of its members to the Tree Authority, the body responsible for protecting and conserving trees in the city.",
+   "details": "The appointment would be made under section 3(1) of the Maharashtra (Urban Areas) Protection and Preservation of Trees Act, 1975. The Municipal Commissioner's statement on the matter is placed before the General Body for consideration.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Members to be appointed",
+     "value": "7"
+    }
+   ],
+   "letter_number": "24",
+   "letter_date": "2026-04-20",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 25,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Four council members for Seth Tarachand Ramnath Ayurvedic Hospital's governing board",
+   "title_marathi": "शेठ ताराचंद रामनाथ धर्मार्थ आयुर्वेदिक रुग्णालयाच्या नियामक मंडळावर चार मनपा सदस्यांची नेमणूक करून मिळणेबाबत",
+   "summary": "The General Body is asked to appoint four municipal members to the governing board of the Seth Tarachand Ramnath Charitable Ayurvedic Hospital.",
+   "details": "The request comes in a letter from Gopal Rathi, managing trustee of the hospital. The letter is placed before the General Body for consideration.",
+   "kind": "admin",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Seth Tarachand Ramnath Charitable Ayurvedic Hospital"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Seth Tarachand Ramnath Charitable Ayurvedic Hospital",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Members to be appointed",
+     "value": "4"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 26,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Rehabilitation policy for joining and expanding the two Phule memorials",
+   "title_marathi": "महात्मा फुले स्मारक व क्रांतीज्योती सावित्रीबाई फुले स्मारक एकत्रीकरण व विस्तारीकरणाबाबतचा प्राथमिक अहवाल व पुनर्वसन धोरणास मान्यता",
+   "summary": "The General Body is asked to accept a preliminary report and rehabilitation policy for joining and expanding the Mahatma Phule and Savitribai Phule memorials. Affected owners would be offered cash or flats, and tenants would be offered rented municipal flats.",
+   "details": "Land acquisition under the 2013 Land Acquisition Act is described as being in its final stage. Owners who hand over their property by agreement before the acquisition is completed on 10 September 2025 would get double the ready reckoner value in cash, and the PMC would refund any income tax they pay on it. Owners who prefer flats would get ownership of municipal flats equal in value to their compensation. Affected tenants and occupants would get municipal flats on rent, and eligible ones who pay their own share could be permanently rehoused with priority under the Pradhan Mantri Awas Yojana. Flats obtained from the Slum Rehabilitation Authority near the project would also be used for rehousing. The valuations are estimates from a preliminary survey, so the Municipal Commissioner would be empowered to fix the final compensation. The Standing Committee recommends the proposal, and a proposed amendment dated 24 April 2026 is also listed.",
+   "kind": "admin",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Mahatma Phule Memorial",
+    "Savitribai Phule Memorial"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Cash compensation",
+     "value": "Double the 2025-26 ready reckoner valuation"
+    },
+    {
+     "label": "Yearly rent for tenants' flats",
+     "value": "0.5% of the ready reckoner valuation"
+    },
+    {
+     "label": "Usual rent, depending on location",
+     "value": "₹700 to ₹1,400"
+    }
+   ],
+   "letter_number": "554",
+   "letter_date": "2025-09-03",
+   "committee_resolution_number": 548,
+   "committee_resolution_date": "2025-09-04",
+   "put_off_on": "2026-04-24",
+   "unsure": "The date 10 September 2025 in the first condition is already past, and its exact meaning is ambiguous."
+  },
+  {
+   "number": 27,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Direct recruitment to vacant Class 1 to 3 municipal posts",
+   "title_marathi": "पुणे महानगरपालिकेच्या आस्थापनेवरील वर्ग-१ ते वर्ग-३ या संवर्गातील रिक्त पदे सरळसेवेने भरणेबाबत",
+   "summary": "The General Body is asked to agree to direct recruitment for vacant municipal posts, including doctors, fire officers and an aquarium supervisor. The recruitment would be run through the Institute of Banking Personnel Selection (IBPS).",
+   "details": "The posts are skin specialist, AIDS medical officer, neurosurgeon, urosurgeon, blood transfusion officer, anaesthetist, biologist, deputy chief, divisional and assistant divisional fire officers, protocol officer, assistant information and public relations officer, and aquarium supervisor. IBPS is named in government decisions of 21 November 2022 and 14 February 2023. The Additional Municipal Commissioner (General) would sign the agreement with IBPS, take decisions during the process and act as chair of the staff selection committee. Exam fees would be paid into a municipal bank account and used to pay IBPS. The remaining fee money would cover GST, staff honoraria and related costs, while other recruitment costs would come from the recruitment and examination department's budget. The Standing Committee recommends the proposal, and a proposed amendment dated 24 April 2026 is also listed.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "IBPS (Institute of Banking Personnel Selection)",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Exam fee, unreserved category",
+     "value": "₹1,000 per application"
+    },
+    {
+     "label": "Exam fee, backward class category",
+     "value": "₹900 per application"
+    },
+    {
+     "label": "Payment to IBPS before the exam",
+     "value": "90% plus GST"
+    },
+    {
+     "label": "Payment to IBPS after the exam",
+     "value": "10% plus GST"
+    }
+   ],
+   "letter_number": "1695",
+   "letter_date": "2026-02-06",
+   "committee_resolution_number": 1708,
+   "committee_resolution_date": "2026-02-06",
+   "put_off_on": "2026-04-24",
+   "unsure": "The second post is printed as \"AIDS model officer\", which appears to mean AIDS nodal or medical officer."
+  },
+  {
+   "number": 28,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Commissioner's reply on cutting hawkers' fees and waiving penalties",
+   "title_marathi": "फेरीवाल्यांचे मासिक भाडे ७५% पर्यंत कपात व थकबाकी दंडाच्या रकमेमध्ये ७५% पर्यंत माफी देणेबाबत अभिप्राय",
+   "summary": "Four corporators' letter led to a reply on cutting street vendors' monthly rent and waiving 75% of penalties on overdue fees. The administration advises against both, and its reply is placed before the General Body for a decision.",
+   "details": "The reply says daily fees for hawkers have already been cut by 50% since 1 April 2018, and that vendors with disabilities were given a further 25% concession on the licence fee. It cites General Body resolution 50 of 10 May 2022 as recognising these orders. The department says its income is very small and that a further cut would cause the corporation a financial shortfall. On the proposed amnesty scheme for renewals up to 31 March 2026, it says the penalty is already very low, at 15 days' worth of the monthly fee on a three-month advance. It adds that no repeat penalty is charged on old dues, so a 75% waiver would not be appropriate. The Standing Committee has forwarded the reply to the General Body for a decision.",
+   "kind": "opinion",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Smita Kondhre",
+    "Vaishali Bankar",
+    "Suhas Tingre",
+    "Amol Balwadkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Existing cut in daily fee",
+     "value": "50% from 1 April 2018"
+    },
+    {
+     "label": "Concession for vendors with disabilities",
+     "value": "25% on the licence fee"
+    },
+    {
+     "label": "Penalty waiver considered",
+     "value": "Up to 75%"
+    },
+    {
+     "label": "Current penalty",
+     "value": "15 days of the monthly fee"
+    }
+   ],
+   "letter_number": "14",
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": 92,
+   "committee_resolution_date": "2026-04-23",
+   "put_off_on": null,
+   "unsure": "The wording on the 75% monthly rent proposal is ambiguous: it could mean a cut of 75% or charging 75%."
+  },
+  {
+   "number": 29,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Renting a municipal hall in Warje to Sky Foundation",
+   "title_marathi": "वारजे येथील वसंत कमल विहार सोसायटीचा अमेनिटी स्पेस मधील मल्टीपर्पज हॉल स्काय फाउंडेशन संस्थेस भाडे तत्वावर देणे",
+   "summary": "The General Body is asked to let Sky Foundation rent the multipurpose hall on the Vasant Kamal Vihar Society amenity space in Warje for 10 years, for a project with the PMC's Social Development Department.",
+   "details": "The hall is at the Shahid Bhagat Singh Library, S. No. 18, Hissa No. 3 D 4 and 39/2, Warje. The rent would be revised every three years, with a 5% increase and a matching rise in the deposit. Sky Foundation would manage and repair the hall, provide furniture, equipment and trained staff, and pay electricity and other bills. It would let the Social Development Department use the hall when needed and give it a yearly report. The foundation would be fully responsible for any improper incident, and the PMC could take the hall back if the work is unsatisfactory. The proposal cites the 2023 state rules on leasing municipal property and a newspaper advertisement of 22 November 2025. The Standing Committee recommends it to the General Body.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Warje",
+    "Vasant Kamal Vihar Society",
+    "Shahid Bhagat Singh Library",
+    "Popular Nagar"
+   ],
+   "movers": [],
+   "amount_rupees": 21400.0,
+   "amount_label": "monthly rent",
+   "organisation": "Sky Foundation",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Area",
+     "value": "157.30 sq m"
+    },
+    {
+     "label": "Period",
+     "value": "10 years"
+    },
+    {
+     "label": "Rent",
+     "value": "₹21,400 per month"
+    },
+    {
+     "label": "Deposit",
+     "value": "Three months' rent"
+    },
+    {
+     "label": "Rent increase",
+     "value": "5% every three years"
+    }
+   ],
+   "letter_number": "21",
+   "letter_date": "2026-04-17",
+   "committee_resolution_number": 93,
+   "committee_resolution_date": "2026-04-23",
+   "put_off_on": null,
+   "unsure": "The English spelling of Sky Foundation is taken from the Marathi."
+  },
+  {
+   "number": 30,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "50% property tax concession for small homes owned by women",
+   "title_marathi": "फक्त महिलांच्या नावे असलेल्या ५०० स्के. फुटापर्यंतच्या एका निवासी मिळकतीला मिळकतकरात ५०% सवलत देणे",
+   "summary": "The General Body is asked to back a 50% property tax concession on one home of up to 500 sq ft held only in women's names. It would cover the 2026-27 tax demand only and needs final approval from the state government.",
+   "details": "The concession would apply to one residential property within PMC limits, registered only in women's names. Only properties recorded in women's names on 31 March 2025 would qualify. It would not apply to arrears from before 1 April 2026, nor to interest, fines or penalties. The penalty on unauthorised properties under Section 267(A) of the Maharashtra Municipal Corporation Act would continue. Properties that already get the 40% concession would get 25% instead of 50%. Any later state rules on the subject would apply. The proposal follows an announcement by the Standing Committee chairman, Shrinath Bhimale, in his budget speech. If the General Body agrees, the resolution would go to the state government for final approval.",
+   "kind": "admin",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Concession",
+     "value": "50% of property tax"
+    },
+    {
+     "label": "Maximum home size",
+     "value": "500 sq ft"
+    },
+    {
+     "label": "Ownership recorded by",
+     "value": "31 March 2025"
+    },
+    {
+     "label": "Period covered",
+     "value": "Financial year 2026-27, current demand only"
+    },
+    {
+     "label": "Concession where 40% concession already applies",
+     "value": "25%"
+    }
+   ],
+   "letter_number": "28",
+   "letter_date": "2026-04-21",
+   "committee_resolution_number": 95,
+   "committee_resolution_date": "2026-04-23",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 31,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Monthly payments to PMPML for bus operating losses",
+   "title_marathi": "पुणे महानगर परिवहन महामंडळास सन २०२५-२६ मधील संचलन तुटीपोटी पुणे महानगरपालिकेच्या हिश्श्याची ६०% रक्कम आदा करणे",
+   "summary": "The General Body is asked to agree to pay the city bus company PMPML the corporation's 60% share of its 2025-26 operating loss. The remaining ₹474.01 crore would be paid in monthly instalments from April 2026 to March 2027.",
+   "details": "PMPML asked for the money to cover its estimated operating loss for 2025-26. The body is asked to give after-the-fact consent to an advance to PMPML, made as an exception to clear pending bills of the gas company MNGL and keep buses running during the election programme. Property tax arrears on PMPML's Swargate and Market Yard properties would be set off against the corporation's share. The balance would be paid in advance each month from the 2026-27 budget provision for PMPML's operating loss. The twelfth instalment would be paid only after the corporation's Chief Auditor has audited PMPML's 2025-26 balance sheet, and would be adjusted up or down to the audited figure.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Swargate",
+    "Market Yard"
+   ],
+   "movers": [],
+   "amount_rupees": 4740100000.0,
+   "amount_label": "balance payable to PMPML",
+   "organisation": "Pune Mahanagar Parivahan Mahamandal Limited (PMPML)",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Advance to PMPML",
+     "value": "₹10 crore"
+    },
+    {
+     "label": "Property tax arrears to set off",
+     "value": "₹94,99,700"
+    },
+    {
+     "label": "Estimated operating loss 2025-26",
+     "value": "₹808.26 crore"
+    },
+    {
+     "label": "Corporation's 60% share",
+     "value": "₹484.96 crore"
+    },
+    {
+     "label": "Balance payable",
+     "value": "₹474.01 crore"
+    },
+    {
+     "label": "Monthly instalment",
+     "value": "₹39.50 crore"
+    },
+    {
+     "label": "Number of instalments",
+     "value": "12"
+    },
+    {
+     "label": "Period",
+     "value": "April 2026 to March 2027"
+    },
+    {
+     "label": "Budget code",
+     "value": "RE58A101A"
+    }
+   ],
+   "letter_number": "42",
+   "letter_date": "2026-04-23",
+   "committee_resolution_number": 101,
+   "committee_resolution_date": "2026-04-23",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 32,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Computer rooms for 65 schools in the 23 merged villages",
+   "title_marathi": "समाविष्ट २३ गावातील ६५ शाळांमध्ये संगणक कक्ष उपलब्ध करून (E-Learning) शिक्षण देणे",
+   "summary": "The General Body is asked to agree to set up computer rooms and e-learning in 65 schools in the 23 villages merged into the city, before the 2026-27 school year begins.",
+   "details": "The corporation's primary education department already teaches through computer rooms (e-learning) in municipal schools. The proposal would extend the same facility to 65 schools in the 23 merged villages. The aim is to give pupils of all language mediums access to advanced computer education. The work is to be agreed before the 2026-27 academic year starts. The Education Committee passed a resolution on the subject (No. 10) on 15 April 2026. No cost is stated.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Arvind Shinde",
+    "Kashif Sayyad"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Number of schools",
+     "value": "65"
+    },
+    {
+     "label": "Number of merged villages",
+     "value": "23"
+    },
+    {
+     "label": "To be agreed before",
+     "value": "Start of academic year 2026-27"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-13",
+   "committee_resolution_number": 102,
+   "committee_resolution_date": "2026-04-23",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 33,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Commissioner's reply on asphalt mixing plant at Shindewadi",
+   "title_marathi": "नव्याने १६० TPH क्षमतेचे २ बॅच मिक्स प्लांन्ट खरेदी करणे कामांतर्गत शिंदेवाडी येथे प्लांन्ट बसविण्याबाबत अभिप्राय",
+   "summary": "The commissioner's reply on installing an asphalt mixing plant at the old Shindewadi octroi post is placed before the General Body for its information. It says the site would allow quicker supply of road asphalt to the city's southern areas.",
+   "details": "The plant is part of a purchase of two new batch mix plants for the corporation's land. The Shindewadi octroi post land was handed to PMPML for the period 27 April 2015 to 26 February 2016. The reply says it is now used only to keep PMPML tyres, drums, old broken-down vehicles and scrap. Two roads from the site are available for transport. The contractor's work includes installing asphalt and LDO tanks with the plant. The reply says asphalt could quickly reach areas to the left of the Pune-Mumbai-Bangalore highway, areas from Katraj to Undri, several southern ward offices and the newly merged southern villages. It would also reduce the load on the existing Yerawada plant. The General Body is asked to take note of the reply, which the Standing Committee has accepted.",
+   "kind": "opinion",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Shindewadi",
+    "Narhe",
+    "Dhayari",
+    "Ambegaon Budruk",
+    "Nanded",
+    "Kirkatwadi",
+    "Nandoshi",
+    "Khadakwasla",
+    "Katraj",
+    "Gujarwadi",
+    "Kolewadi",
+    "Undri",
+    "Bibwewadi",
+    "Kondhwa-Yewalewadi",
+    "Yerawada"
+   ],
+   "movers": [
+    "Rupali Dhadwe",
+    "Vishal Dhanawade"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "M/s Parker Plant India Pvt. Ltd",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Number of plants",
+     "value": "2"
+    },
+    {
+     "label": "Plant capacity",
+     "value": "160 TPH"
+    },
+    {
+     "label": "Area of octroi post land",
+     "value": "21,700 sq m (about 5.36 acres)"
+    },
+    {
+     "label": "Tender number",
+     "value": "336/2024"
+    }
+   ],
+   "letter_number": "50",
+   "letter_date": "2026-04-19",
+   "committee_resolution_number": 120,
+   "committee_resolution_date": "2026-04-30",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 34,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Higher meal allowance for students at Ghole Road hostel",
+   "title_marathi": "डॉ. बाबासाहेब आंबेडकर विद्यार्थी वसतिगृह घोले रोड येथील विद्यार्थ्यांच्या खानावळीच्या DBT रकमेत वाढ करणे",
+   "summary": "The General Body is asked to raise the meal allowance paid directly to students at the corporation's Dr. Babasaheb Ambedkar student hostel on Ghole Road to ₹3,200 a month.",
+   "details": "The hostel is run by the corporation, and the allowance is paid to admitted students by direct benefit transfer (DBT) for their mess meals. The new amount follows a state Social Justice and Special Assistance Department order of 26 December 2024. The increase would apply from the date the General Body agrees to it. The current allowance is not stated.",
+   "kind": "admin",
+   "topic": "Social welfare",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dr. Babasaheb Ambedkar Student Hostel",
+    "Ghole Road"
+   ],
+   "movers": [],
+   "amount_rupees": 3200.0,
+   "amount_label": "monthly allowance per student",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Proposed meal allowance",
+     "value": "₹3,200 per month"
+    },
+    {
+     "label": "Applies from",
+     "value": "Date of General Body consent"
+    }
+   ],
+   "letter_number": "51",
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": 121,
+   "committee_resolution_date": "2026-04-30",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 35,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Road from Lexicon School to Mhasoba Temple to Kesnand, Wagholi",
+   "title_marathi": "वाघोली येथील लेक्सिकॉन स्कूल ते म्हसोबा मंदिर ते केसनंद रस्ता विकसित करणे कामाच्या खर्चाचे दायित्व पत्करणे",
+   "summary": "The General Body is asked to commit future funds for developing the road from Lexicon School to Mhasoba Temple to Kesnand in Wagholi, because this year's budget covers only a small part of the cost.",
+   "details": "The road lies in Wagholi, an area newly included in the municipal limits. The body is asked to accept liability for the shortfall in funds under Section 72B of the Maharashtra Municipal Corporations Act, 1949. On the expectation of that approval, the proposal is to invite a tender for the full amount, give administrative approval, and carry out work up to the funds available. The papers cite a letter from MLA Dnyaneshwar Pandharinath Katke and a site visit by the Municipal Commissioner on 10 October 2025. Infraking Consulting Engineers Pvt. Ltd. is the expert consultant appointed through the Road Department. An earlier resolution, No. 9/180 of 6 November 2025, agreed to combine budget provisions for Wagholi. The Standing Committee has recommended the proposal to the General Body.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Wagholi",
+    "Lexicon School",
+    "Mhasoba Temple",
+    "Kesnand Road"
+   ],
+   "movers": [],
+   "amount_rupees": 96700000.0,
+   "amount_label": "total tender amount",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Shortfall to be committed",
+     "value": "₹817 lakh"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹150 lakh"
+    },
+    {
+     "label": "Total for tender",
+     "value": "₹967 lakh"
+    }
+   ],
+   "letter_number": "53",
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": 122,
+   "committee_resolution_date": "2026-04-30",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 36,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Sports nursery on reserved playground land, Magarpatta Road, Hadapsar",
+   "title_marathi": "पेठ हडपसर स.नं.१३६/६ व १३७/४ मगरपट्टा रोड येथील क्रीडांगणासाठी आरक्षित जागेवर क्रीडा नर्सरी प्रकल्प सुरू करणे",
+   "summary": "The General Body is asked to commit up to ₹11.61 crore from the coming budget for a sports nursery on land reserved for a playground on Magarpatta Road, Hadapsar.",
+   "details": "The project would be built on Survey Nos. 136/6 and 137/4, reserved as playground PG-87. It covers civil and electrical works. The body is asked to make funds available in the coming budget and accept liability for the cost under Section 72B of the Maharashtra Municipal Corporations Act, 1949. The proposal refers to three communications from the Sports Department in 2025. The Standing Committee has recommended it to the General Body.",
+   "kind": "admin",
+   "topic": "Parks & sports",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Hadapsar",
+    "Magarpatta Road"
+   ],
+   "movers": [],
+   "amount_rupees": 116100000.0,
+   "amount_label": "funds to be committed",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Funds to be committed",
+     "value": "Up to ₹11.61 crore"
+    },
+    {
+     "label": "Survey numbers",
+     "value": "136/6 and 137/4"
+    },
+    {
+     "label": "Reservation",
+     "value": "Playground (PG-87)"
+    }
+   ],
+   "letter_number": "55",
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": 123,
+   "committee_resolution_date": "2026-04-30",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 37,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Traditional Shivaji-era martial arts training in all municipal schools",
+   "title_marathi": "मनपाच्या सर्व शाळेतील विद्यार्थ्यांना कराटे आणि इतर प्रशिक्षणासोबत शिवकालीन युध्दकलांचा समावेश करणे",
+   "summary": "The General Body is asked to add traditional Shivaji-era martial arts, such as lathi-kathi and dandpatta, to the karate and other training given to students in all municipal schools.",
+   "details": "Many municipal schools now teach karate or other Western martial arts, according to the proposal. It says today's students should also know the fighting arts of Shivaji Maharaj's time, now known internationally as Silambam or Indian Martial Arts. The reasons given include better concentration, agility and physical fitness, as well as self-defence. The proposal also says that traditional games build discipline, restraint and self-confidence, and connect students with their history. No cost is stated. The Standing Committee has recommended the proposal to the General Body.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": 128,
+   "committee_resolution_date": "2026-04-30",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 38,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Marking out an access road at Survey No. 39, Ambegaon",
+   "title_marathi": "आंबेगाव स.नं.३६/२/१ या मिळकतीसाठी आंबेगाव स.नं.३९(पै) मिळकतीमधून कलम २०५(ब) नुसार रस्त्याची आखणी करणे",
+   "summary": "The General Body is asked to agree to mark out a road through part of Survey No. 39 in Ambegaon to serve the property at Survey No. 36/2/1.",
+   "details": "The road would pass through Survey No. 39 (part), Hissa Nos. 6/1+6/2+6/3, as shown on the plan with the Commissioner's proposal. The application came from Urban Edifices LLP on 29 May 2024. The road would be subject to the conditions of the Section 205 committee and an undertaking the firm submitted on 9 December 2025. The legal basis is UPCPR clause 3:3:14 and Section 205(B) of the Maharashtra Municipal Corporations Act, 1949. The City Improvement Committee has recommended the proposal through Resolution No. 120 of 6 February 2026. The papers also list an amendment dated 23 March 2026 from Dheeraj Ghate and Prithviraj Sutar. A note says that General Body Resolution No. 565 of 23 March 2026 moved the item to the May 2026 agenda.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Ambegaon"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Urban Edifices LLP",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Property to be served",
+     "value": "Survey No. 36/2/1, Ambegaon"
+    },
+    {
+     "label": "Road to pass through",
+     "value": "Survey No. 39 (part), Hissa Nos. 6/1+6/2+6/3"
+    }
+   ],
+   "letter_number": "1636",
+   "letter_date": "2026-01-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-03-23",
+   "unsure": "The firm's name is printed only in Marathi, so its English spelling is uncertain."
+  },
+  {
+   "number": 39,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Change to ownership record of two plots in Bhamburda, Shivajinagar",
+   "title_marathi": "भांबुर्डा, शिवाजीनगर अंतिम भूखंड क्र.४७८/१ए व ४७८/१ब यावरील नावे बी फॉर्ममध्ये नमूद करणेसाठी फेरबदलाचा प्रस्ताव",
+   "summary": "The General Body is asked to agree to send the state government a proposal to record the names of two private holders against two plots in Bhamburda, Shivajinagar.",
+   "details": "The proposal concerns Final Plot Nos. 478/1A and 478/1B. One person's name would be entered against each plot in Form B. The change would be made under Section 91 of the Maharashtra Regional and Town Planning (MRTP) Act, 1966. The request came from the chairman/secretary of Shakuntala Apartment and Ashish Apartment in February 2024. The General Body gave earlier approvals on 20 March 2025 and 20 November 2025, and the state Urban Development Department issued an order on 29 September 2025. A public notice was published in Lokmat and The Indian Express on 6 January 2026. The City Improvement Committee has recommended the proposal through Resolution No. 22 of 10 April 2026.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Bhamburda",
+    "Shivajinagar",
+    "Shakuntala Apartment",
+    "Ashish Apartment"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Plots",
+     "value": "Final Plot Nos. 478/1A and 478/1B"
+    },
+    {
+     "label": "Public notice published",
+     "value": "6 January 2026"
+    }
+   ],
+   "letter_number": "1983",
+   "letter_date": "2026-03-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 40,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Report on development rights issued for Dhanori slum rehabilitation scheme",
+   "title_marathi": "माहे मार्च २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती - मौजे धानोरी, झोपडपट्टी पुनर्वसन योजना",
+   "summary": "For information: in March 2026 the PMC issued a development rights certificate, which gives extra building rights, to Blue Rage Developers LLP for a slum rehabilitation scheme in Dhanori.",
+   "details": "The General Body is asked to note the certificate; it was issued in March 2026. It covers 25% of the development rights due on completion of the plinth for buildings I and N, and 35% for buildings D, L and M. The property is at Mouje Dhanori, CTS Nos. 1 to 49 (Survey No. 45). The City Improvement Committee's resolution No. 23 of 10 April 2026 is cited.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhanori"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Blue Rage Developers LLP",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Development rights area",
+     "value": "50,614.86 sq m"
+    },
+    {
+     "label": "TDR zone",
+     "value": "Zone C"
+    },
+    {
+     "label": "Certificate number",
+     "value": "004807"
+    },
+    {
+     "label": "Issued",
+     "value": "March 2026"
+    }
+   ],
+   "letter_number": "2007",
+   "letter_date": "2026-03-17",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firm's English name is transliterated from Marathi and its spelling may differ."
+  },
+  {
+   "number": 41,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Report on development rights issued for Ramtekdi slum rehabilitation, Hadapsar",
+   "title_marathi": "माहे मार्च २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती - हडपसर, रामटेकडी झोपडपट्टी पुनर्वसन योजना",
+   "summary": "For information: in March 2026 the PMC issued a development rights certificate, which gives extra building rights, to Naiknavare Developers Pvt. Ltd. for a slum rehabilitation scheme at Ramtekdi, Hadapsar.",
+   "details": "The General Body is asked to note the certificate; it was issued in March 2026. It covers the 10% of development rights due on the conveyance of rehabilitation building G in the scheme. The property is at Hadapsar, Survey No. 110A/1, Hissa Nos. 4+9B+12, Ramtekdi. The City Improvement Committee's resolution No. 24 of 10 April 2026 is cited.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Hadapsar",
+    "Ramtekdi"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Naiknavare Developers Pvt. Ltd.",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Development rights area",
+     "value": "1,971.54 sq m"
+    },
+    {
+     "label": "TDR zone",
+     "value": "Zone C"
+    },
+    {
+     "label": "Certificate number",
+     "value": "004805"
+    },
+    {
+     "label": "Issued",
+     "value": "March 2026"
+    }
+   ],
+   "letter_number": "2013",
+   "letter_date": "2026-03-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 42,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Report on development rights issued for amenity space in Kondhwa Khurd",
+   "title_marathi": "माहे मार्च २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती - कोंढवा (खु), ॲमिनिटी स्पेस",
+   "summary": "For information: in March 2026 the PMC issued a development rights certificate, which gives extra building rights, to Peshwa Realtors in return for land reserved as amenity space in Kondhwa Khurd.",
+   "details": "The General Body is asked to note the certificate, issued in March 2026 when the PMC acquired land. The reservation is amenity space D-20. The land is at Kondhwa Khurd, old Survey No. 62/2+62/4, new Survey No. 62/2/62/4/4. The development rights are calculated at twice the land area. The City Improvement Committee's resolution No. 25 of 10 April 2026 is cited.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa Khurd"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Peshwa Realtors",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Land area",
+     "value": "698.40 sq m"
+    },
+    {
+     "label": "Development rights area",
+     "value": "1,396.80 sq m"
+    },
+    {
+     "label": "TDR zone",
+     "value": "Sparsely populated"
+    },
+    {
+     "label": "Certificate number",
+     "value": "006441"
+    },
+    {
+     "label": "Issued",
+     "value": "March 2026"
+    }
+   ],
+   "letter_number": "2016",
+   "letter_date": "2026-03-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 43,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "Report on development rights issued for road land in Sutarwadi, Pashan",
+   "title_marathi": "माहे मार्च २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती - पाषाण सुतारवाडी, १२ मी. डी.पी.",
+   "summary": "For information: in March 2026 the PMC issued development rights certificates, which give extra building rights, to a landowner in return for land for a 12-metre development plan road in Sutarwadi, Pashan.",
+   "details": "The General Body is asked to note the certificates, issued in March 2026 when the PMC acquired land. The reservation is printed as \"12 m D.P.\". The land is at Sutarwadi, Pashan, Survey No. 124, Hissa No. 6 (part), new Survey No. 29/6/1A (part), CTS No. 775 (part). The development rights are calculated at twice the land area and split into two parts. The City Improvement Committee's resolution No. 26 of 10 April 2026 is cited.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Pashan",
+    "Sutarwadi"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Land area",
+     "value": "100 sq m"
+    },
+    {
+     "label": "Development rights area",
+     "value": "200 sq m"
+    },
+    {
+     "label": "Split of development rights",
+     "value": "140 sq m and 60 sq m"
+    },
+    {
+     "label": "TDR zone",
+     "value": "Sparsely populated"
+    },
+    {
+     "label": "Certificate numbers",
+     "value": "006480 and 006486"
+    },
+    {
+     "label": "Issued",
+     "value": "March 2026"
+    }
+   ],
+   "letter_number": "2017",
+   "letter_date": "2026-03-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda prints only \"12 m D.P.\", which is read here as a 12-metre development plan road."
+  },
+  {
+   "number": 44,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "Report on development rights for school and playground land in Hadapsar",
+   "title_marathi": "माहे मार्च २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती - हडपसर, प्रायमरी स्कूल आणि प्ले ग्राऊंड",
+   "summary": "For information: in March 2026 the PMC issued a development rights certificate, which gives extra building rights, to Aventine Realty LLP in return for land reserved for a primary school and playground in Hadapsar.",
+   "details": "The General Body is asked to note the certificate, issued in March 2026 when the PMC acquired land. The reservations are primary school PS-74 and playground EP-4/PG. The land is at Hadapsar, Survey No. 29/2B, CTS Nos. 2955 and 2953. The development rights are calculated at twice the land area. The City Improvement Committee's resolution No. 27 of 10 April 2026 is cited.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Hadapsar"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Aventine Realty LLP",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Land area",
+     "value": "1,948 sq m"
+    },
+    {
+     "label": "Development rights area",
+     "value": "3,896 sq m"
+    },
+    {
+     "label": "TDR zone",
+     "value": "Sparsely populated"
+    },
+    {
+     "label": "Certificate number",
+     "value": "006513"
+    },
+    {
+     "label": "Issued",
+     "value": "March 2026"
+    }
+   ],
+   "letter_number": "2034",
+   "letter_date": "2026-03-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firm's English name is transliterated from Marathi and its spelling may differ."
+  },
+  {
+   "number": 45,
+   "overall_number": null,
+   "page": 12,
+   "complete": true,
+   "title": "Report on development rights for school and park land in Kothrud",
+   "title_marathi": "माहे मार्च २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती - कोथरूड, प्रायमरी स्कूल व पार्क",
+   "summary": "For information: in March 2026 the PMC issued a development rights certificate, which gives extra building rights, to several firms and private holders in return for land reserved for a primary school and park in Kothrud.",
+   "details": "The General Body is asked to note the certificate, issued in March 2026 when the PMC acquired land. The reservations are primary school PS-36 and park PK-8. The land is at Kothrud, Survey No. 145/2, CTS No. 706 (part). The development rights are calculated at twice an area of 2,713.52 sq m. The holders include five firms, listed as Keystone Eterno LLP, Opulent Landmarks, Vyankatesh Apartment, Skybot Infrastructure Unit 1 LLP and Moonlight Housing Scheme Pvt. Ltd., along with private individuals. The City Improvement Committee's resolution No. 28 of 10 April 2026 is cited.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kothrud"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Keystone Eterno LLP and others",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Land area in 7/12 record",
+     "value": "2,750 sq m"
+    },
+    {
+     "label": "Area counted for development rights",
+     "value": "2,713.52 sq m"
+    },
+    {
+     "label": "Development rights area",
+     "value": "5,427.04 sq m"
+    },
+    {
+     "label": "TDR zone",
+     "value": "Sparsely populated"
+    },
+    {
+     "label": "Certificate number",
+     "value": "006514"
+    },
+    {
+     "label": "Issued",
+     "value": "March 2026"
+    }
+   ],
+   "letter_number": "2035",
+   "letter_date": "2026-03-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firms' English names are transliterated from Marathi and their spelling may differ."
+  },
+  {
+   "number": 46,
+   "overall_number": null,
+   "page": 13,
+   "complete": true,
+   "title": "Report on development rights given for reserved land in Katraj",
+   "title_marathi": "जागा संपादन करताना माहे मार्च २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती (कात्रज)",
+   "summary": "The council is informed that in March 2026 a certificate of transferable development rights (extra building rights given in place of cash) was issued for reserved land acquired in Katraj.",
+   "details": "The report lists one development rights certificate (DRC) issued in March 2026 for land the corporation acquired at Katraj, old survey no. 8 (part), new survey no. 10 (part). The rights were calculated at twice the eligible area. The item comes through City Improvement Committee resolution no. 29 of 10 April 2026 and is placed before the General Body for information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Katraj"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Survey number",
+     "value": "Old S. No. 8 (part), new S. No. 10 (part)"
+    },
+    {
+     "label": "Type of reservation",
+     "value": "PK-2"
+    },
+    {
+     "label": "TDR zone",
+     "value": "Sparsely populated"
+    },
+    {
+     "label": "Area as per 7/12 land record",
+     "value": "1,800.00 sq m"
+    },
+    {
+     "label": "TDR granted",
+     "value": "1,795.00 sq m x 2.00 = 3,590.00 sq m"
+    },
+    {
+     "label": "DRC number",
+     "value": "006477"
+    },
+    {
+     "label": "DRC issued",
+     "value": "March 2026"
+    }
+   ],
+   "letter_number": "2036",
+   "letter_date": "2026-03-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 47,
+   "overall_number": null,
+   "page": 13,
+   "complete": true,
+   "title": "Promotion of a deputy engineer to executive engineer (civil)",
+   "title_marathi": "उपअभियंता (स्थापत्य) वर्ग-२ या पदावरून कार्यकारी अभियंता (स्थापत्य) वर्ग-१ या पदावर पदोन्नती मिळणेस मान्यता",
+   "summary": "The council is asked to approve the promotion of an employee from deputy engineer (civil) to executive engineer (civil) in the municipal corporation.",
+   "details": "The promotion is from a Class 2 post to a vacant Class 1 post in the engineering cadre. The promotion committee unanimously recommended a temporary promotion, on the expectation that the General Body will give its approval. The agenda says that qualifications, caste category, confidential reports and property declarations were considered. It also refers to a Bombay High Court petition, no. 10833/2024, which was disposed of by an order of 27 March 2026. The General Body is asked to give approval under section 53(1) of the Maharashtra Municipal Corporations Act.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Present post",
+     "value": "Deputy Engineer (Civil), Class 2"
+    },
+    {
+     "label": "Proposed post",
+     "value": "Executive Engineer (Civil), Class 1"
+    },
+    {
+     "label": "Pay scale",
+     "value": "S23: ₹67,700-2,08,700 plus admissible allowances"
+    }
+   ],
+   "letter_number": "2058",
+   "letter_date": "2026-03-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "Items 47 and 48 both cite City Improvement Committee resolution no. 30 of 10 April 2026, so one of the numbers may be a misprint."
+  },
+  {
+   "number": 48,
+   "overall_number": null,
+   "page": 13,
+   "complete": true,
+   "title": "Report on development rights given for road land in Kondhwa Budruk",
+   "title_marathi": "जागा संपादन करताना माहे मार्च २०२६ मध्ये अदा करण्यात आलेल्या डी.आर.सी.ची माहिती (कोंढवा बुद्रुक)",
+   "summary": "The council is informed that in March 2026 a certificate of transferable development rights (extra building rights given in place of cash) was issued for land acquired for a 40-metre road in Kondhwa Budruk.",
+   "details": "The report lists one development rights certificate (DRC) issued in March 2026 for land the corporation acquired at Kondhwa Budruk, old survey no. 33, new survey no. 37/2/5 (part). The land is reserved for a 40-metre development plan road. The rights were calculated at twice the eligible area. The item comes through City Improvement Committee resolution no. 30 of 10 April 2026 and is placed before the General Body for information.",
+   "kind": "report",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa Budruk"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Nahar Leasing and Investment",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Survey number",
+     "value": "Old S. No. 33, new S. No. 37/2/5 (part)"
+    },
+    {
+     "label": "Type of reservation",
+     "value": "40 m development plan road"
+    },
+    {
+     "label": "TDR zone",
+     "value": "Sparsely populated"
+    },
+    {
+     "label": "Area as per 7/12 land record",
+     "value": "300.00 sq m"
+    },
+    {
+     "label": "TDR granted",
+     "value": "179.14 sq m x 2.00 = 358.28 sq m"
+    },
+    {
+     "label": "DRC number",
+     "value": "006504"
+    },
+    {
+     "label": "DRC issued",
+     "value": "March 2026"
+    }
+   ],
+   "letter_number": "8",
+   "letter_date": "2026-04-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "Items 47 and 48 both cite City Improvement Committee resolution no. 30 of 10 April 2026, so one of the numbers may be a misprint."
+  },
+  {
+   "number": 49,
+   "overall_number": null,
+   "page": 14,
+   "complete": true,
+   "title": "Digital attendance for students and teachers in municipal schools",
+   "title_marathi": "पुणे महानगरपालिकेच्या शाळांमधील विद्यार्थी व शिक्षक उपस्थिती (Attendance) डिजिटलायझेशन स्वरूपात करण्याबाबत",
+   "summary": "The council is asked to approve digital attendance in all municipal schools, using a biometric system, a mobile app or an online system, for students and teachers.",
+   "details": "The proposal would replace paper attendance registers in the corporation's schools with a biometric system, a mobile app or an online system. The movers say this would make attendance records more accurate and transparent, and let parents check their children's attendance from time to time. They also say it would encourage discipline, help supervise teachers and staff, save time and reduce paperwork. The administration would be able to get attendance information quickly. The Education Committee recommended the proposal in resolution no. 14 of 16 March 2026, and the General Body is asked to approve it.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Komal Navale",
+    "Jayashree Bhumkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-03-11",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 50,
+   "overall_number": null,
+   "page": 14,
+   "complete": true,
+   "title": "Permanent special teachers for special children's school in Shivajinagar Gaothan",
+   "title_marathi": "मनपा विशेष मुलांची शाळा क्र.१४ बी, शिवाजीनगर गावठाण येथे रिक्त ३ विशेष शिक्षकांची कायम पदे भरणेस मान्यता",
+   "summary": "The council is asked to approve filling three vacant permanent posts of special teacher at the municipal school for children with intellectual disabilities in Shivajinagar Gaothan, before the 2026-27 school year begins.",
+   "details": "Municipal School No. 14 B has run since 2009 and is recognised by the state's Divyang Kalyan (disability welfare) department. Its students come from ordinary families across the city and include children with autism, cerebral palsy, hyperactivity with intellectual disability, slow learning and Down syndrome. State rules allow one special teacher for every eight students. Only one permanent special teacher is working now, and other teachers are appointed on contract. The agenda says pay for the four sanctioned posts is provided for in the 2026-27 budget. The Education Committee recommended the proposal in resolution no. 11 of 15 April 2026, and the General Body is asked to approve it so that students' education does not suffer.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Shivajinagar Gaothan",
+    "Municipal School No. 14 B"
+   ],
+   "movers": [
+    "Arvind Shinde",
+    "Chandusheth Kadam"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "School running since",
+     "value": "2009"
+    },
+    {
+     "label": "Required ratio",
+     "value": "1 special teacher for 8 students"
+    },
+    {
+     "label": "Sanctioned special teacher posts",
+     "value": "4"
+    },
+    {
+     "label": "Permanent special teachers now working",
+     "value": "1"
+    },
+    {
+     "label": "Students enrolled",
+     "value": "54"
+    },
+    {
+     "label": "Special teachers needed for this enrolment",
+     "value": "6"
+    },
+    {
+     "label": "Vacant posts to be filled",
+     "value": "3"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "key": "SC_2026-06_standing-04-06-26-agenda",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-06-04",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 218,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Solid waste management report from 15 ward offices, April 2026",
+   "title_marathi": "घनकचरा व्यवस्थापनाविषयी १५ क्षेत्रीय कार्यालयांकडील एप्रिल २०२६ चा अहवाल निदर्शनास आणणे",
+   "summary": "The committee is asked to note a report on how solid waste was managed across the city in April 2026, compiled from the 15 ward offices.",
+   "details": "The report was sent by the 15 regional (ward) offices and is placed before the committee by the Additional Municipal Commissioner (E).",
+   "kind": "report",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 April 2026 to 30 April 2026"
+    },
+    {
+     "label": "Regional offices reporting",
+     "value": "15"
+    }
+   ],
+   "letter_number": "141",
+   "letter_date": "2026-05-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 219,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "April 2026 work report of three Zone 2 ward offices",
+   "title_marathi": "परिमंडळ क्र. २ अंतर्गत औंध-बाणेर, शिवाजीनगर-घोलेरोड व कोथरूड-बावधन क्षेत्रीय कार्यालयांचा एप्रिल २०२६ चा मासिक अहवाल",
+   "summary": "The committee is asked to note the April 2026 monthly report of the Aundh-Baner, Shivajinagar-Ghole Road and Kothrud-Bavdhan ward offices.",
+   "details": "The three offices work under the control of the Zone 2 office, and the report is placed before the committee by an Additional Municipal Commissioner.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Aundh",
+    "Baner",
+    "Shivajinagar",
+    "Ghole Road",
+    "Kothrud",
+    "Bavdhan"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "April 2026"
+    }
+   ],
+   "letter_number": "128",
+   "letter_date": "2026-05-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 220,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "New multi-level car park at Sambhaji Garden, Jangali Maharaj Road",
+   "title_marathi": "छत्रपती संभाजी महाराज उद्यान, जंगली महाराज रस्ता येथे आधुनिक मल्टी लेवल कार पार्किंग उभारणे",
+   "summary": "Two members propose a modern multi-level car park at Chhatrapati Sambhaji Maharaj Garden on Jangali Maharaj Road, replacing the old, unusable one. It would be built through a public-private partnership.",
+   "details": "The members say the city's parking problem calls for modern multi-level car parks at various places. They state that the administration is planning to demolish the existing multi-level parking structure at the garden, which is old and unfit for use. They propose that a new one be built on the same site under the P.P.P. (public-private partnership) policy. No cost or timetable is given.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Chhatrapati Sambhaji Maharaj Garden",
+    "Jangali Maharaj Road"
+   ],
+   "movers": [
+    "Amol Balwadkar",
+    "Suhas Tingre"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-05-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 221,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Medical aid scheme membership for PMC contract workers",
+   "title_marathi": "पुणे महानगरपालिकेच्या कंत्राटी कामगारांना अंशदायी सहाय्य योजनेचे सभासदत्व विना शर्त देणे",
+   "summary": "Two members propose that PMC's contract workers be admitted without conditions to the corporation's contributory medical aid scheme, because many earn too much to qualify for state insurance (ESIC) medical cover.",
+   "details": "The letter says more than ten thousand contract workers currently work for PMC and are due provident fund (EPF) and ESIC benefits. Skilled and semi-skilled workers hired through contractors earn above the ESIC wage limit, so they get no medical benefits under it. Unskilled workers are also expected to cross the limit in the next half-year when dearness allowance rises. The members say about 10,000 workers would then be left without medical cover. They argue that these workers are low paid and work shoulder to shoulder with permanent staff.",
+   "kind": "member",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Chandusheth Kadam",
+    "Sunil Yadav Shinde"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Contract workers",
+     "value": "More than 10,000"
+    },
+    {
+     "label": "ESIC wage limit",
+     "value": "₹21,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The second mover, Sunil Yadav Shinde, does not match the list of members."
+  },
+  {
+   "number": 222,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Gym, women's yoga hall and study room in Ward 15D",
+   "title_marathi": "प्रभाग क्र. 15 ड मधील मनपाच्या अ‍ॅमेनिटी स्पेसवर जिम, महिला योगा हॉल आणि अभ्यासिका विकसित करणे",
+   "summary": "Two members propose a three-storey building with a public gym, a women's yoga hall and a study room on a PMC amenity plot in Ward 15D.",
+   "details": "The plot is a reserved amenity space at survey number 93/1A/1/1A/52/93/1A/2. The members say the area is urbanising quickly and has many residents, women and young students. They want a well-equipped public gym for residents' health and a separate yoga hall for women's physical and mental health. The study room is meant for students preparing for competitive exams and other studies who lack space and quiet at home. They ask that the work be taken up urgently.",
+   "kind": "member",
+   "topic": "Property & buildings",
+   "wards": [
+    "15D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Ajit Ghule",
+    "Nilesh Nikam"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Survey number",
+     "value": "93/1A/1/1A/52/93/1A/2"
+    },
+    {
+     "label": "Proposed building",
+     "value": "Three storeys"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 223,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Weekly report on fires in Pune, 11 to 17 May 2026",
+   "title_marathi": "दिनांक ११/०५/२०२६ ते १७/०५/२०२६ आठवड्यात पुणे महानगरपालिकेच्या हद्दीत लागलेल्या ९० आगींबाबत अहवाल",
+   "summary": "The committee is given, for information, a report on the 90 fires that broke out within PMC limits in the week of 11 to 17 May 2026.",
+   "details": "The report was sent by the Additional Municipal Commissioner (E) for information only.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "11 May 2026 to 17 May 2026"
+    },
+    {
+     "label": "Number of fires",
+     "value": "90"
+    }
+   ],
+   "letter_number": "142",
+   "letter_date": "2026-05-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 224,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Report on Zone 3 contracts, second half of March 2026",
+   "title_marathi": "उप आयुक्त, परिमंडळ विभाग क्र. ३ अंतर्गत कामांचे संविदा करार व तदनुषंगिक माहिती निदर्शनास आणणे",
+   "summary": "The committee is asked to note information on contracts for works under the Deputy Commissioner of Zone 3 between 16 and 31 March 2026.",
+   "details": "The information is presented under Section 73(D) of the Maharashtra Municipal Corporations Act, 1949, and the contract list is attached to the Additional Municipal Commissioner's letter, not printed in the agenda.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "16 March 2026 to 31 March 2026"
+    }
+   ],
+   "letter_number": "126",
+   "letter_date": "2026-05-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 225,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Supply of 3 to 4 year old saplings for planting",
+   "title_marathi": "३ ते ४ वर्षांची रोपे लागवडीकरिता पुरविणे व तदनुषंगिक कामे करणे",
+   "summary": "The committee is asked to approve a contract with Jai Ganesh Developers to supply 3 to 4 year old saplings for planting and do related work. Five bids came; the lowest was 6.66% below the estimate.",
+   "details": "The contractor's bid was the lowest received. The work would be done up to the limit of the available amount. The price-escalation formula would not apply, because this is horticultural maintenance work. The committee is asked to allow the work and the signing of a contract. No planting locations are given.",
+   "kind": "contract",
+   "topic": "Parks & sports",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 5600349.6,
+   "amount_label": "contract value",
+   "organisation": "Jai Ganesh Developers",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹59,99,946"
+    },
+    {
+     "label": "Bids received",
+     "value": "5"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "6.66% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹56,00,349.60"
+    }
+   ],
+   "letter_number": "11",
+   "letter_date": "2026-04-08",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-05-27",
+   "unsure": null
+  },
+  {
+   "number": 226,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "The Akanksha Foundation to run five PMC English-medium schools",
+   "title_marathi": "पुणे महानगरपालिकेच्या इंग्रजी माध्यमाच्या ५ शाळा चालविणेकरीता द आकांक्षा फौंडेशन यांच्या दरास मान्यता व करारनामा करणे",
+   "summary": "The committee is asked to back a proposal for The Akanksha Foundation to run five PMC English-medium schools, with PMC paying ₹25,000 per student per year. It also needs General Body approval.",
+   "details": "The schools come under PMC's Primary Education Department. The proposal covers accepting the foundation's rate, issuing a work order and signing an agreement. Bills would be paid from the 2026-27 budget provision for running English-medium schools of SSC, CBSE and other boards, described as PMC's share under CSR. Approval is also sought under Section 72(B) of the Maharashtra Municipal Corporations Act to accept the financial liability. The names of the schools, the number of students and the length of the agreement are not stated.",
+   "kind": "contract",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 25000.0,
+   "amount_label": "rate per student per year",
+   "organisation": "The Akanksha Foundation",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Number of schools",
+     "value": "5"
+    },
+    {
+     "label": "Rate per student per year",
+     "value": "₹25,000"
+    },
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    },
+    {
+     "label": "Budget code",
+     "value": "RE12A162A"
+    }
+   ],
+   "letter_number": "127",
+   "letter_date": "2026-05-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 227,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Three-month extension for Zero Waste Kasba-Bhavani pilot project",
+   "title_marathi": "“झिरो वेस्ट कसबा-भवानी” प्रायोगिक तत्वावरील प्रकल्पास ३ महिने मुदतवाढ मिळणेस मान्यता",
+   "summary": "The committee is asked to extend by three months the \"Zero Waste Kasba-Bhavani\" pilot project, which PMC runs jointly with the SWaCH Pune cooperative.",
+   "details": "The project is run on an experimental basis by PMC and Swachh Pune Seva Sahakari Sanstha. The Municipal Commissioner asks the committee to approve the extension. The agenda does not state the cost or the start date of the extension.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kasba",
+    "Bhavani"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "SWaCH Pune Seva Sahakari Sanstha",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Extension",
+     "value": "3 months"
+    }
+   ],
+   "letter_number": "140",
+   "letter_date": "2026-05-26",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

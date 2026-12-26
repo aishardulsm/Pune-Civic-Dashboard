@@ -1,0 +1,637 @@
+{
+ "key": "SC_2026-11_SC-Karyapatrika-34-18-11-26",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-11-18",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 1671,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Zone 3 ward offices' work report for April 2026",
+   "title_marathi": "परिमंडळ क्र. ३ कार्यालयाचे नियंत्रणाखालील क्षेत्रीय कार्यालयांकडील १४ मुद्यांबाबतचा एकत्रित अहवाल",
+   "summary": "The committee is asked to note a combined report on 14 points of work by the ward offices under the Deputy Commissioner of Zone 3, for April 2026.",
+   "details": "The report is placed before the committee as part of its review of the work of deputy commissioners and divisional offices.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 April 2026 to 30 April 2026"
+    },
+    {
+     "label": "Points covered",
+     "value": "14"
+    }
+   ],
+   "letter_number": "812",
+   "letter_date": "2026-11-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1672,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Zone 5 contracts report for 1 to 15 August 2026",
+   "title_marathi": "परिमंडळ विभाग क्र. ५ अंतर्गत कामांच्या संविदा करार व तदनुषंगिक माहिती निदर्शनास आणणेबाबत",
+   "summary": "For information: a list of contracts for works under the Deputy Commissioner of Zone 5 in the first half of August 2026.",
+   "details": "The contract details are attached to the additional commissioner's letter and are reported under section 73(D) of the Maharashtra Municipal Corporations Act, 1949.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 August 2026 to 15 August 2026"
+    }
+   ],
+   "letter_number": "687",
+   "letter_date": "2026-10-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1673,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Zone 5 contracts report for 16 to 31 August 2026",
+   "title_marathi": "परिमंडळ विभाग क्र. ५ अंतर्गत कामांच्या संविदा करार व तदनुषंगिक माहिती निदर्शनास आणणेबाबत",
+   "summary": "For information: a list of contracts for works under the Deputy Commissioner of Zone 5 in the second half of August 2026.",
+   "details": "The contract details are attached to the additional commissioner's letter and are reported under section 73(D) of the Maharashtra Municipal Corporations Act, 1949.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "16 August 2026 to 31 August 2026"
+    }
+   ],
+   "letter_number": "688",
+   "letter_date": "2026-10-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1674,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Suspension case of a Dhankawadi-Katraj-Ambegaon ward office employee",
+   "title_marathi": "धनकवडी-कात्रज-आंबेगाव क्षेत्रीय कार्यालयाकडील सेवानिलंबित सेवकाचे निलंबन प्रकरणी पाचवी सहामाही बाबत",
+   "summary": "The committee is asked to consider the fifth six-month period in the suspension of a cleaning worker at the Dhankawadi-Katraj-Ambegaon ward office.",
+   "details": "The matter is listed under staff cases. The employee, a cleaning worker, is under suspension. The agenda does not give the reasons for the suspension or say what is proposed for the fifth six-month period.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhankawadi",
+    "Katraj",
+    "Ambegaon"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Suspension period",
+     "value": "Fifth six-month period"
+    }
+   ],
+   "letter_number": "689",
+   "letter_date": "2026-10-19",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1675,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Dry waste recovery plant at Upper Bibwewadi, revised contract terms",
+   "title_marathi": "अप्पर बिबवेवाडी येथे ७५ मे.टन प्रतिदिन मटेरियल रिकव्हरी फॅसिलिटी उभारणे व संचालन, देखभाल दुरुस्ती करणेस सुधारित मान्यता",
+   "summary": "The committee is asked to give revised approval for a firm to set up and run a plant at Upper Bibwewadi that recovers materials from 75 tonnes of waste a day, for 10+2 years instead of 5+3.",
+   "details": "The tender is PMC/SWM/2024-25/22, for setting up a 75 tonnes-per-day Material Recovery Facility with its operation and maintenance. The tender period was 5+3 years; the contractor's revised proposal is for 10+2 years. The contractor would carry out the mechanical work of the project at its own cost. It would be paid a negotiated rate per tonne for operation, maintenance and repairs, rising each year. The committee is asked to give revised approval to the work and to an agreement with the contractor. On 5 November 2026 the committee put the item off for 15 days.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Upper Bibwewadi"
+   ],
+   "movers": [],
+   "amount_rupees": 308712828.0,
+   "amount_label": "contract value",
+   "organisation": "Aditya Waste Paper Suppliers, Pune",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Capacity",
+     "value": "75 tonnes per day"
+    },
+    {
+     "label": "Original period",
+     "value": "5+3 years"
+    },
+    {
+     "label": "Period",
+     "value": "10+2 years (revised proposal)"
+    },
+    {
+     "label": "Rate",
+     "value": "₹630 per tonne, excluding GST"
+    },
+    {
+     "label": "Yearly increase",
+     "value": "7%"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹30,87,12,828"
+    }
+   ],
+   "letter_number": "710",
+   "letter_date": "2026-10-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-11-05",
+   "unsure": null
+  },
+  {
+   "number": 1676,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Consultant for Vadgaonsheri-Mundhwa river bridge and riverside road",
+   "title_marathi": "वडगावशेरी ते मुंढवा ताडीगुत्ता चौक येथे नदीवर पूल बांधणे कामासाठी प्रकल्प व्यवस्थापन सल्लागार नेमणूक करणेबाबत",
+   "summary": "The committee is asked to appoint a project management consultant for a river bridge from Vadgaonsheri to Tadigutta Chowk, Mundhwa, and for bridge and traffic work on the riverside road between SSPMS College and Mundhwa.",
+   "details": "The work includes building a bridge over the river between Vadgaonsheri and Tadigutta Chowk in Mundhwa. It also includes developing a bridge on the riverside development plan road in the river improvement project. Traffic planning and measures would be carried out along the riverside road between SSPMS College and Mundhwa. The consultant would handle work before and after the tender and supervise the actual construction. The agenda does not state the consultant's fee. On 5 November 2026 the committee put the item off for 15 days.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Vadgaonsheri",
+    "Mundhwa",
+    "Tadigutta Chowk",
+    "SSPMS College"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "M/s. Envirosafe Consultants, Pune",
+   "lines": [],
+   "facts": [],
+   "letter_number": "634",
+   "letter_date": "2026-09-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-11-05",
+   "unsure": null
+  },
+  {
+   "number": 1677,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Weekly fire report, 19 to 25 October 2026",
+   "title_marathi": "दिनांक १९/१०/२०२६ ते २५/१०/२०२६ आठवड्यात पुणे महानगरपालिकेच्या हद्दीत लागलेल्या एकूण ६२ आगींबाबत अहवाल",
+   "summary": "For information: a report on the 62 fires that broke out within the city limits in the week of 19 to 25 October 2026.",
+   "details": "The report was sent by the additional commissioner, and on 12 November 2026 the committee put it off to its next meeting.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "19 October 2026 to 25 October 2026"
+    },
+    {
+     "label": "Number of fires",
+     "value": "62"
+    }
+   ],
+   "letter_number": "751",
+   "letter_date": "2026-11-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-11-12",
+   "unsure": null
+  },
+  {
+   "number": 1678,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Water distribution control around Bibwewadi tank, Ward 20",
+   "title_marathi": "प्रभाग क्र. २० मधील बिबवेवाडी टाकी व लगतच्या भागात वितरण व्यवस्था नियंत्रित करणे",
+   "summary": "The committee is asked to accept a tender for controlling water distribution from the Bibwewadi tank and in nearby areas of Ward 20. Four bids came, and the lowest equals the estimate.",
+   "details": "The work falls under Executive Engineer No. 1 of the Swargate water supply division. The firm's bid was the lowest received. Work would be done each year within the funds available. The start date given is 25 June 2026, which is before this meeting. The committee is asked to approve the work and an agreement with the firm. On 12 November 2026 the item was put off to the next meeting.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [
+    "20"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Bibwewadi tank",
+    "Bibwewadi",
+    "Swargate"
+   ],
+   "movers": [],
+   "amount_rupees": 6499284.0,
+   "amount_label": "contract value",
+   "organisation": "SHUBHAM UDYOG",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹64,99,284"
+    },
+    {
+     "label": "Bids received",
+     "value": "4"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹64,99,284"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹64,99,284"
+    },
+    {
+     "label": "Work starts from",
+     "value": "25 June 2026"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹33,00,000"
+    }
+   ],
+   "letter_number": "782",
+   "letter_date": "2026-11-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-11-12",
+   "unsure": null
+  },
+  {
+   "number": 1679,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Water tankers for the Bund Garden water supply area",
+   "title_marathi": "बंड गार्डन पाणी पुरवठा अंतर्गत विविध ठिकाणी टँकरने पाणी पुरवठा करणे",
+   "summary": "The committee is asked to accept a tender for supplying water by tanker to various places in the Bund Garden water supply area. Two bids came, and the lowest equals the estimate.",
+   "details": "The agenda does not list the places the tankers would serve. The firm's bid was the lowest received. Work would start from the date the financial bid (packet B) was opened, 10 July 2026, which is before this meeting. Work would be done each year within the funds available. The committee is asked to approve the work and an agreement with the firm. On 12 November 2026 the item was put off to the next meeting.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Bund Garden"
+   ],
+   "movers": [],
+   "amount_rupees": 19999778.0,
+   "amount_label": "contract value",
+   "organisation": "SANTOSH WATER TANKER",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹1,99,99,778"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹1,99,99,778"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹1,99,99,778"
+    },
+    {
+     "label": "Work starts from",
+     "value": "10 July 2026"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹1,99,99,778"
+    }
+   ],
+   "letter_number": "783",
+   "letter_date": "2026-11-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-11-12",
+   "unsure": null
+  },
+  {
+   "number": 1680,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Improvements to old GB Hall in PMC main building",
+   "title_marathi": "पुणे महानगरपालिका मुख्य इमारतीमधील जुना जी.बी. हॉल तथा इतर ठिकाणी सुधारणा कामे करणे",
+   "summary": "The committee is asked to accept a tender for improvement works in the old GB Hall and other places in the PMC main building. Two bids came, and the lowest is 5.10% below the estimate.",
+   "details": "The works are in the old GB Hall of the municipal main building and at other places. The firm's bid was the lowest received. Price differences would be paid or deducted under the special and general price-rise formulas, on top of the total. The committee is asked to approve the work and an agreement with the firm. On 12 November 2026 the item was put off to the next meeting.",
+   "kind": "contract",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "PMC Main Building",
+    "Old GB Hall"
+   ],
+   "movers": [],
+   "amount_rupees": 21104798.98,
+   "amount_label": "contract value",
+   "organisation": "LOKESH PATIL",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹1,88,00,373"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "5.10% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹1,78,41,553.98"
+    },
+    {
+     "label": "GST",
+     "value": "₹32,11,480"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹51,765"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹2,11,04,798.98"
+    }
+   ],
+   "letter_number": "795",
+   "letter_date": "2026-11-05",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-11-12",
+   "unsure": null
+  },
+  {
+   "number": 1681,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Commissioner's reply on a Tree Authority matter",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. २८१ वर प्राप्त झालेला मा. महापालिका आयुक्त यांचा अभिप्राय विचारासाठी",
+   "summary": "The committee is asked to consider the commissioner's reply to its June 2026 resolution on a letter from two members. The reply came through the Tree Authority; the agenda does not state the subject.",
+   "details": "The members' letter was dated 12 May 2026. The Standing Committee passed resolution no. 281 on it on 16 June 2026. The commissioner's reply to that resolution is now placed for consideration. On 12 November 2026 the item was put off to the next meeting.",
+   "kind": "opinion",
+   "topic": "Parks & sports",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Nilesh Nikam",
+    "Datta Dhankawade"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Members' letter",
+     "value": "12 May 2026"
+    },
+    {
+     "label": "Earlier resolution",
+     "value": "No. 281 of 16 June 2026"
+    }
+   ],
+   "letter_number": "716",
+   "letter_date": "2026-10-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-11-12",
+   "unsure": "The subject of the reply is not printed; the topic is chosen from the Tree Authority reference in the letter number."
+  },
+  {
+   "number": 1682,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Consultant for flyover or grade separator at Ambedkar Chowk, Karvenagar",
+   "title_marathi": "कर्वेनगर येथील आंबेडकर चौक येथे उड्डाणपूल / ग्रेड सेपरेटर बांधणेकामी प्रकल्प व्यवस्थापन सल्लागार म्हणून नेमणूक करणेबाबत",
+   "summary": "The committee is asked to appoint a project management consultant for building a flyover or grade separator at Ambedkar Chowk in Karvenagar.",
+   "details": "The consultant would handle work before and after the tender and supervise the actual construction. The agenda does not state the consultant's fee or the cost of the flyover. On 12 November 2026 the item was put off to the next meeting.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Ambedkar Chowk",
+    "Karvenagar"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "M/s. MAPS Global Civiltech Pvt. Ltd., Pune",
+   "lines": [],
+   "facts": [],
+   "letter_number": "428",
+   "letter_date": "2026-08-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-11-12",
+   "unsure": null
+  },
+  {
+   "number": 1683,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Unskilled workers for indoor mosquito and pest control programme",
+   "title_marathi": "इनडोअर व्हेक्टर कंट्रोल प्रोग्राम राबविणे व तदनुषंगिक कामे करणेसाठी अकुशल सेवक पुरविणे",
+   "summary": "The committee is asked to approve an agreement for supplying unskilled workers to the health department's pest control section, to run an indoor programme against disease-carrying insects across the city in 2026-27.",
+   "details": "The workers would carry out the Indoor Vector Control Programme and related work within the municipal limits. The committee is asked to approve both the agreement and payment of the resulting bills. The agenda does not name the supplier or state the number of workers or the cost. On 12 November 2026 the item was put off to the next meeting.",
+   "kind": "contract",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period",
+     "value": "Financial year 2026-27"
+    }
+   ],
+   "letter_number": "739",
+   "letter_date": "2026-10-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-11-12",
+   "unsure": null
+  },
+  {
+   "number": 1684,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Adding an engineering firm to Road Department's consultant list",
+   "title_marathi": "मे. प्राईड इंजिनिअरिंग कन्सल्टंस यांना पथ विभागाच्या तज्ञ सल्लागार यांच्या यादीमध्ये समाविष्ट करणेबाबत",
+   "summary": "The committee is asked to consider adding Pride Engineering Consultants to the Road Department's list of expert consultants.",
+   "details": "The proposal comes from the municipal commissioner. The agenda does not mention any particular project or fee. On 12 November 2026 the item was put off to the next meeting.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Pride Engineering Consultants",
+   "lines": [],
+   "facts": [],
+   "letter_number": "773",
+   "letter_date": "2026-11-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-11-12",
+   "unsure": "The firm's name is printed only in Marathi, so its English spelling is a transliteration."
+  },
+  {
+   "number": 1685,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Inquiry into Pune's poor Swachh Survekshan result and waste tenders",
+   "title_marathi": "स्वच्छ सर्वेक्षण २०२५-२६ मधील पुणे महानगरपालिकेच्या कामगिरीबाबत व भूमिग्रीन, कॉटन वेस्ट प्रकल्पांची स्वतंत्र व निष्पक्ष चौकशी करणेबाबत",
+   "summary": "Three members ask for an independent inquiry into officials' role in waste project tenders and in planning for the national cleanliness survey, after Pune won no major award in 2025-26. They also want the survey spending audited.",
+   "details": "The members say Pune won no major national or state award in Swachh Survekshan 2025-26, though it earlier ranked eighth in the country and second in the state. They allege that officers on deputation from the state took more interest in tenders for waste projects and sweeping than in keeping the city clean. They ask that a third party review survey-related tenders, works given without tender, and spending compared over the last three financial years. They seek an independent inquiry into decisions by the additional and deputy commissioners concerned on the Bhumi Green and Cotton Waste projects, their part in the tenders, control of contractors and survey planning. If lapses are found, they want personal responsibility fixed and strict administrative action taken. They also ask that long-serving municipal officers head the tax collection, solid waste and road departments. If filling the municipal quota of additional commissioner posts takes time, they want municipal staff given temporary charge.",
+   "kind": "member",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Chandusheth Kadam",
+    "Dipali Dokh",
+    "Suraj Lokhande"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Award ceremony",
+     "value": "11 November 2026, Vigyan Bhavan, New Delhi"
+    },
+    {
+     "label": "Pune's earlier rank",
+     "value": "8th in the country, 2nd in the state"
+    },
+    {
+     "label": "Spending period to be reviewed",
+     "value": "Last 3 financial years"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-11-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

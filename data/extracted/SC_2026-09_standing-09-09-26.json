@@ -1,0 +1,2252 @@
+{
+ "key": "SC_2026-09_standing-09-09-26",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-09-09",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 1110,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Handcarts and bell carts instead of waste buckets, Ward 33A",
+   "title_marathi": "प्र. क्र. ३३ अ मध्ये विविध विकास कामे करण्यासाठी १५ लाखाचे वर्गीकरण",
+   "summary": "The proposal would take money set aside for wet and dry waste buckets in Ward 33A, including Shivane, and use it to buy handcarts and bell carts (ghanta gadi) for the ward.",
+   "details": "The proposal comes from a corporator's letter. Both existing works are for buying small and large buckets for wet and dry waste, one of them for Shivane and its surroundings. The money would instead buy handcarts and bell carts for Ward 33A. The agenda gives no reason for the change. The Standing Committee is asked to agree to move the money.",
+   "kind": "transfer",
+   "topic": "Waste & sanitation",
+   "wards": [
+    "33A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Shivane"
+   ],
+   "movers": [
+    "Dhanashri Kolhe"
+   ],
+   "amount_rupees": 1500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Buying wet and dry waste buckets (small and large) in Ward 33A",
+     "ward": "33A",
+     "amount_rupees": 500000.0,
+     "budget_code": "CE19A1154/SH1-405"
+    },
+    {
+     "direction": "from",
+     "work": "Buying wet and dry waste buckets (small and large) for Shivane and surroundings",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE19A154/SH1-406"
+    },
+    {
+     "direction": "to",
+     "work": "Buying handcarts in Ward 33A",
+     "ward": "33A",
+     "amount_rupees": 350000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Buying bell carts (ghanta gadi) in Ward 33A",
+     "ward": "33A",
+     "amount_rupees": 1150000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹15,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The first budget code is printed as CE19A1154, which may be a misprint for CE19A154."
+  },
+  {
+   "number": 1111,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Reconsider approval of textile and furniture waste plant, Zone 2",
+   "title_marathi": "७५ मे. टन सुका कचरा प्रक्रिया प्रकल्पाच्या निविदेस दिलेल्या मान्यतेचा फेरविचार करणे",
+   "summary": "A corporator asks the committee to reconsider its earlier approval of a 20-year contract with Green Prithvi Solutions LLP for a plant processing 75 tonnes a day of dry waste, mostly textiles and furniture, in Zone 2.",
+   "details": "The letter says the Standing Committee accepted the firm's revised, negotiated offer under section 72(b) of the Maharashtra Municipal Corporations Act. It says an earlier version was withdrawn from the General Body after the Congress party objected to the capital investment and a 9% yearly rate rise, and that the then commissioner rejected it in writing. The mover objects that the proposal before the committee on 27 August 2026 described that rejection as a verbal instruction. He also objects to an additional commissioner negotiating with the firm after the tender, and to extending the term from 15 to 20 years because the firm would make losses for the first 8 years. The revised proposal also has the PMC funding the civil works. He alleges that this harms competition, involves collusion with the contractor and causes financial loss to residents. He says a fresh tender could be called with a 7-day notice. The committee is asked to reconsider the approval given to the tender.",
+   "kind": "member",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Zone 2"
+   ],
+   "movers": [
+    "Arvind Shinde"
+   ],
+   "amount_rupees": 740686196.25,
+   "amount_label": "contract value over 20 years",
+   "organisation": "Green Prithvi Solutions LLP",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Tender number",
+     "value": "PMC/SWM/2024-25/80"
+    },
+    {
+     "label": "Plant capacity",
+     "value": "75 tonnes per day"
+    },
+    {
+     "label": "Original period",
+     "value": "10 + 5 years"
+    },
+    {
+     "label": "Revised period",
+     "value": "20 years"
+    },
+    {
+     "label": "Operation and maintenance rate",
+     "value": "₹660 per tonne"
+    },
+    {
+     "label": "Yearly rate increase",
+     "value": "7%"
+    },
+    {
+     "label": "Total liability including GST",
+     "value": "₹74,06,86,196.25"
+    },
+    {
+     "label": "Tender acceptance date",
+     "value": "Up to 1 March 2025"
+    },
+    {
+     "label": "Negotiation with the firm",
+     "value": "19 August 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firm's name is printed in Marathi, so its English spelling is a transliteration."
+  },
+  {
+   "number": 1112,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Drainage, water pipelines and other works in Ward 33A",
+   "title_marathi": "प्र. क्र. ३३ अ मध्ये विविध विकास कामे करण्यासाठी २ कोटी ४५ लाखाचे वर्गीकरण",
+   "summary": "The proposal would take money from 18 works in Ward 33A, including water tanks, amenity spaces and Kirkatwadi roads, and use it for drainage, water pipelines, cameras, cleaning and repairs in Dhayari, Nanded, Khadakwasla, Kolhewadi and nearby areas.",
+   "details": "The proposal comes from a joint letter by two members. It would reduce 18 existing works and fund 20 newly suggested ones, all in Ward 33A. The largest single reduction is for a water tank and water purification centre on an amenity space. Many of the new works are for drainage lines and repairs, including in the villages merged into the city. The agenda gives no reason for the change. The Standing Committee is asked to agree to move the money.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "33A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Nanded",
+    "Dhayari",
+    "Kirkatwadi",
+    "Chhatrapati Shivaji Maharaj Park",
+    "Ganpat Nagar",
+    "Nananagar",
+    "Khadakwasla",
+    "Kolhewadi",
+    "Kondhwe-Dhawade",
+    "Shivane",
+    "Kopare",
+    "Uttamnagar",
+    "DSK Dhayari",
+    "Gokhale Blossom",
+    "Rajmudra Complex"
+   ],
+   "movers": [
+    "Dhanashri Kolhe",
+    "Sachin Mote"
+   ],
+   "amount_rupees": 24500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Laying and repairing storm water lines from Vikas Lagad's house to the river and nearby areas, Nanded",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20E101/SF1-229"
+    },
+    {
+     "direction": "from",
+     "work": "Developing an amenity space at Dhayari",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE228548/SJ10-3359"
+    },
+    {
+     "direction": "from",
+     "work": "Building a drinking water tank in Kirkatwadi village",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE22A548/SJ10-3363"
+    },
+    {
+     "direction": "from",
+     "work": "Setting up a health club and multipurpose centre in an amenity space",
+     "ward": "33A",
+     "amount_rupees": 3000000.0,
+     "budget_code": "CE22A548/SJ10-3695"
+    },
+    {
+     "direction": "from",
+     "work": "Developing an open gym and installing benches",
+     "ward": "33A",
+     "amount_rupees": 500000.0,
+     "budget_code": "CE22A704/SJ20-1582"
+    },
+    {
+     "direction": "from",
+     "work": "Beautification and development works at Chhatrapati Shivaji Maharaj Park, Kirkatwadi",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE26A336/SU1-1731"
+    },
+    {
+     "direction": "from",
+     "work": "Buying handcarts",
+     "ward": "33A",
+     "amount_rupees": 500000.0,
+     "budget_code": "FE17A277/SY1-320"
+    },
+    {
+     "direction": "from",
+     "work": "Buying bell carts (ghanta gadi)",
+     "ward": "33A",
+     "amount_rupees": 500000.0,
+     "budget_code": "FE17A277/SY1-321"
+    },
+    {
+     "direction": "from",
+     "work": "Water pipeline, well and related works at Survey No. 25 to 27, Nanded",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "ZE16A104/SP2-2589"
+    },
+    {
+     "direction": "from",
+     "work": "Road repair and drainage improvement at Ganpat Nagar (Sai Prestige to Swaroop Heights), Kirkatwadi",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "ZE16B102/SD2-5144"
+    },
+    {
+     "direction": "from",
+     "work": "Road repair and drainage works from Nananagar main road to Shri Darshan Society, Kirkatwadi",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "ZE168102/SD2-5145"
+    },
+    {
+     "direction": "from",
+     "work": "Repairing road, storm water and drainage lines from Sai Prestige to Swaroop Heights, Kirkatwadi",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "ZE168102/SD2-5150"
+    },
+    {
+     "direction": "from",
+     "work": "Tar road repair and drainage works from Swaroop Heights to Samarth Angan, Kirkatwadi",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "ZE16B102/SD2-5151"
+    },
+    {
+     "direction": "from",
+     "work": "Road repair and drainage works from Audumbar Society to Urban Gram area, Kirkatwadi",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "ZE168102/SD2-5152"
+    },
+    {
+     "direction": "from",
+     "work": "Drainage, pothole repair and tarring from Gokhale Blossom to Rajmudra Complex, Kirkatwadi",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20A102/SA2-2936"
+    },
+    {
+     "direction": "from",
+     "work": "Water tank, water purification centre and water supply works in an amenity space",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "ZE16A103/SP1-273"
+    },
+    {
+     "direction": "from",
+     "work": "Civil repair works to the Bojar well at Khadakwasla Gaothan",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "ZE16A103/SP1-275"
+    },
+    {
+     "direction": "from",
+     "work": "Water tank, water purification centre and water supply works in an amenity space",
+     "ward": "33A",
+     "amount_rupees": 7000000.0,
+     "budget_code": "ZE16A103/SP1-291"
+    },
+    {
+     "direction": "to",
+     "work": "Developing water pipelines and related works in Dhayari, Kirkatwadi and Kolhewadi",
+     "ward": "33A",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage works in Dhayari, Kirkatwadi, Kolhewadi and Khadakwasla",
+     "ward": "33A",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Installing and repairing CCTV cameras",
+     "ward": "33A",
+     "amount_rupees": 1500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Repairs to cremation grounds, government buildings and schools in Nanded, Kirkatwadi and other places",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Developing and repairing drainage lines in Khadakwasla, Dhayari and other places",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage repairs in Dhayari and Kirkatwadi",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage repairs and related works in Nanded and Khadakwasla",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage repairs in Kondhwe-Dhawade, Shivane and other areas",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "New drainage line works in Kopare and Uttamnagar",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage works within the ward",
+     "ward": "33A",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Developing water pipelines and related works in Kolhewadi",
+     "ward": "33A",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Laying and repairing drainage lines at various places in the ward",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Developing and repairing drainage lines in the merged villages",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Cleaning works and debris removal in the merged villages",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Debris removal and related works at various places",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Cleanliness and Swachh Survekshan (cleanliness survey) works",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage cleaning and repairs using labourers",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Camera and electrical works at DSK Dhayari and other places",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road works and repairs in Kolhewadi",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Electrical works in Nanded village and other areas",
+     "ward": "33A",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹2,45,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "Several budget codes are printed with an 8 where a B or A seems intended, and the second mover, Sachin Mote, is not in the members list."
+  },
+  {
+   "number": 1113,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Library, recreation centre and road works in Karvenagar, Ward 30B",
+   "title_marathi": "प्रभाग क्र. ३० मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करून मिळणेबाबत",
+   "summary": "Two corporators ask to take money from laying drainage lines in Karvenagar lanes 1 and 9. It would go to a library, a recreation centre, tarring, paving block repairs, civil repairs and beautification in Ward 30B.",
+   "details": "The proposal asks for a budget transfer to carry out various development works in Ward 30. The money would come from two drainage line works in Karvenagar. Six newly suggested works would receive it. No reason is given for dropping the drainage works. The committee is asked to agree to the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "30B"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Karvenagar Lane No. 1",
+    "Karvenagar Lane No. 9",
+    "Tapodham",
+    "Karvenagar Chowk",
+    "Jakat Naka",
+    "Bramhachaitanya Society",
+    "Kumbharwadi",
+    "Akashnagar"
+   ],
+   "movers": [
+    "Reshma Barate",
+    "Tejashree Pawale"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Laying a drainage line at Karvenagar Lane No. 1",
+     "ward": "30B",
+     "amount_rupees": 2500000.0,
+     "budget_code": "ZE16B102/SD2-5471"
+    },
+    {
+     "direction": "from",
+     "work": "Laying a drainage line at Karvenagar Lane No. 9",
+     "ward": "30B",
+     "amount_rupees": 2500000.0,
+     "budget_code": "ZE16B102/SD2-5472"
+    },
+    {
+     "direction": "to",
+     "work": "Setting up a library in the Tapodham area",
+     "ward": "30B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Paving block repairs and civil works at Karvenagar Chowk",
+     "ward": "30B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Tarring at various places around Jakat Naka and Bramhachaitanya Society",
+     "ward": "30B",
+     "amount_rupees": 500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Setting up a recreation centre (virangula kendra) at Kumbharwadi",
+     "ward": "30B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Civil repair works at Akashnagar",
+     "ward": "30B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Beautification at Karvenagar Chowk",
+     "ward": "30B",
+     "amount_rupees": 500000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-09-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The ward seat letter in the Jakat Naka row is printed as 'व' and was read as 'ब' (B)."
+  },
+  {
+   "number": 1114,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Audit of property tax records in 32 merged villages",
+   "title_marathi": "समाविष्ट ३२ गावांतील मिळकतींच्या ग्रामपंचायत नोंदी व करआकारणीची सखोल तपासणी करणेबाबत",
+   "summary": "Ten corporators ask for a thorough check of property tax records inherited from village councils in the 32 villages merged into the city. They say false or wrong entries could cost the corporation over ₹500 crore a year.",
+   "details": "The letter says entries were made overnight in the registers from the date the state government decided to merge the villages. It says some non-residential properties were recorded as residential, and some properties were recorded that did not exist on site. It says the corporation assessed tax from village records without checking actual use, construction, area or taxable value. The corporation has already decided to audit assessed properties in these villages; the movers want it to cover entries dating from the 2021 handover of records, not only current assessments. They ask that lost revenue be worked out and recovered under the law, and that large mismatches be separately investigated to fix responsibility. They suggest an independent auditor or expert team, if possible, with village-wise and property-wise reports, and that action taken be reported to the General Body. They also ask for a digital verification procedure using physical surveys, GIS maps, building permissions and actual use.",
+   "kind": "member",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Arvind Shinde",
+    "Dattatray Bahirat",
+    "Suraj Lokhande",
+    "Kalinda Punde",
+    "Prasannajit Vairage",
+    "Pallavi Jawale",
+    "Sunil Pande",
+    "Kishor Dhayarkar",
+    "Vaishali Bhalerao",
+    "Dipali Dokh"
+   ],
+   "amount_rupees": 5000000000.0,
+   "amount_label": "estimated yearly revenue at risk",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Villages covered",
+     "value": "32"
+    },
+    {
+     "label": "Years villages were merged",
+     "value": "2017 and 2021"
+    },
+    {
+     "label": "Estimated yearly revenue at risk",
+     "value": "More than ₹500 crore"
+    },
+    {
+     "label": "Audit period decided by the corporation",
+     "value": "2025 and 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-09-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1115,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Report on contracts under Zone 5, 1 to 15 July 2026",
+   "title_marathi": "उप आयुक्त, परिमंडळ क्र. ५ यांच्या अंतर्गत कामांच्या संविदा करारांची माहिती (०१/०७/२०२६ ते १५/०७/२०२६)",
+   "summary": "For information only: the administration reports the contracts made for works under the Deputy Commissioner of Zone 5 in the first half of July 2026.",
+   "details": "The list of contracts and related information is attached to the letter and is placed before the committee under Section 73(d) of the Maharashtra Municipal Corporations Act.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 July 2026 to 15 July 2026"
+    }
+   ],
+   "letter_number": "526",
+   "letter_date": "2026-08-28",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1116,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Report on contracts under Zone 5, 16 to 31 July 2026",
+   "title_marathi": "उप आयुक्त, परिमंडळ क्र. ५ यांच्या अंतर्गत कामांच्या संविदा करारांची माहिती (१६/०७/२०२६ ते ३१/०७/२०२६)",
+   "summary": "For information only: the administration reports the contracts made for works under the Deputy Commissioner of Zone 5 in the second half of July 2026.",
+   "details": "The list of contracts and related information is attached to the letter and is placed before the committee under Section 73(d) of the Maharashtra Municipal Corporations Act.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "16 July 2026 to 31 July 2026"
+    }
+   ],
+   "letter_number": "530",
+   "letter_date": "2026-08-31",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1117,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Weekly report on 30 fires in the city",
+   "title_marathi": "पुणे महानगरपालिकेच्या हद्दीत आठवड्यात लागलेल्या एकूण ३० आगींबाबत अहवाल",
+   "summary": "For information only: the administration reports that 30 fires broke out within the municipal limits during one week in August 2026.",
+   "details": "The Additional Municipal Commissioner has sent the fire brigade's weekly report for the committee's information.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "17/08/2026 to 13/08/2026 (as printed)"
+    },
+    {
+     "label": "Number of fires",
+     "value": "30"
+    }
+   ],
+   "letter_number": "527",
+   "letter_date": "2026-08-28",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The printed week runs from 17/08/2026 to 13/08/2026, so one of the two dates must be a misprint."
+  },
+  {
+   "number": 1118,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "More funds for machine cleaning of drainage lines across the city",
+   "title_marathi": "पुणे मनपा हद्दीतील ड्रेनेज लाईन्सची साफसफाई यंत्राच्या सहाय्याने करणे",
+   "summary": "The committee is asked to let Ankita Engineers continue cleaning the city's drainage lines by machine during the monsoon, for an additional amount of up to ₹5.25 crore, at its tender rate of 0.590% below the estimate.",
+   "details": "The work is cleaning drainage lines within the municipal limits with machines, as needed, during the monsoon period. It would continue until the additional amount is used up or a new tender comes into effect, whichever is earlier. The firm would be paid at its existing tender rate. The committee is asked to approve the work and an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Drainage & flooding",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 52500000.0,
+   "amount_label": "additional contract amount",
+   "organisation": "Ankita Engineers, Pune",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.590% below"
+    },
+    {
+     "label": "Additional amount",
+     "value": "₹5,25,00,000"
+    },
+    {
+     "label": "GST",
+     "value": "Not applicable"
+    },
+    {
+     "label": "Period",
+     "value": "Until the amount is used up or a new tender takes effect, whichever is earlier"
+    }
+   ],
+   "letter_number": "531",
+   "letter_date": "2026-08-31",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1119,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Water supply maintenance in Yerawada, Gandhinagar and Sangamwadi, Ward 6",
+   "title_marathi": "प्रभाग क्र. ६ येरवडा गांधी नगर व संगमवाडी परिसरामध्ये पाणी पुरवठा विषयक दैनंदिन देखभाल दुरुस्ती",
+   "summary": "The committee is asked to give Pratham Construction the daily upkeep and repair of the water supply in Yerawada, Gandhinagar and Sangamwadi. Four bids came; the lowest is 4.40% below the estimate.",
+   "details": "The work covers daily maintenance, repairs and related jobs for the water supply in Ward 6. The firm's bid was the lowest received. Work would be counted from the date the financial bids (packet B) were opened. Spending each year would be limited to the funds available that year. The committee is asked to approve the work and an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [
+    "6"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Yerawada",
+    "Gandhinagar",
+    "Sangamwadi"
+   ],
+   "movers": [],
+   "amount_rupees": 7647836.3,
+   "amount_label": "contract value",
+   "organisation": "PRATHAM CONSTRUCTION",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹67,79,516"
+    },
+    {
+     "label": "Bids received",
+     "value": "4"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "4.40% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹64,81,217.3"
+    },
+    {
+     "label": "GST",
+     "value": "₹11,66,619"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹76,47,836.3"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹40,00,000"
+    },
+    {
+     "label": "Work starts from",
+     "value": "8 July 2026"
+    }
+   ],
+   "letter_number": "532",
+   "letter_date": "2026-09-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1120,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Water distribution control in Dhankawadi Gaothan, Gulab Nagar and Ambegaon Pathar",
+   "title_marathi": "धनकवडी गावठाण गुलाब नगर आंबेगाव पठार व परिसरात वितरण व्यवस्था नियंत्रित करणे",
+   "summary": "The committee is asked to give Mallikarjun Basappa Talikoti the work of controlling water distribution in Dhankawadi Gaothan, Gulab Nagar, Ambegaon Pathar and nearby areas. Five bids came; the lowest equals the estimate.",
+   "details": "The work is to regulate the water distribution system in areas under Executive Engineer No. 1, Swargate Water Supply. The contractor's bid was the lowest received. Work would be counted from the date the financial bids (packet B) were opened. Spending each year would be limited to the funds available that year. The committee is asked to approve the work and an agreement with the contractor.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhankawadi Gaothan",
+    "Gulab Nagar",
+    "Ambegaon Pathar"
+   ],
+   "movers": [],
+   "amount_rupees": 9899031.0,
+   "amount_label": "contract value",
+   "organisation": "Mallikarjun basappa Talikoti",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹98,99,031"
+    },
+    {
+     "label": "Bids received",
+     "value": "5"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.00% below (equal)"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹98,99,031"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹98,99,031"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹50,00,000"
+    },
+    {
+     "label": "Work starts from",
+     "value": "23 July 2026"
+    }
+   ],
+   "letter_number": "533",
+   "letter_date": "2026-09-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1121,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Water pipeline maintenance in Katraj, Santosh Nagar and Anjali Nagar",
+   "title_marathi": "कात्रज संतोष नगर कात्रज गावठाण अंजली नगर व इतर परिसरातील जलवाहिन्यांची दैनंदिन देखभाल दुरुस्ती",
+   "summary": "The committee is asked to give Mallikarjun Basappa Talikoti the daily upkeep and repair of water pipelines in Katraj, Santosh Nagar, Katraj Gaothan, Anjali Nagar and nearby areas. Four bids came; the lowest is 1.15% below the estimate.",
+   "details": "The work is daily maintenance and repair of water pipelines in areas under Executive Engineer No. 1, Swargate Water Supply. The contractor's bid was the lowest received. Work would be counted from the date the financial bids (packet B) were opened. Spending each year would be limited to the funds available that year. The committee is asked to approve the work and an agreement with the contractor.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Katraj",
+    "Santosh Nagar",
+    "Katraj Gaothan",
+    "Anjali Nagar"
+   ],
+   "movers": [],
+   "amount_rupees": 7907447.35,
+   "amount_label": "contract value",
+   "organisation": "Mallikarjun basappa Talikoti",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹67,79,187"
+    },
+    {
+     "label": "Bids received",
+     "value": "4"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "1.15% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹67,01,226.35"
+    },
+    {
+     "label": "GST",
+     "value": "₹12,06,221"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹79,07,447.35"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹40,00,000"
+    },
+    {
+     "label": "Work starts from",
+     "value": "1 July 2026"
+    }
+   ],
+   "letter_number": "534",
+   "letter_date": "2026-09-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1122,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Water pipeline maintenance in Ambegaon Pathar and Ambegaon Budruk",
+   "title_marathi": "आंबेगाव पठार आंबेगाव बुद्रुक परिसरातील जलवाहिन्यांची दैनंदिन देखभाल दुरुस्तीची कामे करणे",
+   "summary": "The committee is asked to give Mallikarjun Basappa Talikoti the daily upkeep and repair of water pipelines in Ambegaon Pathar and Ambegaon Budruk. Two bids came; the lower is 3.1% below the estimate.",
+   "details": "The work is daily maintenance and repair of water pipelines in areas under Executive Engineer No. 1, Swargate Water Supply. The contractor's bid was the lower of the two. Work would be counted from the date the financial bids (packet B) were opened, which is printed as December 2025. Spending each year would be limited to the funds available that year. The committee is asked to approve the work and an agreement with the contractor.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Ambegaon Pathar",
+    "Ambegaon Budruk"
+   ],
+   "movers": [],
+   "amount_rupees": 6782659.91,
+   "amount_label": "contract value",
+   "organisation": "Mallikarjun basappa Talikoti",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹59,31,906"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "3.100% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹57,48,016.91"
+    },
+    {
+     "label": "GST",
+     "value": "₹10,34,643"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹67,82,659.91"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹35,00,000"
+    },
+    {
+     "label": "Work starts from",
+     "value": "8 December 2025"
+    }
+   ],
+   "letter_number": "535",
+   "letter_date": "2026-09-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1123,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Shifting booster pumping and installing submersible pump at Raikar Mala",
+   "title_marathi": "रायकर मळा येथील बुस्टर पंपिंग शिफ्ट करणे, सबमर्सिबल पंप बसवून कार्यान्वित करणे",
+   "summary": "The committee is asked to give Shree Swami Govinda Construction 7 the work of shifting the water booster pumping at Raikar Mala and installing a submersible pump. Three bids came; the lowest is 10% below the estimate.",
+   "details": "The work includes moving the booster pumping, installing and commissioning a submersible pump, and related jobs. The firm's bid was the lowest received. Work would start from the date of the work order. Spending each year would be limited to the funds available that year. The committee is asked to approve the work and an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Raikar Mala"
+   ],
+   "movers": [],
+   "amount_rupees": 4030488.3,
+   "amount_label": "contract value",
+   "organisation": "SHREE SWAMI GOVINDA CONSTRUCTION 7",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹37,95,187"
+    },
+    {
+     "label": "Bids received",
+     "value": "3"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "10% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹34,15,668.3"
+    },
+    {
+     "label": "GST",
+     "value": "₹6,14,820"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹40,30,488.3"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹39,04,319"
+    },
+    {
+     "label": "Work starts from",
+     "value": "Date of the work order"
+    }
+   ],
+   "letter_number": "536",
+   "letter_date": "2026-09-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1124,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Regulating water distribution in Santosh Nagar and Anjali Nagar, Ward 38",
+   "title_marathi": "प्रभाग क्र. ३८ मधील महावीर कुंज, संतोष नगर, अंजली नगर, टेल्को कॉलनी परिसरातील वितरण व्यवस्था नियंत्रित करणे",
+   "summary": "The committee is asked to hire Pravin Enterprises to regulate the water distribution system in Mahavir Kunj, Santosh Nagar, Anjali Nagar, Telco Colony and nearby areas. Three bids came; the lowest equals the estimate.",
+   "details": "The work is to control the distribution system in Mahavir Kunj, Santosh Nagar, Anjali Nagar, Telco Colony and other nearby areas of Ward 38. The proposal comes from the water supply department through the Additional Municipal Commissioner. Pravin Enterprises submitted the lowest of the bids. Spending would be limited to the funds that become available each year. The committee is asked to allow the work to count from 25 June 2026 and to approve signing an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [
+    "38"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Mahavir Kunj",
+    "Santosh Nagar",
+    "Anjali Nagar",
+    "Telco Colony"
+   ],
+   "movers": [],
+   "amount_rupees": 9999847.0,
+   "amount_label": "contract value",
+   "organisation": "Pravin Enterprises",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹99,99,847"
+    },
+    {
+     "label": "Bids received",
+     "value": "3"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹99,99,847"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹99,99,847"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹50,00,000"
+    },
+    {
+     "label": "Work starts from",
+     "value": "25 June 2026"
+    }
+   ],
+   "letter_number": "537",
+   "letter_date": "2026-09-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1125,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Running and maintaining the Phursungi water treatment plants",
+   "title_marathi": "लष्कर जलकेंद्र अंतर्गत फुरसुंगी येथील नवीन व जुने जलशुद्धीकरण केंद्र ठेकेदारी पद्धतीने चालविणे व देखभाल दुरुस्ती",
+   "summary": "The committee is asked to hire Shree Samarth Electricals Engineers and Contractors to run and maintain the new and old water treatment plants at Phursungi for one year. Two bids came; the lower one equals the estimate.",
+   "details": "The contractor would operate the new and old water treatment plants at Phursungi, which come under the Lashkar water works. The work includes daily upkeep and repairs. Shree Samarth Electricals Engineers and Contractors submitted the lower of the two bids. Spending would be limited to the funds that become available each year. The committee is asked to allow the work to count from 22 January 2026 and to approve signing an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Phursungi",
+    "Lashkar water works"
+   ],
+   "movers": [],
+   "amount_rupees": 24719953.0,
+   "amount_label": "contract value",
+   "organisation": "Shree Samarth Electricals Engineers and Contractors",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹2,47,19,953"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.000% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹2,47,19,953"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹2,47,19,953"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹1,00,00,000"
+    },
+    {
+     "label": "Work starts from",
+     "value": "22 January 2026"
+    },
+    {
+     "label": "Period",
+     "value": "1 year"
+    }
+   ],
+   "letter_number": "538",
+   "letter_date": "2026-09-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1126,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Borewell to supply water to well at Vadachi Wadi",
+   "title_marathi": "वडाची वाडी पाझर तलाव येथे बोअरवेल करून विहिरीमध्ये पाणीपुरवठा करणे",
+   "summary": "The committee is asked to hire Sai Laxman Construction to drill a borewell at the Vadachi Wadi percolation tank and feed its water into a well. Four bids came; the lowest is 9% below the estimate.",
+   "details": "A borewell would be made at the percolation tank (pazar talav) in Vadachi Wadi, and its water supplied into the well. Sai Laxman Construction submitted the lowest of the bids. Spending would be limited to the funds that become available each year. The committee is asked to allow the work to count from 22 April 2026, the date the financial bids (Packet B) were opened. It is also asked to approve signing an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Vadachi Wadi",
+    "Vadachi Wadi percolation tank"
+   ],
+   "movers": [],
+   "amount_rupees": 3587391.58,
+   "amount_label": "contract value",
+   "organisation": "SAI LAXMAN CONSTRUCTION",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹33,40,838"
+    },
+    {
+     "label": "Bids received",
+     "value": "4"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "9.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹30,40,162.58"
+    },
+    {
+     "label": "GST",
+     "value": "₹5,47,229"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹35,87,391.58"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹39,42,189"
+    },
+    {
+     "label": "Work starts from",
+     "value": "22 April 2026"
+    }
+   ],
+   "letter_number": "539",
+   "letter_date": "2026-09-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1127,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "Hired tippers to carry waste rejects to Uruli Devachi landfill",
+   "title_marathi": "कचरा प्रक्रिया प्रकल्पातील रिजेक्ट देवाची उरुळी / पुणे छावणी परिषद येथील भूभरावापर्यंत वाहतुकीसाठी भाड्याने हायवा टिपर पुरविणे",
+   "summary": "The committee is asked to hire tipper trucks from Balaji Earth Movers and Land Developers to carry leftover waste from the city's processing plants to landfills. Four bids came; the lowest is 0.07% below the estimate.",
+   "details": "The firm would supply Hyva tippers of 15 to 18 cubic metres capacity on hire. They would carry rejects, the material left over at the city's various waste processing plants, to the scientific landfill at Uruli Devachi / Pune Cantonment Board. Balaji Earth Movers and Land Developers submitted the lowest of the bids. The committee is asked to allow the work to count from 12 March 2026, the date the financial bids (Packet B) were opened. It is also asked to approve signing an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Uruli Devachi",
+    "Pune Cantonment Board"
+   ],
+   "movers": [],
+   "amount_rupees": 7994245.11,
+   "amount_label": "contract value",
+   "organisation": "BALAJI EARTH MOVERS AND LAND DEVELOPERS",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Tipper capacity",
+     "value": "15 to 18 cubic metres"
+    },
+    {
+     "label": "Estimate",
+     "value": "₹79,99,845"
+    },
+    {
+     "label": "Bids received",
+     "value": "4"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.07% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹79,94,245.11"
+    },
+    {
+     "label": "GST",
+     "value": "₹0"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹79,94,245.11"
+    },
+    {
+     "label": "Work starts from",
+     "value": "12 March 2026"
+    }
+   ],
+   "letter_number": "540",
+   "letter_date": "2026-09-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1128,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "Water tankers for Mhalunge village",
+   "title_marathi": "चतु:श्रुंगी पाणीपुरवठा विभागाअंतर्गत येणाऱ्या म्हाळुंगे गावात टँकरने पाणीपुरवठा करणे",
+   "summary": "The committee is asked to hire Shree Swami Samarth Water Suppliers to supply water by tanker in Mhalunge village. Two bids came; the lower one is 1.777% below the estimate.",
+   "details": "Mhalunge is one of the 23 villages newly merged into the municipal corporation and comes under the Chaturshringi water supply division. Shree Swami Samarth Water Suppliers submitted the lower of the two bids. Spending would be limited to the funds that become available each year. The committee is asked to allow the work to count from 20 May 2026, the date the financial bids (Packet B) were opened. It is also asked to approve signing an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Mhalunge",
+    "Chaturshringi water supply division"
+   ],
+   "movers": [],
+   "amount_rupees": 19644482.13,
+   "amount_label": "contract value",
+   "organisation": "SHREE SWAMI SAMARTH WATER SUPPLIERS",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹1,99,99,880"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "1.777% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹1,96,44,482.13"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹1,96,44,482.13"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹1,00,00,000"
+    },
+    {
+     "label": "Work starts from",
+     "value": "20 May 2026"
+    }
+   ],
+   "letter_number": "544",
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1129,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "Water tankers for wards in the Wagholi and Bund Garden area",
+   "title_marathi": "वाघोली सह बंडगार्डन पाणी पुरवठा अंतर्गत विविध प्रभागांमध्ये टँकरने पाणी पुरवठा करणे",
+   "summary": "The committee is asked to hire Siddhivinayak Enterprises to supply water by tanker in various wards served by the Bund Garden water supply division, including Wagholi. Two bids came; the lower one equals the estimate.",
+   "details": "Tankers would supply water in various wards under the Wagholi and Bund Garden water supply area; the ward numbers are not printed. Siddhivinayak Enterprises submitted the lower of the two bids. Spending would be limited to the funds that become available each year. The committee is asked to allow the work to count from 2 July 2026, the date the financial bids (Packet B) were opened. It is also asked to approve signing an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Wagholi",
+    "Bund Garden"
+   ],
+   "movers": [],
+   "amount_rupees": 9999426.0,
+   "amount_label": "contract value",
+   "organisation": "Siddhivinayak Enterprises",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹99,99,426"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹99,99,426"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹99,99,426"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹50,00,000"
+    },
+    {
+     "label": "Work starts from",
+     "value": "2 July 2026"
+    }
+   ],
+   "letter_number": "545",
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1130,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "Disinfection systems and chlorine tablets for municipal hospitals",
+   "title_marathi": "मनपाच्या विविध रुग्णालयांमध्ये दैनंदिन निर्जंतुकीकरणाकरीता हायड्रो व्हेंचुरी डिसइन्फेक्शन सिस्टीम व कॅल्शियम हायपोक्लोराईट टॅबलेट टब खरेदी करणे",
+   "summary": "The committee is asked to buy disinfection systems and tubs of chlorine-based tablets from Siddhi Traders for daily disinfection in municipal hospitals. Three bids came; the lowest is 0.72 below the estimate, apparently per cent.",
+   "details": "The purchase covers modern hydro venturi disinfection systems and tubs of compressed, jacketed calcium hypochlorite tablets. They would be used for daily disinfection in the corporation's various hospitals. Siddhi Traders quoted the lowest rate. The committee is asked to approve the purchase up to the stated amount, including GST, and the signing of an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 6927500.0,
+   "amount_label": "contract value",
+   "organisation": "Siddhi Traders",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bids received",
+     "value": "3"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.72 below (no % sign printed)"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹69,27,500, including GST"
+    }
+   ],
+   "letter_number": "546",
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda prints the bid as \"0.72\" below the estimate without a per cent sign."
+  },
+  {
+   "number": 1131,
+   "overall_number": null,
+   "page": 12,
+   "complete": true,
+   "title": "Water tankers for Shewalewadi and Manjari Budruk",
+   "title_marathi": "नव्याने समाविष्ट शेवाळेवाडी व मांजरी (बु.) येथे टँकरने पाणी पुरवठा करणे (सन २०२६-२०२७)",
+   "summary": "The committee is asked to hire N.Y. Shivarkar to supply water by tanker in Shewalewadi and Manjari Budruk in 2026-27. Two bids came; the lower one is 1% below the estimate.",
+   "details": "Shewalewadi and Manjari Budruk are areas newly merged into the municipal corporation. N.Y. Shivarkar submitted the lower of the two bids. Spending would be limited to the funds that become available each year. The committee is asked to allow the work to count from 1 July 2026, the date the financial bids (Packet B) were opened. It is also asked to approve signing an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Shewalewadi",
+    "Manjari Budruk"
+   ],
+   "movers": [],
+   "amount_rupees": 47063669.4,
+   "amount_label": "contract value",
+   "organisation": "N.Y.SHIVARKAR",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹4,75,39,060"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "1.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹4,70,63,669.4"
+    },
+    {
+     "label": "GST",
+     "value": "₹0"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹4,70,63,669.4"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹1,00,00,000"
+    },
+    {
+     "label": "Work starts from",
+     "value": "1 July 2026"
+    },
+    {
+     "label": "Period",
+     "value": "2026-2027"
+    }
+   ],
+   "letter_number": "547",
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1132,
+   "overall_number": null,
+   "page": 12,
+   "complete": true,
+   "title": "Liquid alum for the city's water works",
+   "title_marathi": "पुणे महानगरपालिकेचे विविध जलकेंद्रासाठी द्रवरूप तुरटी ग्रेड v. (आय.एस.299:2012) नुसार पुरविणे",
+   "summary": "The committee is asked to buy liquid alum, a chemical used to clean water, for the city's water works from Swanand Traders Pvt Ltd. Two bids came; the lower one equals the estimate.",
+   "details": "The firm would supply liquid alum of grade V under the standard IS 299:2012 to the corporation's various water works. The makes listed are Vikram Chemicals, Sark Chemicals, J.K. Industries of Dharashiv and Thakkar Inorganics of Mumbai. Swanand Traders submitted the lower of the two bids, and the agenda notes that the amount was reached by negotiation. Spending would be limited to the funds that become available each year. The committee is asked to approve the work starting from the date of the work order and the signing of an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 41808580.0,
+   "amount_label": "contract value",
+   "organisation": "Swanand Traders Pvt Ltd.",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹3,54,31,000"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹3,54,31,000"
+    },
+    {
+     "label": "GST",
+     "value": "₹63,77,580"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹4,18,08,580 (after negotiation)"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹1,00,00,000"
+    },
+    {
+     "label": "Work starts from",
+     "value": "Date of work order"
+    }
+   ],
+   "letter_number": "548",
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The English spellings of the listed chemical makers are transliterated from Marathi."
+  },
+  {
+   "number": 1133,
+   "overall_number": null,
+   "page": 12,
+   "complete": true,
+   "title": "Water tankers for Vadgaon Sheri",
+   "title_marathi": "बंडगार्डन पाणीपुरवठा विभाग अंतर्गत वडगाव शेरी टँकरने पाणीपुरवठा करणे",
+   "summary": "The committee is asked to hire Ajinkya Water Suppliers to supply water by tanker in Vadgaon Sheri. Three bids came; the lowest is 6% below the estimate.",
+   "details": "Vadgaon Sheri is served by the Bund Garden water supply division. Ajinkya Water Suppliers submitted the lowest of the bids. Spending would be limited to the funds that become available each year. The committee is asked to allow the work to count from 6 April 2026, the date the financial bids (Packet B) were opened. It is also asked to approve signing an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Vadgaon Sheri",
+    "Bund Garden water supply division"
+   ],
+   "movers": [],
+   "amount_rupees": 4699678.52,
+   "amount_label": "contract value",
+   "organisation": "Ajinkya Water Suppliers",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹49,99,658"
+    },
+    {
+     "label": "Bids received",
+     "value": "3"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "6.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹46,99,678.52"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹46,99,678.52"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹49,99,658"
+    },
+    {
+     "label": "Work starts from",
+     "value": "6 April 2026"
+    }
+   ],
+   "letter_number": "550",
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1134,
+   "overall_number": null,
+   "page": 13,
+   "complete": true,
+   "title": "Water tankers for Kolewadi, Jambhulwadi and other newly merged villages",
+   "title_marathi": "कोळेवाडी, जांभूळवाडी, भिलारेवाडी, मांगडेवाडी, गुजर-निंबाळकरवाडी व स्वारगेट पाणीपुरवठा विभागात टँकरने पाणीपुरवठा करणे",
+   "summary": "The committee is asked to hire Gujar Water Services to supply water by tanker, on demand, to five newly merged villages and areas under the Swargate water supply division. Three bids came; the lowest is 6% above the estimate.",
+   "details": "Tankers would serve Kolewadi, Jambhulwadi, Bhilarewadi, Mangdewadi and Gujar-Nimbalkarwadi, which are among the 23 villages newly merged into the corporation. They would also serve various areas under the Executive Engineer, Swargate Water Supply Division No. 1, according to demand. The firm's bid is described as the lowest of those received. Work would be counted from the date the 'B' packet of the tender was opened. Spending would depend on the funds made available each year. The committee is asked to approve having the work done by this firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kolewadi",
+    "Jambhulwadi",
+    "Bhilarewadi",
+    "Mangdewadi",
+    "Gujar-Nimbalkarwadi",
+    "Swargate"
+   ],
+   "movers": [],
+   "amount_rupees": 80475120.5,
+   "amount_label": "contract value",
+   "organisation": "Gujar Water Services",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹7,59,19,925"
+    },
+    {
+     "label": "Bids received",
+     "value": "3"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "6.00% above"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹8,04,75,120.50"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹8,04,75,120.50"
+    },
+    {
+     "label": "Work starts from",
+     "value": "10 July 2026"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹4,00,00,000"
+    }
+   ],
+   "letter_number": "513",
+   "letter_date": "2026-08-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-09-03",
+   "unsure": null
+  },
+  {
+   "number": 1135,
+   "overall_number": null,
+   "page": 13,
+   "complete": true,
+   "title": "Electricity supply for the Naidu sewage treatment plant",
+   "title_marathi": "जायका प्रकल्पांतर्गत १२७ एमएलडी नायडू मलनिस्सारण प्रकल्पास एमएसईडीसीएल वीजपुरवठा करणे",
+   "summary": "The committee is asked to hire Amol Electricals to provide a power supply from the state electricity company, MSEDCL, to the Naidu sewage treatment plant. Four bids came; the lowest is 9.99% below the estimate.",
+   "details": "The plant has a capacity of 127 MLD (million litres a day) and belongs to a project funded by JICA. The firm's bid is described as the lowest of those received. The estimate is stated without GST. Work would start from the date of the work order. The committee is asked to approve the work and the signing of a contract with the firm.",
+   "kind": "contract",
+   "topic": "Drainage & flooding",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Naidu Sewage Treatment Plant"
+   ],
+   "movers": [],
+   "amount_rupees": 56179571.59,
+   "amount_label": "contract value",
+   "organisation": "Amol Electricals",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹5,28,93,908 (plus GST)"
+    },
+    {
+     "label": "Bids received",
+     "value": "4"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "9.99% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹4,76,09,806.59"
+    },
+    {
+     "label": "GST",
+     "value": "₹85,69,765"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹5,61,79,571.59"
+    },
+    {
+     "label": "Work starts from",
+     "value": "Date of work order"
+    }
+   ],
+   "letter_number": "517",
+   "letter_date": "2026-08-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-09-03",
+   "unsure": null
+  },
+  {
+   "number": 1136,
+   "overall_number": null,
+   "page": 13,
+   "complete": true,
+   "title": "New sewer lines along streams in Warje and Akash Nagar",
+   "title_marathi": "वारजे कर्वेनगर क्षेत्रीय कार्यालयांतर्गत वांजळे चौक, आकाश नगर, आंबेडकर चौक, वारजे येथे मलवाहिन्या विकसित करणे",
+   "summary": "The committee is asked to hire Aakash Construction to replace old, undersized sewers and lay new ones along streams in the Warje area. Ten bids came; the lowest is 37.065% below the estimate.",
+   "details": "The work follows the master plan for Kothrud Sewage District (SD-7), Zone 3, under the Warje-Karvenagar ward office. The locations are the stream from Wanjale Chowk to Spandan Building, the Pathak Barate Garden stream, Akash Nagar, the Ambedkar Chowk area and a stream in Warje. The Warje survey numbers are 73, 74, 75, 76, 77, 84, 85, 86, 87 and 88. The reason given is that the existing sewers are old, worn out and too small. The committee is asked to approve the work and the signing of a contract with the firm.",
+   "kind": "contract",
+   "topic": "Drainage & flooding",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Warje",
+    "Karvenagar",
+    "Kothrud",
+    "Wanjale Chowk",
+    "Spandan Building",
+    "Pathak Barate Garden",
+    "Akash Nagar",
+    "Ambedkar Chowk"
+   ],
+   "movers": [],
+   "amount_rupees": 18932569.25,
+   "amount_label": "contract value",
+   "organisation": "Aakash Construction",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹2,53,03,620"
+    },
+    {
+     "label": "Bids received",
+     "value": "10"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "37.065% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹1,59,24,833.25"
+    },
+    {
+     "label": "GST",
+     "value": "₹28,66,470"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹58,801"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹82,465"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹1,89,32,569.25"
+    }
+   ],
+   "letter_number": "523",
+   "letter_date": "2026-08-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-09-03",
+   "unsure": null
+  },
+  {
+   "number": 1137,
+   "overall_number": null,
+   "page": 14,
+   "complete": true,
+   "title": "Daily water tankers for Uruli Devachi",
+   "title_marathi": "उरुळी देवाची येथे दैनंदिन खेपा टँकरने पाणी पुरवठा करणे (सन २०२६-२०२७)",
+   "summary": "The committee is asked to hire N.Y. Shivarkar to supply water by daily tanker trips to Uruli Devachi in 2026-27. Two bids came; the lower one is 1% below the estimate.",
+   "details": "The firm's bid is described as the lower of the two received. Spending would depend on the funds made available each year. The committee is asked to approve the work and the signing of a contract with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Uruli Devachi"
+   ],
+   "movers": [],
+   "amount_rupees": 49206836.25,
+   "amount_label": "contract value",
+   "organisation": "N.Y. Shivarkar",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period",
+     "value": "2026-2027"
+    },
+    {
+     "label": "Estimate",
+     "value": "₹4,97,03,875"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "1.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹4,92,06,836.25"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹4,92,06,836.25"
+    },
+    {
+     "label": "Work starts from",
+     "value": "1 July 2026"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹3,00,00,000"
+    }
+   ],
+   "letter_number": "524",
+   "letter_date": "2026-08-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-09-03",
+   "unsure": null
+  },
+  {
+   "number": 1138,
+   "overall_number": null,
+   "page": 14,
+   "complete": true,
+   "title": "Consultant for flyover or grade separator at Ambedkar Chowk, Karvenagar",
+   "title_marathi": "कर्वेनगर येथील आंबेडकर चौक येथे उड्डाणपूल / ग्रेड सेपरेटर बांधणेसाठी प्रकल्प व्यवस्थापन सल्लागार नेमणूक करणे",
+   "summary": "The committee is asked to appoint MAPS Global Civiltech as project management consultant for a flyover or grade separator at Ambedkar Chowk in Karvenagar.",
+   "details": "The consultant would handle activities before and after the tender for the construction. It would also supervise the actual work on site. No fee is stated in the agenda. The committee is asked to approve the appointment.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Karvenagar",
+    "Ambedkar Chowk"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "MAPS Global Civiltech Pvt. Ltd.",
+   "lines": [],
+   "facts": [],
+   "letter_number": "428",
+   "letter_date": "2026-08-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-09-03",
+   "unsure": null
+  },
+  {
+   "number": 1139,
+   "overall_number": null,
+   "page": 14,
+   "complete": true,
+   "title": "Payment for towing and storing abandoned vehicles across the city",
+   "title_marathi": "पुणे महानगरपालिका हद्दीतील बिनधनी वाहनांवर कारवाईसाठी जागा व क्रेन (टोइंग व्हेन) उपलब्ध करणे व झालेल्या कामाचे बिल",
+   "summary": "The committee is asked to place before the General Body, for its information, the clearance given to pay Vidarbha Infratech for space and towing cranes used in action against abandoned vehicles.",
+   "details": "The item covers providing space, providing cranes (towing vans) to move ownerless vehicles within city limits, and the bill for work already done. It is brought under section 67(3)(c) of the Maharashtra Municipal Corporations Act, 1949. The agenda describes the clearance as already given. The matter would go through the Standing Committee to the General Body for its perusal.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 4130000.0,
+   "amount_label": "payment",
+   "organisation": "Vidarbha Infratech Pvt. Ltd.",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bill amount",
+     "value": "₹35,00,000"
+    },
+    {
+     "label": "GST",
+     "value": "₹6,30,000 (18%)"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹41,30,000"
+    }
+   ],
+   "letter_number": "541",
+   "letter_date": "2026-09-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1140,
+   "overall_number": null,
+   "page": 14,
+   "complete": true,
+   "title": "Medicines for cancer patients in Pune for 24 months",
+   "title_marathi": "पुणे शहरातील कर्करोग रुग्णांकरिता २४ महिने कालावधीकरिता औषधे खरेदी करणे",
+   "summary": "The committee is asked to approve buying medicines for the city's cancer patients from Rahul Medicals over a period of 24 months.",
+   "details": "The tender was run on the Mahatender portal using the 'B-2' method. The firm is described as the eligible bidder. The number of bids and the estimate are not stated. The committee is asked to approve the purchase up to the stated amount.",
+   "kind": "contract",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 5000000.0,
+   "amount_label": "purchase limit",
+   "organisation": "Rahul Medicals",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period",
+     "value": "24 months"
+    },
+    {
+     "label": "Total payable",
+     "value": "Up to ₹50,00,000"
+    }
+   ],
+   "letter_number": "549",
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firm's name is printed as \"RAHUL MEDCALS\", which appears to be a misprint for Rahul Medicals."
+  },
+  {
+   "number": 1141,
+   "overall_number": null,
+   "page": 15,
+   "complete": true,
+   "title": "Procedure for correcting errors in municipal property records",
+   "title_marathi": "मालमत्ता अभिलेखांमधील दुबार नोंदी, उपचारदोष, टंकलेखन त्रुटी व प्रशासकीय चुका दुरुस्त करण्याबाबत कार्यपद्धती निश्चित करणे",
+   "summary": "The committee is asked to approve a set procedure for correcting mistakes in property records, such as duplicate entries, typing errors and administrative mistakes.",
+   "details": "The procedure would cover duplicate entries, procedural defects, typing errors and administrative mistakes in property records. It is proposed under section 485 of the Maharashtra Municipal Corporations Act. The agenda does not set out the steps of the procedure. The committee is asked to approve fixing it.",
+   "kind": "admin",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "553",
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1142,
+   "overall_number": null,
+   "page": 15,
+   "complete": true,
+   "title": "FM radio campaign on saving water during water cuts",
+   "title_marathi": "पाणीकपात अनुषंगाने पाणी बचत करणे कामी FM Radio माध्यमाद्वारे जनजागृती करणे",
+   "summary": "The committee is asked to approve hiring Swastik India to run an FM radio awareness campaign urging residents to save water, in view of the city's water cuts.",
+   "details": "The work would be given under Chapter 5, rule 2(2) of the Maharashtra Municipal Corporations Act, as cited in the agenda. The agenda mentions no tender or competing bids. The committee is asked to approve having the work done up to the stated amount.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 1986259.0,
+   "amount_label": "contract value",
+   "organisation": "Swastik India",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Total payable",
+     "value": "Up to ₹19,86,259 (including GST)"
+    }
+   ],
+   "letter_number": "555",
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The rule number is printed with odd spacing as \"5 2 (2)\", so the legal reference is uncertain."
+  },
+  {
+   "number": 1143,
+   "overall_number": null,
+   "page": 15,
+   "complete": true,
+   "title": "Employee's appeal against suspension and departmental inquiry",
+   "title_marathi": "निलंबन आदेश व खातेनिहाय चौकशी रद्द करणेबाबत कर्मचाऱ्याचा अपिल अर्ज",
+   "summary": "The committee is asked to consider an appeal from an employee who wants a suspension order and a departmental inquiry cancelled.",
+   "details": "The appeal was made by an employee working as a clerk-typist. The agenda does not state the reasons for the suspension or the inquiry.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-09-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

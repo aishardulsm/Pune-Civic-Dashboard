@@ -1,0 +1,121 @@
+{
+ "key": "GB_2026-05_Mukhya-Sabha-May-2026-Purawani",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-05-18",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 51,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Statue of Shahajiraje Bhosale at Lal Mahal",
+   "title_marathi": "लाल महालामध्ये स्वराज्य संकल्पक शहाजीराजे भोसले यांचा अर्धाकृती पुतळा बसविणे",
+   "summary": "The General Body is asked to give fresh consent for a half-length statue of Shahajiraje Bhosale at Lal Mahal, beside the existing statue of Rajmata Jijau.",
+   "details": "The statue would stand on the ground floor inside Lal Mahal, next to the half-length statue of Rajmata Jijau already there. The proposal notes that Chhatrapati Shivaji Maharaj spent his childhood in this building. The General Body had agreed to the statue during its previous term, by resolution 145 of 6 January 2018. The state General Administration Department has set guidelines and conditions for statues. When the case went to the District Collector for final permission, a General Body consent less than one year old was required. The proposal is therefore placed before the General Body again for renewed consent. A note says the party leaders' meeting of 5 May 2026 agreed to the item with changes.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Lal Mahal"
+   ],
+   "movers": [
+    "Vishal Dhanawade"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Earlier General Body resolution",
+     "value": "No. 145, 6 January 2018"
+    },
+    {
+     "label": "State government statue guidelines",
+     "value": "No. 116/Pra.Kra. 308/29"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-03-11",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 52,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "\"Pune Pratham\" as the city's official brand and logo",
+   "title_marathi": "पुणे प्रथम ही संकल्पना व बोधचिन्ह महानगरपालिकेची अधिकृत नाममुद्रा म्हणून स्वीकारणे",
+   "summary": "The General Body is asked to adopt \"Pune Pratham\" (Pune First) as the corporation's official theme and logo, and to make its use compulsory for all departments, on buildings, buses, vehicles, notices, websites and new projects.",
+   "details": "The Heritage Department would be the nodal department, responsible for drafting the policy for the commissioner's administrative approval, registering the logo and tagline as intellectual property, and holding a public launch. Other departments would have to follow the branding. At heritage sites, the Heritage Department's technical consent and supervision would be compulsory, and the original beauty of historic structures must not be harmed. New projects would have to include the branding in their plans or estimates, and those that do not would not get administrative approval. The branding would appear on buildings, gardens, flyovers, project boards, official letters, tender notices, advertisements, social media, PMPML buses and waste collection vehicles. Existing logos and signs would be updated for uniformity. The proposal relies on Section 63(29) of the Maharashtra Municipal Corporation Act, 1949, and also cites the 74th Constitutional Amendment and the MRTP Act, 1966. A note says the party leaders' meeting of 5 May 2026 agreed to the item with changes.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Manjusha Nagpure",
+    "Ganesh Bidkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Nodal department",
+     "value": "Heritage Department"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 53,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Unveiling of Chhatrapati Sambhaji Maharaj sculpture at Sambhaji Maharaj Garden",
+   "title_marathi": "श्री छत्रपती संभाजी महाराज उद्यानामध्ये श्री छत्रपती संभाजी महाराज यांच्या भव्य शिल्पाकृतीचे अनावरण करणे",
+   "summary": "The General Body is asked to have the grand sculpture of Chhatrapati Sambhaji Maharaj, in the garden named after him, unveiled by Chief Minister Devendra Fadnavis on 14 May 2026.",
+   "details": "The sculpture is in the corporation's Shri Chhatrapati Sambhaji Maharaj Garden. The proposal asks that Deputy Chief Minister and Pune district guardian minister Sunetra Ajitdada Pawar and Deputy Chief Minister Eknath Shinde be present as chief guests. The proposed unveiling date falls before the meeting of 18 May 2026 for which this agenda is issued. A note says the party leaders' meeting of 5 May 2026 agreed to the item with changes.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Chhatrapati Sambhaji Maharaj Garden"
+   ],
+   "movers": [
+    "Pooja Jagade",
+    "Apoorva Khade",
+    "Dr. Nivedita Ekbote"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Proposed unveiling date",
+     "value": "14 May 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

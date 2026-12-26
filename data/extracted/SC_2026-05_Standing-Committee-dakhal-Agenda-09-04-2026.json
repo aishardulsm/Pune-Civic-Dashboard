@@ -1,0 +1,758 @@
+{
+ "key": "SC_2026-05_Standing-Committee-dakhal-Agenda-09-04-2026",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-04-09",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 36,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Repair of worn road to PA Inamdar School, Vadgaon Sheri",
+   "title_marathi": "वडगाव शेरी येथील पीए इनामदार शाळेकडे जाणारा खचलेल्या रस्ता दुरुस्त करणे",
+   "summary": "The committee is asked to accept a tender to repair the sunken road leading to PA Inamdar School in Vadgaon Sheri. Three bids came, and the lowest is 24.03% below the estimate.",
+   "details": "The work is the repair of a road that has sunk or caved in, leading to PA Inamdar School in Vadgaon Sheri. Pride Infraprojects made the lowest of the bids received. The total includes GST, royalty charges, material testing and a consultant's fee, each stated as an upper limit. The committee is asked to approve the spending, sign an agreement with the firm and have the work done. The proposal comes from an Additional Municipal Commissioner.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Vadgaon Sheri",
+    "PA Inamdar School"
+   ],
+   "movers": [],
+   "amount_rupees": 3822030.55,
+   "amount_label": "contract value",
+   "organisation": "Pride Infraprojects",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹41,47,222"
+    },
+    {
+     "label": "Bids received",
+     "value": "3"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "24.03% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹31,50,644.55"
+    },
+    {
+     "label": "GST",
+     "value": "up to ₹5,67,116"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "up to ₹39,258"
+    },
+    {
+     "label": "Material testing",
+     "value": "up to ₹23,540"
+    },
+    {
+     "label": "Consultant's fee",
+     "value": "up to ₹41,472"
+    },
+    {
+     "label": "Total payable",
+     "value": "up to ₹38,22,030.55"
+    }
+   ],
+   "letter_number": "10",
+   "letter_date": "2026-04-08",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 37,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Sponsorship payment for Bajaj Allianz Pune Half Marathon 2025",
+   "title_marathi": "‘बजाज अलियान्झ पुणे हाफ मॅरेथॉन’ स्पर्धेकरिता सहप्रायोजक म्हणून सकाळ मीडिया प्रायव्हेट लिमिटेड यांना अर्थसहाय्य",
+   "summary": "The committee is asked to give after-the-fact approval for paying ₹30 lakh to Sakal Media as co-sponsor of the Bajaj Allianz Pune Half Marathon, held on 14 December 2025.",
+   "details": "The race was organised by the Sakal media group. The money would come from a budget head of the municipal sports department. It would be paid to Sakal Media Private Limited by cheque or RTGS bank transfer. The committee is asked for retrospective approval, as the event has already been held. The proposal comes from the Municipal Commissioner.",
+   "kind": "contract",
+   "topic": "Parks & sports",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 3000000.0,
+   "amount_label": "sponsorship payment",
+   "organisation": "Sakal Media Private Limited",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Event date",
+     "value": "14 December 2025"
+    },
+    {
+     "label": "Budget head",
+     "value": "RE27A176"
+    },
+    {
+     "label": "Financial assistance",
+     "value": "₹30,00,000"
+    }
+   ],
+   "letter_number": "12",
+   "letter_date": "2026-04-08",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 38,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Mobile toilets for events across Pune city",
+   "title_marathi": "पुणे शहरामध्ये होणाऱ्या विविध कार्यक्रमासाठी मोबाईल टॉयलेट पुरविणे व देखभाल दुरुस्ती करणे",
+   "summary": "The committee is asked to accept a tender to supply and maintain mobile toilets for events in the city. Five bids came, and the lowest is 31% below the estimate.",
+   "details": "The contractor would provide mobile toilets for various events held in Pune and look after their upkeep and repair. 3D Environmental Services made the lowest of the bids received. GST, royalty and material testing charges are all shown as zero. The committee is asked to approve the spending and an agreement with the firm. The work would be counted from the date the B packet of the tender was opened, 11 June 2025, which is before this meeting. The proposal comes from an Additional Municipal Commissioner.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 3449241.0,
+   "amount_label": "contract value",
+   "organisation": "3D Environmental Services",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹49,98,900"
+    },
+    {
+     "label": "Bids received",
+     "value": "5"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "31.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹34,49,241"
+    },
+    {
+     "label": "GST",
+     "value": "₹0"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "up to ₹34,49,241"
+    },
+    {
+     "label": "Work starts from",
+     "value": "11 June 2025 (opening of B packet)"
+    }
+   ],
+   "letter_number": "16",
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 39,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Restoring two withheld pay increments of a municipal employee",
+   "title_marathi": "सेवकाच्या थांबविण्यात आलेल्या दोन वेतनवाढी पूर्ववत चालू करणे",
+   "summary": "A corporator asks that two annual pay increments, stopped earlier for a municipal employee, be restored.",
+   "details": "The employee is a labourer (bigari) in the insect control department. The employee had been working in the Municipal Secretary's office from 2004. Two pay increments were stopped during that time. The letter does not say why they were stopped. The committee is asked to have both increments resumed as before.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vishal Dhanawade"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Increments withheld",
+     "value": "2"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 40,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Closing illegal ready-mix concrete plants in Bavdhan Budruk",
+   "title_marathi": "प्रभाग क्र. १० ड, बावधन बुद्रुक परिसरातील बेकायदेशीर रेडिमिक्स काँक्रिट (RMC) प्लांट्स तात्काळ कायमस्वरूपी बंद करणे",
+   "summary": "Two corporators ask that illegal ready-mix concrete plants in residential parts of Bavdhan Budruk be shut permanently and at once, citing dust, health problems, traffic jams and accident risk.",
+   "details": "The letter says some ready-mix concrete (RMC) plants are running illegally and against the rules in residential areas. It says fine cement particles and dust from them are adding to air pollution and seriously affecting residents' health. Constant movement of heavy vehicles is said to cause traffic jams and raise the risk of accidents. The movers say that running industry in a residential zone breaks zoning rules. They also say some plants violate environmental conditions of the Maharashtra Pollution Control Board. The committee is asked to have the illegal plants closed immediately and permanently.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [
+    "10D"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Bavdhan Budruk"
+   ],
+   "movers": [
+    "Dilip Vede Patil",
+    "Rupali Pawar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 41,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Municipal works inside private housing societies across Pune",
+   "title_marathi": "पुणे म.न.पा. तर्फे सर्व सोसायटी व टॅक्स धारकांसाठी सर्व विभागांमध्ये सर्व कामे करण्याचे आदेश देणे",
+   "summary": "Two corporators ask that the municipal corporation be ordered to carry out works of all departments for all housing societies and property taxpayers, as is already done through MLAs.",
+   "details": "The letter says orders have been given for works through MLAs in various societies and buildings on private property, in the public interest. It says many such works have been completed in the city. The movers want the municipal corporation to do the same for all societies and all its taxpayers. The committee is asked to direct the corporation to carry out all works, across all departments. No cost or list of works is given.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Adv. Prasanna Jagtap",
+    "Sandip Beldare"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 42,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Halving monthly interest on late property tax to 1%",
+   "title_marathi": "मिळकत कर वेळेत न भरल्यास प्रति महा २% ऐवजी १% व्याज आकारणेबाबत राज्य शासनास विनंती करणे",
+   "summary": "A corporator proposes that the corporation ask the state government to cut the interest on late property tax from 2% to 1% a month, so that repeated amnesty schemes are no longer needed.",
+   "details": "The 2% monthly interest was introduced in 2010, and the letter calls it oppressive. The corporation has since run five amnesty schemes, waiving crores of rupees in interest and, the letter says, losing money. Each scheme gave a 75% discount on the penalty, so the effective interest was about 0.50% a month. The letter says many owners now wait for an amnesty, while those who pay on time feel treated unfairly. It notes that Pimpri Chinchwad charges 2% a month on general tax, while Pune charges 2% on municipal taxes, excluding state taxes. It adds that the state is considering an amendment to section 202 of the Mumbai Municipal Corporation Act. The committee is asked to decide on the change and request it from the state government.",
+   "kind": "member",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Chandusheth Kadam"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Present interest",
+     "value": "2% per month"
+    },
+    {
+     "label": "Proposed interest",
+     "value": "1% per month"
+    },
+    {
+     "label": "Amnesty schemes held",
+     "value": "5 (2015-16, 2016-17, 2020-21, 2021-22, 2025-26)"
+    },
+    {
+     "label": "Discount on penalty in amnesty schemes",
+     "value": "75%"
+    },
+    {
+     "label": "Effective interest after discount",
+     "value": "about 0.50% per month"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 43,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Relief from triple property tax for Gokhalenagar-Janwadi flood-affected residents",
+   "title_marathi": "गोखलेनगर-जनवाडी पूरग्रस्त नागरिकांना लावण्यात आलेला ३ पट मालमत्ता कर व दंड रद्द करणेबाबत",
+   "summary": "Two corporators ask for relief from triple property tax and penalties on homes that flood-affected residents of Gokhalenagar and Janwadi built out of need, with collection paused until the state government decides.",
+   "details": "The demand is made with a residents' action committee of the Gokhalenagar-Janwadi flood-affected colony. It cites a state order of 3 March 2023 waiving penalties on illegal constructions in Pimpri Chinchwad, and asks for the same in Pune. Until a state order is issued, it wants the commissioner to pause the triple tax by circular and accept the original tax, as Navi Mumbai did for project-affected people. It relies on an opinion of the municipal legal department dated 20 September 2023. The corporation is asked to act on a state urban development department letter of 7 February 2025 and send that department a report. The letter also asks that tax imposed after an AI survey be cancelled and residents be allowed to pay their earlier tax. It further seeks a special amnesty scheme for fresh assessment, without onerous conditions and based on available documents.",
+   "kind": "member",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Gokhalenagar",
+    "Janwadi",
+    "Janwadi Otaghar"
+   ],
+   "movers": [
+    "Dattatray Bahirat",
+    "Anjali Orse"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Tax now charged",
+     "value": "3 times the property tax"
+    },
+    {
+     "label": "State order cited for Pimpri Chinchwad",
+     "value": "3 March 2023"
+    },
+    {
+     "label": "Municipal legal opinion",
+     "value": "20 September 2023"
+    },
+    {
+     "label": "State urban development department letter",
+     "value": "7 February 2025"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The letter's numbered references are cited inconsistently, and the reference list itself is not printed."
+  },
+  {
+   "number": 44,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "30-year lease renewal for Depressed Classes Mission school site, Nana Peth",
+   "title_marathi": "दि डिप्रेस्ड क्लासेस मिशन सोसायटी ऑफ इंडिया संस्थेस नाना पेठ येथील जागा ३० वर्षांसाठी मुदतवाढीने देणे",
+   "summary": "Two members ask that the Depressed Classes Mission Society of India keep its municipal school and college site in Nana Peth for 30 more years, at the earlier nominal rent of ₹1.",
+   "details": "The site is at house no. 896, survey no. 171/7, Nana Peth. It houses the Dr. Babasaheb Ambedkar commerce college, the Mahatma Jyotirao Phule girls' high school and the Mahatma Jyotirao Phule high school. The letter says Dr. Ambedkar used to visit the place, that the Pune Pact was discussed there, and that Mahatma Phule started his first school there. It says the historic old school building still stands. The society is said to receive no government grant other than the grant for staff. The lease has expired. The letter relies on point 3 (c) of the 2023 Maharashtra municipal corporation rules on leasing property, which it says allow land for schools run for public benefit to be let at a nominal rate for 30 years. The committee is asked to agree to the 30-year extension at the earlier rent.",
+   "kind": "member",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Nana Peth",
+    "Dr. Babasaheb Ambedkar Commerce College",
+    "Mahatma Jyotirao Phule Girls' High School",
+    "Mahatma Jyotirao Phule High School"
+   ],
+   "movers": [
+    "Parashuram Wadekar",
+    "Nisha Manavatkar"
+   ],
+   "amount_rupees": 1.0,
+   "amount_label": "nominal rent",
+   "organisation": "The Depressed Classes Mission Society of India",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Property",
+     "value": "House no. 896, survey no. 171/7, Nana Peth"
+    },
+    {
+     "label": "Period",
+     "value": "30 years"
+    },
+    {
+     "label": "Rent",
+     "value": "₹1 (nominal)"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-08",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say whether the ₹1 rent is per year or for the whole period."
+  },
+  {
+   "number": 45,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Year-long programmes on Mahatma Phule and other national figures",
+   "title_marathi": "महात्मा फुले द्विशताब्दी वर्षानिमित्त थोर राष्ट्रपुरुषांच्या वैचारिक जागर कार्यक्रमासाठी तरतूद उपलब्ध करून देणे",
+   "summary": "Three members ask the corporation to hold events through the year on the ideas of Mahatma Phule and other great figures, marking Phule's birth bicentenary, and to provide ₹5 crore by moving money within the 2026-27 budget.",
+   "details": "The letter says this is the bicentenary year of Mahatma Jyotiba Phule's birth, and 150 years since he was a member of the Pune Municipal Corporation in 1876. It recalls his work in Pune, including the first girls' school at Bhide Wada, schools for people treated as untouchable, a home for women and the founding of the Satyashodhak Samaj. It also names Chhatrapati Shivaji Maharaj, Chhatrapati Shahu Maharaj, Dr. Babasaheb Ambedkar, Lokmanya Tilak, Annabhau Sathe and others whose social work is linked to the city. The stated aim is to bring their ideas to today's generation. The letter does not say which budget heads the money would be taken from. The committee is asked to make the funds available in the 2026-27 budget.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Bhide Wada",
+    "Bund Garden",
+    "Katraj Tunnel"
+   ],
+   "movers": [
+    "Parashuram Wadekar",
+    "Shrinath Bhimale",
+    "Rupali Dhadwe"
+   ],
+   "amount_rupees": 50000000.0,
+   "amount_label": "funds requested",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Funds requested",
+     "value": "₹5 crore"
+    },
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    },
+    {
+     "label": "Period",
+     "value": "Throughout the year"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 46,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Urgent pre-monsoon cleaning of drains and low-lying areas",
+   "title_marathi": "पावसाळ्यापूर्वी सखल भागांतील साठलेले पाणी व गाळ काढणे तसेच नाल्यांची तातडीने सफाई करणे",
+   "summary": "A member asks for urgent work before the monsoon to clear standing water and silt from low-lying areas and to clean the city's drains, using workers and machines, so that streets do not flood.",
+   "details": "The letter says short, heavy downpours have recently caused waterlogging in many places. Silt has reduced the carrying capacity of the city's drains (nalas). Water and soil running down from higher areas collect in low-lying parts. The letter asks for necessary works and preventive measures in these areas to be taken up at once. It says the Municipal Commissioner has ordered the administration to choose experienced contractors who do good work and to finish drain and storm-water line cleaning within a fixed time. No specific places or costs are given. The committee is asked to agree to the works being done immediately.",
+   "kind": "member",
+   "topic": "Drainage & flooding",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 47,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Health scheme cover for spouses of deceased former corporators",
+   "title_marathi": "माजी सभासदांच्या निधनानंतर त्यांच्या पती अथवा पत्नी यांना अंशदायी आरोग्य योजनेचा लाभ देणे",
+   "summary": "Four members ask that the husband or wife of a former corporator who has died should continue to get the corporation's contributory health scheme, which now stops for them after the death.",
+   "details": "Former members of the corporation are covered by its contributory health scheme. The letter says the service to their husband or wife has been stopped once the former member dies. The committee is asked to resolve that these spouses be given the benefit of the scheme. No cost or number of people is stated.",
+   "kind": "member",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Prashant Jagtap",
+    "Vishal Dhanawade",
+    "Vaishali Bankar",
+    "Rupali Dhadwe"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 48,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Relaxing the ban on speed breakers on internal roads",
+   "title_marathi": "अंतर्गत रस्त्यांवर स्पीड ब्रेकर बसविण्याची बंदी शिथिल करून आवश्यक ठिकाणी स्पीड ब्रेकर बसविण्यास परवानगी देणे",
+   "summary": "Two members ask the corporation to relax its general ban on speed breakers on internal roads, so that they can be built where they are needed to prevent accidents.",
+   "details": "The letter says speed breakers are at present generally banned on internal roads in the corporation's area. It says growing population, vehicle numbers and traffic are causing many accidents. It stresses the need to control speed near schools, colleges, hospitals and public places and in residential areas. Speed breakers would be allowed only where a technical inspection by the department concerned and a report by the traffic department show a need. All of them would have to follow the government's criteria and standards. The committee is asked to relax the ban and give permission on these terms.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Suhas Tingre",
+    "Amol Balwadkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 49,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Limit on waste processing work given to any one agency",
+   "title_marathi": "घनकचरा प्रक्रियेचे काम जास्तीत जास्त एजन्सीमार्फत करून घेणे व एका एजन्सीला ५०० मे.टन परिमाण निश्चित करणे",
+   "summary": "Two members ask the corporation to share the processing of the city's solid waste among as many agencies as possible, and to give no single agency more than 500 tonnes in total.",
+   "details": "The letter calls waste processing an essential service and says the corporation should not depend on a single agency. The limit of 500 tonnes per agency would be cumulative, and no additional work beyond it would be given to that agency. The committee is asked to adopt this as the way the work is given out.",
+   "kind": "member",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Prashant Jagtap",
+    "Amol Balwadkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Solid waste generated daily",
+     "value": "About 2,300 to 2,500 tonnes"
+    },
+    {
+     "label": "Proposed limit per agency",
+     "value": "500 tonnes (cumulative)"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 50,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Adding Pride Engineering Consultants to the corporation's list of consultants",
+   "title_marathi": "पुणे महानगरपालिकेच्या तज्ज्ञ सल्लागार यादीमध्ये मे. प्राईड इंजिनिअरिंग कन्सल्टंट्स यांचे नाव समाविष्ट करणे",
+   "summary": "Three members ask that the firm Pride Engineering Consultants be added to the corporation's list of expert consultants, so that it can be used for various municipal works.",
+   "details": "The letter says the firm has worked widely as an expert consultant for government and semi-government departments in various places. It does not name those projects or say what kind of municipal work the firm would do. The committee is asked to include the firm's name in the list.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Dr. Dada Kodre",
+    "Vishal Dhanawade"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "M/s. Pride Engineering Consultants",
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 51,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Survey and municipal takeover of all wells in the city",
+   "title_marathi": "पुणे महानगरपालिका हद्दीतील सर्व विहिरींची माहिती संकलन, सद्यस्थितीचा अहवाल व सर्व विहिरी महानगरपालिकेच्या ताब्यात घेणे",
+   "summary": "Two members ask the corporation to record every well within city limits, report on its condition, and bring the wells under municipal control to help with water shortages.",
+   "details": "The letter says groundwater is a vital source and that wells and borewells are used heavily when water is short. The corporation would gather official information on the exact number of wells, their location, use, ownership and present condition. All wells would be brought under its control, and it would carry out a process to take over all those fit for public use. The letter says the growing population and water shortage call for scientific, planned management of wells. It expects the takeover to protect groundwater, improve public safety and strengthen the water supply. The committee is asked to have this process carried out.",
+   "kind": "member",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Suhas Tingre",
+    "Amol Balwadkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 52,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Entrance gates at city limits in Lohegaon and Wagholi",
+   "title_marathi": "प्रभाग क्र. ३ अ मध्ये लोहगाव येथे आणि वाघोली-लोणीकंद सीमेवर प्रवेशद्वार उभारणे बाबत",
+   "summary": "A corporator asks for entrance gates where the city limits begin: on Vadgaon Shinde Road at Harantale Vasti, Lohegaon, and on the Pune-Ahilyanagar road at the Wagholi-Lonikand boundary.",
+   "details": "The proposal concerns development work for entrance gates at the points where the municipal limits begin, which the agenda says was approved in the 2026-27 budget. It asks that gates be put up at two places under this work in Ward 3A. The letter says residents of Ward 3A have demanded this. The committee is asked to consider the demand favourably and approve the work.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [
+    "3A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Vadgaon Shinde Road",
+    "Harantale Vasti",
+    "Lohegaon",
+    "Pune-Ahilyanagar Road",
+    "Wagholi",
+    "Lonikand"
+   ],
+   "movers": [
+    "Dr. Shreyas Khandve"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    },
+    {
+     "label": "Budget code",
+     "value": "CE22A548/SJ10-3789"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 53,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "New sewer network for Wagholi and Manjari villages",
+   "title_marathi": "वाघोली व मांजरी या समाविष्ट गावांमध्ये नवीन कलेक्शन सिस्टम व मुख्य मलवाहिन्या टाकणे",
+   "summary": "Two corporators ask that tenders be invited urgently for new sewage collection systems and main sewer lines in Wagholi and Manjari, villages newly merged into the city, before the General Body has approved the future funding.",
+   "details": "The letter says new collection systems and main sewers are needed in the developed parts of both villages because of growing urbanisation. The sewerage department has prepared cost estimates for each village. The sewers would be developed according to the sewerage master plan for the two villages. The administration would seek the General Body's approval, through the Standing Committee, for the funds needed in future years under section 72(b) of the Maharashtra Municipal Corporations Act. The committee is asked to agree that the tender process be carried out urgently, on the expectation that the General Body will approve the proposal.",
+   "kind": "member",
+   "topic": "Drainage & flooding",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Wagholi",
+    "Manjari"
+   ],
+   "movers": [
+    "Dr. Dada Kodre",
+    "Ratnamala Satav"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate for Wagholi",
+     "value": "₹273.72 crore"
+    },
+    {
+     "label": "Estimate for Manjari",
+     "value": "₹143.28 crore"
+    },
+    {
+     "label": "Provision in 2026-27 budget",
+     "value": "₹25 crore for each village"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The item gives separate estimates for the two villages and no combined total, so no main amount is shown."
+  }
+ ]
+}

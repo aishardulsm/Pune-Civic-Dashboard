@@ -1,0 +1,748 @@
+{
+ "key": "GB_2026-06_Mukhya-Sabha-June-2026-Dakhal-Karuan-Ghetalele-Vishay",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-06-17",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 1,
+   "overall_number": 67,
+   "page": 1,
+   "complete": true,
+   "title": "Removing the BRT lane between Vishrantwadi Chowk and Phulenagar Road",
+   "title_marathi": "विश्रांतवाडी चौक ते फुलेनगर रोड या मार्गावरील बीआरटी मार्गिका काढणेबाबत अभिप्राय",
+   "summary": "The commissioner's reply on removing the bus rapid transit (BRT) lane between Vishrantwadi Chowk and Phulenagar Road is placed before the General Body. The bus company opposes removal, while the traffic police and the road department favour it.",
+   "details": "The bus company PMPML says removing the lane between Bombay Sappers and Vishrantwadi would not suit passengers, because congestion could cancel trips, slow buses and increase accidents. The Yerawada traffic division asks for removal on the stretches from Shadalbaba Chowk to Chandrama Chowk and on to Vishrantwadi Chowk, to ease jams, prevent serious accidents and widen the usable road. The road department says subway and flyover works at Vishrantwadi Chowk and Bindumadhav Thackeray Chowk will make the lane less useful. It adds that the lane is already broken at Sathe Biscuit bus stop, that vehicles cross it at several points, and that other vehicles and wrong-way two-wheelers use it, causing accidents. It says removal would open two extra lanes to buses and other vehicles on the Pune-Alandi road. The Standing Committee accepted the commissioner's opinion and sends it to the General Body for its perusal.",
+   "kind": "opinion",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Vishrantwadi Chowk",
+    "Phulenagar Road",
+    "Sangamwadi",
+    "Bombay Sappers Chowk",
+    "Shadalbaba Chowk",
+    "Chandrama Chowk",
+    "Deccan College Road",
+    "Alandi Road",
+    "Sathe Biscuit bus stop",
+    "Yerawada Mental Hospital",
+    "Dr. Babasaheb Ambedkar Chowk",
+    "Bindumadhav Thackeray Chowk",
+    "Parnakuti"
+   ],
+   "movers": [
+    "Suhas Tingre"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Buses on the Sangamwadi-Vishrantwadi BRT route",
+     "value": "126"
+    },
+    {
+     "label": "Daily bus trips",
+     "value": "1,206"
+    },
+    {
+     "label": "Average daily passengers",
+     "value": "80,000"
+    },
+    {
+     "label": "Extent of flyover and subway works on each road at Bindumadhav Thackeray Chowk",
+     "value": "About 100 to 150 metres"
+    },
+    {
+     "label": "Extra lanes opened if BRT lane is removed",
+     "value": "2"
+    }
+   ],
+   "letter_number": "144",
+   "letter_date": "2026-05-29",
+   "committee_resolution_number": 235,
+   "committee_resolution_date": "2026-06-12",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 2,
+   "overall_number": 68,
+   "page": 2,
+   "complete": true,
+   "title": "Acquiring remaining land for 12-metre service road in Warje",
+   "title_marathi": "वारजे स.नं.१०४ येथील १२ मी. सर्व्हिस रस्त्याची उर्वरित जागा ताब्यात घेणेकामी भूसंपादन",
+   "summary": "The General Body is asked to start land acquisition for the part of a 12-metre service road in Warje that the corporation does not yet hold, and to have the road department provide the money.",
+   "details": "The land is at Survey No. 104, Warje. The proposal covers starting the acquisition process and making the necessary funds available through the road department. It refers to a meeting held by the additional commissioner on 13 November 2025 about land acquisition for roads, and to a 2023 letter from the National Highways Authority of India. It also cites the budget provision for 2026-27. The Standing Committee recommends that the General Body give its consent.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Warje"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Survey number",
+     "value": "104"
+    },
+    {
+     "label": "Road width",
+     "value": "12 metres"
+    }
+   ],
+   "letter_number": "168",
+   "letter_date": "2026-06-09",
+   "committee_resolution_number": 257,
+   "committee_resolution_date": "2026-06-12",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 3,
+   "overall_number": 69,
+   "page": 2,
+   "complete": true,
+   "title": "Hospital on reserved land at Ambegaon Budruk, Ward 38",
+   "title_marathi": "दत्तनगर-टेल्को कॉलनी, आंबेगाव बुद्रुक येथील आरक्षित जागेवर सुसज्ज हॉस्पिटल विकसित करणे",
+   "summary": "Two members propose a well-equipped hospital on about 1.5 acres of corporation land in the Dattanagar-Telco Colony area of Ambegaon Budruk. It would follow the model of the public-private partnership hospital at Baner.",
+   "details": "The site is an amenity space at Survey No. 5, reserved for a hospital (MH19). The agenda says the land is already in the corporation's possession. The Standing Committee recommends that the General Body give its consent to developing the hospital.",
+   "kind": "member",
+   "topic": "Health",
+   "wards": [
+    "38"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Dattanagar",
+    "Telco Colony",
+    "Ambegaon Budruk",
+    "Baner"
+   ],
+   "movers": [
+    "Sandip Beldare",
+    "Dr. Dada Kodre"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Area",
+     "value": "About 1.5 acres"
+    },
+    {
+     "label": "Survey number",
+     "value": "5"
+    },
+    {
+     "label": "Reservation",
+     "value": "Hospital (MH19)"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-11",
+   "committee_resolution_number": 273,
+   "committee_resolution_date": "2026-06-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 4,
+   "overall_number": 70,
+   "page": 2,
+   "complete": true,
+   "title": "Renting Bavdhan municipal school to foundation for night school and college",
+   "title_marathi": "स्वामी विवेकानंद ई-लर्निंग स्कूल, बावधन ही शाळा रात्र शाळा व कॉलेजसाठी भाडेतत्वावर देणे",
+   "summary": "The General Body is asked to let Shri Swami Samarth Education Foundation rent the municipal Swami Vivekanand E-Learning School in Bavdhan to run a night school and college.",
+   "details": "The foundation has asked for six classrooms for 85 students on a 30-year rental. The agenda says it has worked in education in Pune for 16 years and is also active in social work. The reason given is that some children are kept out of education by their financial situation. No rent is stated. The Standing Committee recommends that the General Body give its consent.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Bavdhan",
+    "Swami Vivekanand E-Learning School"
+   ],
+   "movers": [
+    "Nilesh Kondhalkar",
+    "Alpana Varpe"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Shri Swami Samarth Education Foundation",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Classrooms",
+     "value": "6"
+    },
+    {
+     "label": "Students",
+     "value": "85"
+    },
+    {
+     "label": "Rental period requested",
+     "value": "30 years"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-18",
+   "committee_resolution_number": 284,
+   "committee_resolution_date": "2026-06-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 5,
+   "overall_number": 71,
+   "page": 2,
+   "complete": true,
+   "title": "New multi-level car park at Sambhaji Udyan, Jangli Maharaj Road",
+   "title_marathi": "छत्रपती संभाजी महाराज उद्यान, जंगली महाराज रस्ता येथे आधुनिक मल्टीलेव्हल कार पार्किंग उभारणे",
+   "summary": "Members propose a modern multi-level car park at Chhatrapati Sambhaji Maharaj Udyan on Jangli Maharaj Road. It would replace the old car park there, which is unfit for use and which the administration plans to demolish.",
+   "details": "The new car park would be built under the build-operate-transfer (BOT) policy, as set out in an amendment dated 16 June 2026. The reason given is the city's car parking problem and the need for modern multi-level parking at various places. The Standing Committee recommends that the General Body give its consent.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Chhatrapati Sambhaji Maharaj Udyan",
+    "Jangli Maharaj Road"
+   ],
+   "movers": [
+    "Amol Balwadkar",
+    "Suhas Tingre",
+    "Prachi Alhat"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Method",
+     "value": "Build-operate-transfer (BOT)"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-27",
+   "committee_resolution_number": 286,
+   "committee_resolution_date": "2026-06-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 6,
+   "overall_number": 72,
+   "page": 3,
+   "complete": true,
+   "title": "Renting study room at School No. 65, Sane Guruji Nagar",
+   "title_marathi": "मनपा शाळा क्र.६५ मुलींची, साने गुरूजी नगर येथील अभ्यासिका भाडेतत्वावर देणे",
+   "summary": "The General Body is asked to rent the study room beside the entrance of municipal Girls' School No. 65 in Sane Guruji Nagar to The Hindu Foundation for 10 years.",
+   "details": "The room would be let through the social development department under an agreement with the foundation. The rent would be revised every three years with a 5 percent increase, and the deposit would rise in proportion. The foundation would handle management, repairs, furniture, trained staff, lighting, water, and electricity and other bills. It would have to send a yearly report, let the department use the premises when needed, and take full responsibility for any mishap. The space would be taken back if its work is not satisfactory. The proposal follows a newspaper notice of 22 November 2025 and relies on the 2023 state rules on leasing municipal property. The Standing Committee recommends that the General Body give its consent.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [
+    "29"
+   ],
+   "old_ward_number": true,
+   "places": [
+    "School No. 65 (Girls)",
+    "Ambil Odha Colony",
+    "Sane Guruji Nagar",
+    "Sadashiv Peth"
+   ],
+   "movers": [],
+   "amount_rupees": 3772.0,
+   "amount_label": "monthly rent",
+   "organisation": "The Hindu Foundation",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Area",
+     "value": "40.47 sq m"
+    },
+    {
+     "label": "Period",
+     "value": "10 years"
+    },
+    {
+     "label": "Rent",
+     "value": "₹3,772 per month"
+    },
+    {
+     "label": "Deposit",
+     "value": "Three months' rent"
+    },
+    {
+     "label": "Rent increase",
+     "value": "5% every three years"
+    }
+   ],
+   "letter_number": "185",
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": 298,
+   "committee_resolution_date": "2026-06-16",
+   "put_off_on": null,
+   "unsure": "The organisation's name is printed only in Marathi (द हिंदू फाउंडेशन), so its English spelling is a transliteration."
+  },
+  {
+   "number": 7,
+   "overall_number": 73,
+   "page": 3,
+   "complete": true,
+   "title": "Buying private properties near Vithoba Temple, Bhavani Peth, for Palkhi",
+   "title_marathi": "पालखी सोहळ्यासाठी विठोबा मंदिर परिसरातील भवानी पेठ येथील खाजगी मिळकती तडजोडीने ताब्यात घेणे",
+   "summary": "The General Body is asked to approve taking over private properties near the Vithoba Temple in Bhavani Peth by agreement for the Palkhi procession. Holders at one property, CTS No. 1224, would be paid ₹4.30 crore in total.",
+   "details": "The proposal covers CTS Nos. 1221, 1222 and 1224 and uses Section 77 of the Maharashtra Municipal Corporations Act. The payment for CTS No. 1224 is described as a one-time exception, subject to the General Body's consent. Two holders asked in writing for higher compensation on 12 June 2026, so the Standing Committee reconsidered and cancelled its earlier Resolution No. 259. The corporation would separately pay stamp duty, registration, document checking, public notice, 1% TDS and related charges. Because the Palkhi arrives on 9 July 2026, holders would be paid when preliminary possession is taken, and the building would then be demolished and the ground levelled. The agenda says the usual checks on title, encumbrances, third-party interests and court disputes would take too long, so holders would give an indemnity in the prescribed form. The Standing Committee asks the commissioner to act on the resolution in anticipation of the General Body's consent.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Vithoba Temple",
+    "Bhavani Peth"
+   ],
+   "movers": [
+    "Vishal Dhanawade",
+    "Rupali Dhadwe"
+   ],
+   "amount_rupees": 43000000.0,
+   "amount_label": "compensation for CTS No. 1224",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Compensation calculated under the rules, with solatium",
+     "value": "₹2,87,06,234"
+    },
+    {
+     "label": "Amount earlier sought by holders and recommended",
+     "value": "₹4,20,00,000"
+    },
+    {
+     "label": "Earlier combined amount for two holders",
+     "value": "₹1,40,00,000"
+    },
+    {
+     "label": "Revised amount for the two holders",
+     "value": "₹1,50,00,000 (₹75 lakh each)"
+    },
+    {
+     "label": "Total now proposed for CTS No. 1224",
+     "value": "₹4,30,00,000"
+    },
+    {
+     "label": "Palkhi arrival in Pune",
+     "value": "9 July 2026"
+    }
+   ],
+   "letter_number": "174",
+   "letter_date": "2026-06-11",
+   "committee_resolution_number": 300,
+   "committee_resolution_date": "2026-06-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 8,
+   "overall_number": 74,
+   "page": 4,
+   "complete": true,
+   "title": "Three-year agreement with an organisation for PMC schools, and study group",
+   "title_marathi": "संस्थेसोबत ९ वर्षे कालावधीसाठी करारनामा न करता ०३ वर्षे कालावधीसाठी करणे व शाळांच्या दर्जासाठी अभ्यास गट स्थापना",
+   "summary": "The General Body is asked to back a three-year agreement, instead of nine years, with an organisation chosen by tender in a primary education matter. A study group led by the Mayor would look at raising the standard of municipal schools.",
+   "details": "The proposal reconsiders Standing Committee resolution 226 of 11 June 2026, which is to be cancelled. The agreement with the organisation in the commissioner's letter would run for 3 years rather than 9. If other social or educational organisations offer to run PMC schools on the same lines, a tender process should be carried out promptly. A study group chaired by the Mayor would be set up to improve the schools and the quality of teaching in them. The Mayor would decide how many members it has and who they are. The pages do not name the organisation or the schools.",
+   "kind": "admin",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Agreement period now proposed",
+     "value": "3 years"
+    },
+    {
+     "label": "Agreement period earlier proposed",
+     "value": "9 years"
+    }
+   ],
+   "letter_number": "127",
+   "letter_date": "2026-05-25",
+   "committee_resolution_number": 301,
+   "committee_resolution_date": "2026-06-16",
+   "put_off_on": null,
+   "unsure": "The item does not name the organisation or say exactly what the agreement covers."
+  },
+  {
+   "number": 9,
+   "overall_number": 75,
+   "page": 5,
+   "complete": true,
+   "title": "Development plan roads linking Vadgaon Budruk to the Karvenagar river bridge",
+   "title_marathi": "वडगाव बुद्रुक येथील सर्वे नंबर ३१ ते सर्वे नंबर ११ मार्गे कर्वेनगर येथील नदीवरील पुलाला जोडणाऱ्या रस्त्याचा विकास करणे",
+   "summary": "The General Body is asked to support building a road in Vadgaon Budruk, past Sun City Road, to the river bridge at Karvenagar, and a 30-metre road towards Prayeja City. Land in the way would be acquired from its owners.",
+   "details": "The first road runs from Survey No. 31 (Indian Hume Pipe Company) to Survey No. 11 (Sun City Road) in Vadgaon Budruk and joins the river bridge at Karvenagar. The second runs from Survey No. 31 to Survey Nos. 23 and 24 (Prayeja City). Both are proposed under PMC's sanctioned development plan. The reasons given are traffic congestion, fast urban growth and the need for an approach road to the new bridge being built between Sun City and Karvenagar. Land falling in the road alignment would be taken over by legal process, with compensation as TDR/FSI or cash. The Standing Committee recommends that the General Body give its consent.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Vadgaon Budruk",
+    "Karvenagar",
+    "Sun City Road",
+    "Indian Hume Pipe Company",
+    "Prayeja City"
+   ],
+   "movers": [
+    "Manjusha Nagpure",
+    "Jayashree Bhumkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Width of road towards Prayeja City",
+     "value": "30 metres"
+    },
+    {
+     "label": "Compensation to landowners",
+     "value": "TDR/FSI or cash"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": 302,
+   "committee_resolution_date": "2026-06-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 10,
+   "overall_number": 76,
+   "page": 5,
+   "complete": true,
+   "title": "Welcome arch with Sant Dnyaneshwar sculpture on Alandi Road, Kalas",
+   "title_marathi": "आळंदी रोड मार्गे कळस परिसरात संत ज्ञानेश्वर महाराज यांचे भव्य शिल्प असलेली स्वागत कमान उभारणेबाबत",
+   "summary": "The General Body is asked to agree to a large welcome arch with a full-figure sculpture of Sant Dnyaneshwar Maharaj on Alandi Road at Kalas, where the city limits begin.",
+   "details": "The arch would stand in the Kalas area, at the start of PMC's limits on Alandi Road. The proposal says thousands of residents, warkaris, devotees and tourists use this road into the city every day. It describes the arch as a symbol of the city's cultural, historical and spiritual heritage. Alandi is the site of Sant Dnyaneshwar's samadhi, so the proposal considers the sculpture fitting on this route. No cost is stated. The Standing Committee recommends that the General Body give its consent.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Alandi Road",
+    "Kalas",
+    "Alandi"
+   ],
+   "movers": [
+    "Suhas Tingre",
+    "Vishal Dhanawade"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": 308,
+   "committee_resolution_date": "2026-06-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 11,
+   "overall_number": 77,
+   "page": 6,
+   "complete": true,
+   "title": "Single-window online clearance for private hospitals and nursing homes",
+   "title_marathi": "खाजगी रुग्णालये व नर्सिंग होम्ससाठी PMC Health-Ease Single Window Clearance (एक खिडकी) ऑनलाईन प्रणाली विकसित करून लागू करणे",
+   "summary": "The General Body is asked to agree to one online system where private hospitals and nursing homes can get and renew all their permits. The proposal also seeks longer permit periods and fewer routine inspections.",
+   "details": "The proposal says hospitals must submit the same papers to 5 or 6 departments, and that delays in approval affect patients' insurance and MJPJAY claims. The system, called PMC Health-Ease Single Window Clearance, would have one application form, one payment gateway and one tracking ID, on the lines of the state's MAITRI portal. Hospitals would certify each year that they follow the rules, and PMC would inspect only a sample or those with complaints. The longer fire NOC would apply only if the building's structure is unchanged and a yearly fire audit report is filed online. The health department would check property tax, water tax and trade licence records directly instead of asking for separate NOCs. A complete application not decided in time would be treated as approved. All private hospitals registered with PMC would automatically qualify for the MJPJAY, PMJAY and PMC urban health schemes. The Standing Committee recommends that the General Body give its consent.",
+   "kind": "member",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Dr. Dada Kodre",
+    "Vrushali Kamthe"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Share of health care load on private sector",
+     "value": "More than 70%"
+    },
+    {
+     "label": "Present delay in approval",
+     "value": "3 to 4 months"
+    },
+    {
+     "label": "Nursing home registration",
+     "value": "5 years instead of 3"
+    },
+    {
+     "label": "Fire NOC",
+     "value": "5 years instead of 1"
+    },
+    {
+     "label": "Biomedical waste authorisation and MPCB consent",
+     "value": "At least 3 to 5 years"
+    },
+    {
+     "label": "Hospitals to be inspected",
+     "value": "20%, random or risk-based"
+    },
+    {
+     "label": "Time limit for deciding an application",
+     "value": "30 days"
+    },
+    {
+     "label": "Expected fall in load on Sassoon and other government hospitals",
+     "value": "40%"
+    },
+    {
+     "label": "Expected fall in administrative and legal costs",
+     "value": "60%"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": 312,
+   "committee_resolution_date": "2026-06-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 12,
+   "overall_number": 78,
+   "page": 6,
+   "complete": true,
+   "title": "Lease of Kothrud amenity space to Gravity Welfare Foundation for old-age home",
+   "title_marathi": "ज्येष्ठ नागरिकांच्या वृध्दाश्रमासाठी ग्रॅव्हीटी वेल्फेअर फाऊंडेशन यांना पुणे मनपाची मोकळी जागा दीर्घकालीन वापरासाठी मिळणेबाबत",
+   "summary": "The General Body is asked to agree to lease an open municipal plot in Kothrud to Gravity Welfare Foundation for 30 years. The foundation would build and run an old-age home there.",
+   "details": "The plot is an amenity space at CTS No. 670, Survey Nos. 12/2 and 12/5, Kothrud. It would be leased under the 2023 state rules on leasing municipal property, at a rent set by the rent and security deposit committee. The foundation would construct the building under PMC's rules and pay for upkeep, electricity and other bills, furniture, staff and medical services. It would send PMC's social development department a report every year and be fully responsible for any mishap. A share of places would be free for senior citizens recommended by the commissioner, and the rest would be charged at reasonable rates. After the agreement the building's ownership would pass to PMC. The Standing Committee recommends that the General Body give its consent.",
+   "kind": "admin",
+   "topic": "Social welfare",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kothrud"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Gravity Welfare Foundation",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Area",
+     "value": "3,611.36 sq m"
+    },
+    {
+     "label": "Period",
+     "value": "30 years"
+    },
+    {
+     "label": "Rent increase",
+     "value": "5% every three years"
+    },
+    {
+     "label": "Free places",
+     "value": "Up to 25% of capacity"
+    },
+    {
+     "label": "Places at reasonable rates",
+     "value": "Remaining 75% of capacity"
+    }
+   ],
+   "letter_number": "187",
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": 316,
+   "committee_resolution_date": "2026-06-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 13,
+   "overall_number": 79,
+   "page": 7,
+   "complete": true,
+   "title": "Monthly report on compensation paid for land acquired by PMC",
+   "title_marathi": "जागा संपादनापोटी टीडीआर, एफ.एस.आय व रोख स्वरूपात दिलेल्या मोबदल्याची माहिती दरमहा विधी समितीकडे सादर करणे",
+   "summary": "Haridas Charwad proposes that the PMC give its Law Committee a combined report every month on compensation for acquired land, whether given as development rights (TDR), extra floor space (FSI) or cash.",
+   "details": "The PMC acquires land for various reasons and compensates owners through TDR, FSI or cash. The proposal asks for consolidated information on all such compensation to be placed before the Law Committee each month for its perusal. The Law Committee discussed the matter and recommends it in its resolution no. 5 of 10 June 2026. The General Body is asked to give its consent.",
+   "kind": "member",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Haridas Charwad"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Reporting frequency",
+     "value": "Every month"
+    },
+    {
+     "label": "Forms of compensation covered",
+     "value": "TDR, FSI and cash"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-05",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 14,
+   "overall_number": 80,
+   "page": 8,
+   "complete": true,
+   "title": "Monthly report on fees paid to PMC's lawyers",
+   "title_marathi": "विधी विभागामार्फत वकिलांना अदा केल्या जाणाऱ्या फी व मानधनाची माहिती दरमहा विधी समितीसमोर सादर करणे",
+   "summary": "Siddhi Shilimkar and Archana Jagtap propose that the fees and honoraria the PMC pays to lawyers for court cases and legal opinions be reported to the Law Committee every month.",
+   "details": "The PMC's Law Department runs cases on the corporation's behalf in various courts. Panel lawyers and other lawyers are paid fees and honoraria for these cases, and also for legal opinions. The proposal says the Law Committee needs to have information on these payments. Honoraria submitted to the Law Department and those paid would be placed before the committee's meeting each month for perusal. The Law Committee recommends this in its resolution no. 6 of 10 June 2026. The General Body is asked to give its consent.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Siddhi Shilimkar",
+    "Archana Jagtap"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Reporting frequency",
+     "value": "Every month"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 15,
+   "overall_number": 81,
+   "page": 8,
+   "complete": true,
+   "title": "Commissioner's opinion on land beside Ambedkar memorial, Mangalwar Peth",
+   "title_marathi": "मंगळवार पेठ येथील डॉ.बाबासाहेब आंबेडकर स्मारकाशेजारील महाराष्ट्र राज्य रस्ते विकास महामंडळाच्या मालकीच्या जागेबाबत अभिप्राय",
+   "summary": "The General Body is asked to consider the commissioner's opinion on a plot next to the Dr. Babasaheb Ambedkar memorial in Mangalwar Peth, owned by the Maharashtra State Road Development Corporation.",
+   "details": "The land is at city survey no. 405, Mangalwar Peth. Deputy Mayor Parashuram Wadekar and Sunny Nimhan wrote about it on 6 April 2026. The party leaders' committee took a decision on their letter on 5 May 2026, and the commissioner's opinion follows from that. The agenda does not say what the opinion contains or what is proposed for the land. The opinion is placed before the General Body for consideration.",
+   "kind": "opinion",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Mangalwar Peth",
+    "Dr. Babasaheb Ambedkar Memorial"
+   ],
+   "movers": [
+    "Parashuram Wadekar",
+    "Chandrashekhar Nimhan"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Area",
+     "value": "8,900 sq. m"
+    },
+    {
+     "label": "City survey number",
+     "value": "405, Mangalwar Peth"
+    },
+    {
+     "label": "Land owner",
+     "value": "Maharashtra State Road Development Corporation"
+    }
+   ],
+   "letter_number": "172",
+   "letter_date": "2026-06-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 16,
+   "overall_number": 82,
+   "page": 8,
+   "complete": true,
+   "title": "Start of development plan for 23 villages merged in 2021",
+   "title_marathi": "पुणे महानगरपालिका हद्दीत दि.३०/६/२०२१ रोजी समाविष्ट २३ गावांसाठी प्रारूप विकास आराखडा तयार करण्याची प्रक्रिया सुरू करणे",
+   "summary": "The General Body is asked to let the PMC begin preparing a draft development plan for the 23 villages that joined the city on 30 June 2021, and to appoint a town planning officer for it.",
+   "details": "The process would start under section 21 of the Maharashtra Regional and Town Planning Act, 1966. The PMC would declare its intention to prepare the plan in the government gazette under section 23(1). City Engineer Aniruddha Pawaskar, who holds a postgraduate degree in town planning, would be appointed town planning officer under section 24. The item cites state government notifications of 30 June 2021 and 11 February 2026. The City Improvement Committee recommends the proposal in its resolution no. 72 of 16 June 2026. The General Body is asked to consent to all three steps. The agenda does not name the villages.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Villages covered",
+     "value": "23"
+    },
+    {
+     "label": "Date villages were merged",
+     "value": "30 June 2021"
+    }
+   ],
+   "letter_number": "155",
+   "letter_date": "2026-06-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}
