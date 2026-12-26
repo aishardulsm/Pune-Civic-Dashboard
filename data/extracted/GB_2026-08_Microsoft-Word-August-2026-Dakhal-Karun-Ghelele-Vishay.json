@@ -1,0 +1,4039 @@
+{
+ "key": "GB_2026-08_Microsoft-Word-August-2026-Dakhal-Karun-Ghelele-Vishay",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-08-18",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 1,
+   "overall_number": 168,
+   "page": 1,
+   "complete": true,
+   "title": "Reserved riverside land at Vadgaonsheri for river rejuvenation project",
+   "title_marathi": "पुणे नदी पुनरुज्जीवन प्रकल्प अंतर्गत वडगावशेरी येथील मुळा-मुठा नदीकाठच्या आरक्षित जागेचे संपादन व हस्तांतरण करणेबाबत",
+   "summary": "The General Body is asked to consider acquiring and transferring reserved land on the Mula-Mutha riverbank at Vadgaonsheri. The land is linked to river rejuvenation work between Bund Garden bridge and Mundhwa bridge.",
+   "details": "The land lies along the Mula-Mutha river at Vadgaonsheri and is under reservation. It is connected with stretches 10 and 11 of the Pune River Rejuvenation Project, from Bund Garden bridge to Mundhwa bridge. The proposal comes from the Municipal Commissioner. The circular does not give the area or the cost of the land.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Vadgaonsheri",
+    "Bund Garden bridge",
+    "Mundhwa bridge",
+    "Mula-Mutha river"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Project stretches",
+     "value": "10 and 11"
+    }
+   ],
+   "letter_number": "207",
+   "letter_date": "2026-06-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 2,
+   "overall_number": 169,
+   "page": 1,
+   "complete": true,
+   "title": "Reconsideration of a budget transfer in Ward 9D",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. ६५ मधील प्रभाग क्र. ९ड मधील वर्गीकरणाचा फेरविचार करणेबाबत",
+   "summary": "Ten corporators ask for a fresh look at a budget transfer concerning Ward 9D that was part of a Standing Committee resolution of April 2026.",
+   "details": "The request concerns the Ward 9D transfer mentioned in Standing Committee resolution 65 of 16 April 2026. The corporators submitted a reconsideration letter. The circular does not state the amount, the works involved or the reasons for the request.",
+   "kind": "member",
+   "topic": "Finance & tax",
+   "wards": [
+    "9D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Dr. Dada Kodre",
+    "Vrushali Kamthe",
+    "Nisha Manavatkar",
+    "Mayuri Kokate",
+    "Kalinda Punde",
+    "Jayashree Bhumkar",
+    "Ratnamala Satav",
+    "Prachi Alhat",
+    "Sandip Beldare"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-08-14",
+   "committee_resolution_number": 65,
+   "committee_resolution_date": "2026-04-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 3,
+   "overall_number": 170,
+   "page": 1,
+   "complete": true,
+   "title": "Lease extension for space at Sambhaji Garden, Jangali Maharaj Road",
+   "title_marathi": "शिवाजीनगर येथील जंगली महाराज रस्ता संभाजी उद्यान आवार, दूध केंद्राशेजारी जागा ५ वर्षे भाडेतत्त्वावर मुदतवाढ देणेबाबत",
+   "summary": "The General Body is asked to consider extending the lease of a small space beside the milk centre in the Sambhaji Garden premises on Jangali Maharaj Road, Shivajinagar, for five years.",
+   "details": "The space is next to the milk centre within the Sambhaji Garden premises. The proposal comes from the Municipal Commissioner. The circular does not name the tenant or state the rent.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Shivajinagar",
+    "Jangali Maharaj Road",
+    "Sambhaji Garden"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Size of space",
+     "value": "8 x 6 (unit not stated)"
+    },
+    {
+     "label": "Period",
+     "value": "5 years"
+    }
+   ],
+   "letter_number": "222",
+   "letter_date": "2026-06-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 4,
+   "overall_number": 171,
+   "page": 1,
+   "complete": true,
+   "title": "Higher income limit for social development scheme benefits",
+   "title_marathi": "समाज विकास विभागाकडील योजनेच्या लाभाकरिता असलेली उत्पन्न मर्यादेच्या अटीमध्ये वाढ करणेबाबत",
+   "summary": "The General Body is asked to consider raising the income limit that applies to people seeking benefits under the PMC Social Development Department's scheme.",
+   "details": "The item comes from Women and Child Welfare Committee resolution 109 of 4 August 2026. The circular does not state the present limit or the proposed new limit.",
+   "kind": "admin",
+   "topic": "Social welfare",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-08-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 5,
+   "overall_number": 172,
+   "page": 1,
+   "complete": true,
+   "title": "500 new security guards for facilities in merged villages",
+   "title_marathi": "समाविष्ट गावातील प्राथमिक शाळा, स्मशानभूमी, पाण्याच्या टाक्या, क्रीडांगणे व सांस्कृतिक केंद्रांसाठी ५०० सुरक्षा रक्षकांची मान्यता मिळणेबाबत",
+   "summary": "The General Body is asked to consider the Municipal Commissioner's opinion on engaging 500 new security guards for schools, cremation grounds, water tanks, playgrounds and cultural centres in villages merged into the city.",
+   "details": "The guards would look after primary schools, cremation grounds, water tanks, playgrounds and cultural centres in the merged villages. The Commissioner's opinion is placed before the body for consideration. The circular does not say what the opinion recommends or what the guards would cost.",
+   "kind": "opinion",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Security guards",
+     "value": "500"
+    }
+   ],
+   "letter_number": "288",
+   "letter_date": "2026-07-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 6,
+   "overall_number": 173,
+   "page": 1,
+   "complete": true,
+   "title": "₹1 crore transfer for development works in Ward 20C",
+   "title_marathi": "प्रभाग क्र. २०क मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹1 crore within the budget to pay for various development works in Ward 20C. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 20C. The circular gives only the subject and the total. The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "20C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Mansi Deshpande",
+    "Manisha Chorbele"
+   ],
+   "amount_rupees": 10000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹1 crore"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 7,
+   "overall_number": 174,
+   "page": 2,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 20C",
+   "title_marathi": "प्रभाग क्र. २०क मध्ये खालील विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹50 lakh within the budget to pay for various development works in Ward 20C. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 20C. The text refers to works listed below, but no list is printed in the circular. The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "20C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Mansi Deshpande",
+    "Manisha Chorbele"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 8,
+   "overall_number": 175,
+   "page": 2,
+   "complete": true,
+   "title": "Change to the Sports Officer post in PMC staffing rules",
+   "title_marathi": "पुणे महानगरपालिका सेवा नियम २०१४ मधील क्रीडा विभागाकडील क्रीडा अधिकारी या पदाच्या आकृतीबंधामध्ये सुधारणा करणेबाबत",
+   "summary": "The General Body is asked to consider changing the staffing structure for the post of Sports Officer in PMC's Sports Department.",
+   "details": "The post is covered by the PMC Service (Entry into Service and Classification of Services) Rules, 2014. The proposal comes from the Municipal Commissioner. The circular does not say what the change to the staffing structure would be.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "377",
+   "letter_date": "2026-08-05",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 9,
+   "overall_number": 176,
+   "page": 2,
+   "complete": true,
+   "title": "Ideal Teacher Awards 2026-27: selection process and event",
+   "title_marathi": "आदर्श शिक्षक पुरस्कार सन २०२६-२७ साठी शिक्षक निवड प्रक्रियेस, कार्यक्रम आयोजनास प्रशासकीय मान्यता मिळणेबाबत",
+   "summary": "The General Body is asked for administrative approval of the process for choosing teachers for the 2026-27 Ideal Teacher Awards and of holding the award event.",
+   "details": "The request covers both the selection of teachers and the organisation of the event. The proposal comes from the Municipal Commissioner. The circular does not state the cost or the number of awards.",
+   "kind": "admin",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Award year",
+     "value": "2026-27"
+    }
+   ],
+   "letter_number": "304",
+   "letter_date": "2026-07-17",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 10,
+   "overall_number": 177,
+   "page": 2,
+   "complete": true,
+   "title": "Information on periodic transfers of PMC primary teachers",
+   "title_marathi": "महानगरपालिका संचलित सर्व माध्यमांमधील प्राथमिक शिक्षकांच्या नियतकालिक बदली कार्यपद्धती प्रक्रियेची माहिती देणेबाबत",
+   "summary": "The Municipal Commissioner's letter gives the General Body information on how primary teachers in PMC-run schools of all language mediums are periodically transferred.",
+   "details": "The item concerns the procedure for periodic transfers of primary teachers under the Primary Education Department.",
+   "kind": "report",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "56",
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 11,
+   "overall_number": 178,
+   "page": 2,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 20C",
+   "title_marathi": "प्रभाग क्र. २०क मध्ये खालील विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹50 lakh within the budget to pay for various development works in Ward 20C. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 20C. The text refers to works listed below, but no list is printed in the circular. Item 7/174 has the same wording, amount, movers and date. The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "20C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Mansi Deshpande",
+    "Manisha Chorbele"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 12,
+   "overall_number": 179,
+   "page": 2,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 37A",
+   "title_marathi": "प्रभाग क्र. ३७अ मध्ये खालील विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹30 lakh within the budget to pay for various development works in Ward 37A. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 37A. The text refers to works listed below, but no list is printed in the circular. The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "37A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Kishor Dhankawade",
+    "Arun Rajwade"
+   ],
+   "amount_rupees": 3000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹30 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 13,
+   "overall_number": 180,
+   "page": 2,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 9A",
+   "title_marathi": "प्रभाग क्र. ९अ मध्ये खालील विविध विकास कामे करणेकरिता खालीलप्रमाणे वर्गीकरण करणेबाबत",
+   "summary": "A corporator proposes moving ₹25 lakh within the budget to pay for various development works in Ward 9A. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 9A. The text refers to works listed below, but no list is printed in the circular. The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "9A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rohini Chimate"
+   ],
+   "amount_rupees": 2500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹25 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-05",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 14,
+   "overall_number": 181,
+   "page": 2,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 19C",
+   "title_marathi": "प्रभाग क्र. १९क मध्ये खालील विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹60 lakh within the budget to pay for various development works in Ward 19C. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 19C. The text refers to works listed below, but no list is printed in the circular. The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "19C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Kashif Sayyad",
+    "Asiya Shaikh"
+   ],
+   "amount_rupees": 6000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹60 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-05",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 15,
+   "overall_number": 182,
+   "page": 2,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 11A",
+   "title_marathi": "प्रभाग क्र. ११अ मध्ये खालील विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹20 lakh within the budget to pay for various development works in Ward 11A. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 11A. The text refers to works listed below, but no list is printed in the circular. The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "11A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Harshavardhan Mankar",
+    "Chandusheth Kadam"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 16,
+   "overall_number": 183,
+   "page": 3,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 40",
+   "title_marathi": "प्रभाग क्र. ४० मध्ये खालील विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "Two elected members propose moving ₹30 lakh within the budget to pay for various development works in Ward 40. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 40. The text refers to works listed below, but no list is printed in the circular. The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "40"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rakesh Kamthe",
+    "Ajit Ghule"
+   ],
+   "amount_rupees": 3000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹30 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 17,
+   "overall_number": 184,
+   "page": 3,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 38",
+   "title_marathi": "प्रभाग क्र. ३८ मध्ये खालील विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "Two elected members propose moving ₹250 lakh (₹2.5 crore) within the budget to pay for various development works in Ward 38. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 38. The text refers to works listed below, but no list is printed in the circular. The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "38"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Datta Dhankawade",
+    "Gaurav Ghule"
+   ],
+   "amount_rupees": 25000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹250 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 18,
+   "overall_number": 185,
+   "page": 3,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 20A",
+   "title_marathi": "प्रभाग क्र. २०अ मध्ये खालील विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "Three corporators propose moving ₹75 lakh within the budget to pay for various development works in Ward 20A. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 20A. The text refers to works listed below, but no list is printed in the circular. The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "20A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vishal Dhanawade",
+    "Rupali Dhadwe",
+    "Rajendra Shilimkar"
+   ],
+   "amount_rupees": 7500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹75 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 19,
+   "overall_number": 186,
+   "page": 3,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 4B",
+   "title_marathi": "प्रभाग क्र. ४ब मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "A corporator proposes moving ₹285 lakh (₹2.85 crore) within the budget to pay for various development works in Ward 4B. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 4B. The circular gives only the subject and the total. The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "4B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Ratnamala Satav"
+   ],
+   "amount_rupees": 28500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹285 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-24",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 20,
+   "overall_number": 187,
+   "page": 3,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 40B",
+   "title_marathi": "प्रभाग क्र. ४०ब मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "A corporator proposes moving ₹20 lakh within the budget to pay for various development works in Ward 40B. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 40B. It is one of six transfers for this ward from the same corporator, all dated 25 June 2026 (items 20 to 25). The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "40B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vrushali Kamthe"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 21,
+   "overall_number": 188,
+   "page": 3,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 40B",
+   "title_marathi": "प्रभाग क्र. ४०ब मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "A corporator proposes moving ₹20 lakh within the budget to pay for various development works in Ward 40B. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 40B. It is one of six transfers for this ward from the same corporator, all dated 25 June 2026 (items 20 to 25). The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "40B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vrushali Kamthe"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 22,
+   "overall_number": 189,
+   "page": 3,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 40B",
+   "title_marathi": "प्रभाग क्र. ४०ब मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "A corporator proposes moving ₹50 lakh within the budget to pay for various development works in Ward 40B. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 40B. It is one of six transfers for this ward from the same corporator, all dated 25 June 2026 (items 20 to 25). The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "40B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vrushali Kamthe"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 23,
+   "overall_number": 190,
+   "page": 3,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 40B",
+   "title_marathi": "प्रभाग क्र. ४०ब मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "A corporator proposes moving ₹20 lakh within the budget to pay for various development works in Ward 40B. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 40B. It is one of six transfers for this ward from the same corporator, all dated 25 June 2026 (items 20 to 25). The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "40B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vrushali Kamthe"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 24,
+   "overall_number": 191,
+   "page": 3,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 40B",
+   "title_marathi": "प्रभाग क्र. ४०ब मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "A corporator proposes moving ₹20 lakh within the budget to pay for various development works in Ward 40B. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 40B. It is one of six transfers for this ward from the same corporator, all dated 25 June 2026 (items 20 to 25). The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "40B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vrushali Kamthe"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 25,
+   "overall_number": 192,
+   "page": 3,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 40B",
+   "title_marathi": "प्रभाग क्र. ४०ब मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "A corporator proposes moving ₹20 lakh within the budget to pay for various development works in Ward 40B. The circular does not say which works would lose or receive the money.",
+   "details": "The proposal is for various development works in Ward 40B. It is one of six transfers for this ward from the same corporator, all dated 25 June 2026 (items 20 to 25). The body is asked to consider the budget transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "40B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vrushali Kamthe"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 26,
+   "overall_number": 193,
+   "page": 4,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 10B",
+   "title_marathi": "प्रभाग क्र. १०ब मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹75 lakh within the budget for various development works in Ward 10B (Bavdhan-Bhusari Colony). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Rupali Pawar. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "10B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Pawar"
+   ],
+   "amount_rupees": 7500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹75,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 27,
+   "overall_number": 194,
+   "page": 4,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 6D",
+   "title_marathi": "प्रभाग क्र. ६ड मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹100 lakh (₹1 crore) within the budget for various development works in Ward 6D (Yerawada-Gandhinagar). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Vishal Malke. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "6D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vishal Malke"
+   ],
+   "amount_rupees": 10000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹1,00,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 28,
+   "overall_number": 195,
+   "page": 4,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 19D",
+   "title_marathi": "प्रभाग क्र. १९ड मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹50 lakh within the budget for various development works in Ward 19D (Kondhwa Khurd-Kausar Baug). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Adv. Abdul Gafur Pathan. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "19D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Adv. Abdul Gafur Pathan"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 29,
+   "overall_number": 196,
+   "page": 4,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 10A",
+   "title_marathi": "प्रभाग क्र. १०अ मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹75 lakh within the budget for various development works in Ward 10A (Bavdhan-Bhusari Colony). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Kiran Dagade Patil. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "10A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Kiran Dagade Patil"
+   ],
+   "amount_rupees": 7500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹75,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 30,
+   "overall_number": 197,
+   "page": 4,
+   "complete": true,
+   "title": "Smaller budget transfer for development works in Ward 1D",
+   "title_marathi": "प्रभाग क्र. १ड मधील विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to move ₹5 lakh within the budget for various development works in Ward 1D (Kalas-Dhanori-Lohegaon). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Anil Tingre. The next item is a separate transfer for the same ward, from a letter of the same date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "1D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Anil Tingre"
+   ],
+   "amount_rupees": 500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹5,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-24",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 31,
+   "overall_number": 198,
+   "page": 4,
+   "complete": true,
+   "title": "Larger budget transfer for development works in Ward 1D",
+   "title_marathi": "प्रभाग क्र. १ड मधील विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to move ₹50 lakh within the budget for various development works in Ward 1D (Kalas-Dhanori-Lohegaon). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Anil Tingre. The previous item is a separate transfer for the same ward, from a letter of the same date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "1D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Anil Tingre"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-24",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 32,
+   "overall_number": 199,
+   "page": 4,
+   "complete": true,
+   "title": "Larger budget transfer for development works in Ward 32B",
+   "title_marathi": "प्रभाग क्र. ३२ब मधील विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹50 lakh within the budget for various development works in Ward 32B (Warje-Popular Nagar). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporators Bharatbhushan Barate and Sayali Wanjale. The next item is a separate transfer for the same ward, from a letter of the same date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "32B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Bharatbhushan Barate",
+    "Sayali Wanjale"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 33,
+   "overall_number": 200,
+   "page": 4,
+   "complete": true,
+   "title": "Smaller budget transfer for development works in Ward 32B",
+   "title_marathi": "प्रभाग क्र. ३२ब मधील विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹15 lakh within the budget for various development works in Ward 32B (Warje-Popular Nagar). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporators Bharatbhushan Barate and Sayali Wanjale. The previous item is a separate transfer for the same ward, from a letter of the same date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "32B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Bharatbhushan Barate",
+    "Sayali Wanjale"
+   ],
+   "amount_rupees": 1500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹15,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 34,
+   "overall_number": 201,
+   "page": 4,
+   "complete": true,
+   "title": "Budget transfer for works in Balajinagar-Ambegaon-Katraj, Ward 38E",
+   "title_marathi": "प्रभाग क्र. ३८इ, बालाजीनगर आंबेगाव कात्रज विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹50 lakh within the budget for various development works in Ward 38E, Balajinagar-Ambegaon-Katraj. The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporators Vyankoji Khopade and Sandip Beldare. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "38E"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Balajinagar",
+    "Ambegaon",
+    "Katraj"
+   ],
+   "movers": [
+    "Vyankoji Khopade",
+    "Sandip Beldare"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 35,
+   "overall_number": 202,
+   "page": 5,
+   "complete": true,
+   "title": "Flagpole in Kondhwa Khurd-Kausar Baug, Ward 19D",
+   "title_marathi": "प्रभाग क्र. १९ड, कोंढवा खुर्द-कौसरबाग मध्ये ध्वजस्तंभ उभारणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹30 lakh within the budget to put up a flagpole in Kondhwa Khurd-Kausar Baug, Ward 19D. The agenda does not say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Adv. Abdul Gafur Pathan. The agenda does not give the exact site or the height of the flagpole. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Culture & heritage",
+   "wards": [
+    "19D"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa Khurd",
+    "Kausar Baug"
+   ],
+   "movers": [
+    "Adv. Abdul Gafur Pathan"
+   ],
+   "amount_rupees": 3000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹30,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 36,
+   "overall_number": 203,
+   "page": 5,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 11D",
+   "title_marathi": "प्रभाग क्र. ११ड मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹50 lakh within the budget for various development works in Ward 11D (Rambaug-Shivteerthnagar). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporators Chandusheth Kadam, of the Indian National Congress, and Dipali Dokh. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "11D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Chandusheth Kadam",
+    "Dipali Dokh"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-08",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 37,
+   "overall_number": 204,
+   "page": 5,
+   "complete": true,
+   "title": "Budget transfer for development works, ward not stated",
+   "title_marathi": "सन २०२६-२७ चे अंदाजपत्रकात विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹250 lakh (₹2.5 crore) within the 2026-27 budget for various development works. The agenda does not name the ward or the works, or say where the money would come from.",
+   "details": "The proposal comes from a letter by Vrushali Kamthe and Vishwas Nanaware. It concerns the budget for 2026-27. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vrushali Kamthe",
+    "Vishwas Nanaware"
+   ],
+   "amount_rupees": 25000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹2,50,00,000"
+    },
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-08",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The second mover, printed as विश्वास ननावरे, is not in the member list, so the English spelling is a transliteration."
+  },
+  {
+   "number": 38,
+   "overall_number": 205,
+   "page": 5,
+   "complete": true,
+   "title": "Remaining skating rink works in Kondhwa Khurd-Kausar Baug, Ward 19D",
+   "title_marathi": "प्रभाग क्र. १९ड, कोंढवा खुर्द-कौसरबाग सर्वे नं. ११ मधील स्केटिंग रिंग क्रीडांगणामधील उर्वरित कामे करणेसाठी वर्गीकरण",
+   "summary": "The General Body is asked to move ₹20 lakh within the budget to finish the remaining works at a skating rink ground being developed in Kondhwa Khurd-Kausar Baug, Ward 19D. The agenda does not say where the money would come from.",
+   "details": "The skating rink ground is being developed on Survey No. 11. The proposal comes from a letter by corporator Adv. Abdul Gafur Pathan. The agenda does not say which works remain. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Parks & sports",
+   "wards": [
+    "19D"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa Khurd",
+    "Kausar Baug"
+   ],
+   "movers": [
+    "Adv. Abdul Gafur Pathan"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20,00,000"
+    },
+    {
+     "label": "Survey number",
+     "value": "11"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 39,
+   "overall_number": 206,
+   "page": 5,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 41B",
+   "title_marathi": "प्रभाग क्र. ४१ब मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹4 crore within the budget for various development works in Ward 41B (Mohamadwadi-Undri). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Nivrutti Bandal and Nilesh Nikam, the Leader of the Opposition. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "41B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Nivrutti Bandal",
+    "Nilesh Nikam"
+   ],
+   "amount_rupees": 40000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹4,00,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 40,
+   "overall_number": 207,
+   "page": 5,
+   "complete": true,
+   "title": "Budget transfer for works in Ward 11A",
+   "title_marathi": "प्रभाग क्र. ११अ मधील कामांसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹50 lakh within the budget for works in Ward 11A (Rambaug-Shivteerthnagar). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporators Harshavardhan Mankar and Manisha Butala. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "11A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Harshavardhan Mankar",
+    "Manisha Butala"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 41,
+   "overall_number": 208,
+   "page": 5,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 32A",
+   "title_marathi": "प्रभाग क्र. ३२अ मधील विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹90 lakh within the budget for various works in Ward 32A (Warje-Popular Nagar). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Harshada Bhosale. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "32A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Harshada Bhosale"
+   ],
+   "amount_rupees": 9000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹90,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-08",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 42,
+   "overall_number": 209,
+   "page": 5,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 36D",
+   "title_marathi": "प्रभाग क्र. ३६ड मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹10 lakh within the budget for various works in Ward 36D (Sahakarnagar-Padmavati). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Mahesh Wable. Items 43, 46 and 47 are separate transfers for the same ward, from letters of the same date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "36D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Mahesh Wable"
+   ],
+   "amount_rupees": 1000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹10,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 43,
+   "overall_number": 210,
+   "page": 5,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 36D",
+   "title_marathi": "प्रभाग क्र. ३६ड मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹40 lakh within the budget for various works in Ward 36D (Sahakarnagar-Padmavati). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Mahesh Wable. Items 42, 46 and 47 are separate transfers for the same ward, from letters of the same date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "36D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Mahesh Wable"
+   ],
+   "amount_rupees": 4000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹40,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 44,
+   "overall_number": 211,
+   "page": 6,
+   "complete": true,
+   "title": "Larger budget transfer for various works in Ward 41C",
+   "title_marathi": "प्रभाग क्र. ४१क मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹200 lakh (₹2 crore) within the budget for various works in Ward 41C (Mohamadwadi-Undri). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporators Shweta Ghule and Prachi Alhat. The next item is a separate transfer for the same ward, from a letter of the same date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "41C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Shweta Ghule",
+    "Prachi Alhat"
+   ],
+   "amount_rupees": 20000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹2,00,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 45,
+   "overall_number": 212,
+   "page": 6,
+   "complete": true,
+   "title": "Smaller budget transfer for various works in Ward 41C",
+   "title_marathi": "प्रभाग क्र. ४१क मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹60 lakh within the budget for various works in Ward 41C (Mohamadwadi-Undri). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporators Shweta Ghule and Prachi Alhat. The previous item is a separate transfer for the same ward, from a letter of the same date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "41C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Shweta Ghule",
+    "Prachi Alhat"
+   ],
+   "amount_rupees": 6000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹60,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 46,
+   "overall_number": 213,
+   "page": 6,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 36D",
+   "title_marathi": "प्रभाग क्र. ३६ड मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹20 lakh within the budget for various works in Ward 36D (Sahakarnagar-Padmavati). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Mahesh Wable. Items 42, 43 and 47 are separate transfers for the same ward, from letters of the same date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "36D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Mahesh Wable"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 47,
+   "overall_number": 214,
+   "page": 6,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 36D",
+   "title_marathi": "प्रभाग क्र. ३६ड मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹40 lakh within the budget for various works in Ward 36D (Sahakarnagar-Padmavati). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Mahesh Wable. Items 42, 43 and 46 are separate transfers for the same ward, from letters of the same date. Item 43 is for the same amount. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "36D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Mahesh Wable"
+   ],
+   "amount_rupees": 4000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹40,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 48,
+   "overall_number": 215,
+   "page": 6,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 36D",
+   "title_marathi": "प्रभाग क्र. ३६ड मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹80 lakh within the budget for various works in Ward 36D (Sahakarnagar-Padmavati). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporators Dipali Dokh and Chandusheth Kadam, who is described as party leader of the Indian National Congress. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "36D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Dipali Dokh",
+    "Chandusheth Kadam"
+   ],
+   "amount_rupees": 8000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹80,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda prints Ward 36D, but both movers represent Ward 11, so the ward number may be a misprint."
+  },
+  {
+   "number": 49,
+   "overall_number": 216,
+   "page": 6,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 10D",
+   "title_marathi": "प्रभाग क्र. १०ड मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹1.25 crore within the budget for various works in Ward 10D (Bavdhan-Bhusari Colony). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Dilip Vede Patil. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "10D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Dilip Vede Patil"
+   ],
+   "amount_rupees": 12500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹1,25,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 50,
+   "overall_number": 217,
+   "page": 6,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 9A",
+   "title_marathi": "प्रभाग क्र. ९अ मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹20 lakh within the budget for various works in Ward 9A (Sus-Baner-Pashan). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporator Rohini Chimate. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "9A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rohini Chimate"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-20",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 51,
+   "overall_number": 218,
+   "page": 6,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 18A",
+   "title_marathi": "प्रभाग क्र. १८अ मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹50 lakh within the budget for various works in Ward 18A (Wanowrie-Salunke Vihar). The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by corporators Adv. Sahil Kedari and Prashant Jagtap. The agenda gives only the ward, the amount and the letter date. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "18A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Adv. Sahil Kedari",
+    "Prashant Jagtap"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-21",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 52,
+   "overall_number": 219,
+   "page": 6,
+   "complete": true,
+   "title": "Budget transfer for works in Wards 7 and 12, Shivajinagar",
+   "title_marathi": "शिवाजीनगर मतदार संघातील प्रभाग क्र. ७ व १२ मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to move ₹1 crore within the budget for various works in Wards 7 and 12 of the Shivajinagar constituency. The agenda does not list the works or say where the money would come from.",
+   "details": "The proposal comes from a letter by Nisha Manavatkar and Pooja Jagade. The agenda does not say how the money would be split between the two wards. The body is asked to consider the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "7",
+    "12"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Shivajinagar"
+   ],
+   "movers": [
+    "Nisha Manavatkar",
+    "Pooja Jagade"
+   ],
+   "amount_rupees": 10000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹1,00,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 53,
+   "overall_number": 220,
+   "page": 7,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 31A",
+   "title_marathi": "प्रभाग क्र. ३१ अ मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "A corporator proposes moving ₹30 lakh within the city budget to pay for various works in Ward 31A (Mayur Colony-Kothrud). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "31A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Dinesh Mathwad"
+   ],
+   "amount_rupees": 3000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹30,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 54,
+   "overall_number": 221,
+   "page": 7,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 22B",
+   "title_marathi": "प्रभाग क्र. २२ ब मध्ये विविध कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹1 crore within the city budget to pay for various works in Ward 22B (Kashewadi-Dias Plot). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "22B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rafiq Shaikh",
+    "Arvind Shinde"
+   ],
+   "amount_rupees": 10000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹1,00,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 55,
+   "overall_number": 222,
+   "page": 7,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 28D",
+   "title_marathi": "प्रभाग क्र. २८ ड मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹1 crore within the city budget to pay for various development works in Ward 28D (Janta Vasahat-Hingne Khurd). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "28D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Adv. Prasanna Jagtap",
+    "Vishal Dhanawade"
+   ],
+   "amount_rupees": 10000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹1,00,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 56,
+   "overall_number": 223,
+   "page": 7,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 37A",
+   "title_marathi": "प्रभाग क्र. ३७ अ मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹45 lakh within the city budget to pay for various development works in Ward 37A (Dhankawadi-Katraj Dairy). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "37A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Kishor Dhankawade",
+    "Arun Rajwade"
+   ],
+   "amount_rupees": 4500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹45,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 57,
+   "overall_number": 224,
+   "page": 7,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 38B",
+   "title_marathi": "प्रभाग क्र. ३८ ब मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "A corporator proposes moving ₹2 crore within the city budget to pay for various development works in Ward 38B (Balajinagar-Ambegaon-Katraj). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "38B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Sandip Beldare"
+   ],
+   "amount_rupees": 20000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹2,00,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 58,
+   "overall_number": 225,
+   "page": 7,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 20D",
+   "title_marathi": "प्रभाग क्र. २० ड मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹1 crore within the city budget to pay for various development works in Ward 20D (Shankar Maharaj-Bibwewadi). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "20D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Gaurav Ghule",
+    "Suhas Tingre"
+   ],
+   "amount_rupees": 10000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹1,00,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 59,
+   "overall_number": 226,
+   "page": 7,
+   "complete": true,
+   "title": "Budget transfer for development works in Kondhwa Khurd, Ward 19",
+   "title_marathi": "प्रभाग क्र. १९ कोंढवा खुर्द मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹1.70 crore within the city budget to pay for various development works in Kondhwa Khurd, Ward 19. The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "19"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa Khurd"
+   ],
+   "movers": [
+    "Vrushali Kamthe",
+    "Dr. Dada Kodre"
+   ],
+   "amount_rupees": 17000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹1,70,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 60,
+   "overall_number": 227,
+   "page": 7,
+   "complete": true,
+   "title": "Works for Dr. Babasaheb Ambedkar statue at Vishrantwadi chowk",
+   "title_marathi": "मुकुंदराव आंबेडकर चौक विश्रांतवाडी येथे डॉ. बाबासाहेब आंबेडकर यांच्या पुतळ्यासाठी तद्नुषंगिक कामांकरिता वर्गीकरण",
+   "summary": "Two corporators propose moving ₹65 lakh within the city budget for works connected with a statue of Dr. Babasaheb Ambedkar, to be installed at Mukundrao Ambedkar Chowk in Vishrantwadi. The agenda does not say where the money would come from.",
+   "details": "The agenda says a statue of Bharat Ratna Dr. Babasaheb Ambedkar is to be installed at the chowk in Ward 2A. The money is for related works there, which are not listed. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+   "kind": "transfer",
+   "topic": "Culture & heritage",
+   "wards": [
+    "2A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Mukundrao Ambedkar Chowk",
+    "Vishrantwadi"
+   ],
+   "movers": [
+    "Nandini Dhende",
+    "Harshal Tingre"
+   ],
+   "amount_rupees": 6500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹65,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 61,
+   "overall_number": 228,
+   "page": 7,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 15A",
+   "title_marathi": "प्रभाग क्र. १५ अ मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "Two corporators propose moving ₹1 crore within the city budget to pay for various development works in Ward 15A (Manjari-Keshavnagar). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "15A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Nanda Abnave",
+    "Pratibha Chorghe"
+   ],
+   "amount_rupees": 10000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹1,00,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-17",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 62,
+   "overall_number": 229,
+   "page": 8,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 41C",
+   "title_marathi": "प्रभाग क्र. ४१ क मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "A corporator proposes moving ₹30 lakh within the city budget to pay for various development works in Ward 41C (Mohamadwadi-Undri). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "41C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Shweta Ghule"
+   ],
+   "amount_rupees": 3000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹30,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 63,
+   "overall_number": 230,
+   "page": 8,
+   "complete": true,
+   "title": "Budget transfer for road works in Ward 19B",
+   "title_marathi": "प्रभाग क्र. १९ ब मध्ये रस्ते विषयक व तद्नुषंगिक कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "Two corporators propose moving ₹10 lakh within the city budget to pay for road works and related works in Ward 19B (Kondhwa Khurd-Kausar Baug). The agenda does not name the roads, or say where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of roads or budget heads. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+   "kind": "transfer",
+   "topic": "Roads & traffic",
+   "wards": [
+    "19B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Asiya Shaikh",
+    "Kashif Sayyad"
+   ],
+   "amount_rupees": 1000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹10,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-24",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The second mover is printed as \"Sayyad Fakrul\", taken here to be Kashif Sayyad."
+  },
+  {
+   "number": 64,
+   "overall_number": 231,
+   "page": 8,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 25",
+   "title_marathi": "प्रभाग क्र. २५ मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "Three members propose moving ₹2.50 crore within the city budget to pay for various development works in Ward 25 (Shaniwar Peth-Mandai). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the members' letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "25"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rajendra Kakade",
+    "Jayprakash Purohit",
+    "Uday Lele"
+   ],
+   "amount_rupees": 25000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹2,50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-24",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 65,
+   "overall_number": 232,
+   "page": 8,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 26",
+   "title_marathi": "सन २०२६-२७ चे अंदाजपत्रक, प्रभाग क्र. २६ मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "Three members propose moving ₹2.50 crore within the 2026-27 city budget to pay for various development works in Ward 26 (Ghorpade Peth-Samatabhumi). The agenda does not say which works, or where the money would come from.",
+   "details": "The item is printed under the name of co-opted member Rajendra Kakade and concerns the 2026-27 budget. The agenda gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the members' letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "26"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Jayprakash Purohit",
+    "Nilesh Kondhalkar",
+    "Rajendra Kakade"
+   ],
+   "amount_rupees": 25000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    },
+    {
+     "label": "Amount to move",
+     "value": "₹2,50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-24",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 66,
+   "overall_number": 233,
+   "page": 8,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 25D",
+   "title_marathi": "प्रभाग क्र. २५ ड मध्ये विविध कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "A corporator proposes moving ₹40 lakh within the city budget to pay for various works in Ward 25D (Shaniwar Peth-Mandai). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 67 and 68 are separate transfers for the same ward by the same corporator. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "25D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Kunal Tilak"
+   ],
+   "amount_rupees": 4000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹40,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 67,
+   "overall_number": 234,
+   "page": 8,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 25D",
+   "title_marathi": "प्रभाग क्र. २५ ड मध्ये विविध कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "A corporator proposes moving ₹50 lakh within the city budget to pay for various works in Ward 25D (Shaniwar Peth-Mandai). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 66 and 68 are separate transfers for the same ward by the same corporator. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "25D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Kunal Tilak"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 68,
+   "overall_number": 235,
+   "page": 8,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 25D",
+   "title_marathi": "प्रभाग क्र. २५ ड मध्ये विविध कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "A corporator proposes moving ₹30 lakh within the city budget to pay for various works in Ward 25D (Shaniwar Peth-Mandai). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 66 and 67 are separate transfers for the same ward by the same corporator. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "25D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Kunal Tilak"
+   ],
+   "amount_rupees": 3000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹30,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 69,
+   "overall_number": 236,
+   "page": 8,
+   "complete": true,
+   "title": "Budget transfer for various works in Ward 15D",
+   "title_marathi": "प्रभाग क्र. १५ ड मध्ये विविध कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "A corporator proposes moving ₹45 lakh within the city budget to pay for various works in Ward 15D (Manjari-Keshavnagar). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "15D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Ajit Ghule"
+   ],
+   "amount_rupees": 4500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹45,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-28",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 70,
+   "overall_number": 237,
+   "page": 8,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 20C",
+   "title_marathi": "प्रभाग क्र. २० क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "Two corporators propose moving ₹50 lakh within the city budget to pay for various development works in Ward 20C (Shankar Maharaj-Bibwewadi). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 71 and 72 are separate transfers for the same ward by the same corporators. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "20C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Mansi Deshpande",
+    "Manisha Chorbele"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 71,
+   "overall_number": 238,
+   "page": 9,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 20C",
+   "title_marathi": "प्रभाग क्र. २० क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "Two corporators propose moving ₹50 lakh within the city budget to pay for various development works in Ward 20C (Shankar Maharaj-Bibwewadi). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 70 and 72 are separate transfers for the same ward by the same corporators. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "20C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Mansi Deshpande",
+    "Manisha Chorbele"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 72,
+   "overall_number": 239,
+   "page": 9,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 20C",
+   "title_marathi": "प्रभाग क्र. २० क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "Two corporators propose moving ₹20 lakh within the city budget to pay for various development works in Ward 20C (Shankar Maharaj-Bibwewadi). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 70 and 71 are separate transfers for the same ward by the same corporators. The General Body is asked to consider the transfer proposed in the corporators' letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "20C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Mansi Deshpande",
+    "Manisha Chorbele"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 73,
+   "overall_number": 240,
+   "page": 9,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 38C",
+   "title_marathi": "प्रभाग क्र. ३८ क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "A corporator proposes moving ₹21.25 lakh within the city budget to pay for various development works in Ward 38C (Balajinagar-Ambegaon-Katraj). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "38C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Seema Beldare"
+   ],
+   "amount_rupees": 2125000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹21,25,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 74,
+   "overall_number": 241,
+   "page": 9,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 26D",
+   "title_marathi": "प्रभाग क्र. २६ ड मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "A corporator proposes moving ₹40 lakh within the city budget to pay for various development works in Ward 26D (Ghorpade Peth-Samatabhumi). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "26D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Ajay Khedekar"
+   ],
+   "amount_rupees": 4000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹40,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 75,
+   "overall_number": 242,
+   "page": 9,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 29C",
+   "title_marathi": "प्रभाग क्र. २९ क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "A corporator proposes moving ₹20 lakh within the city budget to pay for various development works in Ward 29C (Deccan Gymkhana-Happy Colony). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 76 and 77 carry the same wording, amount and letter date. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "29C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Manjushri Khardekar"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 76,
+   "overall_number": 243,
+   "page": 9,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 29C",
+   "title_marathi": "प्रभाग क्र. २९ क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "A corporator proposes moving ₹20 lakh within the city budget to pay for various development works in Ward 29C (Deccan Gymkhana-Happy Colony). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 75 and 77 carry the same wording, amount and letter date. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "29C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Manjushri Khardekar"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 77,
+   "overall_number": 244,
+   "page": 9,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 29C",
+   "title_marathi": "प्रभाग क्र. २९ क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "A corporator proposes moving ₹20 lakh within the city budget to pay for various development works in Ward 29C (Deccan Gymkhana-Happy Colony). The agenda does not say which works, or where the money would come from.",
+   "details": "The agenda prints only the subject of the letter and gives no list of works or budget heads. Items 75 and 76 carry the same wording, amount and letter date. The General Body is asked to consider the transfer proposed in the corporator's letter.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "29C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Manjushri Khardekar"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 78,
+   "overall_number": 245,
+   "page": 9,
+   "complete": true,
+   "title": "Loan for water, sewerage and flood control projects",
+   "title_marathi": "अर्बन चॅलेंज फंड (UCF) अंतर्गत प्रस्तावित शहरी पायाभूत सुविधा प्रकल्पांसाठी आवश्यक कर्ज रक्कम उभारणेबाबत",
+   "summary": "The commissioner asks the General Body to consider raising an estimated loan of ₹1,167 crore. It would help finance proposed water supply, sewerage and flood control projects under the central government's Urban Challenge Fund.",
+   "details": "The loan is meant to finance the city's proposed urban infrastructure projects under the Urban Challenge Fund (UCF). The projects cover water supply, sewerage systems and flood control. The agenda does not name the individual projects, the lender or the loan terms. The General Body is asked to consider the commissioner's letter on raising the loan.",
+   "kind": "admin",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 11670000000.0,
+   "amount_label": "estimated loan",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimated loan",
+     "value": "₹1,167 crore"
+    },
+    {
+     "label": "Scheme",
+     "value": "Urban Challenge Fund (UCF)"
+    }
+   ],
+   "letter_number": "404",
+   "letter_date": "2026-08-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 79,
+   "overall_number": 246,
+   "page": 9,
+   "complete": true,
+   "title": "Riverside land at Balewadi for the river rejuvenation project",
+   "title_marathi": "पुणे नदी पुनरुज्जीवन प्रकल्प अंतर्गत बालेवाडी येथील नदी काठच्या (RPB) आरक्षित जागेचे संपादन व हस्तांतरण करणेबाबत",
+   "summary": "The commissioner asks the General Body to consider acquiring and transferring reserved land along the Mula-Mutha river at Balewadi. It is needed for the Pune river rejuvenation project between Wakad Bypass and Sangvi Bridge.",
+   "details": "The land is reserved as River Protection Belt (RPB) on the riverbank at Balewadi. It falls within stretches 1, 2 and 3 of the project, from Wakad Bypass to Sangvi Bridge. The agenda does not state the area, survey numbers or cost. The General Body is asked to consider the commissioner's letter on acquiring and transferring the land.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Balewadi",
+    "Wakad Bypass",
+    "Sangvi Bridge",
+    "Mula-Mutha river"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Project stretches",
+     "value": "1, 2 and 3"
+    },
+    {
+     "label": "Reservation",
+     "value": "River Protection Belt (RPB)"
+    }
+   ],
+   "letter_number": "406",
+   "letter_date": "2026-08-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 80,
+   "overall_number": 247,
+   "page": 10,
+   "complete": true,
+   "title": "Baner riverbank land for Mula-Mutha river rejuvenation project",
+   "title_marathi": "बाणेर येथील मुळा-मुठा नदी काठच्या (RPB) River Protection Belt आरक्षित जागेचे संपादन व हस्तांतरण करणेबाबत",
+   "summary": "The General Body is asked to consider acquiring and transferring riverside land at Baner, reserved as a River Protection Belt, for the river rejuvenation project between Wakad Bypass and Sangvi Bridge.",
+   "details": "The land lies along the Mula-Mutha river at Baner and is reserved as River Protection Belt (RPB). It is needed during work on stretches 1, 2 and 3 of the Pune river rejuvenation project, from Wakad Bypass to Sangvi Bridge. The proposal comes from the Municipal Commissioner. The agenda does not state the area or cost.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Baner",
+    "Wakad Bypass",
+    "Sangvi Bridge",
+    "Mula-Mutha river"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Project stretches",
+     "value": "1, 2 and 3"
+    },
+    {
+     "label": "Reservation",
+     "value": "River Protection Belt (RPB)"
+    }
+   ],
+   "letter_number": "407",
+   "letter_date": "2026-08-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 81,
+   "overall_number": 248,
+   "page": 10,
+   "complete": true,
+   "title": "Aundh riverfront land for Mula-Mutha river rejuvenation project",
+   "title_marathi": "औंध येथील मुळा-मुठा नदी काठच्या (RFD) River Front Development आरक्षित जागेचे संपादन व हस्तांतरण करणेबाबत",
+   "summary": "The General Body is asked to consider acquiring and transferring riverside land at Aundh, reserved for River Front Development, for the river rejuvenation project between Wakad Bypass and Sangvi Bridge.",
+   "details": "The land lies along the Mula-Mutha river at Aundh and is reserved for River Front Development (RFD). It is needed during work on stretches 1, 2 and 3 of the Pune river rejuvenation project, from Wakad Bypass to Sangvi Bridge. The proposal comes from the Municipal Commissioner. The agenda does not state the area or cost.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Aundh",
+    "Wakad Bypass",
+    "Sangvi Bridge",
+    "Mula-Mutha river"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Project stretches",
+     "value": "1, 2 and 3"
+    },
+    {
+     "label": "Reservation",
+     "value": "River Front Development (RFD)"
+    }
+   ],
+   "letter_number": "408",
+   "letter_date": "2026-08-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 82,
+   "overall_number": 249,
+   "page": 10,
+   "complete": true,
+   "title": "Scientific processing of waste generated in the PMC area",
+   "title_marathi": "पुणे महानगरपालिकेच्या कार्यक्षेत्रात निर्माण होणाऱ्या कचऱ्यावर शास्त्रोक्त प्रक्रिया करणेबाबत",
+   "summary": "The General Body is asked to consider the commissioner's proposal for scientific processing of the waste generated within the municipal corporation's area.",
+   "details": "The proposal comes from the Municipal Commissioner through the solid waste department. The agenda does not state the method, sites, contractor or cost.",
+   "kind": "admin",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "410",
+   "letter_date": "2026-08-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 83,
+   "overall_number": 250,
+   "page": 10,
+   "complete": true,
+   "title": "Cow shelters and animal care facilities in 34 merged villages",
+   "title_marathi": "नव्याने समाविष्ट ३४ गावांमधील गायरान व इतर शासकीय जमिनीवर अत्याधुनिक गोशाळा, पशुवैद्यकीय रुग्णालये व सुविधा निर्माण करणेबाबत",
+   "summary": "The General Body is asked to consider building modern cow shelters, veterinary hospitals and other animal care facilities on grazing and other government land in the 34 villages newly merged into the city.",
+   "details": "The facilities would stand on gairan (village grazing) land and other government land in the 34 newly included villages. They would include modern cow shelters, veterinary hospitals, a fodder bank, a rehabilitation centre and a vaccination centre. All other facilities needed for the care of animals would also be created and offered as a service to citizens. The proposal comes from the Municipal Commissioner. The agenda does not name the villages or state a cost.",
+   "kind": "admin",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Villages covered",
+     "value": "34"
+    }
+   ],
+   "letter_number": "431",
+   "letter_date": "2026-08-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 84,
+   "overall_number": 251,
+   "page": 10,
+   "complete": true,
+   "title": "Financial and tender approval powers for ward committees",
+   "title_marathi": "महानगरपालिका अधिनियमातील तरतुदीनुसार प्रभाग समितींना आर्थिक / प्रशासकीय व निविदा मंजुरीचे अधिकार प्रदान करण्याबाबत",
+   "summary": "The General Body is asked to consider giving ward committees the power to approve spending, administrative proposals and tenders.",
+   "details": "The powers would be given under the provisions of the Maharashtra Municipal Corporations Act. They cover financial, administrative and tender approvals. The proposal comes from the Municipal Commissioner. The agenda does not state any financial limits.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "459",
+   "letter_date": "2026-08-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 85,
+   "overall_number": 252,
+   "page": 10,
+   "complete": true,
+   "title": "Measures against stray and aggressive dogs across the city",
+   "title_marathi": "पुणे महानगरपालिका हद्दीतील भटक्या व आक्रमक श्वानांच्या समस्येवर प्रभावी उपाययोजना राबविणेबाबत",
+   "summary": "The General Body is asked to consider effective measures to deal with the problem of stray and aggressive dogs within the city limits.",
+   "details": "The proposal comes from the Municipal Commissioner through the health department. The agenda does not state the specific measures or their cost.",
+   "kind": "admin",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "437",
+   "letter_date": "2026-08-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 86,
+   "overall_number": 253,
+   "page": 10,
+   "complete": true,
+   "title": "Land acquisition for 24-metre development plan road at Dhanori",
+   "title_marathi": "मौजे धानोरी येथील वाढीव हद्दीतील २४ मी. विकास योजना रस्त्यासाठी भूसंपादनाबाबत",
+   "summary": "The General Body is asked to consider acquiring land at Dhanori for a 24-metre road shown in the development plan for the extended city limits.",
+   "details": "The land is in Dhanori village, Haveli taluka, Pune district. It covers parts of survey numbers 48, 90, 52, 51, 55, 67A, 82, 22, 20, gaothan, 1, 18, 16 and 17. The road is a 24-metre development plan road in the corporation's extended limits. The proposal comes from the Municipal Commissioner. The agenda does not state the area or cost.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhanori"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Road width",
+     "value": "24 metres"
+    },
+    {
+     "label": "Survey numbers (parts)",
+     "value": "48, 90, 52, 51, 55, 67A, 82, 22, 20, gaothan, 1, 18, 16, 17"
+    }
+   ],
+   "letter_number": "417",
+   "letter_date": "2026-08-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 87,
+   "overall_number": 254,
+   "page": 10,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 19C",
+   "title_marathi": "प्रभाग क्र. १९क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to consider moving ₹80 lakh within the budget to pay for various development works in Ward 19C. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a letter by two corporators. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "19C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Kashif Sayyad",
+    "Asiya Shaikh"
+   ],
+   "amount_rupees": 8000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹80 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 88,
+   "overall_number": 255,
+   "page": 11,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 36A",
+   "title_marathi": "प्रभाग क्र. ३६अ मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to consider moving ₹1.40 crore within the budget to pay for various development works in Ward 36A. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a letter by two corporators. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "36A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Veena Ghosh",
+    "Varsha Tapkir"
+   ],
+   "amount_rupees": 14000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹1 crore 40 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 89,
+   "overall_number": 256,
+   "page": 11,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 38B",
+   "title_marathi": "प्रभाग क्र. ३८ब मध्ये विविध विकास कामे करणेसाठी खालीलप्रमाणे वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to consider moving ₹3.05 crore within the budget to pay for various development works in Ward 38B. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a corporator's letter. The item says the transfer is \"as below\", but no table of works is printed.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "38B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Sandip Beldare"
+   ],
+   "amount_rupees": 30500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹3 crore 5 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 90,
+   "overall_number": 257,
+   "page": 11,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 41D",
+   "title_marathi": "प्रभाग क्र. ४१ड मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to consider moving ₹50 lakh within the budget to pay for various development works in Ward 41D. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a corporator's letter. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "41D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Atul Tarwade"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 91,
+   "overall_number": 258,
+   "page": 11,
+   "complete": true,
+   "title": "Reconsideration of Standing Committee resolution no. 700",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. ७००, दि. ६/८/२०२६ चा फेरविचार करणेबाबत",
+   "summary": "Two corporators ask for Standing Committee resolution no. 700 of 6 August 2026 to be reconsidered. The agenda does not say what that resolution was about.",
+   "details": "The request comes in a reconsideration letter from two corporators. The agenda gives neither the subject of the resolution nor the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Sandip Beldare",
+    "Kalinda Punde"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-08-14",
+   "committee_resolution_number": 700,
+   "committee_resolution_date": "2026-08-06",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 92,
+   "overall_number": 259,
+   "page": 11,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 34B",
+   "title_marathi": "प्रभाग क्र. ३४ब मध्ये विविध विकास कामे करणेसाठी खालीलप्रमाणे वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to consider moving money within the budget to pay for various development works in Ward 34B. The agenda states neither the amount nor the works affected.",
+   "details": "The proposal comes from a letter by two corporators. The item says the transfer is \"as below\", but no table of works or amount is printed.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "34B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Komal Navale",
+    "Jayashree Bhumkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-08-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 93,
+   "overall_number": 260,
+   "page": 11,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 34C",
+   "title_marathi": "प्रभाग क्र. ३४क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to consider moving ₹2.90 crore within the budget to pay for various development works in Ward 34C. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a letter by two corporators. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "34C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Jayashree Bhumkar",
+    "Dr. Dada Kodre"
+   ],
+   "amount_rupees": 29000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹2 crore 90 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 94,
+   "overall_number": 261,
+   "page": 11,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 39B",
+   "title_marathi": "प्रभाग क्र. ३९ब मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to consider moving ₹20 lakh within the budget to pay for various development works in Ward 39B. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a corporator's letter. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "39B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Pratik Kadam"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 95,
+   "overall_number": 262,
+   "page": 11,
+   "complete": true,
+   "title": "Katraj Chowk parking land for metro station entry and exit",
+   "title_marathi": "कात्रज मेट्रो स्टेशन एन्ट्री/एक्झिटचे बांधकामासाठी कात्रज येथील जागा पुणे मेट्रो प्रकल्पास मालकी हक्काने देणेबाबत",
+   "summary": "The General Body is asked to consider giving the Pune Metro project ownership of a municipal parking plot at Katraj Chowk, to build the entry and exit of Katraj metro station.",
+   "details": "The station is on the underground metro line from Swargate to Katraj. The plot belongs to the corporation and is the parking area in its possession at Katraj Chowk. It would be handed over with ownership rights. The proposal comes from the Municipal Commissioner. The agenda does not state a price.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Katraj",
+    "Katraj Chowk",
+    "Katraj Metro Station",
+    "Swargate"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Pune Metro",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Area",
+     "value": "592.64 sq m"
+    }
+   ],
+   "letter_number": "285",
+   "letter_date": "2026-07-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 96,
+   "overall_number": 263,
+   "page": 11,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 21A",
+   "title_marathi": "प्रभाग क्र. २१अ मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to consider moving ₹20 lakh within the budget to pay for various development works in Ward 21A. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a letter by three corporators. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "21A"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Prasannajit Vairage",
+    "Siddhi Shilimkar",
+    "Manisha Chorbele"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹20 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 97,
+   "overall_number": 264,
+   "page": 12,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 13B",
+   "title_marathi": "प्रभाग क्र. १३ब मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to consider moving ₹50 lakh within the budget to pay for various development works in Ward 13B. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a corporator's letter. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "13B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Sumayya Nadaf"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 98,
+   "overall_number": 265,
+   "page": 12,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 10B",
+   "title_marathi": "प्रभाग क्र. १०ब मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्याबाबत",
+   "summary": "The General Body is asked to consider moving ₹10 lakh within the budget to pay for various development works in Ward 10B. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a corporator's letter. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "10B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Pawar"
+   ],
+   "amount_rupees": 1000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹10 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 99,
+   "overall_number": 266,
+   "page": 12,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 10B",
+   "title_marathi": "प्रभाग क्र. १०ब मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to consider moving ₹30 lakh within the budget to pay for various development works in Ward 10B. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a corporator's letter. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "10B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Pawar"
+   ],
+   "amount_rupees": 3000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹30 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 100,
+   "overall_number": 267,
+   "page": 12,
+   "complete": true,
+   "title": "Budget transfer for works in Ward 30A, Karvenagar-Hingne Home Colony",
+   "title_marathi": "प्रभाग क्र. ३०अ, कर्वेनगर हिंगणे होम कॉलनी मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to consider moving ₹50 lakh within the budget to pay for various development works in Ward 30A, Karvenagar-Hingne Home Colony. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a corporator's letter. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "30A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Karvenagar",
+    "Hingne Home Colony"
+   ],
+   "movers": [
+    "Swapnil Dudhane"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 101,
+   "overall_number": 268,
+   "page": 12,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 14C",
+   "title_marathi": "प्रभाग क्र. १४क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to consider moving ₹4 crore within the budget to pay for various development works in Ward 14C. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a letter by two corporators. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "14C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Surekha Kawade",
+    "Kishor Dhayarkar"
+   ],
+   "amount_rupees": 40000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹4 crore"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 102,
+   "overall_number": 269,
+   "page": 12,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 15D",
+   "title_marathi": "प्रभाग क्र. १५ड मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to consider moving ₹90 lakh within the budget to pay for various development works in Ward 15D. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a corporator's letter. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "15D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Ajit Ghule"
+   ],
+   "amount_rupees": 9000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹90 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 103,
+   "overall_number": 270,
+   "page": 12,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 31B",
+   "title_marathi": "प्रभाग क्र. ३१ब मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to consider moving ₹100 lakh (₹1 crore) within the budget to pay for various development works in Ward 31B. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a corporator's letter. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "31B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Jyotsna Kulkarni"
+   ],
+   "amount_rupees": 10000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹100 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-11",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 104,
+   "overall_number": 271,
+   "page": 12,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 33C",
+   "title_marathi": "प्रभाग क्र. ३३क मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to consider moving ₹140 lakh (₹1.40 crore) within the budget to pay for various development works in Ward 33C. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a letter by two corporators. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "33C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Subhash Nanekar",
+    "Sachin More"
+   ],
+   "amount_rupees": 14000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹140 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 105,
+   "overall_number": 272,
+   "page": 12,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 21B",
+   "title_marathi": "प्रभाग क्र. २१ब मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to consider moving ₹140 lakh (₹1.40 crore) within the budget to pay for various development works in Ward 21B. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a letter by two members. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "21B"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Siddhi Shilimkar",
+    "Aba Shilimkar"
+   ],
+   "amount_rupees": 14000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹140 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The second mover is printed as \"Aba Shilimkar\", which does not match the members' list and may be a nickname of Rajendra Shilimkar."
+  },
+  {
+   "number": 106,
+   "overall_number": 273,
+   "page": 12,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 21C",
+   "title_marathi": "प्रभाग क्र. २१क मध्ये विविध विकास कामे करणेकरिता वर्गीकरण करणेबाबत",
+   "summary": "The General Body is asked to consider moving ₹140 lakh (₹1.40 crore) within the budget to pay for various development works in Ward 21C. The agenda does not say which works would lose or gain money.",
+   "details": "The proposal comes from a letter by two corporators. The agenda prints no table of works.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "21C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Manisha Chorbele",
+    "Prasannajit Vairage"
+   ],
+   "amount_rupees": 14000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹140 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-08-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 107,
+   "overall_number": 274,
+   "page": 13,
+   "complete": true,
+   "title": "Budget transfer for contract cleaning workers in PMC markets",
+   "title_marathi": "मंडई विभागाकडील मंड्यांमध्ये साफसफाई कामाकरिता अकुशल कामगारांची सेवा ठेकेदारामार्फत घेण्यासाठी वर्गीकरण",
+   "summary": "The administration asks to move ₹4 crore within the budget to hire unskilled workers through a contractor to clean the city's municipal markets. The agenda does not show here which budget the money would come from.",
+   "details": "The workers would clean the markets run by the PMC's market department (मंडई विभाग). They would be supplied through a contractor. The item says the transfer is to be made \"as below\", but no table is printed with it. The General Body is asked to consider the municipal commissioner's letter proposing the transfer.",
+   "kind": "transfer",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 40000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Budget to move",
+     "value": "₹4 crore"
+    }
+   ],
+   "letter_number": "432",
+   "letter_date": "2026-08-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The item refers to a table of the transfer, but none is printed."
+  },
+  {
+   "number": 108,
+   "overall_number": 275,
+   "page": 13,
+   "complete": true,
+   "title": "Payment for portable toilets at Ajit Pawar's funeral",
+   "title_marathi": "कै. अजितदादा पवार यांच्या अंत्यसंस्कारासाठी तातडीने पुरविण्यात आलेल्या पोर्टेबल टॉयलेटचे देयक अदा करणेबाबत",
+   "summary": "The administration asks to pay 3D Environmental Services for portable toilets supplied urgently for the crowds at the funeral of Deputy Chief Minister Ajit Pawar. The amount of the bill is not stated.",
+   "details": "The toilets were provided for the convenience of mourners, in view of the large crowd expected. The agenda says they were supplied urgently through the firm. Payment is proposed under section 67(3)(c) of the Maharashtra Municipal Corporation Act, printed as 67(3)(क). The General Body is asked to consider the municipal commissioner's letter about paying the bill.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "3D Environmental Services",
+   "lines": [],
+   "facts": [],
+   "letter_number": "454",
+   "letter_date": "2026-08-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firm's name is printed only in Marathi, so its English spelling is a transliteration."
+  },
+  {
+   "number": 109,
+   "overall_number": 276,
+   "page": 13,
+   "complete": true,
+   "title": "Fees under new rules for overhead cables in Pune",
+   "title_marathi": "ओव्हरहेड केबल व्यवस्थापन व नियमनासाठी तयार करण्यात आलेल्या मानक कार्यपध्दती (SOP) मधील दर शुल्कास मान्यता मिळणेबाबत",
+   "summary": "The administration asks the General Body to approve the rates and fees in a new standard procedure for managing and regulating overhead cables across the city.",
+   "details": "The administration has prepared a standard operating procedure (SOP) for managing and regulating overhead cables within the PMC area. The rates themselves are not printed in the agenda. The General Body is asked to approve the fees set out in the SOP, on the municipal commissioner's letter from the electrical department.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "200",
+   "letter_date": "2026-06-25",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 110,
+   "overall_number": 277,
+   "page": 13,
+   "complete": true,
+   "title": "Shifting old drainage line in Mominpura, Ward 26",
+   "title_marathi": "मोमीनपुरा भागातील श्री जिव्हेश्वर मंदिर ते डॉ. विजय कदम चौक जुनी ड्रेनेज लाईन स्थलांतरित करून मोठ्या व्यासाची लाईन टाकणेबाबत",
+   "summary": "The administration proposes shifting an old drainage line and chambers in Mominpura and laying a larger drain, because the old one is blocking a new water pipeline. The stretch runs from Jivheshwar Temple to Dr. Vijay Kadam Chowk.",
+   "details": "The water pipeline is to be laid under the equal water supply scheme (समान पाणीपुरवठा योजना). The existing drainage line and chambers are in its way. They would be relocated and a drainage line of larger diameter laid. No cost or pipe size is stated. The General Body is asked to consider the municipal commissioner's letter on this work.",
+   "kind": "admin",
+   "topic": "Drainage & flooding",
+   "wards": [
+    "26"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Mominpura",
+    "Jivheshwar Temple",
+    "Dr. Vijay Kadam Chowk"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "434",
+   "letter_date": "2026-08-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 111,
+   "overall_number": 278,
+   "page": 13,
+   "complete": true,
+   "title": "Sanitary pad vending and disposal machines in all PMC schools",
+   "title_marathi": "शिक्षण विभागाच्या सर्व शाळांमध्ये सॅनिटरी पॅड व्हेंडिंग मशीन व सॅनिटरी पॅड डिस्पोजल मशीन बसविण्याबाबत",
+   "summary": "Two corporators propose installing sanitary pad vending machines and sanitary pad disposal machines in all schools run by the PMC's education department.",
+   "details": "The proposal covers every school of the PMC's education department. No cost, number of machines or timetable is stated. The General Body is asked to consider the corporators' letter.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Aishwarya Thorat",
+    "Tanvi Divekar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-08-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 112,
+   "overall_number": 279,
+   "page": 13,
+   "complete": true,
+   "title": "New batch mix plant on PMC land at Shindewadi",
+   "title_marathi": "नव्याने १६० TPH क्षमतेचा २ बॅच मिक्स प्लान्ट खरेदी करून शिंदेवाडी येथील मनपाच्या जागेमध्ये बसविणेबाबत",
+   "summary": "The General Body is asked to consider the commissioner's opinion on buying new batch mix plant equipment and installing it on land the PMC owns at Shindewadi, outside the city limits.",
+   "details": "The proposal is to buy new batch mix plant equipment with a capacity of 160 TPH. It would be installed on PMC-owned land at Shindewadi, which lies outside the PMC boundary. The opinion comes through the road department. No cost is stated. The General Body is asked to consider the commissioner's opinion.",
+   "kind": "opinion",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Shindewadi"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Capacity",
+     "value": "160 TPH"
+    },
+    {
+     "label": "Number of plants",
+     "value": "2"
+    }
+   ],
+   "letter_number": "473",
+   "letter_date": "2026-08-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The wording \"2 batch mix plant\" is ambiguous; it is read here as two plants."
+  }
+ ]
+}

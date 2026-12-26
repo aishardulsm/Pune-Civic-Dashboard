@@ -1,0 +1,723 @@
+{
+ "key": "SC_2026-05_30-04-26-dakhal-agenda",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-04-30",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 117,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Consultant for environmental clearance of Balbharati–Paud Phata road",
+   "title_marathi": "बालभारती ते पौड फाटा ३० मी. डी पी रस्त्यासाठी एनव्हायरोमेंटल क्लिअरन्स सर्टिफिकेट घेणे",
+   "summary": "The committee is asked to hire a consultant to obtain the environmental clearance certificate for the planned 30-metre road from Balbharati to Paud Phata. The consultant's was the only eligible bid.",
+   "details": "The certificate is being sought in line with directions of the Supreme Court. It is needed for developing the 30-metre development plan road from Balbharati to Paud Phata. Aditya Environmental Services Pvt. Ltd. submitted the only eligible tender. The committee is asked to have the work done by the firm up to the stated total and to allow a contract with it.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Balbharati",
+    "Paud Phata"
+   ],
+   "movers": [],
+   "amount_rupees": 15119604.22,
+   "amount_label": "contract value",
+   "organisation": "Aditya Environmental Services Pvt. Ltd.",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Eligible bids",
+     "value": "1"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹1,28,13,223.92"
+    },
+    {
+     "label": "GST",
+     "value": "₹23,06,380"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹1,51,19,604.22"
+    },
+    {
+     "label": "Road width",
+     "value": "30 metres"
+    }
+   ],
+   "letter_number": "46",
+   "letter_date": "2026-04-28",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The printed bid amount and GST add up to slightly less than the printed total."
+  },
+  {
+   "number": 118,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Bitumen purchase for the Yerawada hot mix plant",
+   "title_marathi": "येरवडा हॉट मिक्स प्लांटकरिता डांबर खरेदी करणेसाठी मान्यता मिळणेबाबत",
+   "summary": "The committee is asked to allow the purchase of bitumen and related materials worth ₹6 crore for the corporation's hot mix plant at Yerawada.",
+   "details": "The materials listed are VG-30 grade bitumen, LDO, and emulsion of types RS-I and RS-II. The purchase is proposed under Schedule D, Chapter 5, sub-clause 5(2)(2) of the Maharashtra Municipal Corporations Act. The agenda does not name a supplier. The committee is asked to give its approval for the purchase.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Yerawada Hot Mix Plant"
+   ],
+   "movers": [],
+   "amount_rupees": 60000000.0,
+   "amount_label": "purchase value",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Purchase value",
+     "value": "₹6 crore"
+    },
+    {
+     "label": "Bitumen grade",
+     "value": "VG-30"
+    }
+   ],
+   "letter_number": "48",
+   "letter_date": "2026-04-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 119,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Shifting water pipeline between Sadhu Vaswani Bridge and Bund Garden Bridge",
+   "title_marathi": "साधू वासवानी पूल ते बंडगार्डन पुलापर्यंत पाण्याची लाईन स्थलांतरीत करणे, मायक्रो टनलिंग व ८०० मिमी पाईप बसविणे",
+   "summary": "The committee is asked to have a contractor shift a water pipeline by micro-tunnelling and laying 800 mm steel pipes, as part of the traffic plan from Sadhu Vaswani Bridge to Bund Garden Bridge. The rate is 0.1% below the stated cost.",
+   "details": "The work covers micro-tunnelling and the supply and laying of 800 mm diameter MS pipes. It is part of the integrated traffic plan for the stretch from Sadhu Vaswani Bridge (Koregaon Park) to Bund Garden Bridge. The work would be done by R. B. Krishnani under Schedule D, Chapter 5, clause 2(2) of the Maharashtra Municipal Corporations Act. The cost would be met from the 2025-26 budget head for the same traffic plan, code CE20D170/SL1-51. The committee is asked to allow the work, the contract and the spending from this head.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Sadhu Vaswani Bridge",
+    "Koregaon Park",
+    "Bund Garden Bridge"
+   ],
+   "movers": [],
+   "amount_rupees": 20699441.34,
+   "amount_label": "contract value",
+   "organisation": "R. B. Krishnani",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹2,07,20,161.50"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.1% below"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹2,06,99,441.34 including GST"
+    },
+    {
+     "label": "Pipe diameter",
+     "value": "800 mm"
+    }
+   ],
+   "letter_number": "49",
+   "letter_date": "2026-04-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 120,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Commissioner's reply on installing batch mix plant at Shindewadi",
+   "title_marathi": "१६० TPH क्षमतेचे २ बॅच मिक्स प्लान्ट खरेदी अंतर्गत शिंदेवाडी येथे प्लान्ट बसविण्याबाबत अभिप्राय",
+   "summary": "The committee is asked to consider the commissioner's opinion on installing a plant at Shindewadi, as part of the purchase of two new batch mix plants for the corporation.",
+   "details": "The purchase is for two new batch mix plants, each with a capacity of 160 TPH, to be placed on corporation land. The commissioner's opinion concerns installing a plant at Shindewadi under this work. The agenda does not print the content of the opinion or any cost. The opinion is placed before the committee for consideration.",
+   "kind": "opinion",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Shindewadi"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Number of plants",
+     "value": "2"
+    },
+    {
+     "label": "Capacity",
+     "value": "160 TPH"
+    }
+   ],
+   "letter_number": "50",
+   "letter_date": "2026-04-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 121,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Higher meal allowance for students at Ghole Road hostel",
+   "title_marathi": "डॉ. बाबासाहेब आंबेडकर विद्यार्थी वसतिगृह घोले रोड विद्यार्थ्यांच्या खानावळीच्या DBT रकमेत वाढ करणे",
+   "summary": "The committee is asked to support an increase in the meal money paid directly to students living at the corporation's Dr. Babasaheb Ambedkar hostel on Ghole Road.",
+   "details": "The hostel is run by the Pune Municipal Corporation. The money is paid to admitted students for their mess meals as a direct benefit transfer (DBT). The agenda does not state the present or proposed amount. The approval of the General Body is sought through the Standing Committee.",
+   "kind": "admin",
+   "topic": "Social welfare",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dr. Babasaheb Ambedkar Student Hostel",
+    "Ghole Road"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "51",
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 122,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Road from Lexicon School to Kesnand Road in Wagholi",
+   "title_marathi": "वाघोली येथील लेक्सिकॉन स्कूल ते म्हसोबा मंदिर ते केसनंद रस्ता विकसित करणे",
+   "summary": "The committee is asked to support a commitment of ₹967 lakh to develop the road in Wagholi from Lexicon School past Mhasoba Temple to Kesnand Road.",
+   "details": "Wagholi is one of the areas newly included in the corporation's limits. The proposal is for the corporation to accept liability for the cost of the road work. It is made under Section 72B of the Maharashtra Municipal Corporations Act, 1949. The approval of the General Body is sought through the Standing Committee.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Wagholi",
+    "Lexicon School",
+    "Mhasoba Temple",
+    "Kesnand Road"
+   ],
+   "movers": [],
+   "amount_rupees": 96700000.0,
+   "amount_label": "cost to commit",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Cost of work",
+     "value": "₹967 lakh"
+    }
+   ],
+   "letter_number": "53",
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The wording could mean a road ending at Kesnand or at Kesnand Road."
+  },
+  {
+   "number": 123,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Sports nursery on playground land at Magarpatta Road, Hadapsar",
+   "title_marathi": "हडपसर मगरपट्टा रोड येथील क्रीडांगणासाठी आरक्षित जागेवर क्रीडा नर्सरी प्रकल्प सुरू करणे",
+   "summary": "The committee is asked to support setting aside up to ₹11.61 crore in coming budgets for a sports nursery on land reserved for a playground at Magarpatta Road, Hadapsar.",
+   "details": "The site is at Survey Nos. 136/6 and 137/4, Hadapsar, and is reserved as playground PG-87. The project covers civil and electrical works. The proposal is to provide the money in the coming budget and accept liability for the resulting cost. It is made under Section 72(B) of the Maharashtra Municipal Corporations Act, 1949. The approval of the General Body is sought through the Standing Committee.",
+   "kind": "admin",
+   "topic": "Parks & sports",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Hadapsar",
+    "Magarpatta Road"
+   ],
+   "movers": [],
+   "amount_rupees": 116100000.0,
+   "amount_label": "budget provision sought",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Budget provision",
+     "value": "Up to ₹11.61 crore"
+    },
+    {
+     "label": "Survey numbers",
+     "value": "136/6 and 137/4"
+    },
+    {
+     "label": "Reservation",
+     "value": "PG-87 (playground)"
+    }
+   ],
+   "letter_number": "55",
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 124,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Purchase of 15 BRC waste transport vehicles",
+   "title_marathi": "घनकचरा विभागाकरीता कचरा वाहतूक करणारी बीआरसी प्रकारची १५ वाहने खरेदी करणे",
+   "summary": "The committee is asked to allow the purchase of 15 BRC-type vehicles for carrying garbage. Two bids came, and the lower one is 1.50% below the tender amount.",
+   "details": "The vehicles are for the corporation's solid waste department. Pagariya Auto Pvt. Ltd. submitted the lower of the two tenders. The total includes all taxes and costs. The committee is asked to allow the purchase at the firm's tendered rate and a contract with it.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 82178544.15,
+   "amount_label": "contract value",
+   "organisation": "Pagariya Auto Pvt. Ltd.",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Estimate",
+     "value": "₹7,07,03,385"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "1.50% below"
+    },
+    {
+     "label": "Price per vehicle",
+     "value": "₹46,42,855.61"
+    },
+    {
+     "label": "GST per vehicle (18%)",
+     "value": "₹8,35,714"
+    },
+    {
+     "label": "Total per vehicle",
+     "value": "₹54,78,569.61"
+    },
+    {
+     "label": "Number of vehicles",
+     "value": "15"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹8,21,78,544.15"
+    }
+   ],
+   "letter_number": "60",
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 125,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Purchase of 10 walking-floor trucks for waste management",
+   "title_marathi": "घनकचरा व्यवस्थापन विभागासाठी अत्याधुनिक Walking floor Equipped truck खरेदी करणे",
+   "summary": "The committee is asked to allow the purchase of 10 modern trucks with walking floors for the solid waste department. Two bids came, and the lower one is 1% below the tender amount.",
+   "details": "The trucks are to match the tender specification. Tarwade Motors submitted the lower of the two tenders. The total includes all taxes and costs. The committee is asked to allow the purchase at the firm's tendered rate and a contract with it.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 70726425.5,
+   "amount_label": "contract value",
+   "organisation": "Tarwade Motors",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Estimate",
+     "value": "₹6,05,43,076.30 excluding GST"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "1.00% below"
+    },
+    {
+     "label": "Price per truck",
+     "value": "₹59,93,764.55"
+    },
+    {
+     "label": "GST per truck (18%)",
+     "value": "₹10,78,878"
+    },
+    {
+     "label": "Total per truck",
+     "value": "₹70,72,642.55"
+    },
+    {
+     "label": "Number of trucks",
+     "value": "10"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹7,07,26,425.50"
+    }
+   ],
+   "letter_number": "61",
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 126,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Audit report on PMPML bus operating deficit for 2024-25",
+   "title_marathi": "सन २०२४-२५ करिता पुणे महानगर परिवहन महामंडळाच्या संचलन तुटीचा लेखापरीक्षण अहवाल",
+   "summary": "The committee is asked to read and take note of the audit report certifying the 2024-25 operating deficit of PMPML, the city's public bus company.",
+   "details": "The report comes from the corporation's Chief Auditor. It concerns auditing and certifying the operating deficit of Pune Mahanagar Parivahan Mahamandal for the financial year 2024-25. The agenda does not state the size of the deficit.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Pune Mahanagar Parivahan Mahamandal Ltd. (PMPML)",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Financial year 2024-25"
+    }
+   ],
+   "letter_number": "348",
+   "letter_date": "2026-04-28",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 127,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Remaining land for the Vishrantwadi–Dhanori–Lohegaon road",
+   "title_marathi": "विश्रांतवाडी ते धानोरी लोहगाव हद्दीपर्यंत २४ मी. विकास योजना रस्त्यासाठी उर्वरित जागांचे भूसंपादन करणे",
+   "summary": "Two corporators ask that the remaining land be acquired for the 24-metre road from Vishrantwadi through Dhanori to the Lohegaon boundary, and that owners whose land was already taken be paid soon.",
+   "details": "The road is a 24-metre development plan road in the extended limits of the corporation. Land acquisition is under way at Dhanori, taluka Haveli, but some plots have not yet been acquired. The land is in parts of Survey Nos. 48, 90, 52, 51, 55, 67A, 82, 22, 20, 1, 18, 16 and 17, and part of the gaothan. The proposal asks the administration to acquire the remaining plots. It also asks that owners whose land was acquired earlier receive compensation as early as possible.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhanori",
+    "Vishrantwadi",
+    "Lohegaon"
+   ],
+   "movers": [
+    "Suhas Tingre",
+    "Vaishali Bankar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Road width",
+     "value": "24 metres"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 128,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Shivaji-era martial arts training in all municipal schools",
+   "title_marathi": "मनपा शाळांतील विद्यार्थ्यांना कराटे व इतर प्रशिक्षणासोबत शिवकालीन युद्धकलांचे प्रशिक्षण देणे",
+   "summary": "Two corporators propose that students in all municipal schools be taught martial arts from Shivaji Maharaj's time, such as lathi-kathi and dandpatta, alongside karate and other training.",
+   "details": "Many municipal schools now teach karate or other Western martial arts. The proposal says students should also know the traditional arts, which it says are now known internationally as Silambam or Indian Martial Arts. It says they improve concentration, agility and fitness, and are useful for self-defence. It adds that traditional games build discipline, patience and confidence, and connect students with their history. The committee is asked to accept the proposal and recommend it to the General Body.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 129,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Transfer and lease policy for Sambhajinagar and Chavannagar Ota homes",
+   "title_marathi": "संभाजीनगर व चव्हाणनगर ओटा विभाग येथील निवासी घरे व व्यावसायिक गाळ्यांचे हस्तांतरण व भाडेपट्टा धोरण ठरविणे",
+   "summary": "Two members ask for a policy on homes and shops in the Sambhajinagar and Chavannagar Ota sections of Ward 36D, so that buyers can again have them transferred to their names for a fee and get new leases.",
+   "details": "The PMC resettled people here many years ago through its slum department (ग.व.नी), and the homes could then be bought and sold with General Body approval. Under a policy made through the General Body, the PMC charged a fee and then made the lease in the buyer's name. The transfer fee was later raised and new leases continued. The letter says transfers were stopped some days ago and that this is costing the PMC crores of rupees. The proposal asks for a suitable policy and a new fee to be fixed. Homes would then be transferred to the names of those who bought them, and new leases would begin.",
+   "kind": "member",
+   "topic": "Property & buildings",
+   "wards": [
+    "36D"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Sambhajinagar",
+    "Chavannagar"
+   ],
+   "movers": [
+    "Mahesh Wable",
+    "Chandrashekhar Nimhan"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Earlier transfer fee, residential unit",
+     "value": "₹10,000"
+    },
+    {
+     "label": "Earlier transfer fee, commercial unit",
+     "value": "₹15,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-21",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 130,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Property tax at own ready reckoner rates for Ward 41 villages",
+   "title_marathi": "प्रभाग क्र. ४१ मधील समाविष्ट गावांची कर आकारणी त्या गावाच्या रेडी रेकनर प्रमाणे करणे",
+   "summary": "Two members ask that property tax in six merged villages of Ward 41, including Undri and Pisoli, be based on each village's own ready reckoner (government land value) rates instead of those of neighbouring villages.",
+   "details": "The villages came into the PMC limits when the state government merged first 11 and then 23 villages. The letter says tax there is now assessed at the ready reckoner rates of neighbouring villages within the PMC. It says residents are paying more tax than they should as a result. The proposal asks for a resolution to be passed in the General Body to give these villages relief in tax assessment.",
+   "kind": "member",
+   "topic": "Finance & tax",
+   "wards": [
+    "41"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Holkarwadi",
+    "Handewadi",
+    "Autadewadi",
+    "Wadachiwadi",
+    "Undri",
+    "Pisoli"
+   ],
+   "movers": [
+    "Shweta Ghule",
+    "Ajit Ghule"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 131,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Permanent piped water supply for merged villages in Ward 41",
+   "title_marathi": "प्रभाग क्र. ४१ मधील समाविष्ट गावांसाठी पाईपलाईनद्वारे कायमस्वरूपी पाणीपुरवठा करणे",
+   "summary": "Two members ask for a permanent piped water supply to six merged villages in Ward 41, including Undri, Pisoli and Handewadi, where residents now have to buy water from tankers.",
+   "details": "The villages came into the PMC limits when the state government merged first 11 and then 23 villages. The letter says residents face severe hardship over water for drinking and daily use. It says they have to buy tanker water even though they regularly pay property tax and water charges. The proposal asks for a permanent solution on the lines of the 24x7 water supply scheme under way in the old PMC limits.",
+   "kind": "member",
+   "topic": "Water supply",
+   "wards": [
+    "41"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Holkarwadi",
+    "Handewadi",
+    "Autadewadi",
+    "Wadachiwadi",
+    "Undri",
+    "Pisoli"
+   ],
+   "movers": [
+    "Shweta Ghule",
+    "Ajit Ghule"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 132,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Property tax relief and separate tax zones for 34 merged villages",
+   "title_marathi": "समाविष्ट ३४ गावांतील मिळकतींच्या कर आकारणीत सवलत देणे व स्वतंत्र नवीन झोन निर्माण करणे",
+   "summary": "Two members ask for lower property tax in the 34 villages merged into the city, with rates based on the year a house was built, a phased increase and separate tax zones.",
+   "details": "The letter says many residents built homes out of need before the merger and are now charged a penalty tax (शास्ती कर), while roads, water and drainage are lacking. For properties in the village Form 8 register, taxable value would be fixed at the rate of the year the house was built. Tax would then rise in yearly steps under Rule 129A(1) of the Maharashtra Municipal Corporation Act, counting 2023-24 rather than 2022-23 as the first year. The tax percentage for the 23 newer villages would be cut until amenities are in place. Village councils assessed built-up area while the PMC uses carpet area, so part of the registered area would be deducted before assessment. New tax zones would be created for the 34 villages, instead of applying the rates of adjoining zones in the old city limits.",
+   "kind": "member",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Ajit Ghule",
+    "Shweta Ghule"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "PMC tax compared with village council tax, residential",
+     "value": "3 to 5 times"
+    },
+    {
+     "label": "PMC tax compared with village council tax, non-residential",
+     "value": "7 to 10 times"
+    },
+    {
+     "label": "Proposed yearly tax steps",
+     "value": "20%, 40%, 60%, 80%, and 100% in 2027-28"
+    },
+    {
+     "label": "Proposed deduction from registered area",
+     "value": "25 to 30%"
+    },
+    {
+     "label": "Existing tax zones in the city",
+     "value": "600"
+    },
+    {
+     "label": "Villages to get new zones",
+     "value": "34"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 133,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Transfer of a committee clerk from the Municipal Secretary's office",
+   "title_marathi": "नगरसचिव कार्यालयातील समिती लेखनिक (वर्ग ३) यांची अन्य खात्यात बदली करणे",
+   "summary": "Two members propose moving an employee, a committee clerk in the Municipal Secretary's office, to the Bibwewadi ward office or another PMC department.",
+   "details": "The employee holds a Class 3 post and would be transferred along with the service book. The roster of the receiving department would be checked first. The employee would be placed in a vacant post equivalent to committee clerk. The proposal asks for the transfer process to start promptly.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Bibwewadi Ward Office"
+   ],
+   "movers": [
+    "Devendra Vadke",
+    "Tanvi Divekar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-28",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

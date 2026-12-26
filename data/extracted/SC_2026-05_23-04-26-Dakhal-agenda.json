@@ -1,0 +1,747 @@
+{
+ "key": "SC_2026-05_23-04-26-Dakhal-agenda",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-04-23",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 94,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Repairs to the flyover at Hadapsar Gadital",
+   "title_marathi": "हडपसर गाडीतळ येथील उड्डाणपुलाचे दुरुस्ती विषयक कामे करणे",
+   "summary": "The committee is asked to accept the lowest of four bids for repair work on the flyover at Hadapsar Gadital. The bid is 22% below the estimate.",
+   "details": "The contract would go to Sanrachana Structural Strengthening Pvt Ltd, the lowest bidder. Price differences would be paid or deducted under the special and general price escalation formulas, in addition to the stated total. The committee is asked to allow an agreement with the firm and to have the work carried out. The proposal comes from the Additional Municipal Commissioner.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Hadapsar Gadital",
+    "Hadapsar flyover"
+   ],
+   "movers": [],
+   "amount_rupees": 53965086.96,
+   "amount_label": "contract value",
+   "organisation": "Sanrachana Structural Strengthening Pvt Ltd",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹5,86,07,982"
+    },
+    {
+     "label": "Bids received",
+     "value": "4"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "22% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹4,57,14,225.96"
+    },
+    {
+     "label": "GST",
+     "value": "₹82,28,561"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹22,300"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹5,39,65,086.96"
+    }
+   ],
+   "letter_number": "25",
+   "letter_date": "2026-04-21",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 95,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Half property tax for small homes owned only by women",
+   "title_marathi": "फक्त महिलांच्या नावे असलेल्या ५०० स्क्वे. फुटापर्यंतच्या एका निवासी मिळकतीला मिळकतकरात ५०% सवलत देणे",
+   "summary": "The committee is asked to recommend a 50% property tax concession on one home of up to 500 sq ft held only in women's names within PMC limits.",
+   "details": "The concession would apply to one residential property, subject to the conditions in the commissioner's letter. Those conditions are not printed in the agenda. The committee is asked to recommend the proposal to the General Body. If the General Body agrees, the resolution would go to the state government for final approval.",
+   "kind": "admin",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Property tax concession",
+     "value": "50%"
+    },
+    {
+     "label": "Maximum home size",
+     "value": "500 sq ft"
+    },
+    {
+     "label": "Properties covered",
+     "value": "One residential property"
+    }
+   ],
+   "letter_number": "28",
+   "letter_date": "2026-04-21",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 96,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Retaining wall along Kharadi South Main Road",
+   "title_marathi": "खराडी येथील इऑन आय.टी. पार्क समोरील खराडी साऊथ मेन रोड लगत आर.सी.सी. रिटेनिंग वॉल बांधणे",
+   "summary": "The committee is asked to accept the lowest of seven bids to build a concrete retaining wall along Kharadi South Main Road, opposite EON IT Park. The bid is 30.31% below the estimate.",
+   "details": "The wall would be of reinforced cement concrete (RCC), at Kharadi Gaothan opposite EON IT Park. The contract would go to Radhalaxmi Construction, the lowest bidder. The committee is asked to allow the work and an agreement with the firm. The proposal comes from the Additional Municipal Commissioner through the road department.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kharadi",
+    "EON IT Park",
+    "Kharadi Gaothan",
+    "Kharadi South Main Road"
+   ],
+   "movers": [],
+   "amount_rupees": 7045627.23,
+   "amount_label": "contract value",
+   "organisation": "RADHALAXMI CONSTRUCTION",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹82,58,927"
+    },
+    {
+     "label": "Bids received",
+     "value": "7"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "30.31% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹57,55,646.23"
+    },
+    {
+     "label": "GST",
+     "value": "₹10,36,016"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹2,53,965"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹70,45,627.23"
+    }
+   ],
+   "letter_number": "32",
+   "letter_date": "2026-04-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 97,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Consultant for widening the Range Hills railway underpass, Khadki",
+   "title_marathi": "खडकी मधील रेंज हिल्स येथील रेल्वे मार्गाखालील अंडरपास रुंदीकरण कामासाठी प्रकल्प व्यवस्थापन सल्लागार नेमणूक करणे",
+   "summary": "The committee is asked to appoint a project management consultant for widening and developing the underpass below the railway line at Range Hills in Khadki.",
+   "details": "The consultant would be Neel Infrastructure and Consulting Engineers Pvt. Ltd., Pune. The firm would handle work before and after the tender and supervise the work on site. The agenda does not state the consultant's fee or how the firm was chosen.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Khadki",
+    "Range Hills",
+    "Range Hills railway underpass"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Neel Infrastructure and Consulting Engineers Pvt. Ltd., Pune",
+   "lines": [],
+   "facts": [],
+   "letter_number": "33",
+   "letter_date": "2026-04-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firm's name is printed only in Marathi, so its English spelling may differ."
+  },
+  {
+   "number": 98,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Printing property tax bills with sponsor bank logos",
+   "title_marathi": "मिळकतकराची देयके, नोटीस, वॉरंट इ. छपाई प्रायोजक बँकेचा लोगो समाविष्ट करून करून घेणे",
+   "summary": "The committee is asked to allow property tax bills, notices and warrants to be printed through sponsor banks, with the bank's logo on the tax bills.",
+   "details": "The arrangement would cover 2026-27 and later financial years. The printing is for the property tax assessment and collection department. Logos would be placed on the bills as the sponsor banks request from time to time. The agenda names no bank and states no cost.",
+   "kind": "admin",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "2026-27 and later financial years"
+    }
+   ],
+   "letter_number": "35",
+   "letter_date": "2026-04-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The wording on the sponsor banks' exact role in the printing is ambiguous."
+  },
+  {
+   "number": 99,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Commissioner's reply on tablets for all corporators",
+   "title_marathi": "ई-ऑफिस अंतर्गत पेपरलेस कामकाजासाठी सर्व सन्माननीय सभासदांना टॅब देण्याबाबतचा अभिप्राय",
+   "summary": "The commissioner's reply to an earlier committee resolution is placed before the committee. It concerns giving all corporators tablets so that work can be paperless and spending on stationery and printing can be studied.",
+   "details": "The reply relates to Standing Committee resolution no. 1792. PMC has used an e-Office system since 20 June 2025 to speed up work, keep documents safe and make information quicker to obtain. The subject is a detailed study by the administration of stationery costs, such as printing questions and answers, if tablets are given to members. A proposal would then be sent after the administration has considered it.",
+   "kind": "opinion",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "e-Office in use since",
+     "value": "20 June 2025"
+    },
+    {
+     "label": "Earlier Standing Committee resolution",
+     "value": "No. 1792"
+    }
+   ],
+   "letter_number": "40",
+   "letter_date": "2026-04-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "It is unclear how much of the text is the commissioner's reply and how much is the earlier resolution."
+  },
+  {
+   "number": 100,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Ductile iron pipes for water supply maintenance",
+   "title_marathi": "पाणीपुरवठा विभाग दैनंदिन देखभाल दुरुस्तीकरिता विविध व्यासाचे डक्टाईल आयर्न के-७ पाईप पुरविणे",
+   "summary": "The committee is asked to accept the lowest of seven bids to supply iron pipes for the water department's daily maintenance and repairs. The bid is 20.10% below the estimate.",
+   "details": "The supply is of ductile iron K-7 pipes of various diameters. The contract would go to Mohan Steel and pipes, the lowest bidder. Work would be done within the funds that become available each year. The committee is asked to allow an agreement with the firm and to have the work carried out. The proposal comes from the Additional Municipal Commissioner.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 7845299.9,
+   "amount_label": "contract value",
+   "organisation": "Mohan Steel and pipes",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹83,21,100"
+    },
+    {
+     "label": "Bids received",
+     "value": "7"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "20.10% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹66,48,558.9"
+    },
+    {
+     "label": "GST",
+     "value": "₹11,96,741"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹78,45,299.9"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹79,00,000"
+    },
+    {
+     "label": "Work starts from",
+     "value": "Date of the work order"
+    }
+   ],
+   "letter_number": "41",
+   "letter_date": "2026-04-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 101,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Monthly payments to PMPML for bus operating losses",
+   "title_marathi": "पीएमपीएमएलला सन २०२५-२६ च्या संचलन तुटीपोटी पुणे महानगरपालिकेच्या हिश्श्याची ६०% रक्कम मासिक हप्त्यात अदा करणे",
+   "summary": "The committee is asked to recommend that PMC pay its 60% share of the city bus company PMPML's 2025-26 operating loss in equal monthly instalments during 2026-27.",
+   "details": "PMPML, the Pune Mahanagar Parivahan Mahamandal, has asked for this share of its operating deficit. The money would be paid every month as an advance. The committee is asked to recommend the proposal to the General Body. The agenda does not state the amount.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Pune Mahanagar Parivahan Mahamandal (PMPML)",
+   "lines": [],
+   "facts": [
+    {
+     "label": "PMC share of the deficit",
+     "value": "60%"
+    },
+    {
+     "label": "Deficit year",
+     "value": "2025-26"
+    },
+    {
+     "label": "Payment period",
+     "value": "2026-27, in equal monthly instalments"
+    }
+   ],
+   "letter_number": "42",
+   "letter_date": "2026-04-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 102,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Computer rooms for 65 schools in 23 merged villages",
+   "title_marathi": "समाविष्ट २३ गावांतील ६५ शाळांमध्ये संगणक कक्ष उपलब्ध करून ई-लर्निंग शिक्षण देणे",
+   "summary": "Two corporators propose computer rooms and e-learning in 65 schools in the 23 villages merged into PMC, as already provided in the corporation's schools.",
+   "details": "The letter says the PMC education department has set up computer rooms in municipal schools and teaches through e-learning. The movers want the same for schools in the merged villages. They ask for the work to be cleared before the 2026-2027 school year begins. The committee is asked to recommend the proposal to the General Body.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Arvind Shinde",
+    "Kashif Sayyad"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Schools",
+     "value": "65"
+    },
+    {
+     "label": "Merged villages",
+     "value": "23"
+    },
+    {
+     "label": "To be cleared before",
+     "value": "Start of school year 2026-2027"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 103,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Moving the wet waste plant off Sus Road, Ward 9",
+   "title_marathi": "प्रभाग क्रमांक ९ मधील सुस रोड, स.नं. ४८ येथील ओला कचरा प्रक्रिया प्रकल्प इतरत्र स्थलांतरित करणे",
+   "summary": "Two corporators propose that the wet waste processing plant on Sus Road in Ward 9 be moved to another place.",
+   "details": "The plant stands at survey no. 48 and is run by Noble Exchange. The letter gives no reasons and does not name a new site. The committee is asked to have the plant relocated.",
+   "kind": "member",
+   "topic": "Waste & sanitation",
+   "wards": [
+    "9"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Sus Road"
+   ],
+   "movers": [
+    "Amol Balwadkar",
+    "Baburao Chandere"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Survey number",
+     "value": "48"
+    },
+    {
+     "label": "Plant operator",
+     "value": "Noble Exchange"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-17",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 104,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Model road from Kesnand Phata to Dube Nagar Phata, Wagholi",
+   "title_marathi": "वाघोली मधील केसनंद फाटा ते दुबे नगर फाटा रस्त्याचा 'जागतिक दर्जाचा' रस्ता व पदपथ म्हणून विकास करणे",
+   "summary": "A corporator proposes developing the road from Kesnand Phata to Dube Nagar Phata in Wagholi as a \"world-class\" model road with footpaths.",
+   "details": "The stretch is part of state highway 68 (रामा 68) and runs up to the PMC limit. The letter says the 32 newly merged villages need modern, good-quality infrastructure and that each area should have at least one model road. It calls this road important and sensitive for traffic, in an area that is urbanising fast. The mover expects smoother traffic and a model for later works. The committee is asked to take the necessary steps and clear the project.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Wagholi",
+    "Kesnand Phata",
+    "Dube Nagar Phata"
+   ],
+   "movers": [
+    "Ratnamala Satav"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Road number",
+     "value": "State highway 68 (रामा 68)"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-17",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 105,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Upgrading the Wagheshwar Sports Club ground in Wagholi",
+   "title_marathi": "वाघोली येथील वाघेश्वर स्पोर्ट्स क्लब मैदानाचा सर्वांगीण विकास करणे",
+   "summary": "A corporator proposes improving the Wagheshwar Sports Club ground in Wagholi, with a hall, boundary wall, kabaddi mat, gym repairs, toilets and lighting.",
+   "details": "The letter says many state and national level players train here and that girls get free coaching and regular practice. It says the ground is uneven, collects water in the monsoon and is poorly lit. The mover says players and girls in training urgently need a safe, modern ground. The committee is asked to provide the funds immediately and have the work started as a priority. No cost is stated.",
+   "kind": "member",
+   "topic": "Parks & sports",
+   "wards": [
+    "4B"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Wagholi",
+    "Wagheshwar Sports Club"
+   ],
+   "movers": [
+    "Ratnamala Satav"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-17",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 106,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Free Shivsrushti show at Ambegaon for municipal school students",
+   "title_marathi": "महापालिकेच्या शाळेतील विद्यार्थ्यांना आंबेगाव येथील शिवसृष्टी येथे छत्रपती शिवाजी महाराज यांच्या जीवनपटावर आधारित चित्रफित मोफत दाखविणे",
+   "summary": "Two corporators propose taking students of all municipal schools, in phases, to Shivsrushti at Ambegaon to see an audio-visual show on the life of Chhatrapati Shivaji Maharaj, free of charge.",
+   "details": "The Education Department would plan, run and coordinate the visits. Buses or other transport would be arranged through the department concerned. All costs, including entry fees, transport and management, would come from the funds of the Education Department or the Cultural Department. Enough teachers or staff would go with each group, and safety rules would be strictly followed. The visits would be completed in phases during the school year according to a timetable. The movers say the show makes history easy to understand and encourages national pride, leadership and social values. The committee is asked to have the necessary administrative permission and arrangements made immediately, in coordination with the institutions concerned.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Shivsrushti",
+    "Ambegaon"
+   ],
+   "movers": [
+    "Dilip Vede Patil",
+    "Rupali Pawar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-20",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 107,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Upgrade of Murlidhar Laygude Hospital, Vadgaon Khurd, into multi-purpose hospital",
+   "title_marathi": "वडगाव खुर्द येथील कै. मुरलीधर लायगुडे हॉस्पिटल अद्ययावत करून बहुउद्देशीय आधुनिक रुग्णालयात रूपांतर करणे व वैद्यकीय महाविद्यालयाशी संलग्न करणे",
+   "summary": "A corporator proposes turning the Murlidhar Laygude Hospital in Vadgaon Khurd, which now offers only outpatient care, into a modern multi-purpose hospital and attaching it to the municipal corporation's Atal Bihari Vajpayee Medical College.",
+   "details": "The proposal asks for maternity, X-ray, CT scan, MRI, dialysis, cardiology, emergency, intensive care and surgery services to be started urgently. It also asks for general departments such as paediatrics, gynaecology, orthopaedics and medicine. Treatment would be free or at very low rates for ordinary and needy residents. The mover says lakhs of people live between Sinhagad Paytha and Dandekar Bridge without a well-equipped, affordable government hospital, and must travel far for treatment. The letter points to the hospital's large building, open space, parking and central location. Attachment to the medical college would give students practical training and support research. The letter says the Standing Committee's 2026-27 budget has a large provision for the Health Department. The committee is asked to provide the necessary funds and give administrative approval urgently.",
+   "kind": "member",
+   "topic": "Health",
+   "wards": [
+    "34"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Murlidhar Laygude Hospital",
+    "Vadgaon Khurd",
+    "Sinhagad Paytha",
+    "Dandekar Bridge",
+    "Bharat Ratna Atal Bihari Vajpayee Medical College"
+   ],
+   "movers": [
+    "Haridas Charwad"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Present service",
+     "value": "Outpatient (OPD) only"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 108,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Reconsideration of Standing Committee Resolution 31 of 9 April 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. ३१, दि. ९ एप्रिल २०२६ चा फेरविचार करून महापालिका आयुक्त यांचे विषयपत्र मान्य करणे",
+   "summary": "A corporator asks the Standing Committee to reconsider a resolution it passed on 9 April 2026 and to accept the Municipal Commissioner's original proposal instead. The agenda does not say what the subject was.",
+   "details": "The letter is a request for reconsideration of Standing Committee Resolution No. 31 dated 9 April 2026. The committee is asked to accept the Municipal Commissioner's proposal letter on that matter. The agenda gives no reasons and does not describe the proposal.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Archana Patil"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 31 of 9 April 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The subject of Resolution No. 31 is not stated, so the topic is a general choice."
+  },
+  {
+   "number": 109,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Covid-period rent waiver for Haribhau Sane parking lot, Narayan Peth",
+   "title_marathi": "हरिभाऊ साने वाहन तळ, नारायण पेठ येथील कोविड काळातील सहा महिन्यांचे भाडे माफ करणे व मिळकतीवरील बोजा हटवणे",
+   "summary": "Two corporators propose waiving six months' rent charged to the operator of the Haribhau Sane parking lot in Narayan Peth for the 2020 Covid closure, along with the interest and the charge placed on the contractor's property.",
+   "details": "The parking lot stands at City Survey No. 343/347, Narayan Peth, and its operation was given by tender to Kalyani Enterprises. The letter says it was fully closed under government orders and earned nothing in that period, yet rent was charged. The disputed arrears were entered as a charge on the contractor's own property in Narayan Peth, and a monthly penalty is being added. The letter says the contractor has paid the current bill for a later period and is ready to pay the regular dues for 2022-23. The committee is asked to waive the rent in full, remove the charge quickly and cancel the whole penalty. It is also asked to let the contractor pay regular dues and to declare the property free of arrears.",
+   "kind": "member",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Haribhau Sane parking lot",
+    "Narayan Peth"
+   ],
+   "movers": [
+    "Vishal Dhanawade",
+    "Suhas Tingre"
+   ],
+   "amount_rupees": 1024602.0,
+   "amount_label": "rent to be waived",
+   "organisation": "Kalyani Enterprises",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Closure period",
+     "value": "15 March 2020 to 15 September 2020"
+    },
+    {
+     "label": "Rent charged for closure period",
+     "value": "₹10,24,602"
+    },
+    {
+     "label": "Amount paid by contractor",
+     "value": "₹19,63,758"
+    },
+    {
+     "label": "Period covered by that payment",
+     "value": "1 October 2021 to 16 September 2022"
+    },
+    {
+     "label": "Penalty (interest) on arrears",
+     "value": "2% per month"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 110,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Dry waste plant on reserved land at Yewalewadi, Kondhwa Budruk",
+   "title_marathi": "येवलेवाडी येथील स.नं. ३८ व ३९ मधील आरक्षित जागा ताब्यात घेऊन १०० टन सुका कचरा प्रकल्प सुरु करणे",
+   "summary": "Two corporators propose that the municipal corporation take possession of about four to four and a half acres of reserved land at Yewalewadi and start a 100-tonne dry waste plant there.",
+   "details": "The land is at Survey Nos. 38 and 39, Danny Mehta Nagar, Kondhwa Budruk. It carries a reservation printed as \"GPP\", which the agenda does not explain. The movers say the plant would help dispose of waste from the villages newly added to the city and from four to five ward office areas. The committee is asked to have the land taken over and the plant started.",
+   "kind": "member",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Yewalewadi",
+    "Danny Mehta Nagar",
+    "Kondhwa Budruk"
+   ],
+   "movers": [
+    "Rupali Dhadwe",
+    "Vishal Dhanawade"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Area",
+     "value": "4 to 4.5 acres"
+    },
+    {
+     "label": "Plant capacity",
+     "value": "100 tonnes of dry waste"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The meaning of the \"GPP\" reservation is not explained in the agenda."
+  }
+ ]
+}

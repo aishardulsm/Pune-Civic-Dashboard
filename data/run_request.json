@@ -1,0 +1,11 @@
+{
+ "limit": 0,
+ "check_limit": 0,
+ "test_checker": 0,
+ "max_dollars": 60,
+ "run": 14,
+ "note": "Changing this file on a branch starts a run there.",
+ "gemini_limit": 0,
+ "gemini_test": 4,
+ "gemini_models": "gemini-3.8-flash"
+}

@@ -1,0 +1,847 @@
+{
+ "key": "SC_2026-06_Standing-Dakhal-Agenda-07-05-2026",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-05-07",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 141,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Commissioner's reply on single-rate property tax for homes under 1,000 sq ft",
+   "title_marathi": "पुणे मनपा हद्दीतील १००० स्क्वेअर फुटच्या आतील घरांना सरसकट एकपट टॅक्स लावणेबाबत अभिप्राय",
+   "summary": "Two members asked that all homes under 1,000 sq ft in the city be charged property tax at the single rate. The commissioner replies that unauthorised homes up to 1,000 sq ft are already being taxed this way.",
+   "details": "The committee is asked to consider the commissioner's opinion on its Resolution No. 1988 of 13 March 2026, which arose from the two members' letter of the same date. The reply cites office orders of 30 May 2019 and 9 February 2026, a state government decision and an amendment to Section 267(A) of the Maharashtra Municipal Corporations Act. It says the General Body has agreed, with an amendment, to single-rate property tax on unauthorised residential properties up to 1,000 sq ft. It says the commissioner has agreed to apply this from 9 February 2026.",
+   "kind": "opinion",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Vishal Dhanawade"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Size limit",
+     "value": "1,000 sq ft"
+    },
+    {
+     "label": "Applied from",
+     "value": "9 February 2026"
+    }
+   ],
+   "letter_number": "62",
+   "letter_date": "2026-05-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 142,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Urgent shifting of water lines for road widening across the city",
+   "title_marathi": "रस्ता रुंदीकरण, अत्यावश्यक कामे इ. करता तातडीने पाण्याची लाईन स्थलांतरीत करणे",
+   "summary": "The committee is asked to hire Nabilal Construction to urgently shift water pipelines for road widening and other essential works in the city. Four bids came, and the lowest is 10.80% below the estimate.",
+   "details": "The work covers shifting water lines at short notice within the PMC area where road widening and other essential works need it. Nabilal Construction's bid was the lowest. Work would count from the date the B packet of the tender was opened. Spending would depend on the funds made available each year, and the agenda shows none available at present. The committee is asked to agree to the work and to a contract with the firm.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 37078494.78,
+   "amount_label": "contract value",
+   "organisation": "Nabilal Construction",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹3,52,26,965"
+    },
+    {
+     "label": "Bids received",
+     "value": "4"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "10.80% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹3,14,22,452.78"
+    },
+    {
+     "label": "GST",
+     "value": "₹56,56,042"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹3,70,78,494.78"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹0"
+    },
+    {
+     "label": "Work starts from",
+     "value": "23 February 2026"
+    }
+   ],
+   "letter_number": "67",
+   "letter_date": "2026-05-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 143,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Civil repairs for garden waste project at Devachi Uruli",
+   "title_marathi": "देवाची उरुळी येथे गार्डन वेस्ट प्रकल्प कार्यान्वित करणेकरिता स्थापत्य दुरुस्ती विषयक कामे करणे",
+   "summary": "The committee is asked to hire Pooja Construction for civil repairs needed to start up a garden waste project at Devachi Uruli. Seven bids came, and the lowest is 33.15% below the estimate.",
+   "details": "The work is for the Solid Waste Management Department. It consists of civil repairs so that the garden waste project at Devachi Uruli can be brought into operation. Pooja Construction's bid was the lowest. Work would count from the date the B packet of the tender was opened. The committee is asked to agree to the work and to a contract with the firm.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Devachi Uruli"
+   ],
+   "movers": [],
+   "amount_rupees": 5352188.8,
+   "amount_label": "contract value",
+   "organisation": "Pooja Construction",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹67,68,073"
+    },
+    {
+     "label": "Bids received",
+     "value": "7"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "33.15% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹45,24,456.8"
+    },
+    {
+     "label": "GST",
+     "value": "₹8,14,402"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹13,330"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹53,52,188.8"
+    },
+    {
+     "label": "Work starts from",
+     "value": "27 January 2026"
+    }
+   ],
+   "letter_number": "75",
+   "letter_date": "2026-05-05",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 144,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Enclosing the waste transfer station at Hadapsar Industrial Estate",
+   "title_marathi": "हडपसर औद्योगिक वसाहत प्लॉट क्र. १०० येथील कचरा हस्तांतर केंद्र बंदिस्त करणे व स्थापत्य विषयक कामे",
+   "summary": "The committee is asked to hire Shambhavi Construction to enclose the waste transfer station at Plot 100, Hadapsar Industrial Estate, and do related civil works. Five bids came, and the lowest is 16.20% below the estimate.",
+   "details": "The waste transfer station on Plot No. 100 would be enclosed and civil works carried out there. Shambhavi Construction's bid was the lowest. The total includes a consultant's fee. On top of the total, price differences would be paid or deducted under the special and general price escalation formulas. The committee is asked to agree to the work and to a contract with the firm.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Hadapsar Industrial Estate",
+    "Hadapsar"
+   ],
+   "movers": [],
+   "amount_rupees": 65917500.71,
+   "amount_label": "contract value",
+   "organisation": "Shambhavi Construction",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹6,59,17,545"
+    },
+    {
+     "label": "Bids received",
+     "value": "5"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "16.20% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹5,52,38,902.71"
+    },
+    {
+     "label": "GST",
+     "value": "₹99,43,002"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹76,420"
+    },
+    {
+     "label": "Consultant's fee",
+     "value": "₹6,59,176"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹6,59,17,500.71"
+    }
+   ],
+   "letter_number": "76",
+   "letter_date": "2026-05-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 145,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Divisional officers' course in Nagpur for five fire brigade officers",
+   "title_marathi": "नॅशनल फायर सर्व्हिस कॉलेज, नागपूर येथील डिव्हिजनल ऑफिसर्स पाठ्यक्रमाकरिता ०५ स्टेशन ड्युटी ऑफिसर सेवकांना पाठविणे",
+   "summary": "The committee is asked to let five station duty officers of the Pune fire brigade attend a 25-week Divisional Officers course at the National Fire Service College, Nagpur, on duty and at PMC's expense.",
+   "details": "The officers would go in stages, as the college admits them, to courses starting from July 2026 or later. The estimated cost for each admitted officer would be paid as an advance and recouped from the fire brigade's 2026-27 budget. The training period would count as service. Each officer would sign a bond to stay in the PMC fire service for the next 10 years and not to claim a right to a promotion post.",
+   "kind": "admin",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "National Fire Service College, Nagpur"
+   ],
+   "movers": [],
+   "amount_rupees": 100000.0,
+   "amount_label": "estimated cost per officer",
+   "organisation": "National Fire Service College, Nagpur",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Officers to be sent",
+     "value": "5"
+    },
+    {
+     "label": "Course length",
+     "value": "25 weeks"
+    },
+    {
+     "label": "Courses starting from",
+     "value": "July 2026"
+    },
+    {
+     "label": "Estimated cost per officer",
+     "value": "₹1,00,000"
+    },
+    {
+     "label": "Service bond",
+     "value": "10 years"
+    }
+   ],
+   "letter_number": "80",
+   "letter_date": "2026-05-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 146,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Sub-officer course in Nagpur for 17 fire brigade staff",
+   "title_marathi": "नॅशनल फायर सर्व्हिस कॉलेज, नागपूर येथील सब ऑफिसर कोर्सकरिता १७ प्रमुख अग्निशमन विमोचक सेवकांना पाठविणे",
+   "summary": "The committee is asked to let 17 leading firefighters of the Pune fire brigade attend a 25-week Sub Officer course at the National Fire Service College, Nagpur, on duty and at PMC's expense.",
+   "details": "The staff would go in stages, as the college admits them, to courses starting from July 2026 or later. The estimated cost for each person admitted would be paid as an advance and recouped from the fire brigade's 2026-27 budget. The training period would count as service. Each person would sign a bond to stay in the PMC fire service for the next 10 years and not to claim a right to a promotion post.",
+   "kind": "admin",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "National Fire Service College, Nagpur"
+   ],
+   "movers": [],
+   "amount_rupees": 100000.0,
+   "amount_label": "estimated cost per person",
+   "organisation": "National Fire Service College, Nagpur",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Staff to be sent",
+     "value": "17"
+    },
+    {
+     "label": "Course length",
+     "value": "25 weeks"
+    },
+    {
+     "label": "Courses starting from",
+     "value": "July 2026"
+    },
+    {
+     "label": "Estimated cost per person",
+     "value": "₹1,00,000"
+    },
+    {
+     "label": "Service bond",
+     "value": "10 years"
+    }
+   ],
+   "letter_number": "81",
+   "letter_date": "2026-05-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 147,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Annual subscription to the All India Council of Mayors",
+   "title_marathi": "अखिल भारतीय महापौर परिषदेची वार्षिक वर्गणी भरणेबाबत",
+   "summary": "The committee is asked to pay PMC's membership subscription to the All India Council of Mayors, covering past dues, this year's fee and GST.",
+   "details": "PMC pays this subscription every year. The Mayor has asked that the membership fee be paid, and the council of mayors has sent a demand for it. The City Secretary's office says enough money is available under its 2026-27 budget heading for the All India / Maharashtra council of mayors. The committee is asked to agree to charge the amount to that heading and pay it.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 94400.0,
+   "amount_label": "payment",
+   "organisation": "All India Council of Mayors",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Past dues",
+     "value": "₹60,000"
+    },
+    {
+     "label": "This year's subscription",
+     "value": "₹20,000"
+    },
+    {
+     "label": "GST (18%)",
+     "value": "₹14,400"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹94,400"
+    },
+    {
+     "label": "Budget provision",
+     "value": "₹3,00,000"
+    }
+   ],
+   "letter_number": "1815",
+   "letter_date": "2026-05-05",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 148,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Stone canopy and beautification at Sambhaji Maharaj memorial, Deccan",
+   "title_marathi": "धर्मवीर छत्रपती श्री संभाजी महाराज स्मारक डेक्कन येथे दगडी मेघडंबरी व भुयारी मार्गासह परिसर सुशोभीकरण करणे",
+   "summary": "The committee is asked to give Mahimna Construction the work of building a stone canopy and beautifying the grounds and underpass at the Sambhaji Maharaj memorial in Deccan. Two bids came; the lower was 3.9% above the estimate.",
+   "details": "The work is a canopy (meghdambari) in stone masonry at the Dharmaveer Chhatrapati Shri Sambhaji Maharaj memorial, and beautification of the surroundings including the subway. The firm's bid was the lower of the two received. Besides the stated total, the difference due to special and general price escalation would be paid or deducted according to the formula. The committee is asked to approve the payment, sign an agreement with the firm and have the work carried out.",
+   "kind": "contract",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dharmaveer Chhatrapati Sambhaji Maharaj Memorial",
+    "Deccan"
+   ],
+   "movers": [],
+   "amount_rupees": 32437703.4,
+   "amount_label": "contract value",
+   "organisation": "Mahimna Construction Private Limited",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹2,63,94,164"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "3.900% above"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹2,74,23,536.40"
+    },
+    {
+     "label": "GST",
+     "value": "₹49,36,237"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹77,930"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹3,24,37,703.40"
+    }
+   ],
+   "letter_number": "78",
+   "letter_date": "2026-05-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 149,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Marquees and seating for PMC's official events",
+   "title_marathi": "पुणे मनपाच्या विविध शासकीय कामांसाठी मंडप व्यवस्था व बैठक व्यवस्था करणे",
+   "summary": "The committee is asked to hire Shri Ranganath Enterprises to provide marquees and seating for official PMC events such as Yoga Day and Marathi Language Day. Five bids came; the lowest was 7% below the estimate.",
+   "details": "The contract covers marquee (mandap) and seating arrangements for the corporation's official functions. The agenda names Yoga Day, Lok Adalat, Marathi Language Day and other official programmes. The firm's bid was the lowest of those received. The work would be counted from 13 April 2026, the date on which the 'B' packet of the tender was opened. The committee is asked to approve the cost, sign an agreement with the firm and have the work carried out.",
+   "kind": "contract",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 37199117.0,
+   "amount_label": "contract value",
+   "organisation": "Shri Ranganath Enterprises",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹3,38,97,500"
+    },
+    {
+     "label": "Bids received",
+     "value": "5"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "7.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹3,15,24,675"
+    },
+    {
+     "label": "GST",
+     "value": "₹56,74,442"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹3,71,99,117"
+    },
+    {
+     "label": "Work starts from",
+     "value": "13 April 2026"
+    }
+   ],
+   "letter_number": "79",
+   "letter_date": "2026-05-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 150,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Remaining work on skating rink in Kondhwa Khurd, Ward 19D",
+   "title_marathi": "प्रभाग क्र. १९ ड कोंढवा खुर्द-कौसरबाग सर्वे नं. ११ मधील स्केटिंग रिंग क्रीडांगणामधील उर्वरित कामे करणे",
+   "summary": "A corporator proposes taking ₹20 lakh from road works at Unity Park and Kondhwa Gaothan and using it to finish the skating rink ground being developed in Kondhwa Khurd-Kausar Baug.",
+   "details": "The skating rink ground is being developed at Survey No. 11 in Kondhwa Khurd-Kausar Baug. The money would pay for the work that remains there. The Standing Committee is asked to take the proposal forward for the General Body's approval.",
+   "kind": "transfer",
+   "topic": "Parks & sports",
+   "wards": [
+    "19D"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa Khurd",
+    "Kausar Baug",
+    "Unity Park",
+    "Kondhwa Gaothan"
+   ],
+   "movers": [
+    "Adv. Abdul Gafur Pathan"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Road works at Unity Park",
+     "ward": "19D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20A102/SA2-3063"
+    },
+    {
+     "direction": "from",
+     "work": "Road development works at Kondhwa Gaothan",
+     "ward": "19D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20A102/SA2-3066"
+    },
+    {
+     "direction": "to",
+     "work": "Remaining works at the skating rink ground being developed at Survey No. 11, Kondhwa Khurd-Kausar Baug",
+     "ward": "19D",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 151,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Roads, drainage and Shivaji Maharaj statue in Ward 41B",
+   "title_marathi": "प्रभाग क्र. ४१ ब मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणे",
+   "summary": "Two corporators propose splitting ₹4 crore set aside for general development in Ward 41B among 14 named works, mainly roads and drains around Wadachiwadi and Undri, plus a Shivaji Maharaj statue at Undri Chowk.",
+   "details": "The money comes from a single general provision for development works in Ward 41B, which the agenda places in the 2025-26 budget. It would be divided among road building and repair, drainage lines, garden beautification and a statue. The Standing Committee is asked to take the proposal forward for the General Body's approval.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "41B"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Wadachiwadi",
+    "Undri Chowk",
+    "Autadewadi Road",
+    "Gopinath Munde Garden",
+    "Shriram Society",
+    "Kanifnath Society",
+    "Bishop's School",
+    "PMC School Wadachiwadi",
+    "Ganpati Mandir"
+   ],
+   "movers": [
+    "Nivrutti Bandal",
+    "Nilesh Nikam"
+   ],
+   "amount_rupees": 40000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Various development works in Ward 41B (2025-26 budget)",
+     "ward": "41B",
+     "amount_rupees": 40000000.0,
+     "budget_code": "CE22A548/SJ10-3808"
+    },
+    {
+     "direction": "to",
+     "work": "Road from Survey No. 44, 45 to 46",
+     "ward": "41B",
+     "amount_rupees": 3000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road at Survey No. 42",
+     "ward": "41B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage line in Survey No. 42",
+     "ward": "41B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Beautification of the late Gopinath Munde Garden",
+     "ward": "41B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road from PMC school, Wadachiwadi to Ganpati Mandir",
+     "ward": "41B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Roads in each lane, 4 lanes in all, at Survey No. 36, Wadachiwadi",
+     "ward": "41B",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road from Autadewadi Road to Shriram Society",
+     "ward": "41B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road from Autadewadi Road to Kanifnath Society",
+     "ward": "41B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Statue of Chhatrapati Shivaji Maharaj at Undri Chowk",
+     "ward": "41B",
+     "amount_rupees": 5000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road and drainage behind Bishop's School",
+     "ward": "41B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road between two private houses (Autade house to Gaikwad house)",
+     "ward": "41B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage lines at various places",
+     "ward": "41B",
+     "amount_rupees": 5000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road repairs at various places",
+     "ward": "41B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Various roads",
+     "ward": "41B",
+     "amount_rupees": 10000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-05-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 152,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Repairs at Mamasaheb Mohol School, Kelewadi, Ward 11A",
+   "title_marathi": "प्र.क्र. ११ अ येथे कै. मामासाहेब मोहोळ शाळा, केळेवाडी येथील विविध दुरुस्ती विषयक कामे करणे",
+   "summary": "Two corporators propose moving ₹50 lakh from general development works at Mamasaheb Mohol School in Kelewadi to specific repairs at the same school: its grounds, toilets and classrooms.",
+   "details": "The school is PMC School No. 94 B, the late Mamasaheb Mohol Primary (Model School) Vidyalaya. The money comes from its entry under the budget heading for new primary school buildings, classrooms, playgrounds and basic facilities. The agenda cites page 241, entry 17 of the budget. The Standing Committee is asked to take the proposal forward for the General Body's approval.",
+   "kind": "transfer",
+   "topic": "Education",
+   "wards": [
+    "11A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Mamasaheb Mohol School",
+    "Kelewadi"
+   ],
+   "movers": [
+    "Harshavardhan Mankar",
+    "Manisha Butala"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Various development works at PMC School No. 94 B, late Mamasaheb Mohol Primary (Model School) Vidyalaya",
+     "ward": "11A",
+     "amount_rupees": 5000000.0,
+     "budget_code": "CE12A422/SJ2-1446"
+    },
+    {
+     "direction": "to",
+     "work": "Various repair works in the grounds of the late Mamasaheb Mohol School",
+     "ward": "11A",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Repairs to toilets and classrooms at the late Mamasaheb Mohol School, Kelewadi",
+     "ward": "11A",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-05-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 153,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Facilities at planned Dr. Ambedkar statue site, Vishrantwadi, Ward 2A",
+   "title_marathi": "प्र.क्र. २ अ मध्ये विविध कामे करण्यासाठी वर्गीकरण करण्यास मान्यता मिळणेबाबत",
+   "summary": "Two corporators propose moving money from remaining works at the Annabhau Sathe auditorium in Yerawada to facilities at Mukundrao Ambedkar Chowk, Vishrantwadi, where a statue of Dr. Babasaheb Ambedkar is to be installed.",
+   "details": "The money would come from the 2026-27 budget provision for remaining works at the Lokshahir Annabhau Sathe auditorium. It would pay for a newly suggested work: related facilities at the place where the statue of Bharat Ratna Dr. Babasaheb Ambedkar is to be installed. The agenda does not say what the facilities would be. The Standing Committee is asked to forward the transfer for the General Body's approval.",
+   "kind": "transfer",
+   "topic": "Culture & heritage",
+   "wards": [
+    "2A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Yerawada",
+    "Lokshahir Annabhau Sathe Auditorium",
+    "Mukundrao Ambedkar Chowk",
+    "Vishrantwadi"
+   ],
+   "movers": [
+    "Nandini Dhende",
+    "Sheetal Sawant"
+   ],
+   "amount_rupees": 4250000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Remaining works at the Lokshahir Annabhau Sathe auditorium, Yerawada",
+     "ward": "2A",
+     "amount_rupees": 4250000.0,
+     "budget_code": "CE28A160/SJ16-513"
+    },
+    {
+     "direction": "to",
+     "work": "Related facilities at Mukundrao Ambedkar Chowk, Vishrantwadi, where a statue of Bharat Ratna Dr. Babasaheb Ambedkar is to be installed",
+     "ward": "2A",
+     "amount_rupees": 4250000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    },
+    {
+     "label": "Amount to move",
+     "value": "₹42,50,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

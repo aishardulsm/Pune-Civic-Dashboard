@@ -1,0 +1,40 @@
+{
+ "key": "GB_2026-07_Mukhya-Sabha-July-2026-Paryavaran-Khas-Sabha",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-07-29",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 136,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Pune city environment status report for 2025-26",
+   "title_marathi": "पुणे शहरातील सन २०२५-२०२६ च्या पर्यावरण सद्यस्थिती दर्शक अहवाल सादर करणेबाबत",
+   "summary": "The administration is presenting its yearly report on the state of Pune's environment for 2025-26 to the General Body, which will consider it at a special meeting.",
+   "details": "The report is submitted under section 67(A) of the Maharashtra Municipal Corporations Act (Bombay Act 59 of 1949). It is the only item on the agenda of a special meeting on 29 July 2026 at 3 pm. The meeting was called after seven Standing Committee members made a written request on 23 July 2026: Vishal Dhanawade, Rupali Dhadwe, Suhas Tingre, Amol Balwadkar, Vaishali Bankar, Nisha Manavatkar and Ratnamala Satav. The agenda does not print the report's findings; it says the papers can be read at the Municipal Secretary's office.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "2025-2026"
+    }
+   ],
+   "letter_number": "317",
+   "letter_date": "2026-07-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

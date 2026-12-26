@@ -1,0 +1,274 @@
+{
+ "key": "SC_2026-04_30-04-26-agenda",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-04-30",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 111,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Solid waste management report from 15 ward offices, March 2026",
+   "title_marathi": "घनकचरा व्यवस्थापनाविषयी १५ क्षेत्रीय कार्यालयांकडील अहवाल निदर्शनास आणणेबाबत",
+   "summary": "The committee is to be shown a report on solid waste management from the city's 15 ward offices, covering 1 to 28 March 2026.",
+   "details": "The Additional Municipal Commissioner has sent the report so that it can be brought to the committee's notice.",
+   "kind": "report",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 March 2026 to 28 March 2026"
+    },
+    {
+     "label": "Ward offices reporting",
+     "value": "15"
+    }
+   ],
+   "letter_number": "34",
+   "letter_date": "2026-04-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 112,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Weekly fire report, 23 to 29 March 2026",
+   "title_marathi": "दि. २३/०३/२०२६ ते २९/०३/२०२६ आठवड्यात लागलेल्या एकूण ११६ आगींबाबत अहवाल",
+   "summary": "A report for information on the 116 fires that broke out within the city limits in the week of 23 to 29 March 2026.",
+   "details": "The Additional Municipal Commissioner has sent the report to the committee for information only.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "23 March 2026 to 29 March 2026"
+    },
+    {
+     "label": "Number of fires",
+     "value": "116"
+    }
+   ],
+   "letter_number": "29",
+   "letter_date": "2026-04-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 113,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Weekly fire report, 16 to 22 March 2026",
+   "title_marathi": "दि. १६/०३/२०२६ ते २२/०३/२०२६ आठवड्यात लागलेल्या एकूण ८७ आगींबाबत अहवाल",
+   "summary": "A report for information on the 87 fires that broke out within the city limits in the week of 16 to 22 March 2026.",
+   "details": "The Additional Municipal Commissioner has sent the report to the committee for information only.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "16 March 2026 to 22 March 2026"
+    },
+    {
+     "label": "Number of fires",
+     "value": "87"
+    }
+   ],
+   "letter_number": "30",
+   "letter_date": "2026-04-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 114,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Operator for Rajarshi Shahu Maharaj Garden parking lot, Somwar Peth",
+   "title_marathi": "सोमवार पेठ राजश्री शाहू महाराज उद्यान येथील वाहनतळ मक्ता पद्धतीने ३ वर्षांसाठी चालविणेस देणेबाबत",
+   "summary": "The committee is asked to let P.B.P. Group run the parking lot at Rajarshi Shahu Maharaj Garden, Somwar Peth, for three years. Four bids came; the firm offered a yearly fee 90% above the minimum set by the corporation.",
+   "details": "The firm would manage and operate the parking lot on a contract basis for 3 years from the date of the work order. It would pay the corporation a yearly fee. Income tax of 2% would be collected on the contract amount each year under the tender conditions. The committee is asked to accept the bid and to obtain the General Body's approval. On 27 March 2026 the committee had put the item off for one month.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Somwar Peth",
+    "Rajarshi Shahu Maharaj Garden"
+   ],
+   "movers": [],
+   "amount_rupees": 104025.0,
+   "amount_label": "yearly fee offered to PMC",
+   "organisation": "P.B.P. Group, Pune",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period",
+     "value": "3 years from the date of the work order"
+    },
+    {
+     "label": "Bids received",
+     "value": "4"
+    },
+    {
+     "label": "Yearly fee offered",
+     "value": "₹1,04,025"
+    },
+    {
+     "label": "Yearly fee set by PMC",
+     "value": "₹54,750"
+    },
+    {
+     "label": "Offer above PMC's figure",
+     "value": "₹49,275 (90%)"
+    },
+    {
+     "label": "Income tax",
+     "value": "2% of the contract amount each year"
+    }
+   ],
+   "letter_number": "2009",
+   "letter_date": "2026-03-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-03-27",
+   "unsure": null
+  },
+  {
+   "number": 115,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Operator for Aryan parking lot near Mahatma Phule Mandai",
+   "title_marathi": "बुधवार पेठ येथील महात्मा फुले मंडई परिसरातील आर्यन वाहनतळ मक्ता पद्धतीने ३ वर्षांसाठी चालविणेबाबत",
+   "summary": "The committee is asked to let India Enterprises run the Aryan parking lot near Mahatma Phule Mandai, Budhwar Peth, for three years. Five bids came; the firm offered the highest yearly fee, about 46% above the corporation's set amount.",
+   "details": "The firm would manage and operate the parking lot on a contract basis for 3 years from the date of the work order. It would pay the corporation a yearly fee. Income tax of 2% would be collected each year under the tender conditions. The committee is asked to accept the bid, to allow an agreement with the firm and to obtain the General Body's approval. On 23 April 2026 the committee had put the item off to its next meeting.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Budhwar Peth",
+    "Mahatma Phule Mandai",
+    "Aryan parking lot"
+   ],
+   "movers": [],
+   "amount_rupees": 6207783.778,
+   "amount_label": "yearly fee offered to PMC",
+   "organisation": "India Enterprises",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period",
+     "value": "3 years from the date of the work order"
+    },
+    {
+     "label": "Bids received",
+     "value": "5"
+    },
+    {
+     "label": "Yearly fee offered",
+     "value": "₹62,07,783.778"
+    },
+    {
+     "label": "Yearly fee set by PMC",
+     "value": "₹42,43,855"
+    },
+    {
+     "label": "Offer above PMC's figure",
+     "value": "₹19,63,928.778 (46.227%)"
+    },
+    {
+     "label": "Income tax",
+     "value": "2% each year"
+    }
+   ],
+   "letter_number": "18",
+   "letter_date": "2026-04-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-04-23",
+   "unsure": "The firm's name is printed in Marathi as 'इंडिया एन्टरप्रयाझेस'; the English spelling is assumed."
+  },
+  {
+   "number": 116,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Junior college at Sant Tukaram Secondary School, Pashan",
+   "title_marathi": "संत तुकाराम माध्यमिक विद्यालय, पाषाण येथे इयत्ता ११ वी व १२ वी कनिष्ठ महाविद्यालय सुरु करणेबाबत",
+   "summary": "The committee is asked to consider starting a Marathi-medium junior college, with Classes 11 and 12 in science, commerce and arts, at Sant Tukaram Secondary School in Pashan.",
+   "details": "The proposal came in a letter from the Municipal Commissioner. The Education Committee passed its resolution no. 2 on that letter on 10 April 2026. That resolution is now before the Standing Committee for consideration.",
+   "kind": "admin",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Pashan",
+    "Sant Tukaram Secondary School"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Classes",
+     "value": "11 and 12"
+    },
+    {
+     "label": "Medium",
+     "value": "Marathi"
+    },
+    {
+     "label": "Streams",
+     "value": "Science, commerce and arts"
+    },
+    {
+     "label": "Education Committee resolution",
+     "value": "No. 2, 10 April 2026"
+    }
+   ],
+   "letter_number": "2018",
+   "letter_date": "2026-03-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

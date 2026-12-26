@@ -1,0 +1,535 @@
+{
+ "key": "GB_2026-07_Microsoft-Word-Mukhya-Sabha-July-2026-Dakhal-Karun-Ghetalele-Vishay",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-07-20",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 1,
+   "overall_number": 123,
+   "page": 1,
+   "complete": true,
+   "title": "Transfer of hawker certificates and licences to heirs",
+   "title_marathi": "पुणे महानगरपालिकेकडील अधिकृत फेरीवाला नोंदणी प्रमाणपत्र/परवाना वारस व्यक्तीस हस्तांतरण करणेबाबत",
+   "summary": "The General Body is asked to allow a registered street vendor's certificate or licence to pass to the vendor's spouse or dependent children if the vendor dies, is permanently disabled or is ill. A transfer fee of ₹1,000 would be charged.",
+   "details": "The Standing Committee recommends keeping its resolution no. 496 of 16 July 2019 on transfer of licences to heirs, and accepting the points of a revised proposal. General Body resolution no. 374 of 24 March 2005 would be cancelled. The certificate or licence would be transferred in order of priority: first to the vendor's husband or wife, then to children who depend on the vendor. The fee is the one accepted by the Town Hawker Committee at its meeting of 30 March 2015, under the Street Vendors Act 2014. The General Body is asked to give its approval to these points.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 1000.0,
+   "amount_label": "licence transfer fee",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Licence transfer fee",
+     "value": "₹1,000"
+    }
+   ],
+   "letter_number": "226",
+   "letter_date": "2026-06-29",
+   "committee_resolution_number": 368,
+   "committee_resolution_date": "2026-07-02",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 2,
+   "overall_number": 124,
+   "page": 1,
+   "complete": true,
+   "title": "Commissioner's reply on recording PMC's name on its properties",
+   "title_marathi": "मनपाच्या ताब्यातील मिळकतींच्या ७/१२ उतारा अथवा मालमत्ता पत्रकावर पुणे महानगरपालिकेच्या नावाची नोंद करण्याबाबत अभिप्राय",
+   "summary": "The commissioner reports that PMC's name is still missing from the land records of many properties it holds. He suggests a new team of retired revenue officers to follow up the pending cases. The General Body is asked to take note.",
+   "details": "After a meeting on 20 January 2016, retired revenue officers were appointed to enter PMC as owner on 7/12 extracts, city survey records and property cards. The remaining cases are pending with City Survey offices 1 and 2 and the tahsil office, because the team's term ended and Covid-19 began. PMC obtains land through development plan reservations, road widening, town planning schemes, land acquisition and private negotiation. In many past cases possession was taken without a registered transfer deed, so the original owners' names remain on record and PMC has difficulty using the land. Registration of transfer deeds has been compulsory since 2008. The department says it is short of maintenance surveyors and that a new team like the earlier one would be appropriate. Property details on the department's website are also being updated with the information technology department. The Standing Committee has accepted the reply and submits it to the General Body for its perusal.",
+   "kind": "opinion",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Tanvi Divekar",
+    "Sai Thopate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Cases pending for entry of PMC's name",
+     "value": "6,178"
+    },
+    {
+     "label": "Cases cleared",
+     "value": "1,990"
+    },
+    {
+     "label": "Cases still pending",
+     "value": "4,188"
+    },
+    {
+     "label": "Period of earlier team",
+     "value": "1 July 2017 to 31 December 2018"
+    },
+    {
+     "label": "Maintenance surveyor posts sanctioned",
+     "value": "20"
+    },
+    {
+     "label": "Posts vacant",
+     "value": "19"
+    },
+    {
+     "label": "Posts filled",
+     "value": "1"
+    }
+   ],
+   "letter_number": "204",
+   "letter_date": "2026-06-25",
+   "committee_resolution_number": 379,
+   "committee_resolution_date": "2026-07-02",
+   "put_off_on": null,
+   "unsure": "Standing Committee resolution no. 2068 is dated 23 March 2026 in the reference list but 27 March 2026 in the text."
+  },
+  {
+   "number": 3,
+   "overall_number": 125,
+   "page": 3,
+   "complete": true,
+   "title": "Permanent medical aid for current and former corporators and board members",
+   "title_marathi": "आजी व माजी सभासद, शिक्षण मंडळ व PMPML सदस्य यांना अंशदायी वैद्यकीय सहाय्य योजनेचा कायमस्वरूपी लाभ देणे",
+   "summary": "The General Body is asked to give all current and former corporators, Education Board members and PMPML members permanent benefit of PMC's contributory medical aid scheme. Their spouses and dependent disabled children would also be covered.",
+   "details": "The proposal would widen the contributory medical aid scheme run by PMC's health department. It would cover current and former corporators, members of the Education Board and members of the city bus company PMPML. Husbands or wives and dependent children with disabilities would also benefit. The reasons given are the members' contribution to the city's development and public service, rising medical costs and growing health problems. No cost is stated. The Standing Committee recommends that the General Body give its approval.",
+   "kind": "member",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Prashant Tupe",
+    "Dr. Dada Kodre"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-07-02",
+   "committee_resolution_number": 388,
+   "committee_resolution_date": "2026-07-02",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 4,
+   "overall_number": 126,
+   "page": 3,
+   "complete": true,
+   "title": "Dialysis centre at Savitribai Phule Maternity Home, Guruwar Peth",
+   "title_marathi": "कै. सावित्रीबाई फुले प्रसूतिगृह, गुरूवार पेठ येथे ५ बेड्चे डायलेसिस सेंटर करणे",
+   "summary": "The commissioner reports that the health department has no objection to a five-bed dialysis centre at Savitribai Phule Maternity Home in Guruwar Peth, without closing the maternity home. The General Body is asked to take note of this reply.",
+   "details": "The dialysis centre would use space that becomes available in the outpatient department now working on the ground floor. The maternity home would not be closed. The reply follows a letter from two corporators dated 16 March 2026 and Women and Child Welfare Committee resolution no. 17 of 27 March 2026. That committee considered the reply in its resolution no. 66 of 18 June 2026. The reply is submitted to the General Body for its perusal.",
+   "kind": "opinion",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Savitribai Phule Maternity Home",
+    "Guruwar Peth"
+   ],
+   "movers": [
+    "Ajay Khedekar",
+    "Sneha Malvade"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Dialysis beds",
+     "value": "5"
+    }
+   ],
+   "letter_number": "153",
+   "letter_date": "2026-06-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 5,
+   "overall_number": 127,
+   "page": 4,
+   "complete": true,
+   "title": "Marathi-medium junior college at Dr. Nanasaheb Parulekar girls' school, Vishrantwadi",
+   "title_marathi": "डॉ.नानासाहेब परूळेकर विद्यालय (कन्या शाळा) येथे मराठी माध्यम इयत्ता ११ वी व १२ वी महाविद्यालय सुरू करणे",
+   "summary": "The General Body is asked to agree to start Marathi-medium Class 11 and 12 in arts, commerce and science at the Dr. Nanasaheb Parulekar girls' school in Vishrantwadi, Ward 2.",
+   "details": "The proposal would add a junior college with arts, commerce and science streams at the existing PMC girls' school. After the General Body's consent, the proposal would go to the state government for its approval. Once the state agrees, PMC would issue a public notice and run the college jointly with a voluntary organisation. The Deputy Commissioner (Secondary and Technical Education) would be given the power to sign the agreement with that organisation. The Women and Child Welfare Committee has recommended the proposal through resolution no. 76 of 7 July 2026.",
+   "kind": "admin",
+   "topic": "Education",
+   "wards": [
+    "2"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Dr. Nanasaheb Parulekar Vidyalaya (girls' school)",
+    "Vishrantwadi"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Classes",
+     "value": "11 and 12"
+    },
+    {
+     "label": "Streams",
+     "value": "Arts, commerce and science"
+    },
+    {
+     "label": "Medium",
+     "value": "Marathi"
+    }
+   ],
+   "letter_number": "219",
+   "letter_date": "2026-06-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 6,
+   "overall_number": 128,
+   "page": 4,
+   "complete": true,
+   "title": "New operator for Rajiv Gandhi E-Learning junior college, Shivdarshan",
+   "title_marathi": "राजीव गांधी ई-लर्निंग स्कूल व ज्युनिअर सायन्स कॉलेज, शिवदर्शन, पर्वती चालविण्यासाठी संस्थेस देणे",
+   "summary": "The General Body is asked to let Olympiad International Educational Foundation, Mumbai, run the Class 11 and 12 science college at PMC's Rajiv Gandhi E-Learning School in Shivdarshan, Parvati, from 2026-27.",
+   "details": "The college teaches Class 11 and 12 science and belongs to PMC. The foundation, described as the eligible organisation, would run it from the academic year 2026-27. It would be charged the rent fixed by the committee that sets rents and security deposits. All management now with Pace Educational Trust would be transferred to the foundation. The Deputy Commissioner (Secondary and Technical Education) would be given the power to sign the agreement. The Women and Child Welfare Committee has recommended the proposal through resolution no. 80 of 7 July 2026.",
+   "kind": "admin",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Rajiv Gandhi E-Learning School and Junior Science College",
+    "Shivdarshan",
+    "Parvati"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Olympiad International Educational Foundation, Mumbai",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Classes",
+     "value": "11 and 12, science"
+    },
+    {
+     "label": "Starts from",
+     "value": "Academic year 2026-27"
+    },
+    {
+     "label": "Current manager",
+     "value": "Pace Educational Trust"
+    }
+   ],
+   "letter_number": "124",
+   "letter_date": "2026-05-19",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 7,
+   "overall_number": 129,
+   "page": 5,
+   "complete": true,
+   "title": "Commissioner's reply on a modern fire hydrant network for the city",
+   "title_marathi": "पुणे शहरामध्ये आधुनिक Fire Hydrant Network विकसित करणे व विद्यमान व्यवस्था पुनर्जीवित करण्याबाबतचा अभिप्राय",
+   "summary": "The administration's reply on building a modern fire hydrant network across Pune and reviving the existing hydrants is placed before the General Body for its perusal.",
+   "details": "The reply follows a letter from Suhas Tingre and Standing Committee resolution no. 344, both of 25 June 2026. It is given only from the technical viewpoint of fire safety. It says the final decision on the detailed technical plan, water pressure and flow analysis, cost estimate, funding and execution should be taken by the competent authorities in coordination with the departments concerned. It states that an effective network would improve the fire brigade's efficiency, emergency response and ability to control large fires. The Standing Committee has accepted the reply and forwarded it to the General Body for perusal.",
+   "kind": "opinion",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Suhas Tingre"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "265",
+   "letter_date": "2026-07-06",
+   "committee_resolution_number": 446,
+   "committee_resolution_date": "2026-07-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 8,
+   "overall_number": 130,
+   "page": 5,
+   "complete": true,
+   "title": "Flyover or grade separator from Sakhar Sankul to old Pune-Mumbai road",
+   "title_marathi": "साखर संकुल ते जुना पुणे-मुंबई रस्ता येथे उड्डाणपूल/ग्रेड सेपरेटर बांधणे कामासाठी कलम ७२(ब) प्रमाणे दायित्व पत्करणे",
+   "summary": "The General Body is asked to commit PMC to funding a flyover or grade separator from Sakhar Sankul to the old Pune-Mumbai road, with the money provided in stages over 2026-27 and 2027-28.",
+   "details": "The commitment would be made under section 72(b) of the Maharashtra Municipal Corporations Act. The introduction gives the liability as ₹75 crore, while the clause to be agreed gives an exact, lower figure. The item cites a work order issued to Pritam Enterprises on 14 August 2025. It also cites an estimate accepted by the technical scrutiny committee on 20 November 2025 and the Municipal Commissioner's administrative approval of 19 January 2026. The Standing Committee recommends that the General Body agree to the proposal.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Sakhar Sankul",
+    "Old Pune-Mumbai Road"
+   ],
+   "movers": [],
+   "amount_rupees": 735169250.0,
+   "amount_label": "funding commitment",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Liability stated in introduction",
+     "value": "₹75 crore"
+    },
+    {
+     "label": "Liability to be accepted",
+     "value": "₹73,51,69,250"
+    },
+    {
+     "label": "Funding years",
+     "value": "2026-27 and 2027-28"
+    }
+   ],
+   "letter_number": "278",
+   "letter_date": "2026-07-13",
+   "committee_resolution_number": 476,
+   "committee_resolution_date": "2026-07-16",
+   "put_off_on": null,
+   "unsure": "The item prints two amounts, ₹75 crore in the introduction and ₹73,51,69,250 in the clause; the exact figure is used here."
+  },
+  {
+   "number": 9,
+   "overall_number": 131,
+   "page": 6,
+   "complete": true,
+   "title": "Rebuilding Dharmaveer Sambhaji Maharaj School in Navi Peth",
+   "title_marathi": "धर्मवीर संभाजी महाराज शाळा, नवी पेठ येथील जुनी इमारत पाडून नव्याने बांधणे",
+   "summary": "The General Body is asked to provide funds over more than one year to demolish the old Dharmaveer Sambhaji Maharaj School building in Navi Peth and build a new one.",
+   "details": "The funds would be provided under section 72(b) of the Maharashtra Municipal Corporations Act. Part of the money would come from two existing budget heads, CE12A422/J2-113 and CE12A422/SJ2-1428, in 2026-27. The rest would be made available in the next financial year's budget. The Standing Committee recommends that the General Body agree to the proposal.",
+   "kind": "admin",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dharmaveer Sambhaji Maharaj School",
+    "Navi Peth"
+   ],
+   "movers": [],
+   "amount_rupees": 176700000.0,
+   "amount_label": "total funds needed",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Total funds needed",
+     "value": "₹17.67 crore"
+    },
+    {
+     "label": "Funds available in 2026-27",
+     "value": "₹644.225 lakh"
+    },
+    {
+     "label": "Remaining funds, next year's budget",
+     "value": "₹11.165 crore"
+    }
+   ],
+   "letter_number": "301",
+   "letter_date": "2026-07-16",
+   "committee_resolution_number": 492,
+   "committee_resolution_date": "2026-07-16",
+   "put_off_on": null,
+   "unsure": "The two parts printed (₹644.225 lakh and ₹11.165 crore) do not add up exactly to the printed total of ₹17.67 crore."
+  },
+  {
+   "number": 10,
+   "overall_number": 132,
+   "page": 6,
+   "complete": true,
+   "title": "Carbon credit policy to raise revenue for PMC",
+   "title_marathi": "महानगरपालिकेच्या उत्पन्नात वाढ करण्यासाठी कार्बन क्रेडिट धोरण राबविणे व महसूल प्राप्त करणे",
+   "summary": "The General Body is asked to adopt a carbon credit policy, under which PMC would set up a special cell, register projects that cut emissions and earn money by selling the credits.",
+   "details": "PMC would set up a carbon credit cell urgently. It would survey and list eligible projects in all departments. The emission cut from each project would be measured scientifically and official registration begun. Expert organisations or consultants would be appointed if needed. A policy would be set to spend the income on environmental protection, cleanliness, green energy, river revival, gardens and citizen-oriented development works. A detailed report would go to the Standing Committee and the General Body within six months. The Standing Committee recommends that the General Body agree to the proposal.",
+   "kind": "member",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Manjusha Nagpure"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Report due",
+     "value": "Within six months"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-15",
+   "committee_resolution_number": 495,
+   "committee_resolution_date": "2026-07-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 11,
+   "overall_number": 133,
+   "page": 6,
+   "complete": true,
+   "title": "City-wide cleanliness week from 22 July in memory of Ajit Pawar",
+   "title_marathi": "स्वर्गीय अजितदादा पवार यांच्या स्मृतींना अभिवादन करण्यासाठी दि.२२ जुलैपासून स्वच्छता अभियान सप्ताह राबविणे",
+   "summary": "The General Body is asked to agree to a cleanliness week across the whole PMC area from 22 July, in memory of the late Ajit Pawar, covering roads, schools, gardens, drains and public toilets.",
+   "details": "The agenda says the state government has decided to mark Ajit Pawar's birth anniversary on 22 July across Maharashtra. Special cleaning would be done in all ward office areas, covering public roads, footpaths, squares, schools, gardens, public toilets, drains, waste collection centres and other public places. Residents, voluntary groups, educational institutions, traders' associations, housing societies and social organisations would be asked to take part. Awareness activities would cover cleanliness, waste sorting, environmental protection and the care of public places. The Standing Committee recommends that the General Body agree to all the administrative action needed.",
+   "kind": "member",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Amol Balwadkar",
+    "Suhas Tingre"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Starts from",
+     "value": "22 July"
+    },
+    {
+     "label": "Period",
+     "value": "One week"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-16",
+   "committee_resolution_number": 497,
+   "committee_resolution_date": "2026-07-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 12,
+   "overall_number": 134,
+   "page": 7,
+   "complete": true,
+   "title": "Permanent medical aid for current and former corporators and their families",
+   "title_marathi": "सर्व आजी व माजी सभासद, शिक्षण मंडळ व पीएमटी सदस्यांना अंशदायी वैद्यकीय सहाय्य योजनेचा कायमस्वरूपी लाभ देणे",
+   "summary": "The General Body is asked to give all current and former corporators, Education Board members and PMT transport body members permanent benefits under PMC's contributory medical aid scheme. Their spouses and dependent children with disabilities would also be covered.",
+   "details": "The scheme is the contributory medical assistance scheme already run by PMC's Health Department. The proposal would widen it to all current and former corporators, all current and former members of the Education Board, and all current and former members of the Pune city transport committee (PMT). Husbands or wives and dependent children with disabilities would be included, and the benefit would be permanent. The reasons given are these members' contribution to the city's development, rising medical costs and growing health problems. The proposal says it is PMC's duty to provide them and their families with social and health security. No cost estimate is stated. The Standing Committee has recommended the proposal, and the General Body is asked to give its approval.",
+   "kind": "member",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Vishal Dhanawade",
+    "Prashant Jagtap",
+    "Vaishali Bankar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Who would be covered",
+     "value": "Current and former corporators, Education Board members and PMT members"
+    },
+    {
+     "label": "Family members covered",
+     "value": "Husband or wife, and dependent children with disabilities"
+    },
+    {
+     "label": "Duration of benefit",
+     "value": "Permanent"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-16",
+   "committee_resolution_number": 502,
+   "committee_resolution_date": "2026-07-16",
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 13,
+   "overall_number": 135,
+   "page": 7,
+   "complete": true,
+   "title": "Class 5 at the PMC school in Harantale, Lohegaon",
+   "title_marathi": "लोहगाव मधील हरणतळे भागातील पुणे महानगरपालिकेच्या शाळेत इयत्ता ५ वी चे वर्ग सुरू करणे",
+   "summary": "The General Body is asked to start Class 5 at the PMC school in the Harantale area of Lohegaon from the 2026-27 school year. The school now teaches only up to Class 4, and no other government school nearby offers higher classes.",
+   "details": "The proposal says poor and needy students are inconvenienced and may have to leave their primary education incomplete. The school management committee and parents have jointly and unanimously passed a resolution asking for Class 5 at the same school. The classroom needed for the additional class is already available. The proposal cites the students' educational interest and the school's natural growth. PMC's Education Department would make all the necessary arrangements. The Education Committee has recommended the proposal through its Resolution No. 15 of 24 April 2026, and the General Body is asked to give its approval.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Lohegaon",
+    "Harantale"
+   ],
+   "movers": [
+    "Aishwarya Patil",
+    "Komal Navale"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Classes taught now",
+     "value": "Up to Class 4"
+    },
+    {
+     "label": "Class to be added",
+     "value": "Class 5"
+    },
+    {
+     "label": "Starts from",
+     "value": "School year 2026-27"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-24",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The English spelling of the locality Harantale (हरणतळे) is uncertain."
+  }
+ ]
+}

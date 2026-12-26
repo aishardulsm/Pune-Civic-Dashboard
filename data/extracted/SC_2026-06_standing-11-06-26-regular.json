@@ -1,0 +1,659 @@
+{
+ "key": "SC_2026-06_standing-11-06-26-regular",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-06-11",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 228,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "New boundary walls in Hanumannagar and Shaninagar, Ward 38",
+   "title_marathi": "प्रभाग क्र. ३८ हनुमाननगर आणि शनिनगर परिसरात आवश्यकतेनुसार नवीन सुरक्षित सीमाभिंत बांधणे",
+   "summary": "A corporator asks for an immediate inspection of the boundary walls in Hanumannagar and Shaninagar in Ward 38, and for new, safe walls to be built where needed.",
+   "details": "The proposal asks the department concerned to inspect the boundary walls in Hanumannagar and Shaninagar at once. New safe boundary walls would then be built in the area as needed. No cost or length of wall is stated. The Standing Committee is asked to give its approval.",
+   "kind": "member",
+   "topic": "Property & buildings",
+   "wards": [
+    "38"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Hanumannagar",
+    "Shaninagar"
+   ],
+   "movers": [
+    "Sandip Beldare"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 229,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Boundary wall on Anand Darbar–Jain Mandir road, Dattanagar",
+   "title_marathi": "प्रभाग क्र. ३८ दत्तनगर आनंद दरबार पासून जैन मंदिराकडे जाणाऱ्या रस्त्यावर नवीन सुरक्षित सीमाभिंत बांधणे",
+   "summary": "A corporator asks for new, safe boundary walls on the road from Anand Darbar to the Jain temple in Dattanagar, Ward 38, where dangerous bends without a wall make accidents likely.",
+   "details": "The letter says there are dangerous bends at Anand Darbar in Dattanagar and no boundary wall, so accidents are very likely. It asks the department concerned to inspect the spot at once. New safe boundary walls would then be built as needed along the road from Anand Darbar towards the Jain temple. No cost is stated. The Standing Committee is asked to give its approval.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [
+    "38"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Dattanagar",
+    "Anand Darbar",
+    "Jain Mandir"
+   ],
+   "movers": [
+    "Sandip Beldare"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 230,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Pilot of \"Smart Dhakkan\" sensor manhole covers in flood-prone areas",
+   "title_marathi": "पूरप्रवण, गर्दीचे व अपघातप्रवण भागामधील निवडक मॅनहोलवर \"स्मार्ट ढक्कन\" प्रणाली प्रायोगिक तत्त्वावर बसविणे",
+   "summary": "Two corporators propose a trial of \"Smart Dhakkan\" manhole covers, which warn of overflow, theft and toxic gas, on selected manholes in flood-prone, crowded and accident-prone parts of the city.",
+   "details": "The letter says manholes overflow in the monsoon, covers are stolen or left open causing accidents, and toxic gases endanger sanitation workers. The system would include theft prevention, GPS tracking, water level measurement, gas sensors, mobile alerts and a control dashboard. A joint committee of the drainage, information technology and disaster management departments would prepare a report on technical and financial feasibility. The proposal asks that the pilot be completed before the monsoon and a report placed before the Standing Committee. If the pilot succeeds, the system would be extended in stages to all major manholes in the PMC area. No cost is stated.",
+   "kind": "member",
+   "topic": "Drainage & flooding",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Dr. Dada Kodre"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 231,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Solar LED street lights in all newly merged villages",
+   "title_marathi": "नव्याने समाविष्ट झालेल्या सर्व गावांत सौरऊर्जेवर आधारित एलईडी पोल प्रणाली कार्यान्वित करणे",
+   "summary": "Two corporators propose solar-powered LED light poles on roads and in public places in all the villages newly merged into the city, where street lighting is still inadequate in many places.",
+   "details": "The poles would be put up on main and internal roads, in public places and gardens, at bus stops and at other busy spots. The letter says residents of some areas face darkness because the lights depend on the electricity supply. It argues that solar lights would cut electricity bills, maintenance costs and carbon emissions, and would keep working in power cuts thanks to batteries. It also expects fewer accidents, less theft and robbery, better safety for women and senior citizens, and more effective CCTV. No cost or list of villages is given.",
+   "kind": "member",
+   "topic": "Street lighting",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Dr. Dada Kodre"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 232,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Weekly fire report, 18 to 24 May 2026",
+   "title_marathi": "दि. १८/०५/२०२६ ते २४/०५/२०२६ आठवड्यात महानगरपालिकेच्या हद्दीत लागलेल्या एकूण ६७ आगींबाबत अहवाल",
+   "summary": "A report for information on the 67 fires that broke out within the PMC limits in the week from 18 to 24 May 2026.",
+   "details": "The report was sent by the Additional Municipal Commissioner (E) and is placed before the committee for information only.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "18 May 2026 to 24 May 2026"
+    },
+    {
+     "label": "Number of fires",
+     "value": "67"
+    }
+   ],
+   "letter_number": "150",
+   "letter_date": "2026-06-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 233,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Report on contracts in Zone 5, 1 to 15 April 2026",
+   "title_marathi": "उप आयुक्त, परिमंडळ क्र.५ यांच्या अंतर्गत कामांच्या संविदा करार व तदनुषंगिक माहिती निदर्शनास आणणे",
+   "summary": "A report for information on the contracts made for works under the Deputy Commissioner, Zone 5, between 1 and 15 April 2026.",
+   "details": "The contract information is reported under Section 73(D) of the Maharashtra Municipal Corporations Act, 1949, and the list is attached to the Additional Municipal Commissioner (E)'s letter, not printed in the agenda.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 April 2026 to 15 April 2026"
+    }
+   ],
+   "letter_number": "151",
+   "letter_date": "2026-06-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 234,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "PMC half-yearly financial statement, October 2025 to March 2026",
+   "title_marathi": "सन २०२५-२०२६ मधील दुसरी सहामाहीचे अर्धवार्षिक आर्थिक पत्रक अवलोकनार्थ सादर करणे",
+   "summary": "The Municipal Commissioner places before the committee the corporation's financial statement for the second half of 2025-26, from October 2025 to March 2026, for its information.",
+   "details": "The statement is submitted for the committee to look over, and its figures are not printed in the agenda.",
+   "kind": "report",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 October 2025 to 31 March 2026"
+    }
+   ],
+   "letter_number": "154",
+   "letter_date": "2026-06-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 235,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Commissioner's reply on Suhas Tingre's proposal of 16 April",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. ७३, दि. १६/०४/२०२६ वर आलेला मा. महा.आयुक्त यांचा अभिप्राय विचारासाठी",
+   "summary": "The committee is asked to consider the Municipal Commissioner's reply to its earlier resolution on a letter from corporator Suhas Tingre. The agenda does not say what the letter was about.",
+   "details": "The Standing Committee passed Resolution No. 73 on 16 April 2026 on a letter from Suhas Tingre of the same date. The commissioner's reply carries the reference of the road department (पथ). The agenda prints neither the subject of the resolution nor the content of the reply. The committee is asked to consider the reply.",
+   "kind": "opinion",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Suhas Tingre"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Earlier Standing Committee resolution",
+     "value": "No. 73, 16 April 2026"
+    }
+   ],
+   "letter_number": "144",
+   "letter_date": "2026-05-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The subject is not printed; the topic is inferred from the road department reference in the letter number."
+  },
+  {
+   "number": 236,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Outsourced street sweeping in Nagar Road-Vadgaonsheri ward office area",
+   "title_marathi": "नगररोड वडगावशेरी क्षेत्रीय कार्यालय अंतर्गत सार्वजनिक स्वच्छतेसाठी झाडणकाम आउटसोर्सिंग पद्धतीने करून घेणे",
+   "summary": "Proposal to hire Sumit Facilities Limited to sweep public areas under the Nagar Road-Vadgaonsheri ward office. Four bids came, all at the same rate, equal to the estimate, and the firm was picked by drawing lots.",
+   "details": "The sweeping would be done by outsourced workers for public cleanliness in the area of the Nagar Road-Vadgaonsheri ward office. The committee is asked to accept the bid and to have a contract signed with the firm. It is also asked to approve paying any difference in workers' wages when the state government revises minimum wages every six months, under the Contract Labour (Regulation and Abolition) Act, 1970. Approval is sought for the work to run from 1 April 2026, a date before this meeting. The length of the contract is not stated.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Nagar Road",
+    "Vadgaonsheri"
+   ],
+   "movers": [],
+   "amount_rupees": 268023267.0,
+   "amount_label": "contract value",
+   "organisation": "Sumit Facilities Limited",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bids received",
+     "value": "4"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.00% (at par)"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹26,80,23,267"
+    },
+    {
+     "label": "Work starts from",
+     "value": "1 April 2026"
+    }
+   ],
+   "letter_number": "148",
+   "letter_date": "2026-05-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 237,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Remaining work on skating rink in Kondhwa Khurd-Kausar Baug",
+   "title_marathi": "प्रभाग क्र.१९ ड कोंढवा खुर्द-कौसरबाग मधील सर्वे नं.११ मध्ये विकसित होत असलेल्या स्केटिंग रिंग क्रीडांगणामधील उर्वरित कामे करणे",
+   "summary": "Proposal to move ₹20 lakh from road works at Unity Park and Kondhwa Gaothan to finish the skating rink ground being developed in Kondhwa Khurd-Kausar Baug, Ward 19D.",
+   "details": "The skating rink ground is being developed on Survey No. 11 in Kondhwa Khurd-Kausar Baug. The money would pay for the work that remains there. The Standing Committee is asked to recommend the transfer to the General Body for approval. At its meeting of 7 May 2026 the committee put the item off for one month.",
+   "kind": "transfer",
+   "topic": "Parks & sports",
+   "wards": [
+    "19D"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa Khurd",
+    "Kausar Baug",
+    "Unity Park",
+    "Kondhwa Gaothan"
+   ],
+   "movers": [
+    "Adv. Abdul Gafur Pathan"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Road works at Unity Park",
+     "ward": "19D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20A102/SA2-3063"
+    },
+    {
+     "direction": "from",
+     "work": "Road development works at Kondhwa Gaothan",
+     "ward": "19D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20A102/SA2-3066"
+    },
+    {
+     "direction": "to",
+     "work": "Remaining works at the skating rink ground being developed on Survey No. 11, Kondhwa Khurd-Kausar Baug",
+     "ward": "19D",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-05-07",
+   "unsure": null
+  },
+  {
+   "number": 238,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Roads, drainage and Shivaji Maharaj statue in Ward 41B, Undri",
+   "title_marathi": "प्रभाग क्र. ४१ ब मध्ये विविध विकास कामे करणेसाठी वर्गीकरण",
+   "summary": "Two corporators propose splitting ₹4 crore set aside for general development works in Ward 41B among 14 specific works. These include roads, drainage lines, garden beautification and a statue of Chhatrapati Shivaji Maharaj at Undri Chowk.",
+   "details": "The money comes from the 2025-26 budget provision for various development works in Ward 41B. Most of the listed works are roads, including roads in four lanes at Survey No. 36, Wadachiwadi. The Standing Committee is asked to recommend the transfer to the General Body for approval. On 7 May 2026 the committee had decided to consider the item after one month.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "41B"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Wadachiwadi",
+    "Autadewadi Road",
+    "Undri Chowk",
+    "Gopinath Munde Garden",
+    "Bishop's School",
+    "Shriram Society",
+    "Kanifnath Society",
+    "Ganpati Mandir"
+   ],
+   "movers": [
+    "Nivrutti Bandal",
+    "Nilesh Nikam"
+   ],
+   "amount_rupees": 40000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Various development works in Ward 41B (2025-26 budget)",
+     "ward": "41B",
+     "amount_rupees": 40000000.0,
+     "budget_code": "CE22A548/SJ10-3808"
+    },
+    {
+     "direction": "to",
+     "work": "Road from Survey No. 44, 45 to 46",
+     "ward": "41B",
+     "amount_rupees": 3000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road at Survey No. 42",
+     "ward": "41B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage line in Survey No. 42",
+     "ward": "41B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Beautification of the late Gopinath Munde Garden",
+     "ward": "41B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road from the PMC school, Wadachiwadi to Ganpati Mandir",
+     "ward": "41B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Roads in every lane at Survey No. 36, Wadachiwadi (4 lanes in total)",
+     "ward": "41B",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road from Autadewadi Road to Shriram Society",
+     "ward": "41B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road from Autadewadi Road to Kanifnath Society",
+     "ward": "41B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Erecting a statue of Chhatrapati Shivaji Maharaj at Undri Chowk",
+     "ward": "41B",
+     "amount_rupees": 5000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road and drainage behind Bishop's School",
+     "ward": "41B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road between two private houses (from the Autade house to the Gaikwad house)",
+     "ward": "41B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage lines at various places in Ward 41B",
+     "ward": "41B",
+     "amount_rupees": 5000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road repairs at various places in Ward 41B",
+     "ward": "41B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Various roads in Ward 41B",
+     "ward": "41B",
+     "amount_rupees": 10000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹4 crore"
+    },
+    {
+     "label": "Budget year",
+     "value": "2025-26"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-04",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-05-07",
+   "unsure": null
+  },
+  {
+   "number": 239,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Repairs at Mamasaheb Mohol School, Kelewadi, Ward 11A",
+   "title_marathi": "प्र.क्र. ११ अ येथे कै. मामासाहेब मोहोळ शाळेत विविध दुरुस्ती विषयक कामे करणे",
+   "summary": "Two corporators propose moving ₹50 lakh from general development works at the municipal Mamasaheb Mohol primary school in Ward 11A. It would go to repairs in the school premises and to its toilets and classrooms at Kelewadi.",
+   "details": "The money comes from a provision for PMC School No. 94 B, the late Mamasaheb Mohol Primary (Model School). That provision falls under a budget heading for new primary school buildings, classrooms, playgrounds and basic facilities. The Standing Committee is asked to recommend the transfer to the General Body for approval. On 7 May 2026 the committee had decided to consider the item after one month.",
+   "kind": "transfer",
+   "topic": "Education",
+   "wards": [
+    "11A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Mamasaheb Mohol School",
+    "Kelewadi"
+   ],
+   "movers": [
+    "Harshavardhan Mankar",
+    "Manisha Butala"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Various development works at PMC School No. 94 B, late Mamasaheb Mohol Primary (Model School)",
+     "ward": "11A",
+     "amount_rupees": 5000000.0,
+     "budget_code": "CE12A422/SJ2-1446"
+    },
+    {
+     "direction": "to",
+     "work": "Various repair works in the premises of the late Mamasaheb Mohol School",
+     "ward": "11A",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Repairs to toilets and classrooms at the late Mamasaheb Mohol School, Kelewadi",
+     "ward": "11A",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹50,00,000"
+    },
+    {
+     "label": "Budget book reference",
+     "value": "Page 241, entry 17"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-05-07",
+   "unsure": null
+  },
+  {
+   "number": 240,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Facilities at Dr Ambedkar statue site, Vishrantwadi, Ward 2A",
+   "title_marathi": "मुकुंदराव आंबेडकर चौक विश्रांतवाडी येथे डॉ. बाबासाहेब आंबेडकर यांच्या पुतळ्याच्या ठिकाणी तद्नुषंगिक सुविधा करणे",
+   "summary": "Two corporators propose moving ₹42.5 lakh from remaining works at the Annabhau Sathe theatre in Yerawada. It would pay for related facilities at Mukundrao Ambedkar Chowk, Vishrantwadi, where a statue of Dr Babasaheb Ambedkar is to be installed.",
+   "details": "The money comes from the 2026-27 budget provision for remaining works at the Lokshahir Annabhau Sathe theatre. The new work covers facilities associated with the planned statue; the agenda does not list them. The Standing Committee is asked to recommend the transfer to the General Body for approval. On 7 May 2026 the committee had decided to consider the item after one month.",
+   "kind": "transfer",
+   "topic": "Culture & heritage",
+   "wards": [
+    "2A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Lokshahir Annabhau Sathe Natyagruha",
+    "Yerawada",
+    "Mukundrao Ambedkar Chowk",
+    "Vishrantwadi"
+   ],
+   "movers": [
+    "Nandini Dhende",
+    "Sheetal Sawant"
+   ],
+   "amount_rupees": 4250000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Remaining works at Lokshahir Annabhau Sathe theatre, Yerawada",
+     "ward": "2A",
+     "amount_rupees": 4250000.0,
+     "budget_code": "CE28A160/SJ16-513"
+    },
+    {
+     "direction": "to",
+     "work": "Related facilities at Mukundrao Ambedkar Chowk, Vishrantwadi, where the statue of Dr Babasaheb Ambedkar is to be installed",
+     "ward": "2A",
+     "amount_rupees": 4250000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Amount to move",
+     "value": "₹42,50,000"
+    },
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-05-07",
+   "unsure": null
+  }
+ ]
+}

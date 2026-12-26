@@ -1,0 +1,787 @@
+{
+ "key": "SC_2026-06_standing-25-06-26-regular-0",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-06-25",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 318,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Solid waste management report from 15 ward offices, May 2026",
+   "title_marathi": "घनकचरा व्यवस्थापनाविषयी १५ क्षेत्रीय कार्यालयाकडील अहवाल निदर्शनास आणणे बाबत",
+   "summary": "The committee is asked to note a report on how solid waste was managed by Pune's 15 ward offices during May 2026.",
+   "details": "The report was sent by the Additional Municipal Commissioner (E) and is placed before the committee under the review of the work of the deputy commissioners and divisional offices.",
+   "kind": "report",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 May 2026 to 31 May 2026"
+    },
+    {
+     "label": "Ward offices covered",
+     "value": "15"
+    }
+   ],
+   "letter_number": "188",
+   "letter_date": "2026-06-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 319,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Drainage, road and other works in Ward 20D, Bibwewadi",
+   "title_marathi": "प्रभाग क्र. २० ड मध्ये विकास कामे करण्यासाठी वर्गीकरण करणेस मान्यता मिळावी",
+   "summary": "Two corporators propose moving ₹1 crore from ten planned works in Bibwewadi, including school repairs, a cultural hall and a senior citizens' centre. It would go mostly to drainage works, plus building repairs, roads and labour in the same ward.",
+   "details": "The proposal concerns Ward 20D, Shankar Maharaj Math-Bibwewadi. All ten works that would lose money and all nine that would gain it are listed for this ward or its services. The committee is asked to approve the transfer. The Municipal Commissioner would then act on the resolution in the expectation that the General Body will give its approval.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "20D"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Bibwewadi",
+    "Shankar Maharaj Math",
+    "Satara Road",
+    "Mahavir Park",
+    "Gururaj Society",
+    "Bibwewadi Ota",
+    "Sitaram Abaji Bibwe Primary School",
+    "Chintamanrao Deshmukh Primary School",
+    "Datta Mandir, Bibwewadi Gaothan",
+    "Gangadham",
+    "Gagan Vihar",
+    "Gagan Galaxy Society",
+    "Shankar Maharaj Society",
+    "Indiranagar",
+    "276 Ota"
+   ],
+   "movers": [
+    "Gaurav Ghule",
+    "Suhas Tingre"
+   ],
+   "amount_rupees": 10000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Satara Road, Mahavir Park to Gururaj Society, Bibwewadi (type of work not stated)",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20A884/SA10-669"
+    },
+    {
+     "direction": "from",
+     "work": "Marathi-letter sign boards in Bibwewadi Ota",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20B102/512-1784"
+    },
+    {
+     "direction": "from",
+     "work": "Building repairs and new toilets at PMC School No. 1, Sitaram Abaji Bibwe Primary School, Bibwewadi",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE12A422/SJ2-1379"
+    },
+    {
+     "direction": "from",
+     "work": "E-learning school at Chintamanrao Deshmukh Primary School, PMC School No. 61 (Urdu), and school building works in the ward",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE12A422/SJ2-1381"
+    },
+    {
+     "direction": "from",
+     "work": "Cultural hall at Datta Mandir on Bibwewadi Gaothan land",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE22A704/SJ20-1617"
+    },
+    {
+     "direction": "from",
+     "work": "Senior citizens' recreation centre near Gagan Vihar and Gagan Galaxy Society, Gangadham area",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE22A704/SJ20-1618"
+    },
+    {
+     "direction": "from",
+     "work": "Buckets for disposal of wet and dry waste across the ward",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE19A154/SH1-418"
+    },
+    {
+     "direction": "from",
+     "work": "Self-employment funds for women in savings groups to start their own businesses",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "FE14C125/SM1-384"
+    },
+    {
+     "direction": "from",
+     "work": "Large-diameter line for all societies from Gangadham area to Shankar Maharaj Society",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "ZE168102/SD2-5388"
+    },
+    {
+     "direction": "from",
+     "work": "Waste collection vehicles (ghantagadi) for the sanitation staff post (arogya kothi)",
+     "ward": null,
+     "amount_rupees": 1000000.0,
+     "budget_code": "FE17A277/SVL-294 323"
+    },
+    {
+     "direction": "to",
+     "work": "Maintenance and repair of cultural hall, recreation centre and buildings in the Shankar Maharaj Math-Bibwewadi area",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage works at Indiranagar, Bibwewadi area",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Developing drainage and related works at various places in the Shankar Maharaj Math-Bibwewadi area",
+     "ward": "20D",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage and road works in the Bibwewadi Ota area",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage repairs in the 276 Ota area and other places, Bibwewadi",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "New drainage lines and chambers in the Shankar Maharaj Math-Bibwewadi area",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Supplying labourers to the various staff posts (kothi) in the ward",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drain cleaning and silt removal by labourers",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Various development works in the Shankar Maharaj Math and Bibwewadi area",
+     "ward": "20D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The first row does not say what work was planned, and the word read as \"buckets\" in the waste row is printed unclearly."
+  },
+  {
+   "number": 320,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Boundary wall and sewer lines in Kondhwa Khurd Gaothan, Ward 19",
+   "title_marathi": "प्रभाग क्र. १९ कोंढवा खुर्द मध्ये विविध विकास कामे करणे करिता वर्गीकरण करून मिळणेबाबत",
+   "summary": "Two corporators propose moving ₹1.70 crore from the sewerage department's fund for unforeseen works. It would pay for a boundary wall at the funeral rites ghat beside Bhairoba Nala and larger sewer lines in Kondhwa Khurd Gaothan.",
+   "details": "The money would come from the 2026-27 budget provision for sudden works in Zone 4 of the sewerage department. The wall would be of reinforced concrete, at the ghat used for tenth-day funeral rites next to Bhairoba Nala. In Bhairavnath Ali, old or undersized sewers would be replaced with larger-diameter lines of the required capacity. The committee is asked to approve the transfer.",
+   "kind": "transfer",
+   "topic": "Drainage & flooding",
+   "wards": [
+    "19"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa Khurd",
+    "Kondhwa Khurd Gaothan",
+    "Bhairoba Nala",
+    "Bhairavnath Ali"
+   ],
+   "movers": [
+    "Vrushali Kamthe",
+    "Dr. Dada Kodre"
+   ],
+   "amount_rupees": 17000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Unforeseen works in Zone 4 of the sewerage department, Pune city, 2026-27 budget",
+     "ward": null,
+     "amount_rupees": 17000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "R.C.C. boundary wall at the funeral rites (dashakriya) ghat beside Bhairoba Nala, Kondhwa Khurd Gaothan",
+     "ward": "19",
+     "amount_rupees": 10000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Replacing old or undersized sewers with larger-diameter lines at Kondhwa Khurd Gaothan (Bhairavnath Ali)",
+     "ward": "19",
+     "amount_rupees": 7000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 321,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Works for Dr. Babasaheb Ambedkar statue at Vishrantwadi, Ward 2A",
+   "title_marathi": "मुकुंदराव आंबेडकर चौक विश्रांतवाडी येथे डॉ. बाबासाहेब आंबेडकर यांचा पुतळा बसविणार आहे तिथे तद्‍नुषंगिक कामे करणे",
+   "summary": "Two corporators propose moving ₹65 lakh from building a new upper floor at Appasaheb Jadhav School. It would go to works connected with a planned statue of Dr. Babasaheb Ambedkar at Mukundrao Ambedkar Chowk, Vishrantwadi.",
+   "details": "The agenda says a statue of Dr. Babasaheb Ambedkar is to be installed at the chowk, and the money is for related works there. It does not say what those works are. The money would come from two entries in the 2026-27 budget for the same school floor. The committee is asked to approve the transfer. The Municipal Commissioner would then act on the resolution in the expectation that the General Body will give its approval.",
+   "kind": "transfer",
+   "topic": "Culture & heritage",
+   "wards": [
+    "2A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Mukundrao Ambedkar Chowk",
+    "Vishrantwadi",
+    "Appasaheb Jadhav School"
+   ],
+   "movers": [
+    "Nandini Dhende",
+    "Harshal Tingre"
+   ],
+   "amount_rupees": 6500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "New upper floor at Appasaheb Jadhav School",
+     "ward": "2A",
+     "amount_rupees": 1500000.0,
+     "budget_code": "CE12A422/SJ2-1301"
+    },
+    {
+     "direction": "from",
+     "work": "New upper floor at Appasaheb Jadhav School",
+     "ward": "2A",
+     "amount_rupees": 5000000.0,
+     "budget_code": "CE12A422/SJ2-1444"
+    },
+    {
+     "direction": "to",
+     "work": "Works related to the planned statue of Dr. Babasaheb Ambedkar at Mukundrao Ambedkar Chowk, Vishrantwadi",
+     "ward": "2A",
+     "amount_rupees": 6500000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 322,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Land acquisition for 30-metre Wagholi bypass road via BAIF and Bakori roads",
+   "title_marathi": "वाघोली जकात नाका–बायफ रोड–बकोरी रोड–गाडे वस्ती–नगर रोड या ३० मीटर रुंदीच्या रस्त्याच्या भू-संपादन व विकासाबाबत",
+   "summary": "A corporator asks the PMC to acquire the remaining land and build a 30-metre-wide road in Wagholi, running from the octroi post via BAIF Road, Bakori Road and Gade Vasti to Nagar Road, to ease heavy traffic jams.",
+   "details": "The road was sanctioned in the 1997 Regional Plan and runs parallel to Nagar Road. The letter says congestion in Wagholi has caused accidents and deaths, and delays ambulances and fire engines. It says there is no alternative road out of Wagholi, and that a bypass is needed before work starts on the sanctioned double-decker flyover and the Ramwadi-Wagholi metro. Housing projects using FSI have come up on about 60% of the road, while the remaining 40% belongs to farmers and private owners. The letter says the owners are ready to give the land but need proper compensation. It asks for a survey of all the land needed and an immediate start to acquisition, by land acquisition, direct purchase, TDR, FSI or other legal means. It also asks that the proposal be sent to the department concerned with the Municipal Commissioner's approval, and that funds be provided.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Wagholi",
+    "Wagholi Octroi Post",
+    "BAIF Road",
+    "Bakori Road",
+    "Gade Vasti",
+    "Nagar Road",
+    "Ramwadi"
+   ],
+   "movers": [
+    "Ratnamala Satav"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Road width",
+     "value": "30 metres"
+    },
+    {
+     "label": "Plan",
+     "value": "Regional Plan (RP) 1997"
+    },
+    {
+     "label": "Share of road where housing projects have used FSI",
+     "value": "60%"
+    },
+    {
+     "label": "Share of road still with farmers and private owners",
+     "value": "40%"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 323,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Lighting for Prabhu Shriram Garden, Wagholi",
+   "title_marathi": "प्रभाग क्रमांक ४ ब मधील प्रभू श्रीराम उद्यान वाघोली येथे आधुनिक व पुरेशी प्रकाश व्यवस्था उभारण्याबाबत",
+   "summary": "A corporator asks the PMC to install modern, adequate lighting throughout Prabhu Shriram Garden in Wagholi, which is dark in the evenings, so that women, children and senior citizens can use it safely.",
+   "details": "The letter says many residents use the garden in the mornings and evenings for walking, exercise and recreation. It says the lack of lighting causes inconvenience and may create safety problems. The request is for a Mahavitaran electricity meter, LED lights, high-mast lights, electric poles and related electrical equipment where needed. It also asks that funds be provided and action taken urgently.",
+   "kind": "member",
+   "topic": "Parks & sports",
+   "wards": [
+    "4B"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Prabhu Shriram Garden",
+    "Wagholi"
+   ],
+   "movers": [
+    "Ratnamala Satav"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 324,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Paving, compound wall and borewell motor for Vitthalwadi school, Wagholi",
+   "title_marathi": "मनपा प्राथमिक शाळा, विठ्ठलवाडी, वाघोली येथे पेव्हिंग ब्लॉक बसविणे, संरक्षण सीमाभिंत बांधणे व बोअरवेलसाठी मोटार उपलब्ध करून देण्याबाबत",
+   "summary": "A corporator asks for paving blocks, a compound wall and a borewell motor at the municipal primary school in Vitthalwadi, Wagholi, where the yard turns muddy in the monsoon and an open side near a well endangers children.",
+   "details": "The letter says mud and water collect in the school yard during the monsoon. There is a well beside the school and no protective boundary wall, which the letter says could put pupils' lives at risk. The Standing Committee is asked to pass a resolution for good-quality paving blocks, a compound wall of the necessary height, and an electric motor, pump set and related material for the existing borewell. The department concerned would inspect the site, prepare an estimate, obtain administrative approval and start work urgently. The letter asks that funds be provided and the works be completed on priority. A compliance report would be submitted to the Standing Committee after completion.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "PMC Primary School, Vitthalwadi",
+    "Vitthalwadi",
+    "Wagholi"
+   ],
+   "movers": [
+    "Ratnamala Satav"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 325,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Mundhwa flyover money to drainage, signboards and benches in Ward 15A",
+   "title_marathi": "प्रभाग क्र. १५-अ खालील विविध विकास कामे करणेसाठी वर्गीकरण करण्यास मान्यता",
+   "summary": "The committee is asked to move ₹1 crore from the planned flyover at Mahatma Phule Chowk, Mundhwa, to drainage repairs, direction signboards, benches, minor works and other development works in Ward 15A.",
+   "details": "The money would come from the 2026-27 budget provision for the flyover. It would go to five newly suggested works, all in Ward 15A. The agenda does not name specific sites for the new works. The committee is asked to approve the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "15A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Mahatma Phule Chowk",
+    "Mundhwa"
+   ],
+   "movers": [
+    "Nanda Abnave",
+    "Pratibha Chorghe"
+   ],
+   "amount_rupees": 10000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Flyover at Mahatma Phule Chowk, Mundhwa",
+     "ward": "15A",
+     "amount_rupees": 10000000.0,
+     "budget_code": "CE20D170/SL1-248"
+    },
+    {
+     "direction": "to",
+     "work": "Drainage line repairs at various places",
+     "ward": "15A",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Putting up and repairing direction signboards",
+     "ward": "15A",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Various development works",
+     "ward": "15A",
+     "amount_rupees": 1500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Supplying and installing benches for residents",
+     "ward": "15A",
+     "amount_rupees": 1500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Minor works carried out through labourers",
+     "ward": "15A",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    },
+    {
+     "label": "Total to be moved",
+     "value": "₹1 crore"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-17",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 326,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Undri culvert money to drainage lines in Ward 41C villages",
+   "title_marathi": "प्रभाग क्र. ४१ क मधील नवीन समाविष्ट गावांमध्ये विविध ठिकाणी ड्रेनेज लाईन विकसित करणेसाठी वर्गीकरण",
+   "summary": "The committee is asked to move ₹30 lakh from a culvert at Mahalaxmi Vihar, Undri, to developing drainage lines at various places in the newly merged villages of Ward 41C.",
+   "details": "The new work is printed as two separate rows with the same description but different amounts. The agenda does not name the villages or the exact sites. The committee is asked to make the transfer.",
+   "kind": "transfer",
+   "topic": "Drainage & flooding",
+   "wards": [
+    "41C"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Mahalaxmi Vihar",
+    "Undri"
+   ],
+   "movers": [
+    "Shweta Ghule"
+   ],
+   "amount_rupees": 3000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Culvert at Mahalaxmi Vihar, Undri",
+     "ward": "41C",
+     "amount_rupees": 3000000.0,
+     "budget_code": "CE20A102/SA2-3172"
+    },
+    {
+     "direction": "to",
+     "work": "Developing drainage lines at various places in the newly merged villages",
+     "ward": "41C",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Developing drainage lines at various places in the newly merged villages",
+     "ward": "41C",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Total to be moved",
+     "value": "₹30,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 327,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Weekly fire report for 1 to 7 June 2026",
+   "title_marathi": "दिनांक ०१/०६/२०२६ ते ०७/०६/२०२६ अखेर आठवड्यात पुणे महानगरपालिकेच्या हद्दीत लागलेल्या एकूण ३८ आगींबाबत अहवाल",
+   "summary": "A report for information on the 38 fires that broke out within PMC limits in the week from 1 to 7 June 2026.",
+   "details": "The report was sent by the Additional Municipal Commissioner (E) and is placed before the committee for information only.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Number of fires",
+     "value": "38"
+    },
+    {
+     "label": "Period covered",
+     "value": "1 June 2026 to 7 June 2026"
+    }
+   ],
+   "letter_number": "176",
+   "letter_date": "2026-06-11",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 328,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Report on contracts under Zone 2 for April 2026",
+   "title_marathi": "उप आयुक्त, परिमंडळ क्र. २ यांच्या अंतर्गत कामांच्या संविदा करार व तदनुषंगिक माहिती निदर्शनास आणणेबाबत",
+   "summary": "A report for information on the contracts made for works under the Deputy Commissioner of Zone 2 between 1 and 30 April 2026.",
+   "details": "The information is presented under Section 73(D) of the Maharashtra Municipal Corporation Act, with the contract details attached to the Additional Municipal Commissioner's letter and not printed in the agenda.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 April 2026 to 30 April 2026"
+    }
+   ],
+   "letter_number": "179",
+   "letter_date": "2026-06-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 329,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Archery ground on reserved playground land in Karve Nagar, Ward 31",
+   "title_marathi": "प्रभाग क्र.३१ मधील स.नं. ९ कर्वे नगर मधील प्ले ग्राउंड आरक्षित जागेवर अर्चरीचे मैदान विकसित करणे",
+   "summary": "The committee is asked to back a commitment of up to ₹492.50 lakh in the 2027-28 budget to develop an archery ground on land reserved for a playground in Karve Nagar.",
+   "details": "The archery ground would be developed on land at Survey No. 9, Karve Nagar, which is reserved as a playground. The 2027-28 money would cover civil and electrical works and would be in addition to the current year's funds. Because the spending runs into a later year, approval to accept the liability is sought under Section 72(b) of the Maharashtra Municipal Corporations Act, 1949. The approval of the General Body is sought through the Standing Committee. On 16 June 2026 the item was put off to the next meeting.",
+   "kind": "admin",
+   "topic": "Parks & sports",
+   "wards": [
+    "31"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Karve Nagar"
+   ],
+   "movers": [],
+   "amount_rupees": 49250000.0,
+   "amount_label": "commitment for 2027-28",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Funds in current year",
+     "value": "₹82.50 lakh"
+    },
+    {
+     "label": "Funds sought for 2027-28",
+     "value": "Up to ₹492.50 lakh"
+    },
+    {
+     "label": "Survey number",
+     "value": "9"
+    }
+   ],
+   "letter_number": "105",
+   "letter_date": "2026-05-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-06-16",
+   "unsure": null
+  },
+  {
+   "number": 330,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Revised contract after waste plant operator Bhumi Green Energy changes name",
+   "title_marathi": "मे. भूमी ग्रीन एनर्जी एनव्हारोकेअर एलएलपी या नावाने सुधारित करारनामा करणे व देयके अदा करणे",
+   "summary": "A firm running a waste processing project for the city has become a limited liability partnership with a new name. The committee is asked to allow a revised contract and payment of its bills in that name.",
+   "details": "The operator, Bhumi Green Energy, works for the Solid Waste Management Department. It has changed from a partnership firm to a limited liability partnership (LLP). Its new name is Bhumi Green Energy Envirocare LLP. The committee is asked to approve signing a revised agreement in the new name. It is also asked to approve paying bills for work done by the contractor in the new name. The item refers to points listed below it, but none are printed in the agenda. On 16 June 2026 the item was put off to the next meeting.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Bhumi Green Energy Envirocare LLP",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Previous name",
+     "value": "Bhumi Green Energy"
+    },
+    {
+     "label": "New name",
+     "value": "Bhumi Green Energy Envirocare LLP"
+    }
+   ],
+   "letter_number": "118",
+   "letter_date": "2026-05-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-06-16",
+   "unsure": "The firm's name is printed only in Marathi, so its English spelling is a transliteration."
+  },
+  {
+   "number": 331,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Extension for contract staff in the Health Department",
+   "title_marathi": "आरोग्य खात्याकडे करार पद्धतीने एकवट वेतनावर विविध संवर्गातील पदांच्या सेवकांना मुदतवाढ मिळणे बाबत",
+   "summary": "The committee is asked to extend the terms of Health Department staff who work on contract at a fixed consolidated pay in various categories of posts.",
+   "details": "The staff are employed on contract at a consolidated salary in posts of various cadres. The agenda does not state the number of staff, the length of the extension or the cost. On 16 June 2026 the item was put off to the next meeting.",
+   "kind": "admin",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "175",
+   "letter_date": "2026-06-11",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-06-16",
+   "unsure": null
+  }
+ ]
+}

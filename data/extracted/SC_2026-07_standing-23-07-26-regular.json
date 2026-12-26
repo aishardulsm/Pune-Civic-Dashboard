@@ -1,0 +1,1003 @@
+{
+ "key": "SC_2026-07_standing-23-07-26-regular",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-07-23",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 506,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "CCTV and cabling money to saplings, benches, toilets in Ward 11B",
+   "title_marathi": "प्रभाग क्र. ११ ब मधील र.रु. ८०.०० लक्षांचे कामाचे वर्गीकरण करणे",
+   "summary": "Two corporators propose moving ₹80 lakh in Ward 11B from CCTV cameras and underground power cables around Jaybhavaninagar, Sutardara and Kishkindhanagar. It would go to tree saplings, public benches, public toilet repairs and concreting.",
+   "details": "The committee is asked to move the money within the 2026-27 budget. All eight works that would lose money are in Ward 11B: five are CCTV installations and three would replace dangerous overhead power lines and poles with underground cables. Four newly suggested works would receive the money. The saplings would be supplied for tree planting at various places in Ward 11B and also within the wider PMC limits. The benches, toilet repairs and concreting are for various places in the ward, including the localities named.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "11B"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Jaybhavaninagar",
+    "Model Colony, Jaybhavaninagar",
+    "Sutardara",
+    "Kishkindhanagar",
+    "Hanumannagar",
+    "Dattanagar",
+    "Kelewadi",
+    "Rambaug Colony",
+    "Shivteerthnagar",
+    "Rautwadi"
+   ],
+   "movers": [
+    "Dipali Dokh",
+    "Chandusheth Kadam"
+   ],
+   "amount_rupees": 8000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "CCTV cameras at Shrikrishna Mitra Mandal, Jaybhavaninagar",
+     "ward": "11B",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20C352/SB5-3067"
+    },
+    {
+     "direction": "from",
+     "work": "CCTV cameras at Model Colony, Jaybhavaninagar",
+     "ward": "11B",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20C352/SB5-3068"
+    },
+    {
+     "direction": "from",
+     "work": "CCTV cameras at Shivraj Friends Circle, Sutardara",
+     "ward": "11B",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20C352/SB5-3071"
+    },
+    {
+     "direction": "from",
+     "work": "CCTV cameras at Dosti Group, Kishkindhanagar",
+     "ward": "11B",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20C352/SB5-3072"
+    },
+    {
+     "direction": "from",
+     "work": "CCTV cameras at Ekta Mitra Mandal, Hanumannagar",
+     "ward": "11B",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20C352/SB5-3069"
+    },
+    {
+     "direction": "from",
+     "work": "Replacing dangerous power lines and poles with underground cables at Sutardara, Dattanagar and nearby areas",
+     "ward": "11B",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20C550/SB7-286"
+    },
+    {
+     "direction": "from",
+     "work": "Replacing dangerous power lines and poles with underground cables at Kelewadi, Vishwashanti Mitra Mandal and nearby areas",
+     "ward": "11B",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20C550/SB7-287"
+    },
+    {
+     "direction": "from",
+     "work": "Replacing dangerous power lines and poles with underground cables at Dosti Group, Kishkindhanagar and nearby areas",
+     "ward": "11B",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20C550/SB7-285"
+    },
+    {
+     "direction": "to",
+     "work": "Supplying saplings for tree planting and related works at various places in the ward and within PMC limits",
+     "ward": "11B",
+     "amount_rupees": 5000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Supplying public benches at various places, including Jaybhavaninagar, Rambaug Colony and Shivteerthnagar",
+     "ward": "11B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Public toilet repairs at various places, including Jaybhavaninagar, Sutardara and Kishkindhanagar",
+     "ward": "11B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Concreting at various places, including Jaybhavaninagar, Hanumannagar, Rautwadi and Kelewadi",
+     "ward": "11B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Total to be moved",
+     "value": "₹80,00,000"
+    },
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 507,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Funds for playground, amenity spaces and staffing in Ward 10D, Bavdhan",
+   "title_marathi": "प्रभाग क्र. १० ड मध्ये विविध विकास कामे करणेकरिता र.रु. १.२५ कोटी वर्गीकरण",
+   "summary": "A corporator proposes moving ₹1.25 crore within Ward 10D, Bavdhan-Bhusari Colony. Money for street lighting, a dialysis and MRI facility, an urban forest park and other works would go to a senior citizens' centre, playground, amenity spaces, signs and staffing.",
+   "details": "The committee is asked to make the transfer in anticipation of the General Body's approval. All the works are in Ward 10D and the money comes from the 2026-27 budget. Nine budgeted works would lose money and ten newly suggested works would receive it. The recreation centre to be completed is at Vasalyapuram, Survey No. 52/34+39+42. The ground to be developed as a playground is at Survey No. 35. Some of the amenity spaces are in Bavdhan Budruk, which the agenda describes as newly included in PMC.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "10D"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Bavdhan",
+    "Bhusari Colony",
+    "Eklavya College Chowk",
+    "Dodke Heights",
+    "Old Vitthal Mandir",
+    "Aditya Shagun",
+    "Bavdhan Khurd",
+    "Bavdhan Budruk",
+    "Chandani Chowk",
+    "Bhugaon main road",
+    "Rajmata Jijau Sankul",
+    "H.B.P. Tukaram Genuji Health Centre",
+    "Vasalyapuram"
+   ],
+   "movers": [
+    "Dilip Vede Patil"
+   ],
+   "amount_rupees": 12500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Various works and related works at Eklavya College Chowk, Bavdhan-Bhusari Colony",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20B102/ST2-1682"
+    },
+    {
+     "direction": "from",
+     "work": "Various works and related works at Dodke Heights, Bavdhan-Bhusari Colony",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20B102/ST2-1685"
+    },
+    {
+     "direction": "from",
+     "work": "Lighting from the old Vitthal Mandir to Aditya Shagun, Bavdhan-Bhusari Colony",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20B102/ST2-1683"
+    },
+    {
+     "direction": "from",
+     "work": "Lighting in the Bavdhan Khurd and Bavdhan Budruk area",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20B102/SB2-2684"
+    },
+    {
+     "direction": "from",
+     "work": "Street lights on the main road from Chandani Chowk to Bhugaon",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20B102/SB2-2687"
+    },
+    {
+     "direction": "from",
+     "work": "Placemaking works at Survey No. 17, Bavdhan",
+     "ward": "10D",
+     "amount_rupees": 2000000.0,
+     "budget_code": "CE22A548/SJ10-3217"
+    },
+    {
+     "direction": "from",
+     "work": "Remaining works at Rajmata Jijau Sankul, Bavdhan-Bhusari Colony",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE27A241/SJ24-1148"
+    },
+    {
+     "direction": "from",
+     "work": "Starting dialysis and MRI at H.B.P. Tukaram Genuji Health Centre",
+     "ward": "10D",
+     "amount_rupees": 2500000.0,
+     "budget_code": "CE17A242/SJ6-699"
+    },
+    {
+     "direction": "from",
+     "work": "Remaining work on the urban forest park at Survey No. 3, Bavdhan Khurd",
+     "ward": "10D",
+     "amount_rupees": 2000000.0,
+     "budget_code": "CE26A336/SU1-1698"
+    },
+    {
+     "direction": "to",
+     "work": "Completing the recreation centre (Virangula Kendra) at Vasalyapuram, Survey No. 52/34+39+42",
+     "ward": "10D",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Developing amenity spaces at various places in the ward",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Developing the ground at Survey No. 35 as a playground",
+     "ward": "10D",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Various development works at Chandani Chowk",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Development works at various places in the ward",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Installing name and direction boards at various places in the ward",
+     "ward": "10D",
+     "amount_rupees": 500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Horticulture and civil works along the highway passing through the ward",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Developing various amenity spaces in Bavdhan Budruk, newly included in PMC",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Supplying staff for various government buildings in the ward",
+     "ward": "10D",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Supplying labourers for various ward depots (kothis)",
+     "ward": "10D",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Total to be moved",
+     "value": "₹1,25,00,000"
+    },
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-07-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The place name printed as \"Vasalyapuram\" may be a misprint, and \"Virangula Kendra\" is read as a senior citizens' recreation centre."
+  },
+  {
+   "number": 508,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Weekly report on fires in Pune, 29 June–5 July 2026",
+   "title_marathi": "दिनांक २९/०६/२०२६ ते ०५/०७/२०२६ या आठवड्यात पुणे महानगरपालिकेच्या हद्दीत लागलेल्या २९ आगींबाबत अहवाल माहितीसाठी",
+   "summary": "A report for information on the 29 fires that broke out within Pune city limits in the week from 29 June to 5 July 2026.",
+   "details": "The Additional Municipal Commissioner (E) has sent the fire brigade's weekly report to the committee for information.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Number of fires",
+     "value": "29"
+    },
+    {
+     "label": "Period covered",
+     "value": "29 June 2026 to 5 July 2026"
+    }
+   ],
+   "letter_number": "287",
+   "letter_date": "2026-07-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 509,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Report on contracts made in Zone 1, June 2026",
+   "title_marathi": "उप आयुक्त, परिमंडळ क्र. १ यांच्या अंतर्गत कामांच्या जून २०२६ मधील संविदा करारांची माहिती निदर्शनास आणणेबाबत",
+   "summary": "A report for information on the contracts made for works under the Deputy Commissioner of Zone 1 between 1 and 30 June 2026.",
+   "details": "The Additional Municipal Commissioner (J) places the contracts and related information before the committee under section 73(D) of the Maharashtra Municipal Corporation Act. The list of contracts is attached to the letter and is not printed in the agenda.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 June 2026 to 30 June 2026"
+    }
+   ],
+   "letter_number": "303",
+   "letter_date": "2026-07-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 510,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Chief Auditor's report for the week ending 4 April 2026",
+   "title_marathi": "दिनांक ०४/०४/२०२६ अखेर संपणाऱ्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता माहितीसाठी",
+   "summary": "The Chief Auditor's report for the week ending 4 April 2026, for information. It lists ₹6,80,549 found to be recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(a) of the Maharashtra Municipal Corporation Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 680549.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 4 April 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹6,80,549"
+    }
+   ],
+   "letter_number": "1196",
+   "letter_date": "2026-07-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 511,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Chief Auditor's report for the week ending 11 April 2026",
+   "title_marathi": "दिनांक ११/०४/२०२६ अखेर संपणाऱ्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता माहितीसाठी",
+   "summary": "The Chief Auditor's report for the week ending 11 April 2026, for information. It lists ₹23,97,969 found to be recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(a) of the Maharashtra Municipal Corporation Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 2397969.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 11 April 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹23,97,969"
+    }
+   ],
+   "letter_number": "1197",
+   "letter_date": "2026-07-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 512,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Chief Auditor's report for the week ending 25 April 2026",
+   "title_marathi": "दिनांक २५/०४/२०२६ अखेर संपणाऱ्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता माहितीसाठी",
+   "summary": "The Chief Auditor's report for the week ending 25 April 2026, for information. It lists ₹15,39,968 found to be recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(a) of the Maharashtra Municipal Corporation Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 1539968.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 25 April 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹15,39,968"
+    }
+   ],
+   "letter_number": "1198",
+   "letter_date": "2026-07-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 513,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Chief Auditor's report for the week ending 18 April 2026",
+   "title_marathi": "दिनांक १८/०४/२०२६ अखेर संपणाऱ्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता माहितीसाठी",
+   "summary": "The Chief Auditor's report for the week ending 18 April 2026, for information. It lists ₹7,68,119 found to be recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(a) of the Maharashtra Municipal Corporation Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 768119.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 18 April 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹7,68,119"
+    }
+   ],
+   "letter_number": "1199",
+   "letter_date": "2026-07-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 514,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Chief Auditor's report for the week ending 30 May 2026",
+   "title_marathi": "दिनांक ३०/०५/२०२६ अखेर संपणाऱ्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता माहितीसाठी",
+   "summary": "The Chief Auditor's report for the week ending 30 May 2026, for information. It lists ₹5,85,666 found to be recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(a) of the Maharashtra Municipal Corporation Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 585666.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 30 May 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹5,85,666"
+    }
+   ],
+   "letter_number": "1200",
+   "letter_date": "2026-07-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 515,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Chief Auditor's report for the week ending 23 May 2026",
+   "title_marathi": "दिनांक २३/०५/२०२६ अखेर संपणाऱ्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता माहितीसाठी",
+   "summary": "The Chief Auditor's report for the week ending 23 May 2026, for information. It lists ₹13,72,180 found to be recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(a) of the Maharashtra Municipal Corporation Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 1372180.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 23 May 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹13,72,180"
+    }
+   ],
+   "letter_number": "1201",
+   "letter_date": "2026-07-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 516,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Chief Auditor's report for the week ending 16 May 2026",
+   "title_marathi": "दिनांक १६/०५/२०२६ अखेर संपणाऱ्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता माहितीसाठी",
+   "summary": "The Chief Auditor's report for the week ending 16 May 2026, for information. It lists ₹22,85,738 found to be recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(a) of the Maharashtra Municipal Corporation Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 2285738.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 16 May 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹22,85,738"
+    }
+   ],
+   "letter_number": "1202",
+   "letter_date": "2026-07-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 517,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Chief Auditor's report for the week ending 9 May 2026",
+   "title_marathi": "दिनांक ०९/०५/२०२६ अखेर संपणाऱ्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता माहितीसाठी",
+   "summary": "The Chief Auditor's report for the week ending 9 May 2026, for information. It lists ₹6,51,019 found to be recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(a) of the Maharashtra Municipal Corporation Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 651019.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 9 May 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹6,51,019"
+    }
+   ],
+   "letter_number": "1203",
+   "letter_date": "2026-07-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 518,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Chief Auditor's report for the week ending 2 May 2026",
+   "title_marathi": "दिनांक ०२/०५/२०२६ अखेर संपणाऱ्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता माहितीसाठी",
+   "summary": "The Chief Auditor's report for the week ending 2 May 2026, for information. It lists ₹20,68,997 found to be recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(a) of the Maharashtra Municipal Corporation Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 2068997.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 2 May 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹20,68,997"
+    }
+   ],
+   "letter_number": "1204",
+   "letter_date": "2026-07-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 519,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Removing the mechanical parking structure at Sambhaji Garden, Shivajinagar",
+   "title_marathi": "जंगली महाराज रस्ता, शिवाजीनगर येथील छ. संभाजी उद्यान येथील मेकॅनिकल पार्किंगचे स्ट्रक्चर काढणे",
+   "summary": "The committee is asked to accept the lowest of seven bids for removing the mechanical parking structure at Chhatrapati Sambhaji Garden on Jangli Maharaj Road. The rate is ₹29,000 per metric tonne, including GST.",
+   "details": "The tender was called by the B-2 method. The lowest bidder was Sparktech Engineering. The firm would be paid in proportion to the work done, at its quoted rate per metric tonne. The agenda does not state the total weight or total cost. The committee is asked to allow the work and an agreement with the firm.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Chhatrapati Sambhaji Garden",
+    "Jangli Maharaj Road",
+    "Shivajinagar"
+   ],
+   "movers": [],
+   "amount_rupees": 29000.0,
+   "amount_label": "rate per metric tonne",
+   "organisation": "Sparktech Engineering",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bids received",
+     "value": "7"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹29,000 per metric tonne"
+    },
+    {
+     "label": "GST",
+     "value": "Included in the rate"
+    }
+   ],
+   "letter_number": "302",
+   "letter_date": "2026-07-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firm's name is printed only in Marathi, so its English spelling is a transliteration."
+  },
+  {
+   "number": 520,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Transport and disposal of dry waste at cement factories",
+   "title_marathi": "दररोज किमान ३०० मे.टन सुका कचरा सिमेंट कंपनीपर्यंत वाहतूक व प्रक्रिया करणे, ६ + ३ महिने कालावधीकरिता",
+   "summary": "The committee is asked to give the only bidder a contract to collect at least 300 tonnes of dry waste a day and take it to cement factories for processing and disposal, for 6 + 3 months.",
+   "details": "The waste would be collected from the corporation's ramps, transfer stations or any other suitable location. It would be scientifically processed and disposed of at cement industries. Only one tender was received, from Bhumi Green Energy Envirocare LLP. The agenda calls the work essential and asks that it be done from 1 July 2026, a date before the commissioner's office letter. The committee is asked to allow the work up to the stated amount and an agreement with the firm. The item was held over to the next meeting on 16 July 2026.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 68364000.0,
+   "amount_label": "contract value, excluding GST",
+   "organisation": "Bhumi Green Energy Envirocare LLP",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Minimum quantity per day",
+     "value": "300 metric tonnes"
+    },
+    {
+     "label": "Bids received",
+     "value": "1"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹844 per metric tonne"
+    },
+    {
+     "label": "Period",
+     "value": "6 + 3 months"
+    },
+    {
+     "label": "Total quantity",
+     "value": "81,000 metric tonnes"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹6,83,64,000"
+    },
+    {
+     "label": "GST",
+     "value": "Not included"
+    },
+    {
+     "label": "Work starts from",
+     "value": "1 July 2026"
+    }
+   ],
+   "letter_number": "275",
+   "letter_date": "2026-07-08",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-07-16",
+   "unsure": "The firm's name is printed only in Marathi, so its English spelling is a transliteration."
+  },
+  {
+   "number": 521,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "30-metre DP road between Lokmat Press and Savitri Garden, Dhayari",
+   "title_marathi": "धायरी, लोकमत प्रेस व सावित्री गार्डन दरम्यानचा ३० मी. डी.पी. रस्ता विकसित करणे",
+   "summary": "The committee is asked to give Radhalaxmi Construction the work of developing the 30-metre development plan road between Lokmat Press and Savitri Garden in Dhayari. Eight bids came in; this was the lowest, 36.08% below the estimate.",
+   "details": "The work is to develop the 30-metre road shown in the development plan between Lokmat Press and Savitri Garden in Dhayari. The firm's tender is put forward because it was the lowest received. GST, royalty charges and material testing charges would be paid on top of the bid, each up to a stated limit. The committee is asked to approve the spending, sign an agreement with the firm and have the work done. The proposal comes from the Additional Municipal Commissioner. On 16 July 2026 the item was put off to the next meeting.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhayari",
+    "Lokmat Press",
+    "Savitri Garden"
+   ],
+   "movers": [],
+   "amount_rupees": 6502487.52,
+   "amount_label": "contract value",
+   "organisation": "RADHALAXMI CONSTRUCTION",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Road width",
+     "value": "30 metres"
+    },
+    {
+     "label": "Bids received",
+     "value": "8"
+    },
+    {
+     "label": "Estimate",
+     "value": "₹82,05,151"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "36.08% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹52,44,732.52"
+    },
+    {
+     "label": "GST",
+     "value": "up to ₹9,44,052"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "up to ₹2,73,603"
+    },
+    {
+     "label": "Material testing",
+     "value": "up to ₹40,100"
+    },
+    {
+     "label": "Total payable",
+     "value": "up to ₹65,02,487.52"
+    }
+   ],
+   "letter_number": "256",
+   "letter_date": "2026-07-02",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-07-16",
+   "unsure": null
+  },
+  {
+   "number": 522,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Renting out building at Sant Gajanan Maharaj Garden, Gokhalenagar",
+   "title_marathi": "संत गजानन महाराज उद्यान गोखलेनगर येथील इमारत अशासकीय/सामाजिक/स्वयंसेवी संस्थांना भाडेतत्त्वावर उपलब्ध करून देणे",
+   "summary": "The committee is asked to recommend that the General Body allow a building at Sant Gajanan Maharaj Garden in Gokhalenagar to be rented to non-governmental, social or voluntary organisations.",
+   "details": "The building stands at Survey No. 207/9 in Gokhalenagar. It would be made available on rent to non-governmental, social or voluntary organisations. The agenda does not name an organisation or state the rent or period. The committee is asked to recommend the proposal to the General Body for its approval. The proposal comes from the Municipal Commissioner. On 16 July 2026 the item was put off to the next meeting.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Sant Gajanan Maharaj Garden",
+    "Gokhalenagar"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Survey number",
+     "value": "207/9"
+    }
+   ],
+   "letter_number": "227",
+   "letter_date": "2026-06-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-07-16",
+   "unsure": null
+  },
+  {
+   "number": 523,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Acquiring private properties near Palkhi Vithoba Temple, Bhavani Peth",
+   "title_marathi": "पालखी सोहळ्याच्या विठोबा मंदिर परिसरातील भवानी पेठ सि.स.नं. १२२६ व १२२७ येथील खासगी मिळकती तडजोडीने ताब्यात घेणे",
+   "summary": "The corporation wants to take over private properties near the Vithoba temple linked to the Palkhi procession in Bhavani Peth, by agreement with the owners, and pay them compensation under the rules. The approval of the General Body is sought through the committee.",
+   "details": "The properties are at City Survey Nos. 1226 and 1227, Bhavani Peth, in the area of the Vithoba temple of the Palkhi procession. They would be acquired by agreement under Section 77 of the Maharashtra Municipal Corporations Act. The property holders would be paid the compensation allowed by the rules; the agenda does not state an amount. Approval is also sought for the related steps needed. The proposal comes from the Municipal Commissioner and needs the General Body's approval through the Standing Committee. On 16 July 2026 the item was put off to the next meeting.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Bhavani Peth",
+    "Vithoba Temple"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "City survey numbers",
+     "value": "1226 and 1227"
+    },
+    {
+     "label": "Legal section",
+     "value": "Section 77, Maharashtra Municipal Corporations Act"
+    }
+   ],
+   "letter_number": "274",
+   "letter_date": "2026-07-08",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-07-16",
+   "unsure": null
+  },
+  {
+   "number": 524,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "New panels of architects, interior, conservation and structural designers for PMC",
+   "title_marathi": "पुणे महानगरपालिकेचे नवीन आर्किटेक्टस्, इंटेरिअर डिझायनर्स, कॉन्झर्व्हेशन आर्किटेक्टस् व स्ट्रक्चरल डिझायनर्सचे पॅनेल तयार करणे",
+   "summary": "The committee is asked to consider a proposal to set up new panels of architects, interior designers, conservation architects and structural designers for the Pune Municipal Corporation.",
+   "details": "Four panels would be formed: architects, interior designers, conservation architects and structural designers. The agenda does not name any firms or state fees, selection terms or a period. The proposal comes from the Municipal Commissioner and is listed under miscellaneous items.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Panels proposed",
+     "value": "Architects, interior designers, conservation architects, structural designers"
+    }
+   ],
+   "letter_number": "284",
+   "letter_date": "2026-07-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

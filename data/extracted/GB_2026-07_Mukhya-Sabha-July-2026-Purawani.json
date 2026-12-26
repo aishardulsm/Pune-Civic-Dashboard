@@ -1,0 +1,529 @@
+{
+ "key": "GB_2026-07_Mukhya-Sabha-July-2026-Purawani",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-07-20",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 109,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Opening ceremony for water tank at Gajanan Maharaj Mandir, Hadapsar",
+   "title_marathi": "प्रभाग क्र.१६ काळे बोराटे नगर ग्लायडिंग सेंटर झोनमधील गजानन महाराज मंदिर येथील पाण्याच्या टाकीचे उद्घाटन",
+   "summary": "Two corporators propose a formal opening for the completed water tank at Gajanan Maharaj Mandir in the Kale Borate Nagar Gliding Centre zone, Hadapsar. State minister Chandrakant Patil would open it.",
+   "details": "The tank was built under PMC's equal water supply project, and the proposal says it is complete. It asks that Chandrakant Patil, Minister for Higher and Technical Education, perform the opening. MLC Yogesh Tilekar, Hadapsar MLA Chetan Tupe Patil and Dheeraj Ghate, named as Pune city president of the Bharatiya Janata Party, would be chief guests. The city's MPs and MLAs and the ward's corporators would also be invited. The General Body is asked to have the event organised. A note says the party leaders' meeting of 29 June 2026 agreed to items 109 to 122 with changes.",
+   "kind": "member",
+   "topic": "Water supply",
+   "wards": [
+    "16"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Hadapsar Gaon",
+    "Satavwadi",
+    "Kale Borate Nagar",
+    "Gliding Centre",
+    "Gajanan Maharaj Mandir"
+   ],
+   "movers": [
+    "Ujwala Jangle",
+    "Maruti Tupe"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 110,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Permanent welcome arch for the Dnyaneshwar Maharaj palkhi at Kalas",
+   "title_marathi": "प्रभाग क्र.१ मधील कळस येथे संत ज्ञानेश्वर महाराज पालखी सोहळा स्वागत कमान उभारणे",
+   "summary": "Two corporators propose a permanent welcome arch at Kalas, where the Pune city limit begins. PMC welcomes the Sant Dnyaneshwar Maharaj palkhi procession there every year.",
+   "details": "The proposal says PMC gives the palkhi its first welcome at Kalas each year, in the presence of lakhs of warkaris. It calls for a permanent, attractive and grand arch. The reasons given are to honour the saint tradition and to highlight the city's cultural identity. No cost or design is stated. The General Body is asked to agree to the arch being built. A note says the party leaders' meeting of 29 June 2026 agreed to items 109 to 122 with changes.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [
+    "1"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Kalas"
+   ],
+   "movers": [
+    "Anil Tingre",
+    "Raghavendra Mankar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 111,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "After-the-event consent for flagpole opening at Samvidhan Chowk, Wanowrie",
+   "title_marathi": "प्रभाग क्र.१८ वानवडी - साळुंखे विहार संविधान चौक येथील ध्वजस्तंभाचे उद्घाटन, पश्चात मान्यता",
+   "summary": "The General Body is asked to give consent after the event for the opening of a flagpole at Samvidhan Chowk in Wanowrie-Salunke Vihar, held on 7 May 2026.",
+   "details": "The agenda says PMC held the opening at 11 am on 7 May 2026. It was performed by Harshavardhan Sapkal, state president of the Congress party. The item lists Union and state ministers, MPs, MLAs, PMC office-bearers, party leaders and the ward's corporators as guests. No cost is stated. A note says the party leaders' meeting of 29 June 2026 agreed to items 109 to 122 with changes.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [
+    "18"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Wanowrie",
+    "Salunke Vihar",
+    "Samvidhan Chowk"
+   ],
+   "movers": [
+    "Prashant Jagtap",
+    "Chandusheth Kadam"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Date of event",
+     "value": "7 May 2026, 11:00 am"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-23",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 112,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Committee for year-long Mahatma Phule bicentenary and Chavdar Tale centenary events",
+   "title_marathi": "महात्मा ज्योतीबा फुले द्वीशताब्दी वर्ष व चवदार तळे सत्याग्रह १०० वर्षे निमित्त कार्यक्रमांसाठी समिती गठीत करणे",
+   "summary": "The Deputy Mayor and a party leader propose a committee to plan year-long PMC events for Mahatma Jyotiba Phule's bicentenary and 100 years of the Chavdar Tale satyagraha.",
+   "details": "The committee would have all PMC office-bearers, the party group leaders and two experts on the subject. It would draw up the outline and plan the programmes for the whole year. The Mayor and the Municipal Commissioner would be empowered to appoint the experts from among corporators and officers. The Mayor would be given all powers over the year's programmes. The proposal notes that 150 years are also being completed since Phule was a member of the Pune municipal body. It says the Standing Committee has already agreed to the Commissioner providing a budget. It adds that members pressed for year-long events at the April 2026 General Body meeting, and that the Deputy Mayor, in the chair, told the administration to form a committee. A note says the party leaders' meeting of 29 June 2026 agreed to items 109 to 122 with changes.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Parashuram Wadekar",
+    "Himali Kamble"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Experts on the committee",
+     "value": "2"
+    },
+    {
+     "label": "Period covered",
+     "value": "One year"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-05",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The text says the experts are to be appointed from among corporators and officers, which is ambiguous."
+  },
+  {
+   "number": 113,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Opening ceremony for water tank at MAFCO premises, Ward 7D",
+   "title_marathi": "प्रभाग क्र.७ड मधील मॅफको आवारातील ६० लक्ष लिटर्स पाण्याच्या टाकीचे उद्घाटन",
+   "summary": "Three corporators propose a formal opening for the 60 lakh litre water tank in the MAFCO premises in Ward 7D. Deputy Chief Minister Sunetra Pawar would open it.",
+   "details": "The proposal asks that Sunetra Ajitdada Pawar, Deputy Chief Minister, perform the opening. A Union Minister of State, who is not named, and state minister Chandrakant Patil would be chief guests. MPs, MLAs and the local corporators would also attend. No date is given for the event. The General Body is asked to agree to the ceremony. A note says the party leaders' meeting of 29 June 2026 agreed to items 109 to 122 with changes.",
+   "kind": "member",
+   "topic": "Water supply",
+   "wards": [
+    "7D"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "MAFCO premises"
+   ],
+   "movers": [
+    "Dattatray Bahirat",
+    "Nilesh Nikam",
+    "Anjali Orse"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Tank capacity",
+     "value": "60 lakh litres"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 114,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Commendation for Katraj fire crew who rescued a trapped child",
+   "title_marathi": "दोन भिंतीमध्ये अडकलेल्या बालकाचे प्राण वाचविल्याबद्दल कात्रज अग्निशामक दलाच्या अधिकारी व जवानांचे अभिनंदन",
+   "summary": "A corporator proposes that the General Body congratulate five members of PMC's Katraj fire brigade who saved the life of a child stuck between two walls.",
+   "details": "The proposal names the acting deputy fire officer, Santosh Bhilare. It also names firemen Kiran Patil, Mayur Kate and Prashant Kumbhar, and driver Bandu Gavale. It asks that their brave and dutiful work be entered in PMC's records. The date and place of the rescue are not stated. A note says the party leaders' meeting of 29 June 2026 agreed to items 109 to 122 with changes.",
+   "kind": "member",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Katraj"
+   ],
+   "movers": [
+    "Haridas Charwad"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-05-06",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 115,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "After-the-event consent for Chhatrapati Sambhajiraje memorial renovation ground-breaking",
+   "title_marathi": "धर्मवीर छत्रपती संभाजीराजे स्मारक नुतनीकरण भूमिपूजन सोहळा, पश्चात मान्यता",
+   "summary": "The General Body is asked to give consent after the event for the ground-breaking ceremony for renovating the Dharmaveer Chhatrapati Sambhajiraje memorial, held on 14 May 2026.",
+   "details": "The agenda says PMC held the ceremony at 9 am on 14 May 2026. It was performed by Murlidhar Mohol, Union Minister of State. The item lists state ministers, MPs, MLAs, PMC office-bearers, party leaders and local corporators as guests. The location of the memorial and the cost of the renovation are not stated. A note says the party leaders' meeting of 29 June 2026 agreed to items 109 to 122 with changes.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dharmaveer Chhatrapati Sambhajiraje memorial"
+   ],
+   "movers": [
+    "Raghavendra Mankar",
+    "Swarada Bapat"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Date of event",
+     "value": "14 May 2026, 9:00 am"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 116,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Ahilyadevi Holkar award for women's social work",
+   "title_marathi": "पुण्यश्लोक अहिल्यादेवी होळकर महिला सन्मान पुरस्कार सुरू करण्यास मान्यता देणे",
+   "summary": "Three members propose that the PMC start a yearly award, named after Punyashlok Ahilyadevi Holkar, for women who do notable work for society, especially for women and children.",
+   "details": "The award would be given every year on 31 May, Ahilyadevi Holkar's birth anniversary. It would honour women working on preventing atrocities against women, ending dowry, preventing sex determination and preventing domestic violence. Other fields named are women's empowerment, self-help savings groups, health, literacy, girls' education, public awareness, and women and child welfare. The proposal says Ahilyadevi Holkar's rule set a tradition of public welfare, social justice and women's empowerment. The General Body is asked to agree to start the award and to provide the necessary funds and administrative action. A note on the agenda says items 109 to 122 were agreed with changes at the party leaders' meeting of 29 June 2026.",
+   "kind": "member",
+   "topic": "Social welfare",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Aishwarya Pathare",
+    "Pooja Jagade",
+    "Komal Navale"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Award date",
+     "value": "31 May every year"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The first mover is printed as Aishwarya Pathare, a name that is not in the list of members."
+  },
+  {
+   "number": 117,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Equestrian statue of Chhatrapati Shivaji Maharaj at Mohamadwadi",
+   "title_marathi": "प्रभाग क्र. ४१ महंमदवाडी येथे छत्रपती शिवाजी महाराज यांचे अश्वारूढ पूर्णाकृती पुतळा उभारण्यास मान्यता देणे",
+   "summary": "Two members propose putting up a full-size statue of Chhatrapati Shivaji Maharaj on horseback at Mohamadwadi in Ward 41.",
+   "details": "The statue would stand at Survey No. 91, Mohamadwadi, in the Mohamadwadi-Undri ward. The General Body is asked to give its approval for the statue. A note on the agenda says items 109 to 122 were agreed with changes at the party leaders' meeting of 29 June 2026.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [
+    "41"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Mohamadwadi",
+    "Undri"
+   ],
+   "movers": [
+    "Atul Tarwade",
+    "Prachi Alhat"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Survey number",
+     "value": "91"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 118,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Equestrian statue of Chhatrapati Shivaji Maharaj at Lonkar Garden, Wanowrie",
+   "title_marathi": "प्रभाग क्र. १८ कै. अनुसया सादबा लोणकर उद्यान येथे छत्रपती शिवाजी महाराज यांचे अश्वारूढ पूर्णाकृती पुतळा उभारणे",
+   "summary": "Two members propose putting up a full-size statue of Chhatrapati Shivaji Maharaj on horseback in the Anusaya Sadba Lonkar Garden in Ward 18, Wanowrie-Salunke Vihar.",
+   "details": "The garden is at Survey No. 63 in the Wanowrie-Salunke Vihar ward. The General Body is asked to give its approval for the statue. A note on the agenda says items 109 to 122 were agreed with changes at the party leaders' meeting of 29 June 2026.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [
+    "18"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Wanowrie",
+    "Salunke Vihar",
+    "Anusaya Sadba Lonkar Garden"
+   ],
+   "movers": [
+    "Kalinda Punde",
+    "Atul Tarwade"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Survey number",
+     "value": "63"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-01",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 119,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Oil portrait of Ajitdada Pawar at the PMC",
+   "title_marathi": "लोकनेते अजितदादा पवार यांचे तैलचित्र पुणे महानगरपालिकेच्या दर्शनी भागात लावण्याबाबत",
+   "summary": "The Leader of the House and the Leader of the Opposition propose hanging an oil portrait of Ajitdada Pawar in a prominent front area of the Pune Municipal Corporation.",
+   "details": "The proposal asks that action be taken at once, on the expectation that the General Body and the state government will give their approval. A note on the agenda says items 109 to 122 were agreed with changes at the party leaders' meeting of 29 June 2026.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Ganesh Bidkar",
+    "Nilesh Nikam"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 120,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Bust of Rajarshi Shahu Maharaj at Somwar Peth garden",
+   "title_marathi": "श्री छत्रपती राजर्षी शाहू महाराज उद्यान, सोमवार पेठ येथे शाहू महाराज यांचा अर्धाकृती पुतळा बसविणे",
+   "summary": "The Leader of the House proposes installing a half-length statue of Chhatrapati Rajarshi Shahu Maharaj in the garden named after him in Somwar Peth. A local trust would gift the statue to the PMC.",
+   "details": "The statue would be placed in the PMC's Chhatrapati Rajarshi Shahu Maharaj Garden in Somwar Peth. Vijay Mitra Mandal Trust of Somwar Peth would give it to the corporation as a gift. The General Body is asked to accept the gift and have the statue installed. A note on the agenda says items 109 to 122 were agreed with changes at the party leaders' meeting of 29 June 2026.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Chhatrapati Rajarshi Shahu Maharaj Garden",
+    "Somwar Peth"
+   ],
+   "movers": [
+    "Ganesh Bidkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Statue donated by",
+     "value": "Vijay Mitra Mandal Trust, Somwar Peth"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 121,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Vote of thanks for swift verdict in Nasrapur case",
+   "title_marathi": "नसरापूर प्रकरणातील आरोपीस त्वरित फाशीची शिक्षा सुनावल्याबद्दल गृहविभाग, मुख्यमंत्री, महाराष्ट्र शासन व न्यायालयाचे आभार",
+   "summary": "Party leaders propose thanking the Home Department, Chief Minister Devendra Fadnavis, the state government and the court for the quick death sentence given in the Nasrapur case.",
+   "details": "The proposal says the case was heard in a fast-track court and the accused was promptly sentenced to death. The General Body is asked to record its thanks. A note on the agenda says items 109 to 122 were agreed with changes at the party leaders' meeting of 29 June 2026.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Nasrapur"
+   ],
+   "movers": [
+    "Ganesh Bidkar",
+    "Shrinath Bhimale",
+    "Parashuram Wadekar",
+    "Nilesh Nikam",
+    "Chandusheth Kadam",
+    "Nitin Gawade",
+    "Sopan Chavan"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-06-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 122,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Yearly floral tribute to Ajitdada Pawar at the PMC",
+   "title_marathi": "स्व. अजितदादा पवार यांचे जयंतीनिमित्त २२ जुलै रोजी प्रतिवर्षी त्यांच्या तैलचित्रास पुष्पहार अर्पण करणे",
+   "summary": "Party leaders propose that a garland be placed on the late Ajitdada Pawar's oil portrait at the Pune Municipal Corporation every year on 22 July, his birth anniversary.",
+   "details": "The General Body is asked to agree that the tribute be paid each year. A note on the agenda says items 109 to 122 were agreed with changes at the party leaders' meeting of 29 June 2026.",
+   "kind": "member",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Ganesh Bidkar",
+    "Shrinath Bhimale",
+    "Parashuram Wadekar",
+    "Nilesh Nikam",
+    "Chandusheth Kadam",
+    "Nitin Gawade",
+    "Sopan Chavan"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Date of tribute",
+     "value": "22 July every year"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-06-29",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "593": {
+  "mark": "74eadc4d6043",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "594": {
+  "mark": "42b00d1c09b6",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "595": {
+  "mark": "580b0400a48f",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "596": {
+  "mark": "c826d5b75b4c",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "597": {
+  "mark": "0373fa574109",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "598": {
+  "mark": "bb752b086863",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "599": {
+  "mark": "536dc424f17b",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "600": {
+  "mark": "9db86fb186b2",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "601": {
+  "mark": "b705d2a667bb",
+  "page": 7,
+  "private": false,
+  "problems": []
+ },
+ "602": {
+  "mark": "41573e18e697",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "603": {
+  "mark": "077292a3bd3b",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "604": {
+  "mark": "60c6955d657b",
+  "page": 8,
+  "private": false,
+  "problems": []
+ },
+ "605": {
+  "mark": "7e4aec029037",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "606": {
+  "mark": "82010d6ef54a",
+  "page": 9,
+  "private": false,
+  "problems": []
+ },
+ "607": {
+  "mark": "3aa8f31ec8a2",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "608": {
+  "mark": "8f3ae8c91f34",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "609": {
+  "mark": "c07a6a653622",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "610": {
+  "mark": "11d7a07c2355",
+  "page": 12,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "an MPG reservation",
+    "pdf_says": "The Yewalewadi entry prints the reservation two ways: \"एमपीजी आरक्षण\" (MPG) in the survey number column and \"एमजीपी\" (MGP) in the reservation type column.",
+    "correct_value": null,
+    "severity": "minor",
+    "reader_note": null
+   }
+  ]
+ },
+ "611": {
+  "mark": "08ccd2ea4da1",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "612": {
+  "mark": "d4410b7f44e9",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "613": {
+  "mark": "ada96933c62f",
+  "page": 14,
+  "private": false,
+  "problems": []
+ },
+ "614": {
+  "mark": "32bbcee0c2e3",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "615": {
+  "mark": "54003677459b",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "616": {
+  "mark": "567024589767",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "617": {
+  "mark": "11f4996b1ab9",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "618": {
+  "mark": "f16cfc004496",
+  "page": 15,
+  "private": false,
+  "problems": []
+ },
+ "619": {
+  "mark": "aa78fea93aed",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "620": {
+  "mark": "1bb76871510f",
+  "page": 16,
+  "private": false,
+  "problems": []
+ },
+ "621": {
+  "mark": "6192fd166348",
+  "page": 16,
+  "private": false,
+  "problems": [
+   {
+    "field": "proposed_by",
+    "site_says": "Aishwarya Pathare",
+    "pdf_says": "The notice of 4/8/2026 is from Komal Navale and Aishwarya Patil (मा.कोमल नवले व मा.ऐश्वर्या पाटील). No member is listed as Aishwarya Patil, and two members have the first name Aishwarya: Pathare (3C) and Thorat (26C). The page does not show which one is meant.",
+    "correct_value": null,
+    "severity": "unclear",
+    "reader_note": "The agenda names the second proposer as Aishwarya Patil, which matches no listed corporator; it does not show whether Aishwarya Pathare or Aishwarya Thorat is meant."
+   }
+  ]
+ },
+ "622": {
+  "mark": "18a458f10b67",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "623": {
+  "mark": "91145005cc3c",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "624": {
+  "mark": "c7b2703a39d0",
+  "page": 17,
+  "private": false,
+  "problems": []
+ },
+ "625": {
+  "mark": "aa6c1442adc2",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "626": {
+  "mark": "7e1bb3a15fda",
+  "page": 18,
+  "private": false,
+  "problems": []
+ },
+ "627": {
+  "mark": "2d1992dd3c8e",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "628": {
+  "mark": "1608bee53b14",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "629": {
+  "mark": "677791523402",
+  "page": 19,
+  "private": false,
+  "problems": []
+ },
+ "630": {
+  "mark": "722282ffe06f",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "631": {
+  "mark": "03c7a8117ea9",
+  "page": 20,
+  "private": false,
+  "problems": []
+ },
+ "632": {
+  "mark": "7bafe229c104",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "633": {
+  "mark": "d81a01b6de71",
+  "page": 21,
+  "private": false,
+  "problems": []
+ },
+ "634": {
+  "mark": "75dbd52030fd",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "635": {
+  "mark": "77cd4f6b687d",
+  "page": 22,
+  "private": false,
+  "problems": []
+ },
+ "636": {
+  "mark": "ce830168cd10",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "637": {
+  "mark": "35c9cc6f5208",
+  "page": 23,
+  "private": false,
+  "problems": []
+ },
+ "638": {
+  "mark": "08c591c9929d",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "639": {
+  "mark": "47234ef271fc",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "640": {
+  "mark": "8a2b8771116d",
+  "page": 24,
+  "private": false,
+  "problems": []
+ },
+ "641": {
+  "mark": "3d74958721b7",
+  "page": 25,
+  "private": false,
+  "problems": []
+ },
+ "642": {
+  "mark": "35539bb7431b",
+  "page": 25,
+  "private": false,
+  "problems": []
+ },
+ "643": {
+  "mark": "6e8286526ce3",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "644": {
+  "mark": "1d7b6e6f9424",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "645": {
+  "mark": "9bfdc767ccd7",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "646": {
+  "mark": "bc78451f45b4",
+  "page": 26,
+  "private": false,
+  "problems": []
+ },
+ "647": {
+  "mark": "755b2ab75611",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "648": {
+  "mark": "7d7a89b78bd3",
+  "page": 27,
+  "private": false,
+  "problems": []
+ },
+ "649": {
+  "mark": "31206dd8b5f8",
+  "page": 27,
+  "private": false,
+  "problems": [
+   {
+    "field": "details",
+    "site_says": "Bal Gandharva Rangmandir would host the opening, a book exhibition, plays, film shows and costume and rangoli contests.",
+    "pdf_says": "Row 3 of the table contradicts itself on the book exhibition: the programme column places it at Ganesh Kala Krida Kendra (\"गणेश कला क्रीडा केंद्र येथे ... पुस्तकांचे प्रदर्शन\"), while the venue column says Bal Gandharva Rangmandir (\"बालगंधर्व रंगमंदिर\").",
+    "correct_value": null,
+    "severity": "unclear",
+    "reader_note": "The agenda places the book exhibition at Ganesh Kala Krida Kendra in the event description but at Bal Gandharva Rangmandir in the venue column."
+   }
+  ]
+ },
+ "650": {
+  "mark": "79d8f134393a",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "651": {
+  "mark": "b7d6cd1b6c33",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "652": {
+  "mark": "2c3b682a28d0",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "653": {
+  "mark": "6e0e4d55dca9",
+  "page": 30,
+  "private": false,
+  "problems": []
+ },
+ "missing": [
+  594,
+  596,
+  597,
+  598,
+  600,
+  601,
+  602,
+  603,
+  604,
+  605,
+  607,
+  608,
+  609,
+  611,
+  612,
+  613,
+  614,
+  615,
+  616,
+  617,
+  620,
+  621,
+  622,
+  623,
+  624,
+  625,
+  626,
+  627,
+  628,
+  630,
+  632,
+  641,
+  642,
+  643,
+  644,
+  645,
+  646,
+  647,
+  648,
+  649
+ ]
+}

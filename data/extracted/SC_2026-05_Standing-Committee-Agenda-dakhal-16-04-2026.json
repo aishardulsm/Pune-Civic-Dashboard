@@ -1,0 +1,1105 @@
+{
+ "key": "SC_2026-05_Standing-Committee-Agenda-dakhal-16-04-2026",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-04-16",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 60,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Joint committee to meet the city's 2026-27 income target",
+   "title_marathi": "अंदाजपत्रकातील जमा उत्पन्नाचे उद्दिष्ट पूर्ण करणे व उत्पन्न वाढीसाठी स्थायी समिती सदस्य व अधिकारी यांची संयुक्त समिती गठीत करणे",
+   "summary": "Three members propose a joint committee of Standing Committee members and city officials. It would work on meeting the income target in the 2026-27 city budget and on ways to raise more revenue.",
+   "details": "The letter says the General Body has passed the 2026-27 budget. The joint committee would look at measures to reach the budgeted income and to increase income. Shrinath Bhimale is proposed as chairman. The proposed members are Vishal Dhanawade, Sandip Beldare, Rupali Dhadwe, Mayuri Kokate, Prashant Jagtap and Suhas Tingre. The Municipal Commissioner, three Additional Commissioners, the Chief Accounts and Finance Officer and all heads of department concerned would also be included. The Standing Committee is asked to set up the committee and select these members and officials.",
+   "kind": "member",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vishal Dhanawade",
+    "Prashant Jagtap",
+    "Rupali Dhadwe"
+   ],
+   "amount_rupees": 156690000000.0,
+   "amount_label": "city budget 2026-27",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "City budget 2026-27",
+     "value": "₹15,669 crore"
+    },
+    {
+     "label": "Standing Committee members proposed",
+     "value": "7, including the chairman"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 61,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "More time and instalments for hawkers' overdue licence fees",
+   "title_marathi": "फेरीवाला नोंदणी प्रमाणपत्र धारकांना थकीत परवाना शुल्क भरणेकरिता मुदत वाढ व सुलभ हप्ते करून देणे",
+   "summary": "Two members ask that registered and rehabilitated hawkers get more time to pay overdue licence fees, and be allowed to pay in easy instalments. The earlier deadline ended on 15 April 2026.",
+   "details": "The proposal covers holders of hawker registration certificates within city limits who are registered and have been rehabilitated. The city had earlier extended the time for renewing these certificates to 15 April 2026. That period has now ended. The letter does not state a new deadline or the number of instalments. The Standing Committee is asked to agree to a further extension and to payment in instalments.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Dr. Dada Kodre",
+    "Amol Balwadkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Earlier deadline",
+     "value": "15 April 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 62,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Concessional rent for post offices in city-owned buildings",
+   "title_marathi": "पुणे महानगरपालिकेच्या मालकी असलेल्या इमारतींमधील पोस्ट ऑफिसच्या सर्व जागांचे भाडे ०.५% सवलतीच्या दराने आकारणे",
+   "summary": "Two members propose that post offices in buildings owned by the city be charged rent at a concessional rate of 0.5%, and that their leases be renewed at the same rate.",
+   "details": "The letter says central government services are run on a no-profit basis. It says the postal department distributes benefits under schemes such as PM Surya Ghar, the PM farmers' fund, Sukanya Samriddhi, Atal Pension and the state's Ladki Bahin scheme. It also lists post office savings, postal life insurance and Aadhaar. The rate would apply to all postal department premises in city-owned buildings. The letter does not say what the 0.5% is calculated on. The Standing Committee is asked to agree to the rate and to renewal of the lease agreements at that rate.",
+   "kind": "member",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vishal Dhanawade",
+    "Prashant Jagtap"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Department of Posts",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Proposed rent rate",
+     "value": "0.5% (concessional)"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the 0.5% rent rate is a percentage of."
+  },
+  {
+   "number": 63,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Project management firm proposed for the city's consultant panel",
+   "title_marathi": "युनिसन प्रोजेक्ट मॅनेजमेंट प्रायव्हेट लिमिटेड या संस्थेची पुणे महानगरपालिकेच्या पॅनेलवर कन्सलटंट म्हणून नियुक्ती करणे",
+   "summary": "Two members propose that Unison Project Management Private Limited be appointed as a consultant on the city's panel.",
+   "details": "The letter asks for the firm to be appointed to the Pune Municipal Corporation's panel as a consultant. It does not state the type of work, the fees, the period or the reasons. The Standing Committee is asked to agree to the appointment.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Vishal Dhanawade",
+    "Rupali Dhadwe"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Unison Project Management Private Limited",
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firm's name is printed only in Marathi, so its English spelling is a transliteration."
+  },
+  {
+   "number": 64,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Road and drainage works in Bibwewadi, Ward 20C",
+   "title_marathi": "प्रभाग क्र. २० क, बिबवेवाडी मध्ये विविध ठिकाणी विकास कामे करणेसाठी वर्गीकरण",
+   "summary": "Money set aside for concreting, asphalting and drainage lines in Bibwewadi under Ward 22C would be moved to the same kinds of work in Bibwewadi under Ward 20C.",
+   "details": "The works would be carried out at various places in Bibwewadi; no roads or sites are named. The types of work and their amounts are the same on both sides of the transfer, and only the ward number changes, from 22C to 20C. The letter gives no reason for the change. The Standing Committee is asked to seek the General Body's approval for the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "20C",
+    "22C"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Bibwewadi"
+   ],
+   "movers": [
+    "Ratnamala Satav",
+    "Nisha Manavatkar"
+   ],
+   "amount_rupees": 20000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Concreting at various places in Ward 22C and Bibwewadi",
+     "ward": "22C",
+     "amount_rupees": 10000000.0,
+     "budget_code": "CE20A1262/SA15-2610"
+    },
+    {
+     "direction": "from",
+     "work": "Asphalting at various places in Bibwewadi, Ward 22C",
+     "ward": "22C",
+     "amount_rupees": 5000000.0,
+     "budget_code": "CE20A102/SA2-3295"
+    },
+    {
+     "direction": "from",
+     "work": "Laying drainage lines at various places in Bibwewadi, Ward 22C",
+     "ward": "22C",
+     "amount_rupees": 5000000.0,
+     "budget_code": "ZE16B102/SD2-6183"
+    },
+    {
+     "direction": "to",
+     "work": "Concreting at various places in Bibwewadi, Ward 20C",
+     "ward": "20C",
+     "amount_rupees": 10000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Asphalting at various places in Bibwewadi, Ward 20C",
+     "ward": "20C",
+     "amount_rupees": 5000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Laying drainage lines at various places in Bibwewadi, Ward 20C",
+     "ward": "20C",
+     "amount_rupees": 5000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Total to be moved",
+     "value": "₹2,00,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The source rows place Bibwewadi in Ward 22C, while the new works place it in Ward 20C."
+  },
+  {
+   "number": 65,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Budget transfer for various development works, places not listed",
+   "title_marathi": "विविध विकासकामांसाठी वर्गीकरण करण्यास स्थायी समितीमार्फत मुख्य सभेची मान्यता मिळणेबाबत",
+   "summary": "Three opposition party leaders ask for ₹31.25 crore to be moved within the city budget for various development works. The agenda does not say where the money would come from or which works it would pay for.",
+   "details": "The letter is from the Leader of the Opposition and the group leaders of the Nationalist Congress Party (Sharad Pawar group) and the Shiv Sena (Uddhav Balasaheb Thackeray group). No table of works, wards or budget heads is printed with the item. The Standing Committee is asked to seek the General Body's approval for the transfer.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Nilesh Nikam",
+    "Sopan Chavan",
+    "Nitin Gawade"
+   ],
+   "amount_rupees": 312500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Total to be moved",
+     "value": "₹31,25,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 66,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Underground power cables and transformers in Ward 34C",
+   "title_marathi": "प्रभाग क्र. ३४ क मध्ये विद्युत भूमिगत केबल करणे, ट्रान्सफार्मर बसविणे व तदनुषंगिक कामे करणेसाठी वर्गीकरण",
+   "summary": "Money set aside for electric poles in Ward 34C would instead go to underground electric cables, transformers and related work in the ward, including Narhe, Vadgaon and Dhayari.",
+   "details": "The money comes from the 2026-27 budget provision for electric poles at various places in the ward. The new works are underground electric cabling, installing transformers and related work at various places. No specific sites are named, and the letter gives no reason for the change. The Standing Committee is asked to seek the General Body's approval for the transfer.",
+   "kind": "transfer",
+   "topic": "Street lighting",
+   "wards": [
+    "34C"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Narhe",
+    "Vadgaon",
+    "Dhayari"
+   ],
+   "movers": [
+    "Jayashree Bhumkar"
+   ],
+   "amount_rupees": 3500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Installing electric poles at various places in Ward 34C",
+     "ward": "34C",
+     "amount_rupees": 3500000.0,
+     "budget_code": "CE20C352/SB5-3005"
+    },
+    {
+     "direction": "to",
+     "work": "Underground electric cables, transformers and related work at various places in Ward 34C",
+     "ward": "34C",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Underground electric cables, transformers and related work at various places in Narhe-Vadgaon-Dhayari, Ward 34C",
+     "ward": "34C",
+     "amount_rupees": 1500000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Total to be moved",
+     "value": "₹35,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 67,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "High-mast light poles in Ward 34C",
+   "title_marathi": "प्रभाग क्रमांक ३४ क अंतर्गत हायमास्ट पोल बसविणेसाठी वर्गीकरण",
+   "summary": "Money set aside for electrical improvements in gardens in Ward 34C would instead be used to install high-mast light poles in the ward.",
+   "details": "The money comes from the 2026-27 budget provision for electrical improvements in the ward's gardens. The letter does not name the gardens or the sites for the new poles, and gives no reason for the change. The Standing Committee is asked to seek the General Body's approval for the transfer.",
+   "kind": "transfer",
+   "topic": "Street lighting",
+   "wards": [
+    "34C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Jayashree Bhumkar"
+   ],
+   "amount_rupees": 1000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Electrical improvements in gardens in Ward 34C",
+     "ward": "34C",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE20C352/SB5-3002"
+    },
+    {
+     "direction": "to",
+     "work": "Installing high-mast poles in Ward 34C",
+     "ward": "34C",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Total to be moved",
+     "value": "₹10,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 68,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Budget transfer for development works in Ward 34C",
+   "title_marathi": "प्रभाग क्र. ३४ क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करण्यास मान्यता मिळणेबाबत",
+   "summary": "A corporator asks for ₹2.25 crore to be moved within the budget for various development works in Ward 34C. The agenda does not say which works would lose or receive the money.",
+   "details": "The proposal is to move funds for various development works in Ward 34C. The Standing Committee is asked to agree and to seek the General Body's approval. No list of works or budget heads is printed in the agenda.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "34C"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Jayashree Bhumkar"
+   ],
+   "amount_rupees": 22500000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Amount to be moved",
+     "value": "₹2 crore 25 lakh"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 69,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Restoring two stopped pay increments of a waste vehicle worker",
+   "title_marathi": "कचरा मोटार बिगारी यांच्या कायमस्वरूपी थांबविण्यात आलेल्या दोन वेतनवाढी पुन्हा सुरू करणेबाबत",
+   "summary": "Two corporators ask that two annual pay increments, permanently stopped as a punishment, be restored to a municipal waste vehicle worker. The penalty followed a complaint to the women's internal complaints committee.",
+   "details": "The employee has worked for the corporation for many years. A complaint against the employee was filed with the internal complaints committee for women, and two increments were permanently stopped as punishment. The letter says the employee is in severe financial difficulty and finds it hard to support the family and pay for the children's education. It also says the employee has apologised to the complainant, who has shown sympathy. The committee is asked to consider the case sympathetically and restart both increments.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Dheeraj Ghate",
+    "Mahesh Awale"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Date of complaint",
+     "value": "21 September 2022"
+    },
+    {
+     "label": "Increments stopped",
+     "value": "2, permanently"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-10",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 70,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Widening a road in Urit Nagar, Warje to 9 metres",
+   "title_marathi": "उरीट नगर, वारजे येथील सर्वे नं. ११५/१/२९ येथील रस्ता ९ मीटर रुंदीचा आखण्यात यावा",
+   "summary": "Two corporators ask that a 6-metre road in Urit Nagar, Warje be marked out as a 9-metre road, because the area is developing quickly.",
+   "details": "The road is at survey number 115/1/29 in Urit Nagar, Warje. The reason given is the rapid development of the area. The committee is asked to have the road marked out at the greater width.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Urit Nagar",
+    "Warje"
+   ],
+   "movers": [
+    "Vasanti Jadhav",
+    "Devendra Vadke"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Present road width",
+     "value": "6 metres (20 feet)"
+    },
+    {
+     "label": "Proposed road width",
+     "value": "9 metres (30 feet)"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The locality is printed as \"उरीट नगर\"; its usual English spelling is uncertain."
+  },
+  {
+   "number": 71,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Restoring a stopped pay increment of a municipal secretary's office worker",
+   "title_marathi": "नगरसचिव कार्यालयातील बिगारी यांची कायमस्वरूपी थांबविण्यात आलेली वेतनवाढ पूर्ववत सुरू करणेबाबत",
+   "summary": "Two corporators ask that one annual pay increment, permanently stopped in 2012, be restored to a worker who served in the municipal secretary's office.",
+   "details": "The employee, a labourer (bigari), had worked in the municipal secretary's office since 2007. The agenda does not say why the increment was stopped. The committee is asked to restore it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Sandip Beldare",
+    "Jayashree Bhumkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "In the office since",
+     "value": "2007"
+    },
+    {
+     "label": "Increment stopped in",
+     "value": "2012"
+    },
+    {
+     "label": "Increments stopped",
+     "value": "1, permanently"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 72,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Closing and relocating the Yerawada hot mix asphalt plant",
+   "title_marathi": "येरवडा परिसरातील हॉट मिक्स (डांबर) प्लांट तात्काळ बंद करून शहराबाहेर स्थलांतरित करणेबाबत",
+   "summary": "A corporator asks that the asphalt plant in Yerawada be closed at once and moved outside the city because of pollution and health risks. Work on a second plant there would also stop.",
+   "details": "The letter says smoke, dust and harmful chemicals from the plant are increasing breathing, skin, eye and other long-term illnesses, and that many residents have lost their lives. It says residents, social organisations and voluntary groups have complained in writing many times without firm action. It welcomes earlier decisions to close several ready-mix concrete (RMC) plants in the city. The existing plant would move to a suitable site outside the city, away from homes. Construction of the new hot mix plant in the same area would stop immediately. The committee is also asked for a strict policy to keep such polluting projects out of residential areas.",
+   "kind": "member",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Yerawada"
+   ],
+   "movers": [
+    "Suhas Tingre"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Existing plant running for",
+     "value": "About 40 years"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 73,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Removing the BRT lane from Vishrantwadi Chowk to Phulenagar Road",
+   "title_marathi": "विश्रांतवाडी चौक ते फुलेनगर रोड या मार्गावरील बी.आर.टी. मार्गिका तात्काळ काढण्यात यावी",
+   "summary": "A corporator asks for the bus rapid transit (BRT) lane between Vishrantwadi Chowk and Phulenagar Road to be removed immediately, saying it causes traffic jams. The full road width would open to all vehicles.",
+   "details": "The letter says this is a main city route with heavy traffic all day, and the BRT lane leaves very little room for ordinary vehicles. It says constant jams waste time and fuel and delay ambulances and fire engines. It adds that the BRT bus service has not been as effective as expected, so the lane is little used. Residents, traders and drivers are said to have repeatedly asked for its removal. The proposal also asks for a traffic study and proper planning to keep vehicles moving. Future BRT projects would have to consider local conditions, traffic load and residents' views. The committee is asked to accept the resolution.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Vishrantwadi Chowk",
+    "Phulenagar Road"
+   ],
+   "movers": [
+    "Suhas Tingre"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 74,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Audit report on uncollected advertising hoarding dues",
+   "title_marathi": "परवाना व आकाशचिन्ह विभागाकडील जाहिरात फलकांचे वसूलपात्र रकमेबाबत माहिती उपलब्ध करून न दिल्याबाबत",
+   "summary": "The chief auditor tells the committee that the licence and sky-sign department has not said how much it has collected of ₹404.53 crore recoverable for advertising hoardings, up to the end of February 2026.",
+   "details": "The audit department had asked for a detailed account, within seven days, of the money actually recovered. The information was not provided, so the chief auditor is bringing the matter to the committee's notice. A report on recoverable sums and objectionable or faulty matters was earlier submitted to the committee under section 106(1)(a) of the Maharashtra Municipal Corporations Act, 1949. The total combines dues from the previous report with those for 2021-22 to 2023-24.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 4045353596.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Recoverable from previous report",
+     "value": "₹126,46,49,979"
+    },
+    {
+     "label": "Recoverable for 2021-22 to 2023-24",
+     "value": "₹278,07,03,617"
+    },
+    {
+     "label": "Total amount to recover",
+     "value": "₹404,53,53,596"
+    },
+    {
+     "label": "Recovery position asked for up to",
+     "value": "End of February 2026"
+    },
+    {
+     "label": "Time given to supply information",
+     "value": "7 days"
+    }
+   ],
+   "letter_number": "73",
+   "letter_date": "2026-04-07",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 75,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Employee's appeal against a penalty, Wanowrie ward office",
+   "title_marathi": "वानवडी क्षेत्रीय कार्यालयातील लिपिक टंकलेखक यांचे शास्ती रद्द करणेसाठीच्या अपिलाबाबत",
+   "summary": "A clerk-typist at the Wanowrie ward office appeals to the committee to cancel a disciplinary penalty, saying it was imposed illegally and without a departmental inquiry.",
+   "details": "The employee says the penalty under section 56(2) of the Maharashtra Municipal Corporations Act, 1949 broke the rules because no departmental inquiry was held. The agenda does not say what the penalty was or why it was imposed. The committee is asked to consider the appeal to cancel it.",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Wanowrie Ward Office"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-04-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "This is an employee's own appeal, so the category \"admin\" is only the closest fit."
+  },
+  {
+   "number": 76,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Reconsidering Standing Committee resolution 1805 of February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८०५, दि. २६/२/२०२६ चा फेरविचार करून आयुक्तांचे मूळ विषयपत्र मान्य करणेबाबत",
+   "summary": "Two corporators ask the committee to reconsider its resolution 1805 of 26 February 2026 and accept the municipal commissioner's original proposal instead. The agenda does not say what the proposal was about.",
+   "details": "The corporators have submitted a letter seeking reconsideration of the earlier resolution. The committee is asked to accept the commissioner's original proposal. Neither the subject of the resolution nor the reasons for reconsidering it are printed.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1805, 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not state the subject of the resolution, so the topic is a guess."
+  },
+  {
+   "number": 77,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Reconsider Standing Committee resolution 1806 of 26 February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८०६, दि. २६/२/२०२६ चा फेरविचार करणे",
+   "summary": "Two corporators ask the Standing Committee to reconsider its resolution 1806 of 26 February 2026 and accept the Municipal Commissioner's original proposal instead. The agenda does not say what that proposal is about.",
+   "details": "The proposal asks the committee to reconsider its own resolution no. 1806 of 26 February 2026. It asks that the Municipal Commissioner's original proposal be accepted. The agenda does not state the subject of the resolution or the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1806 of 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the original proposal is about, so the topic is a guess."
+  },
+  {
+   "number": 78,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Reconsider Standing Committee resolution 1807 of 26 February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८०७, दि. २६/२/२०२६ चा फेरविचार करणे",
+   "summary": "Two corporators ask the Standing Committee to reconsider its resolution 1807 of 26 February 2026 and accept the Municipal Commissioner's original proposal instead. The agenda does not say what that proposal is about.",
+   "details": "The proposal asks the committee to reconsider its own resolution no. 1807 of 26 February 2026. It asks that the Municipal Commissioner's original proposal be accepted. The agenda does not state the subject of the resolution or the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1807 of 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the original proposal is about, so the topic is a guess."
+  },
+  {
+   "number": 79,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Reconsider Standing Committee resolution 1808 of 26 February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८०८, दि. २६/२/२०२६ चा फेरविचार करणे",
+   "summary": "Two corporators ask the Standing Committee to reconsider its resolution 1808 of 26 February 2026 and accept the Municipal Commissioner's original proposal instead. The agenda does not say what that proposal is about.",
+   "details": "The proposal asks the committee to reconsider its own resolution no. 1808 of 26 February 2026. It asks that the Municipal Commissioner's original proposal be accepted. The agenda does not state the subject of the resolution or the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1808 of 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the original proposal is about, so the topic is a guess."
+  },
+  {
+   "number": 80,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Reconsider Standing Committee resolution 1809 of 26 February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८०९, दि. २६/२/२०२६ चा फेरविचार करणे",
+   "summary": "Two corporators ask the Standing Committee to reconsider its resolution 1809 of 26 February 2026 and accept the Municipal Commissioner's original proposal instead. The agenda does not say what that proposal is about.",
+   "details": "The proposal asks the committee to reconsider its own resolution no. 1809 of 26 February 2026. It asks that the Municipal Commissioner's original proposal be accepted. The agenda does not state the subject of the resolution or the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1809 of 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the original proposal is about, so the topic is a guess."
+  },
+  {
+   "number": 81,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Reconsider Standing Committee resolution 1810 of 26 February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८१०, दि. २६/२/२०२६ चा फेरविचार करणे",
+   "summary": "Two corporators ask the Standing Committee to reconsider its resolution 1810 of 26 February 2026 and accept the Municipal Commissioner's original proposal instead. The agenda does not say what that proposal is about.",
+   "details": "The proposal asks the committee to reconsider its own resolution no. 1810 of 26 February 2026. It asks that the Municipal Commissioner's original proposal be accepted. The agenda does not state the subject of the resolution or the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1810 of 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the original proposal is about, so the topic is a guess."
+  },
+  {
+   "number": 82,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Reconsider Standing Committee resolution 1811 of 26 February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८११, दि. २६/२/२०२६ चा फेरविचार करणे",
+   "summary": "Two corporators ask the Standing Committee to reconsider its resolution 1811 of 26 February 2026 and accept the Municipal Commissioner's original proposal instead. The agenda does not say what that proposal is about.",
+   "details": "The proposal asks the committee to reconsider its own resolution no. 1811 of 26 February 2026. It asks that the Municipal Commissioner's original proposal be accepted. The agenda does not state the subject of the resolution or the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1811 of 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the original proposal is about, so the topic is a guess."
+  },
+  {
+   "number": 83,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Reconsider Standing Committee resolution 1812 of 26 February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८१२, दि. २६/२/२०२६ चा फेरविचार करणे",
+   "summary": "Two corporators ask the Standing Committee to reconsider its resolution 1812 of 26 February 2026 and accept the Municipal Commissioner's original proposal instead. The agenda does not say what that proposal is about.",
+   "details": "The proposal asks the committee to reconsider its own resolution no. 1812 of 26 February 2026. It asks that the Municipal Commissioner's original proposal be accepted. The agenda does not state the subject of the resolution or the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1812 of 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the original proposal is about, so the topic is a guess."
+  },
+  {
+   "number": 84,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Reconsider Standing Committee resolution 1813 of 26 February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८१३, दि. २६/२/२०२६ चा फेरविचार करणे",
+   "summary": "Two corporators ask the Standing Committee to reconsider its resolution 1813 of 26 February 2026 and accept the Municipal Commissioner's original proposal instead. The agenda does not say what that proposal is about.",
+   "details": "The proposal asks the committee to reconsider its own resolution no. 1813 of 26 February 2026. It asks that the Municipal Commissioner's original proposal be accepted. The agenda does not state the subject of the resolution or the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1813 of 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the original proposal is about, so the topic is a guess."
+  },
+  {
+   "number": 85,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Reconsider Standing Committee resolution 1814 of 26 February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८१४, दि. २६/२/२०२६ चा फेरविचार करणे",
+   "summary": "Two corporators ask the Standing Committee to reconsider its resolution 1814 of 26 February 2026 and accept the Municipal Commissioner's original proposal instead. The agenda does not say what that proposal is about.",
+   "details": "The proposal asks the committee to reconsider its own resolution no. 1814 of 26 February 2026. It asks that the Municipal Commissioner's original proposal be accepted. The agenda does not state the subject of the resolution or the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1814 of 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the original proposal is about, so the topic is a guess."
+  },
+  {
+   "number": 86,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Reconsider Standing Committee resolution 1815 of 26 February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८१५, दि. २६/२/२०२६ चा फेरविचार करणे",
+   "summary": "Two corporators ask the Standing Committee to reconsider its resolution 1815 of 26 February 2026 and accept the Municipal Commissioner's original proposal instead. The agenda does not say what that proposal is about.",
+   "details": "The proposal asks the committee to reconsider its own resolution no. 1815 of 26 February 2026. It asks that the Municipal Commissioner's original proposal be accepted. The agenda does not state the subject of the resolution or the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1815 of 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the original proposal is about, so the topic is a guess."
+  },
+  {
+   "number": 87,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Reconsider Standing Committee resolution 1816 of 26 February 2026",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १८१६, दि. २६/२/२०२६ चा फेरविचार करणे",
+   "summary": "Two corporators ask the Standing Committee to reconsider its resolution 1816 of 26 February 2026 and accept the Municipal Commissioner's original proposal instead. The agenda does not say what that proposal is about.",
+   "details": "The proposal asks the committee to reconsider its own resolution no. 1816 of 26 February 2026. It asks that the Municipal Commissioner's original proposal be accepted. The agenda does not state the subject of the resolution or the reasons for reconsidering it.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Rupali Dhadwe",
+    "Mayuri Kokate"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Resolution to be reconsidered",
+     "value": "No. 1816 of 26 February 2026"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not say what the original proposal is about, so the topic is a guess."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "key": "GB_2026-06_Mukhya-Sabha-June-2026-Karyaptrika",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-06-17",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 65,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Change status of 9.14-metre road in Lohegaon to internal road",
+   "title_marathi": "पुणे पेठ लोहगाव स.नं. २०६/३ मधील ९.१४ मी. रुंदीच्या रस्त्याचा कलम २०५ चा दर्जा काढून अंतर्गत रस्ता दर्जा देणे",
+   "summary": "The General Body is asked to let the administration begin the legal process to remove the public road-line status of a 9.14-metre-wide road in Lohegaon and treat it as an internal road again, as it was before.",
+   "details": "The road passes through Survey No. 206/3, City Survey No. 97, in Lohegaon. It was marked under Section 205. The proposal is to remove that status and class it as an internal road, as before. The process would be carried out under Section 37 of the MRTP Act, 1966. The City Improvement Committee recommended the proposal to the General Body on the basis of the municipal commissioner's letter of 9 July 2019. The agenda also cites General Body resolutions of 21 September 2021 and 18 February 2026, and amendments by Shrinath Bhimale and Prithviraj Sutar (18 February 2026) and by Dheeraj Ghate and Prithviraj Sutar (23 March 2026). A note says that Resolution No. 561 of 23 March 2026 put the item off to the June 2026 agenda.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Lohegaon"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Survey number",
+     "value": "206/3"
+    },
+    {
+     "label": "City Survey number",
+     "value": "97"
+    },
+    {
+     "label": "Road width",
+     "value": "9.14 metres"
+    }
+   ],
+   "letter_number": "140",
+   "letter_date": "2019-07-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-03-23",
+   "unsure": null
+  },
+  {
+   "number": 66,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Move Yerawada property from defence zone to residential zone",
+   "title_marathi": "पुणे पेठ येरवडा स.नं. २५५ प्लॉट नं. ३०अे ही मिळकत डिफेन्स झोनमधून निवासी झोनमध्ये समाविष्ट करणे",
+   "summary": "The General Body is asked to agree to send the state government a proposal, for final approval, to change a property in Yerawada from the defence zone to the residential zone.",
+   "details": "The property is Plot No. 30A in Survey No. 255, Yerawada, with City Survey Nos. 3146 + 3802. The change is made under Section 37(1) of the MRTP Act, 1966. The agenda says the required procedure has been completed, so the proposal can go to the state government for final approval. A public notice appeared in Pudhari and Indian Express on 25 May 2019. The City Improvement Committee recommended the proposal to the General Body. The agenda also cites General Body resolutions of 19 October 2018, 21 September 2021 and 18 February 2026, and amendments by Shrinath Bhimale and Prithviraj Sutar (18 February 2026) and by Dheeraj Ghate and Prithviraj Sutar (23 March 2026). A note says that Resolution No. 562 of 23 March 2026 put the item off to the June 2026 agenda.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Yerawada"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Survey number",
+     "value": "255, Plot No. 30A"
+    },
+    {
+     "label": "Old survey number",
+     "value": "19A+2+19B+35/2, Plot No. 30A"
+    },
+    {
+     "label": "City Survey numbers",
+     "value": "3146 + 3802"
+    },
+    {
+     "label": "Present zone",
+     "value": "Defence"
+    },
+    {
+     "label": "Proposed zone",
+     "value": "Residential"
+    }
+   ],
+   "letter_number": "623",
+   "letter_date": "2019-09-30",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-03-23",
+   "unsure": "The old survey number is printed unclearly and may not be exact."
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "1904": {
+  "mark": "b34bf1d24c38",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "1905": {
+  "mark": "a4c89b9adc40",
+  "page": 1,
+  "private": false,
+  "problems": []
+ },
+ "1906": {
+  "mark": "d309bdb0606d",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "1907": {
+  "mark": "7fa6e2c08e5a",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "1908": {
+  "mark": "bb97ce169cfe",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "1909": {
+  "mark": "339b8fb2599c",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "1910": {
+  "mark": "e9919d08c939",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "1911": {
+  "mark": "a26ecd9efd12",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1912": {
+  "mark": "22302406350c",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1913": {
+  "mark": "680e7945dfe1",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1914": {
+  "mark": "5f2c5a365496",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1915": {
+  "mark": "501b542d3558",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "1916": {
+  "mark": "6bc2b7fc1a6d",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1917": {
+  "mark": "c569829e3e83",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1918": {
+  "mark": "a3a95546ea64",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1919": {
+  "mark": "f9c71559b977",
+  "page": 4,
+  "private": false,
+  "problems": []
+ },
+ "1920": {
+  "mark": "cb9bec738195",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "1921": {
+  "mark": "826ac3c83602",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "1922": {
+  "mark": "22409de25c67",
+  "page": 5,
+  "private": false,
+  "problems": []
+ },
+ "1923": {
+  "mark": "996c1ccd7c86",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1924": {
+  "mark": "7b8ee0410302",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1925": {
+  "mark": "07ef531f9919",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1926": {
+  "mark": "f8bda63a7e37",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "1927": {
+  "mark": "0e9f4595aa51",
+  "page": 6,
+  "private": false,
+  "problems": []
+ },
+ "missing": [
+  1904,
+  1905,
+  1906,
+  1907,
+  1908,
+  1909,
+  1910,
+  1912,
+  1913,
+  1915,
+  1916,
+  1917,
+  1918,
+  1919,
+  1920,
+  1921,
+  1922,
+  1923,
+  1924,
+  1926,
+  1927
+ ]
+}

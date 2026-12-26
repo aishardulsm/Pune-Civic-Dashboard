@@ -1,0 +1,75 @@
+{
+ "key": "GB_2026-07_Mukhya-Sabha-20-7-2026-PMPML-Khas-Sabha",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-07-20",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 83,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "PMC's share of PMPML bus operating losses for 2025-26",
+   "title_marathi": "पीएमपीएमएलच्या सन २०२५-२६ या वर्षातील संचलन तुटीपोटी पुणे महानगरपालिकेच्या हिश्श्याची (६०%) रक्कम मासिक हप्त्यात आदा करणे",
+   "summary": "The General Body is asked to approve paying the city bus company PMPML the municipal corporation's 60% share of its 2025-26 operating loss. The remaining ₹474.01 crore would be paid in 12 monthly instalments from April 2026 to March 2027.",
+   "details": "The Standing Committee recommends this proposal to the General Body, which is meeting in a special session called at the written request of six Standing Committee members. The body is asked to give after-the-fact approval to an advance already paid to PMPML as an exception, so that it could clear pending MNGL bills and keep buses running smoothly in view of the election programme. It is also asked to let PMPML's property tax arrears for its Swargate and Market Yard properties be set off against the operating loss payment. The balance would be paid as a monthly advance from the 2026-27 budget provision for the corporation's share of PMPML's operating loss. The 12th instalment would be paid only after the corporation's Chief Auditor has audited PMPML's 2025-26 balance sheet, and would be raised or lowered according to the audit. The proposal cites a state government decision of 18 February 2014 and the Municipal Commissioner's resolutions of 6 January 2026 and 10 March 2026.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Swargate",
+    "Market Yard"
+   ],
+   "movers": [],
+   "amount_rupees": 4740100000.0,
+   "amount_label": "balance payable to PMPML",
+   "organisation": "Pune Mahanagar Parivahan Mahamandal Ltd (PMPML)",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Advance already paid for MNGL bills",
+     "value": "₹10 crore"
+    },
+    {
+     "label": "Property tax arrears to be set off",
+     "value": "₹94,99,700"
+    },
+    {
+     "label": "Estimated operating loss 2025-26",
+     "value": "₹808.26 crore"
+    },
+    {
+     "label": "PMC share (60%)",
+     "value": "₹484.96 crore"
+    },
+    {
+     "label": "Balance payable",
+     "value": "₹474.01 crore"
+    },
+    {
+     "label": "Budget code",
+     "value": "RE58A101A"
+    },
+    {
+     "label": "Monthly instalment",
+     "value": "₹39.50 crore"
+    },
+    {
+     "label": "Number of instalments",
+     "value": "12"
+    },
+    {
+     "label": "Period",
+     "value": "April 2026 to March 2027"
+    }
+   ],
+   "letter_number": "42",
+   "letter_date": "2026-04-23",
+   "committee_resolution_number": 101,
+   "committee_resolution_date": "2026-04-23",
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

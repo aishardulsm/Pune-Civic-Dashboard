@@ -1,0 +1,1900 @@
+{
+ "key": "SC_2026-10_SC-Karyapatrika-30-22-10-26",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-10-22",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 1349,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Blacklisting of sweeping contractor in Zone 5, Kasba Peth-Bhavani Peth",
+   "title_marathi": "झोन क्र. ५ मधील झाडणकामाच्या बेजबाबदार ठेकेदाराला काळ्या यादीत टाकणे व ताबा त्वरित रद्द करणे",
+   "summary": "A corporator asks that the street-sweeping contractor for Zone 5 be blacklisted and removed. She says it was hired to supply 183 workers but uses only 38, leaving large amounts of garbage in her ward.",
+   "details": "The letter concerns LVG Facilities India Pvt Ltd (Lokrajya Swayam Rojgar Seva Sahakari Sanstha), which has sweeping work in Zone 5 under Circle 5 and the Vishrambagwada ward office. The corporator says repeated phone calls to the contractor get no response. She says the burden of cleaning falls on 38 workers. She also says workers are not paid for their work and that their SI and PF contributions are not deposited. The committee is asked to blacklist the contractor and immediately cancel its charge of Zone 5.",
+   "kind": "member",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kasba Peth",
+    "Bhavani Peth",
+    "Vishrambagwada Ward Office"
+   ],
+   "movers": [
+    "Mrunal Kamble"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "LVG Facilities India Pvt Ltd",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Workers to be supplied",
+     "value": "183"
+    },
+    {
+     "label": "Workers actually used, according to the letter",
+     "value": "38"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-10-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The printed text is unclear about which areas the 183 workers were meant to cover."
+  },
+  {
+   "number": 1350,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Road and drainage works in Kausar Baug, Ward 19C",
+   "title_marathi": "प्र. क्र. १९ क मध्ये विविध विकास कामे करणेसाठी वर्गीकरण",
+   "summary": "The proposal would move ₹50 lakh to road and drainage works in Kausar Baug, NIBM and Kamaldeep Society. The money would come from cultural hall works, a new public toilet and playground development in Kondhwa Kausar Baug.",
+   "details": "The transfer is within the municipal budget for 2026-27. All the works, old and new, are in Ward 19C. The committee is asked to recommend the transfer to the General Body for its approval.",
+   "kind": "transfer",
+   "topic": "Ward works (mixed)",
+   "wards": [
+    "19C"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa",
+    "Kausar Baug",
+    "NIBM",
+    "Kamaldeep Society"
+   ],
+   "movers": [
+    "Kashif Sayyad",
+    "Asiya Shaikh"
+   ],
+   "amount_rupees": 5000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Various development works at the cultural hall, Kondhwa Kausar Baug",
+     "ward": "19C",
+     "amount_rupees": 2000000.0,
+     "budget_code": "CE28A160/SJ16-568"
+    },
+    {
+     "direction": "from",
+     "work": "Building a new public toilet, Kondhwa Kausar Baug",
+     "ward": "19C",
+     "amount_rupees": 1000000.0,
+     "budget_code": "FE14A105/SG2-523"
+    },
+    {
+     "direction": "from",
+     "work": "Development works at the playground in Kondhwa Kausar Baug",
+     "ward": "19C",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE27A241/SJ54-1181"
+    },
+    {
+     "direction": "from",
+     "work": "Various development works at the cultural hall in Kondhwa Kausar Baug",
+     "ward": "19C",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE22A548/SJ10-3467"
+    },
+    {
+     "direction": "to",
+     "work": "Road works at various places in Kondhwa Kausar Baug",
+     "ward": "19C",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage works in Kausar Baug",
+     "ward": "19C",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road works at various places in NIBM Kausar Baug",
+     "ward": "19C",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Road works at Kamaldeep Society",
+     "ward": "19C",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Drainage works in the Kamaldeep Society area",
+     "ward": "19C",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-10-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1351,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Diwali bonus for PMC contract workers",
+   "title_marathi": "पुणे महानगरपालिकेकडील कंत्राटी कर्मचारी यांना दिवाळी निमित्त सानुग्रह अनुदान व बक्षीसी (बोनस) रक्कम देणे",
+   "summary": "Two members ask that contract workers of the municipal corporation be paid a Diwali ex gratia grant and bonus, in the same way as permanent staff and officers.",
+   "details": "The letter says permanent employees and officers of the corporation receive an ex gratia grant and bonus at Diwali. It points out that much of the corporation's work is done through contract workers. The committee is asked to have contract workers paid on the same lines. No amount or number of workers is stated.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Sunil Yadav",
+    "Chandusheth Kadam"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The first mover's name, printed as Sunil Yadav, does not match the list of members."
+  },
+  {
+   "number": 1352,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "New ambulance for municipal hospitals in Ward 12D",
+   "title_marathi": "प्र. क्र. १२ ड मधील मनपा रुग्णालयांसाठी रुग्णवाहिका नव्याने खरेदी करणेसाठी वर्गीकरण",
+   "summary": "The proposal would move ₹40 lakh to buy a new ambulance for municipal hospitals in Ward 12D. The money would come from health check-up camps, sweeping labour, a waste-processing project and cleanliness survey works.",
+   "details": "The transfer is within the municipal budget for 2026-27. All the works are in Ward 12D. The committee is asked to recommend the transfer to the General Body for its approval.",
+   "kind": "transfer",
+   "topic": "Health",
+   "wards": [
+    "12D"
+   ],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Dr. Nivedita Ekbote"
+   ],
+   "amount_rupees": 4000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Health check-up camps for women and senior citizens",
+     "ward": "12D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "RE17F360/R17-21"
+    },
+    {
+     "direction": "from",
+     "work": "Supplying labourers through a contractor for sweeping",
+     "ward": "12D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE19A154/SH1-377"
+    },
+    {
+     "direction": "from",
+     "work": "New project to process waste collected daily",
+     "ward": "12D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE19A154/SH1-378"
+    },
+    {
+     "direction": "from",
+     "work": "Various works under the corporation's Swachh Survekshan (cleanliness survey)",
+     "ward": "12D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE19A154/SH1-379"
+    },
+    {
+     "direction": "to",
+     "work": "Buying a new ambulance for municipal hospitals",
+     "ward": "12D",
+     "amount_rupees": 4000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The Marathi wording does not make clear whether one ambulance or more would be bought."
+  },
+  {
+   "number": 1353,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Asphalting of roads at various places in Ward 12D",
+   "title_marathi": "प्र. क्र. १२ ड मध्ये, विविध ठिकाणचे रस्ते डांबरीकरण करणेसाठी वर्गीकरण",
+   "summary": "The proposal would move ₹40 lakh to asphalt roads at various places in Ward 12D. The money would come from hostel repairs, the new Arogya Bhavan on Ghole Road, community and senior citizens' centres, and school playgrounds.",
+   "details": "The transfer is within the municipal budget for 2026-27. All the works are in Ward 12D. The roads to be asphalted are not named. The Arogya Bhavan (health building) on Ghole Road is described as being newly built on a municipal site. The committee is asked to recommend the transfer to the General Body for its approval.",
+   "kind": "transfer",
+   "topic": "Roads & traffic",
+   "wards": [
+    "12D"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Ghole Road",
+    "Arogya Bhavan"
+   ],
+   "movers": [
+    "Dr. Nivedita Ekbote"
+   ],
+   "amount_rupees": 4000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Maintenance and repair of the municipal hostel",
+     "ward": "12D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE11A129/SJ1-114"
+    },
+    {
+     "direction": "from",
+     "work": "Construction and other necessary works for the new Arogya Bhavan on the municipal site at Ghole Road",
+     "ward": "12D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE22A548/SJ10-3240"
+    },
+    {
+     "direction": "from",
+     "work": "Various development works at community halls and senior citizens' recreation centres",
+     "ward": "12D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE22A704/SJ20-1509"
+    },
+    {
+     "direction": "from",
+     "work": "Maintenance and repair of playgrounds in various schools",
+     "ward": "12D",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE27A241/SJ24-1150"
+    },
+    {
+     "direction": "to",
+     "work": "Asphalting roads at various places",
+     "ward": "12D",
+     "amount_rupees": 4000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1354,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "New water lines at various places in Ward 7B",
+   "title_marathi": "प्र. क्र. ७ ब मध्ये विविध ठिकाणी पाण्याची लाईन टाकणेकरिता वर्गीकरण",
+   "summary": "The proposal would move ₹20 lakh to lay water lines at various places in Ward 7B. The money would come from building repairs at PMC Colony, Wakdewadi, and repairs at Madhavrao Appa Kulkarni School.",
+   "details": "The transfer is within the municipal budget for 2026-27. All the works are in Ward 7B. The places where the water lines would be laid are not named. The committee is asked to recommend the transfer to the General Body for its approval.",
+   "kind": "transfer",
+   "topic": "Water supply",
+   "wards": [
+    "7B"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Wakdewadi",
+    "PMC Colony",
+    "Madhavrao Appa Kulkarni School"
+   ],
+   "movers": [
+    "Anjali Orse",
+    "Nisha Manavatkar"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Building repairs at PMC Colony, Wakdewadi",
+     "ward": "7B",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE11A129/SJ1-111"
+    },
+    {
+     "direction": "from",
+     "work": "Repairs at Madhavrao Appa Kulkarni School",
+     "ward": "7B",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE12A422/SJ2-1322"
+    },
+    {
+     "direction": "to",
+     "work": "Laying water lines at various places",
+     "ward": "7B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Laying new water lines at various places",
+     "ward": "7B",
+     "amount_rupees": 1000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1355,
+   "overall_number": null,
+   "page": 3,
+   "complete": true,
+   "title": "Market-rate diesel and petrol for PMC and PMPML vehicles",
+   "title_marathi": "पुणे मनपास व PMPML कंपनीस बाजार दराने डिझेल व पेट्रोल मिळविण्यासाठी आयुक्त स्तरावरून कार्यवाही करणे",
+   "summary": "Two corporators say the municipal corporation pays ₹159 a litre for diesel that sells for ₹99 in the market. They ask the commissioner to pursue market-rate fuel for the corporation and the bus company PMPML with the state government.",
+   "details": "The fuel is bought from Hindustan Petroleum Corporation Limited (HPCL) for municipal vehicles, garbage trucks, fire engines, JCBs, generators and PMPML buses. The letter says the extra cost arises from an alleged order of the District Collector and from applying rules meant for private companies to the corporation. It argues that the corporation and PMPML are public bodies and asks under which legal provisions commercial fuel rates were applied to them. It calls for the extra financial burden to be verified and the matter studied in depth. The committee is asked to have the commissioner follow up with the state government so that both bodies get diesel and petrol at market rates.",
+   "kind": "member",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Chandusheth Kadam",
+    "Dipali Dokh"
+   ],
+   "amount_rupees": 150000000.0,
+   "amount_label": "claimed extra cost per year",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Market price of diesel",
+     "value": "₹99 per litre"
+    },
+    {
+     "label": "Price paid by PMC",
+     "value": "₹159 per litre"
+    },
+    {
+     "label": "Extra cost per litre, as stated",
+     "value": "about ₹59"
+    },
+    {
+     "label": "Diesel used per day",
+     "value": "8,000 litres"
+    },
+    {
+     "label": "Diesel used per month (26 days)",
+     "value": "2,08,000 litres"
+    },
+    {
+     "label": "Extra cost per month",
+     "value": "₹1,22,72,000"
+    },
+    {
+     "label": "Extra cost per year",
+     "value": "about ₹15 crore"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda states a difference of ₹59 per litre, though the two prices it prints differ by ₹60."
+  },
+  {
+   "number": 1356,
+   "overall_number": null,
+   "page": 4,
+   "complete": true,
+   "title": "Storm drains and concreting in Ward 20B, Satara Road and Bibwewadi",
+   "title_marathi": "प्र. क्र. २० ब मध्ये विविध विकास कामे करणेसाठी वर्गीकरण करणेस मान्यता देणेबाबत",
+   "summary": "Money set aside for a storm drain and concreting at Aishwarya Park and Jetu Park societies would be split among four drain and concreting works in Ward 20B, including Shahu Society, Satara Road and Bibwewadi.",
+   "details": "The money comes from a 2026-27 budget entry for laying a storm water line and concreting at Survey No. 688, Aishwarya Park and Jetu Park Society. It would be divided equally among four newly suggested works in the same ward. One of the new works is again at Jetu Park and Aishwarya Park on Satara Road. The committee is asked to recommend the transfer to the General Body for approval.",
+   "kind": "transfer",
+   "topic": "Drainage & flooding",
+   "wards": [
+    "20B"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Aishwarya Park",
+    "Jetu Park Society",
+    "Shahu Sahakari Society",
+    "Satara Road",
+    "Bibwewadi"
+   ],
+   "movers": [
+    "Tanvi Divekar",
+    "Mahesh Wable"
+   ],
+   "amount_rupees": 10000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Laying storm water line and concreting at Survey No. 688, Aishwarya Park and Jetu Park Society",
+     "ward": "20B",
+     "amount_rupees": 10000000.0,
+     "budget_code": "CE20E101/SF1-311"
+    },
+    {
+     "direction": "to",
+     "work": "Laying storm water line and concreting in the Shahu Sahakari Society area and various places",
+     "ward": "20B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Laying storm water line and concreting at Jetu Park and Aishwarya Park, Satara Road",
+     "ward": "20B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Storm water line repairs and related works at various places in the Satara Road area",
+     "ward": "20B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    },
+    {
+     "direction": "to",
+     "work": "Storm water line repairs, concreting and related works in the Bibwewadi area",
+     "ward": "20B",
+     "amount_rupees": 2500000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Amount to be moved",
+     "value": "₹100 lakh"
+    },
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-10-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1357,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Civil works at Rameshbhau Wanjale E-Learning School, Warje",
+   "title_marathi": "वारजे पॉप्युलर नगर न्यू अहिरे स्व.आ.रमेशभाऊ वांजळे ई लर्निंग शाळा व परिसरात स्थापत्य विषयक कामे करणे",
+   "summary": "Money set aside for a citizens' sitting area and a sanitation staff post (arogya kothi) in Warje Popular Nagar would go instead to civil works at the Rameshbhau Wanjale E-Learning School and its surroundings.",
+   "details": "The school stands at Survey No. 76/87, New Ahire, Warje Popular Nagar. The whole amount of two 2026-27 budget entries in the same ward would be used. The agenda does not say what the civil works would consist of. The committee is asked to recommend the transfer to the General Body for approval.",
+   "kind": "transfer",
+   "topic": "Education",
+   "wards": [
+    "32A"
+   ],
+   "old_ward_number": false,
+   "places": [
+    "Warje",
+    "Popular Nagar",
+    "Warje Malwadi",
+    "New Ahire",
+    "Rameshbhau Wanjale E-Learning School"
+   ],
+   "movers": [
+    "Harshada Bhosale"
+   ],
+   "amount_rupees": 2000000.0,
+   "amount_label": "budget to move",
+   "organisation": null,
+   "lines": [
+    {
+     "direction": "from",
+     "work": "Building a citizens' sitting area (nagrik katta) in Warje Popular Nagar, Warje Malwadi area",
+     "ward": "32A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE22A548/SJ10-3349"
+    },
+    {
+     "direction": "from",
+     "work": "Building a sanitation staff post (arogya kothi) in Warje Popular Nagar",
+     "ward": "32A",
+     "amount_rupees": 1000000.0,
+     "budget_code": "CE22A548/SJ10-3352"
+    },
+    {
+     "direction": "to",
+     "work": "Civil works at Rameshbhau Wanjale E-Learning School and surroundings, Survey No. 76/87, New Ahire, Warje Popular Nagar",
+     "ward": "32A",
+     "amount_rupees": 2000000.0,
+     "budget_code": null
+    }
+   ],
+   "facts": [
+    {
+     "label": "Amount to be moved",
+     "value": "₹20 lakh"
+    },
+    {
+     "label": "Budget year",
+     "value": "2026-27"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-10-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda prints the school's ₹20 lakh in the \"decrease\" column, apparently by mistake; it is treated here as the work receiving the money."
+  },
+  {
+   "number": 1358,
+   "overall_number": null,
+   "page": 5,
+   "complete": true,
+   "title": "Free treatment for illnesses caused by contaminated water",
+   "title_marathi": "दूषित पाण्यामुळे होणाऱ्या आजारांसाठी पात्र रुग्णांना मोफत उपचार देणारी विशेष आरोग्य सहाय्य योजना सुरू करणे",
+   "summary": "A corporator proposes a health scheme giving eligible patients in PMC limits free treatment for illnesses medically linked to contaminated water, at participating government, municipal or private hospitals. PMC would pay the private hospital bills.",
+   "details": "The letter says large amounts of polluted water are mixing into Khadakwasla dam, which supplies the city, and that this has affected residents' health. It says poor families, children, older people and other at-risk groups struggle most with treatment costs. It cites the World Health Organization on cholera, diarrhoea, dysentery, typhoid and hepatitis A spreading through contaminated water. The committee is asked to agree to the scheme in principle. It is also asked to direct the Health Department to prepare the funding, a legal opinion and rules for running the scheme, and submit them for further approval.",
+   "kind": "member",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Khadakwasla Dam"
+   ],
+   "movers": [
+    "Amol Balwadkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-10-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1359,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Free water purifiers for Pune households",
+   "title_marathi": "शहरातील करदात्यांना पुणे महानगरपालिकेच्या वतीने नामांकित कंपनीचे मोफत वॉटर प्युरीफायर देण्यात यावे",
+   "summary": "A corporator proposes that PMC give taxpayers free water purifiers from a reputed company, delivered to every home, because polluted water is mixing into Khadakwasla dam, which supplies the city.",
+   "details": "The letter says polluted water entering Khadakwasla dam is affecting the city's drinking water and residents' health. It says cholera, diarrhoea, dysentery, typhoid and hepatitis A are spreading and that the number of patients is rising by thousands. It argues that fixing the pollution at the dam will take a long time, so taxpayers need protection now. It adds that residents pay thousands of crores of rupees in tax expecting regular clean water. PMC is asked to provide funds urgently and start distribution. No cost is stated.",
+   "kind": "member",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Khadakwasla Dam"
+   ],
+   "movers": [
+    "Amol Balwadkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": null,
+   "letter_date": "2026-10-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The letter speaks both of taxpayers and of every Pune home, so who would qualify is not clear."
+  },
+  {
+   "number": 1360,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Widening the road opposite Meghmalhar Society, Warje",
+   "title_marathi": "वारजे सर्व्हे नं. ८२ मध्ये मेघमल्हार सोसायटीच्या समोरील ६ मी. रस्ता ९ मी. रुंदीचा करणे",
+   "summary": "A corporator proposes widening the access road opposite Meghmalhar Society in Warje from 6 to 9 metres, because it is too narrow for the many residents of nearby societies who use it.",
+   "details": "The road is in Survey No. 82, Warje. The letter says residents of various housing societies use it heavily and the present width is not enough. The widening is proposed under Section 210. The committee is asked to have the road made 9 metres wide.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Warje",
+    "Meghmalhar Society"
+   ],
+   "movers": [
+    "Sachin Dodke"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Present road width",
+     "value": "6 m"
+    },
+    {
+     "label": "Proposed road width",
+     "value": "9 m"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-10-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1361,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Weekly fire report, 28 September to 4 October 2026",
+   "title_marathi": "दि. २८/०९/२०२६ ते ०४/१०/२०२६ आठवड्यात मनपा हद्दीत लागलेल्या ३६ आगींबाबत अहवाल माहितीसाठी",
+   "summary": "A report for information on the 36 fires that broke out within PMC limits in the week from 28 September to 4 October 2026.",
+   "details": "The report was sent by the Additional Municipal Commissioner (E) and is placed before the committee for information only.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "28 September 2026 to 4 October 2026"
+    },
+    {
+     "label": "Number of fires",
+     "value": "36"
+    }
+   ],
+   "letter_number": "677",
+   "letter_date": "2026-10-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1362,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Weekly fire report, 21 to 27 September 2026",
+   "title_marathi": "दि. २१/०९/२०२६ ते २७/०९/२०२६ आठवड्यात मनपा हद्दीत लागलेल्या २२ आगींबाबत अहवाल माहितीसाठी",
+   "summary": "A report for information on the 22 fires that broke out within PMC limits in the week from 21 to 27 September 2026.",
+   "details": "The report was sent by the Additional Municipal Commissioner (E) and is placed before the committee for information only.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "21 September 2026 to 27 September 2026"
+    },
+    {
+     "label": "Number of fires",
+     "value": "22"
+    }
+   ],
+   "letter_number": "679",
+   "letter_date": "2026-10-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1363,
+   "overall_number": null,
+   "page": 6,
+   "complete": true,
+   "title": "Report on contracts in Zone 2, August 2026",
+   "title_marathi": "उप आयुक्त, परिमंडळ विभाग क्र. २ अंतर्गत कामांच्या ऑगस्ट २०२६ मधील संविदा करारांची माहिती निदर्शनास आणणे",
+   "summary": "A report for information listing the contracts made for works under the Deputy Commissioner of Zone 2 between 1 and 31 August 2026.",
+   "details": "The contracts and related information, attached to the Additional Municipal Commissioner's letter, are brought to the committee's notice under Section 73(d) of the Maharashtra Municipal Corporations Act, 1949.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 August 2026 to 31 August 2026"
+    }
+   ],
+   "letter_number": "680",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1364,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Contracts report for Zone 1, September 2026",
+   "title_marathi": "उप आयुक्त, परिमंडळ विभाग क्र.१ यांच्या अंतर्गत कामांचे संविदा करार व तदनुषंगिक माहिती निदर्शनास आणणे",
+   "summary": "The administration is informing the committee of contracts made for works under the Deputy Commissioner of Zone 1 during September 2026.",
+   "details": "The list of contracts and related information is attached to the Additional Commissioner's letter and is placed before the committee under section 73(D) of the Maharashtra Municipal Corporations Act, 1949.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 September 2026 to 30 September 2026"
+    }
+   ],
+   "letter_number": "682",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1365,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 6 June 2026",
+   "title_marathi": "दिनांक ०६/०६/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 6 June 2026 is placed before the committee for information. It lists ₹33,77,192 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 3377192.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 6 June 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹33,77,192"
+    }
+   ],
+   "letter_number": "2925",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1366,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 13 June 2026",
+   "title_marathi": "दिनांक १३/०६/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 13 June 2026 is placed before the committee for information. It lists ₹10,67,048 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 1067048.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 13 June 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹10,67,048"
+    }
+   ],
+   "letter_number": "2926",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1367,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 20 June 2026",
+   "title_marathi": "दिनांक २०/०६/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 20 June 2026 is placed before the committee for information. It lists ₹59,44,854 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 5944854.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 20 June 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹59,44,854"
+    }
+   ],
+   "letter_number": "2927",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1368,
+   "overall_number": null,
+   "page": 7,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 27 June 2026",
+   "title_marathi": "दिनांक २७/०६/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 27 June 2026 is placed before the committee for information. It lists ₹41,76,527 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 4176527.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 27 June 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹41,76,527"
+    }
+   ],
+   "letter_number": "2928",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1369,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 4 July 2026",
+   "title_marathi": "दिनांक ०४/०७/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 4 July 2026 is placed before the committee for information. It lists ₹10,66,860 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 1066860.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 4 July 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹10,66,860"
+    }
+   ],
+   "letter_number": "2929",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1370,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 11 July 2026",
+   "title_marathi": "दिनांक ११/०७/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 11 July 2026 is placed before the committee for information. It lists ₹17,09,078 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 1709078.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 11 July 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹17,09,078"
+    }
+   ],
+   "letter_number": "2930",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1371,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 18 July 2026",
+   "title_marathi": "दिनांक १८/०७/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 18 July 2026 is placed before the committee for information. It lists ₹4,28,785 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 428785.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 18 July 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹4,28,785"
+    }
+   ],
+   "letter_number": "2931",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1372,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 25 July 2026",
+   "title_marathi": "दिनांक २५/०७/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 25 July 2026 is placed before the committee for information. It lists ₹1,26,610 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 126610.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 25 July 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹1,26,610"
+    }
+   ],
+   "letter_number": "2932",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1373,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 31 July 2026",
+   "title_marathi": "दिनांक ३१/०७/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 31 July 2026 is placed before the committee for information. It lists ₹1,55,474 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 155474.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 31 July 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹1,55,474"
+    }
+   ],
+   "letter_number": "2933",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1374,
+   "overall_number": null,
+   "page": 8,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 8 August 2026",
+   "title_marathi": "दिनांक ०८/०८/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 8 August 2026 is placed before the committee for information. It lists ₹11,63,274 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 1163274.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 8 August 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹11,63,274"
+    }
+   ],
+   "letter_number": "2934",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1375,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 15 August 2026",
+   "title_marathi": "दिनांक १५/०८/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 15 August 2026 is placed before the committee for information. It lists ₹1,66,417 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 166417.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 15 August 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹1,66,417"
+    }
+   ],
+   "letter_number": "2935",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1376,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 22 August 2026",
+   "title_marathi": "दिनांक २२/०८/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 22 August 2026 is placed before the committee for information. It lists ₹5,29,272 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 529272.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 22 August 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹5,29,272"
+    }
+   ],
+   "letter_number": "2936",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1377,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Chief auditor's weekly report, week ending 29 August 2026",
+   "title_marathi": "दिनांक २९/०८/२०२६ अखेर संपलेल्या आठवड्याचा मुख्य लेखापरीक्षक यांचा अहवाल व वसूलपात्र रकमेचा तक्ता",
+   "summary": "The chief auditor's report for the week ending 29 August 2026 is placed before the committee for information. It lists ₹3,03,701 found recoverable from various departments.",
+   "details": "The report is submitted under sections 105(1) and 106(1)(A) of the Maharashtra Municipal Corporations Act, with a table of the recoverable amounts found in various departments.",
+   "kind": "audit",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 303701.0,
+   "amount_label": "amount to recover",
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "Week ending 29 August 2026"
+    },
+    {
+     "label": "Amount to recover",
+     "value": "₹3,03,701"
+    }
+   ],
+   "letter_number": "2937",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1378,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "Electrical audit of maternity homes and clinics in Zone 5",
+   "title_marathi": "परिमंडळ क्र. ०५ अंतर्गत येणाऱ्या प्रसूतिगृह व इत्यादी दवाखान्यांचे इलेक्ट्रिकल ऑडिट करणे",
+   "summary": "The committee is asked to accept a tender for electrical audits of municipal maternity homes and clinics in Zone 5. Two bids came, and the lower one is 11% below the estimate.",
+   "details": "The audit would cover six named maternity homes, including Malati Kachi Maternity Home (Gadikhana), and other clinics in Zone 5. The bid of JVS Engineering was the lower of the two received. The committee is asked to approve giving the work to the firm and signing a contract with it.",
+   "kind": "contract",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Matoshree Ramabai Ambedkar Maternity Home",
+    "Chandumama Sonawane Maternity Home",
+    "Savitribai Phule Maternity Home",
+    "Malati Kachi Maternity Home (Gadikhana)",
+    "Rajmata Jijau Maternity Home",
+    "Yugpurush Raja Shivchhatrapati Maternity Home"
+   ],
+   "movers": [],
+   "amount_rupees": 7563189.74,
+   "amount_label": "contract value",
+   "organisation": "JVS ENGINEERING",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹72,01,666"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "11.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹64,09,482.74"
+    },
+    {
+     "label": "GST",
+     "value": "₹11,53,707"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹75,63,189.74"
+    },
+    {
+     "label": "Work starts from",
+     "value": "Date of work order"
+    }
+   ],
+   "letter_number": "670",
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1379,
+   "overall_number": null,
+   "page": 9,
+   "complete": true,
+   "title": "LPG supply for gas crematoria in Zones 4 and 5",
+   "title_marathi": "परिमंडळ क्र. ४ व ५ मधील विविध स्मशानभूमीमधील गॅस शव दाहिन्यासाठी एल.पी.जी. गॅसचा पुरवठा करणे",
+   "summary": "The committee is asked to accept a tender to supply LPG for gas-fired cremation units at various crematoria in Zones 4 and 5. Two bids came, and the lower one is 0.25% below the estimate.",
+   "details": "The gas would be used in the gas cremation units at various cremation grounds in Zones 4 and 5. The bid of Moreshwar HP Gas Agency was the lower of the two received. The committee is asked to approve giving the work to the firm and signing a contract with it.",
+   "kind": "contract",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 9972448.39,
+   "amount_label": "contract value",
+   "organisation": "Moreshwar HP Gas Agency",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹99,97,442"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.25% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹99,72,448.4"
+    },
+    {
+     "label": "GST",
+     "value": "₹0"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹99,72,448.39"
+    },
+    {
+     "label": "Work starts from",
+     "value": "Date of work order"
+    }
+   ],
+   "letter_number": "671",
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1380,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Stage lighting, sound and air-conditioning upkeep at Circle 1 cultural halls",
+   "title_marathi": "परिमंडळ क्र. १ अंतर्गत सांस्कृतिक भवनामध्ये स्टेज लाईट साऊंड सिस्टीम व वातानुकूलित यंत्रणेची ऑपरेटिंग व देखभाल दुरुस्ती",
+   "summary": "The committee is asked to hire Master Sound to run and maintain stage lights, sound systems and air-conditioning in cultural halls in the city's Circle 1. Two bids came; this one is the lower, 8.00% below the estimate.",
+   "details": "The work covers operation, maintenance and repair of stage lighting, sound and air-conditioning systems in the cultural halls under PMC's Circle (Parimandal) No. 1. The halls are not named. The work would be counted as starting from 7 July 2026, the date the 'B' packet of the tender was opened. The committee is asked to approve giving the work to the firm and signing a contract with it.",
+   "kind": "contract",
+   "topic": "Culture & heritage",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 3621974.68,
+   "amount_label": "contract value",
+   "organisation": "Master Sound",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹39,36,929"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "8.00% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹36,21,974.68"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹36,21,974.68"
+    },
+    {
+     "label": "Work starts from",
+     "value": "7 July 2026 (opening of 'B' packet)"
+    }
+   ],
+   "letter_number": "672",
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1381,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Running the Erandwane sewage treatment plant for one year",
+   "title_marathi": "५० दललि/दिन एरंडवणे मैलापाणी शुद्धीकरण केंद्र ०१ वर्ष चालविणे व देखभाल दुरुस्ती करणे",
+   "summary": "The committee is asked to hire Shree Swami Govinda Construction 7 to run and maintain the Erandwane sewage treatment plant for one year. Two bids came; this one is the lower, 0.97% below the estimate.",
+   "details": "The plant can treat 50 million litres of sewage a day. The contractor would operate, maintain and repair it for one year. Work would start from the date of the work order. The committee is asked to approve giving the work to the firm and signing a contract with it.",
+   "kind": "contract",
+   "topic": "Drainage & flooding",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Erandwane Sewage Treatment Plant"
+   ],
+   "movers": [],
+   "amount_rupees": 19444645.47,
+   "amount_label": "contract value",
+   "organisation": "SHREE SWAMI GOVINDA CONSTRUCTION 7",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Plant capacity",
+     "value": "50 million litres per day"
+    },
+    {
+     "label": "Period",
+     "value": "1 year"
+    },
+    {
+     "label": "Estimate",
+     "value": "₹1,96,35,106"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.97% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹1,94,44,645.47"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹1,94,44,645.47"
+    },
+    {
+     "label": "Work starts from",
+     "value": "Work order"
+    }
+   ],
+   "letter_number": "673",
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1382,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "Spare parts for PMC's Tata commercial vehicles",
+   "title_marathi": "पुणे मनपाकडील टाटा कंपनीच्या कमर्शियल वाहनांना लागणारे स्पेअर पार्ट्स खरेदी करणे",
+   "summary": "The committee is asked to approve buying spare parts for the corporation's Tata commercial vehicles from two Pune firms, at 2.50% below the manufacturer's list price. Three bids came, and the purchase would be split equally between the two firms.",
+   "details": "The parts would be bought as needed from Vhora Auto Services, Pune, and Shree Balaji Motors, Pune. The discount was reached by negotiation and applies to the manufacturer's current MRP price list. The amounts are upper limits and include GST. The committee is asked to approve the purchase and contracts with both firms under the tender conditions.",
+   "kind": "contract",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 12500000.0,
+   "amount_label": "purchase limit",
+   "organisation": "Vhora Auto Services, Pune and Shree Balaji Motors, Pune",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bids received",
+     "value": "3"
+    },
+    {
+     "label": "Discount on manufacturer's price list",
+     "value": "2.50%"
+    },
+    {
+     "label": "Limit for each firm",
+     "value": "₹62,50,000"
+    },
+    {
+     "label": "Total payable",
+     "value": "Up to ₹1,25,00,000"
+    },
+    {
+     "label": "GST",
+     "value": "Included"
+    }
+   ],
+   "letter_number": "674",
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firm names are printed only in Marathi, so their English spelling is approximate."
+  },
+  {
+   "number": 1383,
+   "overall_number": null,
+   "page": 10,
+   "complete": true,
+   "title": "CCTV cameras for municipal schools",
+   "title_marathi": "महानगरपालिकेच्या शाळांच्या व्यवस्थापनामध्ये सुरक्षिततेच्या दृष्टीने देखरेख करणेसाठी सी.सी.टी.व्ही. कॅमेरे बसविणे",
+   "summary": "The committee is asked to hire Isecure IT Private Limited to install CCTV cameras in the corporation's schools to improve safety. Four bids came; this one is the lowest, 0.22% below the estimate.",
+   "details": "The cameras are meant to allow better supervision of municipal schools from a safety point of view. The item does not name the schools or give the number of cameras. Work would start from the date of the work order. The committee is asked to approve giving the work to the firm and signing a contract with it.",
+   "kind": "contract",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 19955637.54,
+   "amount_label": "contract value",
+   "organisation": "ISECURE IT PRIVATE LIMITED",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹1,69,48,845"
+    },
+    {
+     "label": "Bids received",
+     "value": "4"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.22% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹1,69,11,557.54"
+    },
+    {
+     "label": "GST",
+     "value": "₹30,44,080"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹1,99,55,637.54"
+    },
+    {
+     "label": "Work starts from",
+     "value": "Work order"
+    }
+   ],
+   "letter_number": "675",
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1384,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "LPG supply for gas cremation furnaces in Circles 1, 2 and 3",
+   "title_marathi": "परिमंडळ क्र. १, २ व ३ मधील विविध स्मशानभूमीमधील गॅस शवदाहिन्यांसाठी एल.पी.जी. गॅसचा पुरवठा करणे",
+   "summary": "The committee is asked to hire Sai Bharat Gas to supply LPG for gas-fired cremation furnaces at various crematoriums in the city's Circles 1, 2 and 3. Two bids came; this one is the lowest, 0.05% below the estimate.",
+   "details": "The gas is for furnaces at various crematoriums under PMC's Circles (Parimandal) No. 1, 2 and 3. The crematoriums are not named. Supply would start from the date of the work order. The committee is asked to approve giving the work to the firm and signing a contract with it.",
+   "kind": "contract",
+   "topic": "Health",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 9992443.28,
+   "amount_label": "contract value",
+   "organisation": "SAI BHARAT GAS",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹99,97,442"
+    },
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "0.05% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹99,92,443.28"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹99,92,443.28"
+    },
+    {
+     "label": "Work starts from",
+     "value": "Work order"
+    }
+   ],
+   "letter_number": "676",
+   "letter_date": "2026-10-12",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1385,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "Overhead power lines to go underground on Katraj-Kondhwa Road",
+   "title_marathi": "अभय अरण्य सोसायटी ते शिवशंभो नगर गल्ली क्र. १ कात्रज कोंढवा रोड येथील ओव्हरहेड तारा काढून भूमिगत केबल टाकणे",
+   "summary": "The committee is asked to hire Shewale Electricals to replace overhead power lines with underground cables on Katraj-Kondhwa Road, from Abhay Aranya Society to Shivshambho Nagar Lane 1. Eight bids came; this one is the lowest, 12.01% below the estimate.",
+   "details": "The overhead wires belong to the state electricity distribution company. They would be removed and underground cable laid along the main road between Abhay Aranya Society and Shivshambho Nagar Lane No. 1. Work would start from the date of the work order. The committee is asked to approve giving the work to the firm and signing a contract with it.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Abhay Aranya Society",
+    "Shivshambho Nagar Lane No. 1",
+    "Katraj-Kondhwa Road"
+   ],
+   "movers": [],
+   "amount_rupees": 25975843.19,
+   "amount_label": "contract value",
+   "organisation": "SHEWALE ELECTRICALS",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹2,50,18,100"
+    },
+    {
+     "label": "Bids received",
+     "value": "8"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "12.01% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹2,20,13,426.19"
+    },
+    {
+     "label": "GST",
+     "value": "₹39,62,417"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹0"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹2,59,75,843.19"
+    },
+    {
+     "label": "Work starts from",
+     "value": "Work order"
+    }
+   ],
+   "letter_number": "678",
+   "letter_date": "2026-10-13",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 1386,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "Procedure for correcting errors in property records",
+   "title_marathi": "मालमत्ता अभिलेखांमधील दुबार नोंदी, उपचारदोष, टंकलेखन त्रुटी व प्रशासकीय चुका दुरुस्त करण्याबाबत कार्यपद्धती निश्चित करणे",
+   "summary": "The committee is asked to approve a set procedure for correcting mistakes in the corporation's property records, such as duplicate entries, typing errors and administrative mistakes.",
+   "details": "The procedure would cover duplicate entries, procedural defects, typing errors and administrative mistakes in property records. It is proposed under Section 485 of the Maharashtra Municipal Corporations Act. The item does not set out the steps of the procedure. On 16 September 2026 the committee put the item off for one month. It is now asked to approve fixing the procedure.",
+   "kind": "admin",
+   "topic": "Finance & tax",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [],
+   "letter_number": "553",
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-09-16",
+   "unsure": null
+  },
+  {
+   "number": 1387,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "FM radio campaign on saving water during water cuts",
+   "title_marathi": "पाणीकपात अनुषंगाने पाणी बचत करणे कामी FM Radio माध्यमाद्वारे जनजागृती करणे",
+   "summary": "The committee is asked to approve hiring Swastik India to run an FM radio campaign urging residents to save water, in view of water cuts in the city.",
+   "details": "The firm would carry out public awareness work on FM radio about saving water. The work would be given under Chapter 5, rule 2(2) of the Maharashtra Municipal Corporations Act. The item does not mention any bids. On 16 September 2026 the committee put the item off for one month. It is now asked to approve the work up to the stated amount.",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 1986259.0,
+   "amount_label": "contract value",
+   "organisation": "Swastik India",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Total payable",
+     "value": "Up to ₹19,86,259"
+    },
+    {
+     "label": "GST",
+     "value": "Included"
+    }
+   ],
+   "letter_number": "555",
+   "letter_date": "2026-09-03",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-09-16",
+   "unsure": "The firm's name is printed only in Marathi, so its English spelling is approximate."
+  },
+  {
+   "number": 1388,
+   "overall_number": null,
+   "page": 11,
+   "complete": true,
+   "title": "Extra portable toilets supplied for the 2026 Ashadhi Ekadashi Palkhi",
+   "title_marathi": "आषाढी एकादशी पालखी २०२६ सोहळ्याकरिता पोर्टेबल टॉयलेट पुरविणेच्या वाढीव परिमाणास मान्यता मिळणेबाबत",
+   "summary": "The committee is asked to back approval for an increased quantity of portable toilets supplied by 3D Environmental Services for pilgrims and residents during the 2026 Ashadhi Ekadashi Palkhi procession, which has already taken place.",
+   "details": "The toilets were for the convenience of warkaris (pilgrims) and residents during the Palkhi event in Pune. The proposal is made under Section 67(3)(c) of the Maharashtra Municipal Corporations Act. The item does not state the number of toilets or the cost. Approval of the General Body is sought through the Standing Committee.",
+   "kind": "contract",
+   "topic": "Waste & sanitation",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "3D Environmental Services",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Event",
+     "value": "Ashadhi Ekadashi Palkhi 2026"
+    }
+   ],
+   "letter_number": "682",
+   "letter_date": "2026-10-14",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The firm's name is printed only in Marathi, so its English spelling is approximate."
+  }
+ ]
+}

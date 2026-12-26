@@ -1,0 +1,291 @@
+{
+ "key": "SC_2026-04_23-04-26-agenda",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-04-23",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 88,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Suspension of a sanitation worker at Dhankawadi-Sahakarnagar ward office",
+   "title_marathi": "धनकवडी सहकारनगर क्षेत्रीय कार्यालयातील सफाईसेवकाचे निलंबन प्रकरणी तिसरी व चौथी सहामाही पूर्ण झाल्याची बाब निदर्शनास आणणेबाबत",
+   "summary": "The committee is being informed that an employee, a sanitation worker at the Dhankawadi-Sahakarnagar ward office, has remained under suspension for a third and a fourth six-month period.",
+   "details": "The employee is a Class 4 sanitation worker. The matter is brought to the committee's notice under PMC Service Regulation No. 58. The letter comes from the Additional Municipal Commissioner (E).",
+   "kind": "admin",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhankawadi-Sahakarnagar Ward Office"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Third six-month period",
+     "value": "10 January 2025 to 9 July 2025"
+    },
+    {
+     "label": "Fourth six-month period",
+     "value": "10 July 2025 to 9 January 2026"
+    }
+   ],
+   "letter_number": "20",
+   "letter_date": "2026-04-16",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 89,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Remaining pressure main works under the equal water supply project",
+   "title_marathi": "पुणे मनपाच्या समान पाणीपुरवठा प्रकल्पा अंतर्गत मुख्य दाब नलिकांची उर्वरित कामे करणे",
+   "summary": "The committee is asked to give R. B. Krishnani the contract for the remaining main pressure pipelines of the city's equal water supply project. Five bids came, and this one was the lowest, 9.099% below the estimate.",
+   "details": "The work is to complete the remaining main pressure pipelines under PMC's equal water supply project. Work would start from the date of the work order and be paid for from the funds available each year. Price differences would be paid or deducted under the special and general price-variation formulas. The committee is asked to approve signing an agreement with the contractor and getting the work done. The proposal comes from the Additional Municipal Commissioner (J).",
+   "kind": "contract",
+   "topic": "Water supply",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 58913856.22,
+   "amount_label": "contract value",
+   "organisation": "R. B. Krishnani",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Estimate",
+     "value": "₹5,32,96,118"
+    },
+    {
+     "label": "Bids received",
+     "value": "5"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "9.099% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹4,84,46,704.22"
+    },
+    {
+     "label": "GST",
+     "value": "₹87,20,407"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹17,46,745.24"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹0"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹5,89,13,856.22"
+    },
+    {
+     "label": "Funds available now",
+     "value": "₹7,12,58,413"
+    },
+    {
+     "label": "Work starts from",
+     "value": "Date of work order"
+    }
+   ],
+   "letter_number": "19",
+   "letter_date": "2026-04-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 90,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Contract to run Aryan parking lot near Mahatma Phule Mandai",
+   "title_marathi": "पुणे पेठ बुधवार येथील महात्मा फुले मंडई परिसरातील आर्यन वाहनतळ मक्ता पद्धतीने ३ वर्षांकरिता चालविणे",
+   "summary": "The committee is asked to let India Enterprises run the Aryan parking lot near Mahatma Phule Mandai, Budhwar Peth, for three years. Five bids came; the firm offered the highest yearly payment to PMC, 46.227% above the set minimum.",
+   "details": "The firm would manage and operate the parking lot on contract for three years from the date of the work order. Income tax of 2% would be collected each year under the tender terms and conditions. The committee is asked to accept the bid and the signing of an agreement, and to pass the proposal to the General Body for its approval. The proposal comes from an Additional Municipal Commissioner.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Budhwar Peth",
+    "Mahatma Phule Mandai",
+    "Aryan parking lot"
+   ],
+   "movers": [],
+   "amount_rupees": 6207783.778,
+   "amount_label": "yearly payment to PMC",
+   "organisation": "India Enterprises",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bids received",
+     "value": "5"
+    },
+    {
+     "label": "Yearly amount offered",
+     "value": "₹62,07,783.778"
+    },
+    {
+     "label": "Yearly amount set by PMC",
+     "value": "₹42,43,855"
+    },
+    {
+     "label": "Offer above set amount",
+     "value": "₹19,63,928.778 (46.227%)"
+    },
+    {
+     "label": "Income tax",
+     "value": "2% each year"
+    },
+    {
+     "label": "Period",
+     "value": "3 years from the work order"
+    }
+   ],
+   "letter_number": "18",
+   "letter_date": "2026-04-15",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 91,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Widening the road line to Tilekar Nagar, Kondhwa Budruk",
+   "title_marathi": "कोंढवा बु. स.नं. ५५ व ५६ मधील टिळेकर नगरकडे जाणाऱ्या रस्त्याची १२.०० मी. रुंदीची रस्ताप्रमाणरेषा निश्चित करणे",
+   "summary": "The committee is asked to fix a 12-metre-wide official road line for the existing 6-metre road leading to Tilekar Nagar in Kondhwa Budruk.",
+   "details": "The road lies in survey numbers 55 and 56 of Kondhwa Budruk. The new road line is shown in red on a map submitted by the Building Development Department. It would be fixed under Section 210(1)(a) of the Maharashtra Municipal Corporations Act. The committee is asked to approve the Municipal Commissioner's proposal. On 16 April 2026 the item was put off to the next meeting.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa Budruk",
+    "Tilekar Nagar"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Existing road width",
+     "value": "6 m"
+    },
+    {
+     "label": "Proposed road line width",
+     "value": "12 m"
+    },
+    {
+     "label": "Survey numbers",
+     "value": "55 and 56"
+    }
+   ],
+   "letter_number": "13",
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-04-16",
+   "unsure": null
+  },
+  {
+   "number": 92,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Commissioner's reply on an encroachment department matter raised by four members",
+   "title_marathi": "स्थायी समिती ठराव क्र. १९८७ अन्वये मागविण्यात आलेला महापालिका आयुक्त यांचा अतिक्रमण विषयक अभिप्राय विचारासाठी",
+   "summary": "The committee is asked to consider the Municipal Commissioner's reply to a letter from four members. The reply carries an encroachment department reference, but the agenda does not say what the members had asked for.",
+   "details": "The four members' letter is dated 11 March 2026. The Standing Committee asked for the Commissioner's opinion on it through Resolution No. 1987 of 13 March 2026. The committee is now asked to consider that opinion. On 16 April 2026 the item was put off to the next meeting.",
+   "kind": "opinion",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Smita Kondhre",
+    "Vaishali Bankar",
+    "Suhas Tingre",
+    "Amol Balwadkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Members' letter",
+     "value": "11 March 2026"
+    },
+    {
+     "label": "Standing Committee resolution",
+     "value": "No. 1987 of 13 March 2026"
+    }
+   ],
+   "letter_number": "14",
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-04-16",
+   "unsure": "The agenda does not state the subject of the members' letter; only the encroachment department reference hints at it."
+  },
+  {
+   "number": 93,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Renting a multipurpose hall in Warje to Sky Foundation",
+   "title_marathi": "वारजे येथील वसंत कमल विहार सोसायटीच्या अमेनिटी स्पेस मधील मल्टीपर्पज हॉल स्काय फाउंडेशन संस्थेस भाडे तत्वावर देणे",
+   "summary": "The committee is asked to support renting a PMC multipurpose hall at Vasant Kamal Vihar Society in Warje to Sky Foundation, in an arrangement involving PMC's Social Development Department.",
+   "details": "The hall is in the society's amenity space, at the Shahid Bhagat Singh Library. The site is printed as survey no. 18, hissa no. 3D 4 and 39/2, Warje. Sky Foundation's address is given as D-10, first floor, Popular Nagar, Warje. The committee is asked to approve points 1 to 9 of the Municipal Commissioner's letter and pass them to the General Body for approval. The agenda does not print those points or the rent.",
+   "kind": "admin",
+   "topic": "Property & buildings",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Warje",
+    "Vasant Kamal Vihar Society",
+    "Shahid Bhagat Singh Library",
+    "Popular Nagar"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Sky Foundation",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Area",
+     "value": "157.30 sq m"
+    }
+   ],
+   "letter_number": "21",
+   "letter_date": "2026-04-17",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The wording does not make clear what role the Social Development Department has alongside Sky Foundation."
+  }
+ ]
+}

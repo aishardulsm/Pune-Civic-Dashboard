@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pune Civic Dashboard</title>
+<meta name="description" content="What Pune's Standing Committee and General Body were asked to decide, item by item, with links to PMC's own agenda. Unofficial.">
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Preview of a civic dashboard for Pune. It lists Standing Committee and General Body agenda items from April 2026, with a page for every item, meeting, ward, corporator and contractor, plus search and filters, amounts, and links to PMC agenda PDFs. Navy header on a paper-coloured page. Unofficial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Devanagari:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B2A4A;--paper:#EFEBE0;--paper-2:#E4DFCF;--paper-3:#F8F5ED;--seal:#A63D2F;--gold:#83590F;--sage:#3F5E42;--grey:#5C5B50;--line:#C9C2AC;--line-dark:#3A4C74;--mist:#C7CEDF}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 'IBM Plex Sans','IBM Plex Sans Devanagari',system-ui,sans-serif}
+h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;font-weight:600;margin:0;line-height:1.2;text-wrap:balance}
+a{color:inherit;text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #D9902F;outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pilot{margin:0;padding:10px 28px;background:#E4B36B;color:var(--ink);font-size:15px;text-align:center}
+header{background:var(--ink);color:var(--paper)}
+.nav{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;justify-content:space-between;padding-top:20px}
+.brand{font:600 20px 'Zilla Slab',Georgia,serif}
+.brand span{font:500 15px 'IBM Plex Sans Devanagari',sans-serif;margin-left:8px;color:var(--mist)}
+.nav nav{display:flex;gap:20px;font-size:15px}
+.nav nav a{text-decoration:none;padding:6px 0}.nav nav a:hover{text-decoration:underline}
+.hero{padding-top:52px;padding-bottom:44px}
+.hero h1{font-size:clamp(30px,5vw,44px);max-width:19em}
+.hero p{max-width:40em;color:var(--mist);font-size:17px;margin:16px 0 0}
+.search{display:flex;gap:10px;max-width:640px;margin-top:28px}
+.search input{flex:1;min-width:0;padding:13px 16px;border:1px solid var(--paper);border-radius:4px;background:var(--paper-3);color:var(--ink)}
+.search button{padding:0 22px;border:0;border-radius:4px;background:#E4B36B;color:var(--ink);font-weight:600;cursor:pointer}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:40px 0 0;padding-top:24px;border-top:1px solid var(--line-dark)}
+.stats dt{font-size:14px;color:var(--mist);line-height:1.4}.stats dd{margin:0 0 2px;font:600 28px 'Zilla Slab',Georgia,serif}
+.stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.know{background:var(--paper-2);border-bottom:1px solid var(--line)}
+.know p{margin:0;padding:18px 0;max-width:62em}
+main section{padding:0}
+h2{font-size:28px}
+.lead{color:var(--grey);margin:8px 0 22px;max-width:44em}
+.tabs{display:flex;gap:4px;margin:22px 0 20px;border-bottom:1px solid var(--ink)}
+.tabs button{padding:11px 20px;border:1px solid transparent;border-bottom:0;border-radius:4px 4px 0 0;background:none;font-weight:500;cursor:pointer}
+.tabs button:hover{background:var(--paper-2)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.name{background:none;border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}
+.filters{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.filters label{font-size:14px;font-weight:500}
+.filters select{display:block;width:100%;margin-top:4px;padding:10px;border:1px solid var(--grey);border-radius:4px;background:var(--paper-3)}
+.bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;margin:20px 0 0;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.bar p{margin:0}.bar select{padding:7px;border:1px solid var(--grey);border-radius:4px;background:var(--paper-3)}
+.link{background:none;border:0;padding:6px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.panel{background:var(--paper-3);border:1px solid var(--line);border-radius:4px;padding:20px 22px;margin-top:20px}
+.panel h3{font-size:22px}.panel p{margin:4px 0 12px;color:var(--grey)}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 22px}
+.people b{display:inline-block;min-width:2.6em}.people small{color:var(--grey);font-size:14px}
+.items{list-style:none;margin:0;padding:0}
+.items>li{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:6px 32px;padding:24px 0;border-bottom:1px solid var(--line)}
+.kind{font-size:14px;color:var(--grey);margin:0 0 4px}.kind b{color:var(--gold);font-weight:600}
+.sum{margin:0;font-size:17px;max-width:44em;overflow-wrap:anywhere}
+.who,.note{margin:8px 0 0;font-size:15px;color:var(--grey);max-width:46em;overflow-wrap:anywhere}
+.status{margin:10px 0 0;font-size:15px;font-weight:500}
+.status.off{color:var(--seal)}.status.info{color:var(--sage)}
+.amt{text-align:right}.amt strong{display:block;font:600 23px/1.2 'Zilla Slab',Georgia,serif;white-space:nowrap}
+.amt span{font-size:14px;color:var(--grey)}
+.src{grid-column:1/-1;font-size:15px}
+details{margin-top:8px;font-size:15px}summary{cursor:pointer;padding:4px 0}
+details ol{margin:4px 0 0;padding-left:22px}details li{padding:3px 0}
+.more{display:block;margin:26px auto 0;padding:12px 26px;border:1px solid var(--ink);border-radius:4px;background:none;font-weight:500;cursor:pointer}
+.more:hover{background:var(--ink);color:var(--paper)}
+.empty{padding:36px 0}
+.wards{display:grid;grid-template-columns:repeat(auto-fill,minmax(236px,1fr));gap:10px;padding:0;margin:0;list-style:none}
+.wards a{width:100%;height:100%;display:grid;grid-template-columns:2.2em 1fr;gap:2px 8px;align-items:baseline;text-align:left;padding:13px 14px;background:var(--paper-3);border:1px solid var(--line);border-radius:4px;text-decoration:none}
+.wards a:hover{border-color:var(--ink)}
+.wards b{font:600 22px 'Zilla Slab',Georgia,serif}.wards small{grid-column:2;color:var(--grey);font-size:14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:26px 48px;margin-top:22px}
+.about h3{font-size:19px;margin-bottom:6px}.about p{margin:0;max-width:36em}
+footer{margin-top:64px;background:var(--ink);color:var(--mist);padding:30px 0;font-size:15px}footer p{margin:0 0 8px;max-width:50em}
+main.wrap{padding-top:36px;padding-bottom:20px;min-height:60vh}
+.crumbs{font-size:15px;color:var(--grey);margin:0 0 14px}
+h1.page{font-size:clamp(26px,4vw,36px);max-width:24em;outline:none}
+.sub{color:var(--grey);margin:8px 0 0;max-width:46em}
+.marathi{font-family:'IBM Plex Sans Devanagari',sans-serif;color:var(--grey);margin:10px 0 0;max-width:46em}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px 48px;margin-top:24px;align-items:start}
+.cols h2{font-size:21px;margin:30px 0 8px}#more h2:first-child{margin-top:28px}
+.side{background:var(--paper-3);border:1px solid var(--line);border-radius:4px;padding:18px 20px}
+.side dl{margin:0}.side dt{font-size:14px;color:var(--grey);margin-top:12px}.side dt:first-child{margin-top:0}.side dd{margin:0;overflow-wrap:anywhere}
+.side .big{font:600 26px/1.2 'Zilla Slab',Georgia,serif}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:500;color:var(--grey);font-size:14px;border-bottom:1px solid var(--ink);padding:6px 12px 6px 0}
+td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.r{text-align:right;padding-right:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.code{display:block;font-size:13px;color:var(--grey)}
+.figs{display:flex;flex-wrap:wrap;gap:14px 40px;margin:22px 0 0;padding:18px 0;border-block:1px solid var(--line)}
+.figs b{display:block;font:600 24px/1.2 'Zilla Slab',Georgia,serif}.figs span{font-size:14px;color:var(--grey)}
+.pn{display:flex;justify-content:space-between;gap:20px;margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}.pn a{max-width:46%}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:20px}
+.ways a{display:block;padding:18px 20px;background:var(--paper-3);border:1px solid var(--line);border-radius:4px;text-decoration:none}
+.ways a:hover{border-color:var(--ink)}.ways b{display:block;font:600 20px 'Zilla Slab',Georgia,serif}.ways span{font-size:15px;color:var(--grey)}
+.find{display:block;max-width:420px;margin:18px 0}.find input{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid var(--grey);border-radius:4px;background:var(--paper-3)}
+.items h3{font-size:20px;margin:0 0 6px;overflow-wrap:anywhere}.items h3 a{text-decoration:none}.items h3 a:hover{text-decoration:underline}
+.items .sum{font-size:16px}
+nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}.chips a{display:block;padding:6px 12px;border:1px solid var(--line);border-radius:4px;background:var(--paper-3);text-decoration:none;font-size:15px}.chips a:hover{border-color:var(--ink)}
+@media(max-width:1000px){.filters{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.cols{grid-template-columns:1fr}.nav nav{flex-wrap:wrap;gap:4px 18px!important}.tabs button{flex:1;padding:11px 8px}.wrap{padding:0 18px}.hero{padding-top:34px;padding-bottom:30px}.stats,.filters{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}
+.items>li{grid-template-columns:1fr}.amt{text-align:left}.amt strong{display:inline;margin-right:8px}.nav nav{gap:18px}main section{padding-top:40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.brand{text-decoration:none}
+</style>
+</head>
+<body>
+<p class="pilot"><strong>Pilot version.</strong> Check the linked PMC document before relying on an item.</p>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#/">Pune Civic Dashboard<span lang="mr">पुणे सिव्हिक डॅशबोर्ड</span></a>
+    <nav aria-label="Main"><a href="#/items">Items</a><a href="#/meetings">Meetings</a><a href="#/wards">Wards</a><a href="#/people">Corporators</a><a href="#/firms">Contractors</a><a href="#/about">About</a></nav>
+  </div>
+  <div class="wrap hero" id="hero">
+    <h1 tabindex="-1">What Pune’s city council was asked to decide</h1>
+    <p>The Standing Committee and the General Body consider contracts, budget changes and corporators’ proposals. Search their agendas for your ward, a road, a contractor or a corporator.</p>
+    <form class="search" id="searchForm" role="search">
+      <label class="sr" for="hq">Search the agenda items</label>
+      <input id="hq" type="search" placeholder="Try Wagholi or drainage" autocomplete="off">
+      <button>Search</button>
+    </form>
+    <dl class="stats" id="stats"></dl>
+  </div>
+</header>
+<div class="know"><div class="wrap"><p><strong>These are agenda items, not confirmed minutes.</strong> An agenda lists what the council was asked to approve. PMC’s site had no 2026 minutes when we last looked, on 25 December 2026.</p></div></div>
+<main class="wrap" id="main"></main>
+<footer><div class="wrap"><p>This is an independent project. It is not an official site of the Pune Municipal Corporation.</p><p lang="mr">हे पुणे महानगरपालिकेचे अधिकृत संकेतस्थळ नाही.</p><p>Source: <a href="https://www.pmc.gov.in/en/k/committee_decisions?name=standing-committee">PMC committee decisions page</a>. Page built <span id="checked"></span>.</p></div></footer>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id),ALL=DATA.matters,main=$('main');
+const KIND={transfer:'Budget transfer',contract:'Contract or payment',member:'Corporator’s proposal',admin:'Administration’s proposal',report:'Report for information',opinion:'Commissioner’s reply',audit:'Audit report'};
+const BODY={SC:'Standing Committee',GB:'General Body'};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const enc=encodeURIComponent;
+const day=(d,y=true)=>{const [a,b,c]=d.split('-');return +c+' '+['Jan','Feb','Mar','Apr','May','June','July','Aug','Sept','Oct','Nov','Dec'][b-1]+(y?' '+a:'')};
+const money=a=>{const f=n=>n.toLocaleString('en-IN',{maximumFractionDigits:2});return a>=1e7?'₹'+f(a/1e7)+' crore':a>=1e5?'₹'+f(a/1e5)+' lakh':'₹'+f(a)};
+const round=a=>a>=1e8?money(Math.round(a/1e7)*1e7):money(a);
+const num=w=>w.replace(/\D/g,''),plural=(n,s)=>n.toLocaleString('en-IN')+' '+s+(n===1?'':'s');
+const uniq=l=>[...new Set(l)],of=(b,l=ALL)=>l.filter(m=>m.b===b);
+// Money coming in, unit rates and later-year commitments for a contract that is listed on its own are not contract values.
+const notValue=/commitment|liability|to PMC|\brate\b/i;
+const add=(l,k)=>l.filter(m=>m.k===k&&m.a&&!(k==='contract'&&notValue.test(m.al||''))).reduce((t,m)=>t+m.a,0);
+const wardName=Object.fromEntries(DATA.wards.map(w=>[w[0],w[1]])),people=Object.fromEntries(DATA.people.map(p=>[p[0],p]));
+
+// ---------- indexes ----------
+const byId={},byItem={},byWard={},byPerson={},byFirm={},meetings={};
+const put=(o,k,m)=>(o[k]=o[k]||[]).push(m);
+ALL.forEach(m=>{
+  m.id=m.b+'-'+m.n;byId[m.id]=m;m.last=m.h[m.h.length-1];
+  m.h.forEach(h=>{if(!h.n)return;byItem[m.b+'-'+h.n]=m;put(meetings,m.b+'/'+h.d,{m,h})});
+  uniq(m.w.map(num)).forEach(w=>put(byWard,w,m));m.m.forEach(p=>put(byPerson,p,m));if(m.v)put(byFirm,m.v,m);
+  m.text=[m.t,m.s,m.v,m.c,KIND[m.k],...(m.pl||[]),...m.m.map(n=>n+' '+(people[n]?.slice(3).join(' ')||'')),...m.w.map(w=>'ward '+w+' '+(wardName[num(w)]||'')),m.wn,...m.h.map(h=>h.n)].join(' ').toLowerCase();
+});
+const meetingList=b=>Object.keys(meetings).filter(k=>k.startsWith(b)).map(k=>k.slice(3)).sort().reverse();
+const itemCount=l=>l.reduce((t,m)=>t+m.h.filter(h=>h.n).length,0);
+
+// ---------- links and small parts ----------
+const pdf=(h,t)=>`<a href="${esc(DATA.urls[h.u])}#page=${h.p}" target="_blank" rel="noopener">${t}</a>`;
+const itemLink=(b,n,t)=>byItem[b+'-'+n]?`<a href="#/item/${b}-${n}">${t}</a>`:t;
+const personLink=n=>`<a href="#/person/${enc(n)}">${esc(n)}</a>`;
+const wardLink=w=>`<a href="#/ward/${num(w)}">Ward ${esc(w)}</a>`+(wardName[num(w)]?', '+esc(wardName[num(w)]):'');
+const meetLink=(b,d,t)=>`<a href="#/meeting/${b}/${d}">${t||day(d)}</a>`;
+const crumbs=l=>`<p class="crumbs">${l.map(([h,t])=>h?`<a href="${h}">${t}</a>`:esc(t)).join(' › ')}</p>`;
+const title=(t,sub='')=>`<h1 class="page" tabindex="-1">${esc(t)}</h1>${sub?`<p class="sub">${sub}</p>`:''}`;
+const figs=l=>`<div class="figs">${l.filter(x=>x).map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join('')}</div>`;
+function status(m){
+  const l=m.last,out=[],offs=m.h.filter(x=>x.off).map(x=>x.off).sort(),n=offs.length;let c='';
+  if(m.g){c='info';out.push(m.g.map(g=>itemLink('GB',g.n,`Item ${g.n} of the General Body, ${day(g.d)}`)).join(' and ')+', cites the committee’s resolution on this.')}
+  if(m.sc)out.push(`Cites Standing Committee resolution ${m.sc.ok?itemLink('SC',m.sc.n,m.sc.n):m.sc.n} of ${day(m.sc.d)}.`);
+  if(m.k==='report'){c=c||'info';out.push(m.b==='SC'?'For the committee’s information.':'For information.')}
+  else if(n){c=c||'off';out.push(`Put off ${n===1?'once':n===2?'twice':n+' times'}, last on ${day(offs[n-1])}. Then on the agenda of ${day(m.d)}.`)}
+  else out.push(`On the agenda of ${day(m.d)}.`);
+  if(l.adj)out.push(`This meeting was adjourned to ${day(l.adj)}.`);
+  return [c,out.join(' ')];
+}
+function card(m){
+  const [c,s]=status(m);
+  return `<li><div><p class="kind"><b>${KIND[m.k]}</b> · ${esc(m.c)}${m.w.length?' · '+uniq(m.w).slice(0,3).map(wardLink).join(' and ')+(m.w.length>3?` and ${m.w.length-3} more`:''):''}</p>`+
+  `<h3><a href="#/item/${m.id}">${esc(m.t||m.s)}</a></h3>${m.t?`<p class="sum">${esc(m.s)}</p>`:''}`+
+  (m.v?`<p class="who">${m.k==='contract'?'Firm':'Organisation'}: <a href="#/firm/${enc(m.v)}">${esc(m.v)}</a></p>`:'')+
+  (m.m.length?`<p class="who">Proposed by ${m.m.map(personLink).join(', ')}</p>`:'')+`<p class="status ${c}">${s}</p></div>`+
+  (m.a?`<div class="amt"><strong>${money(m.a)}</strong><span>${esc(m.al)}</span></div>`:'<div></div>')+
+  `<div class="src"><a href="#/item/${m.id}">Full details<span class="sr"> of item ${m.n}</span></a> · Item ${m.n}, ${pdf(m.last,`PMC’s PDF, page ${m.last.p}<span class="sr">, for item ${m.n}</span>`)}</div></li>`;
+}
+
+// ---------- a list with body tabs, filters and "show more" ----------
+const late=(a,b)=>b.d.localeCompare(a.d)||b.n-a.n;
+function list(el,base,o={}){
+  const F=o.filters||[],q0=o.query||new URLSearchParams();
+  let body=q0.get('body')||(of('SC',base).length?'SC':'GB'),shown=20;
+  const LAB={person:'Corporator',ward:'Ward',topic:'Topic',kind:'Type',meeting:'Meeting',firm:'Contractor'};
+  const sel=(f,first,rows)=>`<label>${LAB[f]}<select data-f="${f}"><option value="">${first}</option>${rows.map(([v,t])=>`<option value="${esc(v)}"${q0.get(f)===String(v)?' selected':''}>${esc(t)}</option>`).join('')}</select></label>`;
+  const plain=n=>n.replace(/^(Adv|Dr)\. /,'');
+  const make={
+    person:()=>sel('person','All corporators',Object.keys(byPerson).sort((a,b)=>plain(a).localeCompare(plain(b))).map(p=>[p,p+(people[p]?.[1]?` (${people[p][1]})`:'')])),
+    ward:()=>sel('ward','All wards',[['none','City-wide, or no ward given'],...DATA.wards.map(([n,t])=>[n,n+' '+t])]),
+    topic:()=>sel('topic','All topics',uniq(base.map(m=>m.c)).sort().map(c=>[c,c])),
+    kind:()=>sel('kind','All types',Object.entries(KIND).filter(([k])=>base.some(m=>m.k===k))),
+    meeting:()=>sel('meeting','All meetings',uniq(base.flatMap(m=>m.h.filter(h=>h.n).map(h=>h.d))).sort().reverse().map(d=>[d,day(d)]))};
+  el.innerHTML=`${o.search?`<label class="find">Search<input type="search" id="q" value="${esc(q0.get('q')||'')}" placeholder="Area, road, firm, name or item number" autocomplete="off"></label>`:''}
+    <div class="tabs" role="group" aria-label="Meeting body">${['SC','GB'].map(b=>`<button type="button" data-b="${b}"></button>`).join('')}</div>
+    ${F.length?`<div class="filters">${F.map(f=>make[f]()).join('')}</div>`:''}
+    <div class="bar"><p data-count role="status"></p><button class="link" data-clear type="button" hidden>Clear search and filters</button>
+    <label>Sort by <select data-sort><option value="new">Newest first</option><option value="big">Largest amount</option></select></label></div>
+    <ul class="items" data-list></ul><button class="more" type="button" hidden>Show more</button>`;
+  const $$=s=>el.querySelector(s),all=s=>[...el.querySelectorAll(s)];
+  function draw(){
+    const q=(o.search?$$('#q').value:'').trim().toLowerCase(),v=Object.fromEntries(all('[data-f]').map(s=>[s.dataset.f,s.value]));
+    const words=q.split(/\s+/).filter(Boolean),numeric=/^\d+$/.test(q);
+    const fits=m=>(!v.person||m.m.includes(v.person))&&(!v.ward||(v.ward==='none'?!m.w.length:m.w.some(w=>num(w)===v.ward)))&&(!v.topic||m.c===v.topic)&&(!v.kind||m.k===v.kind)&&(!v.meeting||m.h.some(h=>h.n&&h.d===v.meeting))&&(numeric?m.h.some(h=>String(h.n)===q):words.every(w=>m.text.includes(w)));
+    const hit=base.filter(fits),r=of(body,hit).sort($$('[data-sort]').value==='big'?(a,b)=>(b.a||0)-(a.a||0)||late(a,b):late);
+    all('[data-b]').forEach(t=>{t.textContent=`${BODY[t.dataset.b]} (${of(t.dataset.b,hit).length.toLocaleString('en-IN')})`;t.setAttribute('aria-pressed',t.dataset.b===body)});
+    $$('[data-count]').textContent=r.length?plural(r.length,'matter')+(r.length>shown?`, showing ${shown}`:''):'';
+    const other=body==='SC'?'GB':'SC',n=of(other,hit).length;
+    $$('[data-list]').innerHTML=r.slice(0,shown).map(card).join('')||`<li class="empty"><p class="sum">No ${BODY[body]} items match.${n?` The ${BODY[other]} has ${n}.`:q||Object.values(v).some(Boolean)?' Try an area name, or clear the filters.':''}</p></li>`;
+    $$('.more').hidden=r.length<=shown;$$('[data-clear]').hidden=!(q||Object.values(v).some(Boolean));
+    if(o.route){const p=new URLSearchParams();if(body!=='SC')p.set('body',body);if(q)p.set('q',$$('#q').value.trim());for(const f in v)if(v[f])p.set(f,v[f]);try{history.replaceState(null,'',o.route+(p.toString()?'?'+p:''))}catch(e){}}
+  }
+  const again=()=>{shown=20;draw()};
+  all('select').forEach(s=>s.onchange=again);if(o.search)$$('#q').oninput=again;
+  all('[data-b]').forEach(t=>t.onclick=()=>{body=t.dataset.b;again()});
+  $$('.more').onclick=()=>{const i=shown;shown+=20;draw();$$('[data-list]').children[i]?.querySelector('a')?.focus({preventScroll:true})};
+  $$('[data-clear]').onclick=()=>{all('[data-f]').forEach(s=>s.value='');if(o.search)$$('#q').value='';again()};
+  draw();
+}
+const topics=l=>{const c={};l.forEach(m=>c[m.c]=(c[m.c]||0)+1);return Object.entries(c).sort((a,b)=>b[1]-a[1])};
+const LIST='<section id="list" style="margin-top:34px"></section>';
+
+// ---------- detail files, one per body and month ----------
+const files={};
+const details=m=>{const k=m.b+'-'+m.d.slice(0,7);return (files[k]=files[k]||fetch(`site/${k}.json?${DATA.stamp}`).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete files[k];throw e})).then(j=>j[m.id])};
+function table(rows,head){
+  const t=rows.reduce((a,l)=>a+(l.a||0),0);
+  return `<h2>${head} <small>(${plural(rows.length,'line')}${rows.length>1&&t?', '+money(t):''})</small></h2><div class="scroll"><table><thead><tr><th scope="col">Work</th><th scope="col">Ward</th><th scope="col" class="r">Amount</th></tr></thead><tbody>${rows.map(l=>`<tr><td>${esc(l.w)}${l.c?`<span class="code">Budget code ${esc(l.c)}</span>`:''}</td><td>${l.d?(wardName[num(l.d)]?`<a href="#/ward/${num(l.d)}">${esc(l.d)}</a>`:esc(l.d)):''}</td><td class="r">${l.a?money(l.a):''}</td></tr>`).join('')}</tbody></table></div>`;
+}
+
+// ---------- pages ----------
+const WINNERS='https://www.pmc.gov.in/en/b/winning-candidate-list-2026',PARTY={BJP:'Bharatiya Janata Party',NCP:'Nationalist Congress Party',INC:'Indian National Congress','NCP-SP':'Nationalist Congress Party (Sharadchandra Pawar)','SS (UBT)':'Shiv Sena (Uddhav Balasaheb Thackeray)'};
+const pages={
+  ''(){
+    const last=['SC','GB'].flatMap(b=>meetingList(b).slice(0,b==='SC'?4:2).map(d=>[b,d])).sort((a,b)=>b[1].localeCompare(a[1]));
+    main.innerHTML=`<h2>Ways in</h2><div class="ways">
+      <a href="#/wards"><b>Your ward</b><span>41 wards, with corporators and items</span></a><a href="#/people"><b>Corporators</b><span>${Object.keys(byPerson).length} with proposals so far</span></a>
+      <a href="#/meetings"><b>Meetings</b><span>${Object.keys(meetings).length} agendas, item by item</span></a><a href="#/firms"><b>Contractors</b><span>${Object.keys(byFirm).length} firms and organisations</span></a></div>
+      <h2 style="margin-top:44px">Latest meetings</h2><div class="scroll"><table><thead><tr><th scope="col">Date</th><th scope="col">Body</th><th scope="col" class="r">Items</th></tr></thead><tbody>${last.map(([b,d])=>`<tr><td>${meetLink(b,d)}</td><td>${BODY[b]}</td><td class="r">${meetings[b+'/'+d].length}</td></tr>`).join('')}</tbody></table></div>
+      <h2 style="margin-top:44px">Topics</h2><ul class="chips">${topics(ALL).map(([c,n])=>`<li><a href="#/items?topic=${enc(c)}">${esc(c)} (${n})</a></li>`).join('')}</ul>`;
+  },
+  items(_,q){main.innerHTML=title('Agenda items','When the same matter came back at a later meeting, it is shown once, with its history.')+LIST;list($('list'),ALL,{search:true,filters:['person','ward','topic','kind','meeting'],query:q,route:'#/items'})},
+  item([id]){
+    const m=byItem[id];if(!m)return pages.none();
+    const [b,n]=id.split('-'),h=m.h.find(x=>String(x.n)===n)||m.last,row=meetings[b+'/'+h.d].slice().sort((x,y)=>x.h.n-y.h.n),i=row.findIndex(x=>x.h.n===h.n),[c,s]=status(m);
+    const near=(x,t)=>x?`<a href="#/item/${b}-${x.h.n}">${t} ${x.h.n}: ${esc(x.m.t||x.m.s.slice(0,70))}</a>`:'<span></span>';
+    main.innerHTML=crumbs([['#/meetings','Meetings'],[`#/meeting/${b}/${h.d}`,`${BODY[b]}, ${day(h.d)}`],['',`Item ${h.n}`]])+title(m.t||`Item ${h.n}`)+`<p class="marathi" lang="mr" id="mr"></p>
+      <div class="cols"><div><p class="sum">${esc(m.s)}</p><p class="status ${c}">${s}</p>${m.wn?`<p class="note">${esc(m.wn)}</p>`:''}${m.chk?'<p class="note">Some details could not be matched with the PDF’s own text, so check the PDF.</p>':''}<div id="more"><p class="note">Loading the details…</p></div>
+      <h2>History</h2><ol>${m.h.map(x=>`<li>${x.n?`${meetLink(b,x.d)}, item ${x.n}, ${pdf(x,`PDF page ${x.p}`)}`:day(x.d)+' (agenda not held here)'}${x.off?', put off'+(x.off!==x.d&&x.n?' on '+day(x.off):''):''}${x.adj?`, meeting adjourned to ${day(x.adj)}`:''}</li>`).join('')}${(m.g||[]).map(g=>`<li>${itemLink('GB',g.n,`General Body, ${day(g.d)}, item ${g.n}`)}</li>`).join('')}</ol></div>
+      <aside class="side"><dl>${m.a?`<dt>${esc((m.al||'amount').replace(/^./,c=>c.toUpperCase()))}</dt><dd class="big">${money(m.a)}</dd><dd>₹${m.a.toLocaleString('en-IN')}</dd>`:''}<dt>Type</dt><dd>${KIND[m.k]}</dd><dt>Topic</dt><dd><a href="#/items?topic=${enc(m.c)}">${esc(m.c)}</a></dd>
+      ${m.w.length?`<dt>Ward</dt>${m.w.map(w=>`<dd>${wardLink(w)}</dd>`).join('')}`:''}${m.m.length?`<dt>Proposed by</dt>${m.m.map(p=>`<dd>${personLink(p)}</dd>`).join('')}`:''}${m.v?`<dt>${m.k==='contract'?'Firm':'Organisation'}</dt><dd><a href="#/firm/${enc(m.v)}">${esc(m.v)}</a></dd>`:''}
+      ${(m.pl||[]).length?`<dt>Places named</dt><dd>${m.pl.map(p=>`<a href="#/items?q=${enc(p)}">${esc(p)}</a>`).join(', ')}</dd>`:''}<dt>Source</dt><dd>${pdf(h,`PMC’s agenda PDF, page ${h.p}`)}</dd><dt>Checked</dt><dd>${m.ck===2?'Compared with the PDF by two different AI models':m.ck?'Compared with the PDF in a second AI reading':'Not yet compared with the PDF a second time'}</dd></dl></aside></div>
+      <div class="pn">${near(row[i-1],'‹ Item')}${near(row[i+1],'Item')}</div>`;
+    details(m).then(d=>{if(!$('more')||location.hash!=='#/item/'+id)return;d=d||{};if(d.tm)$('mr').textContent=d.tm;const L=d.l||[],from=L.filter(l=>l.x==='from'),to=L.filter(l=>l.x==='to');
+      $('more').innerHTML=(d.q||[]).map(x=>`<p class="note">Second check: ${esc(x)}</p>`).join('')+(d.uq?`<p class="note">Reading note: ${esc(d.uq)}</p>`:'')+(d.dt?`<h2>In detail</h2><p style="max-width:46em">${esc(d.dt)}</p>`:'')+((d.f||[]).length?`<h2>Figures in the agenda</h2><div class="scroll"><table><tbody>${d.f.map(([a,b])=>`<tr><th scope="row" style="border-bottom:1px solid var(--line)">${esc(a)}</th><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>`:'')+(from.length?table(from,'Money taken from'):'')+(to.length?table(to,from.length?'Money moved to':'Works listed'):'')})
+      .catch(()=>{if($('more'))$('more').innerHTML='<p class="note">The details could not be loaded. Reload the page, or open the PDF.</p>'});
+  },
+  meetings(){
+    main.innerHTML=title('Meetings','Every agenda on this site. PMC does not publish all of them, so some meetings and item numbers are missing.')+['SC','GB'].filter(b=>meetingList(b).length).map(b=>`<h2 style="margin-top:36px">${BODY[b]}</h2><div class="scroll"><table><thead><tr><th scope="col">Date</th><th scope="col">Item numbers</th><th scope="col" class="r">Items</th></tr></thead><tbody>${meetingList(b).map(d=>{const r=meetings[b+'/'+d],n=r.map(x=>x.h.n);return `<tr><td>${meetLink(b,d)}</td><td>${Math.min(...n)} to ${Math.max(...n)}</td><td class="r">${r.length}</td></tr>`}).join('')}</tbody></table></div>`).join('');
+  },
+  meeting([b,d]){
+    const r=meetings[b+'/'+d];if(!r)return pages.none();r.sort((x,y)=>x.h.n-y.h.n);const l=r.map(x=>x.m),dates=meetingList(b),i=dates.indexOf(d),adj=r.find(x=>x.h.adj)?.h.adj;
+    const docs=uniq(r.map(x=>x.h.u));
+    main.innerHTML=crumbs([['#/meetings','Meetings'],['',BODY[b]]])+title(`${BODY[b]}, ${day(d)}`,(adj?`Adjourned to ${day(adj)}. `:'')+docs.map((u,k)=>`<a href="${esc(DATA.urls[u])}" target="_blank" rel="noopener">PMC’s agenda PDF${docs.length>1?' '+(k+1):''}</a>`).join(', '))+
+    figs([[r.length,'items'],[r.filter(x=>x.m.h[0]!==x.h).length,'carried over from earlier'],add(l,'contract')&&[round(add(l,'contract')),'contracts and payments'],add(l,'transfer')&&[round(add(l,'transfer')),'budget transfers']])+
+    `<div class="scroll" style="margin-top:24px"><table><thead><tr><th scope="col">No.</th><th scope="col">Item</th><th scope="col">Type</th><th scope="col">Ward</th><th scope="col" class="r">Amount</th></tr></thead><tbody>${r.map(({m,h})=>`<tr><td>${h.n}</td><td><a href="#/item/${b}-${h.n}">${esc(m.t||m.s)}</a></td><td>${KIND[m.k]}</td><td>${uniq(m.w).slice(0,4).map(w=>`<a href="#/ward/${num(w)}">${esc(w)}</a>`).join(', ')}</td><td class="r">${m.a?money(m.a):''}</td></tr>`).join('')}</tbody></table></div>
+    <div class="pn">${dates[i+1]?meetLink(b,dates[i+1],'‹ '+day(dates[i+1])):'<span></span>'}${dates[i-1]?meetLink(b,dates[i-1],day(dates[i-1])+' ›'):'<span></span>'}</div>`;
+  },
+  wards(){main.innerHTML=title('Wards','Many items name an area but no ward number, so also <a href="#/items">search for your area’s name</a>.')+finder('Find a ward by number, area or corporator')+`<ul class="wards" data-find>${DATA.wards.map(([n,t,c])=>`<li data-t="${esc([n,t,...c.map(x=>x[1])].join(' ').toLowerCase())}"><a href="#/ward/${n}"><b>${n}</b><span>${esc(t)}</span><small>${byWard[n]?plural(byWard[n].length,'matter'):'No items yet'}</small></a></li>`).join('')}</ul>`;find()},
+  ward([n]){
+    const w=DATA.wards.find(x=>x[0]===n);if(!w)return pages.none();const l=byWard[n]||[],sc=of('SC',l),count={};l.forEach(m=>(m.pl||[]).forEach(p=>count[p]=(count[p]||0)+1));
+    const pl=Object.entries(count).sort((a,b)=>b[1]-a[1]).slice(0,24);
+    main.innerHTML=crumbs([['#/wards','Wards'],['',`Ward ${n}`]])+title(`Ward ${n}, ${w[1]}`)+figs([[l.length,'matters naming this ward'],add(sc,'transfer')&&[round(add(sc,'transfer')),'in budget transfers put to the Standing Committee']])+
+    `<h2 style="margin-top:30px">Corporators</h2><ul class="people" style="margin-top:12px">${w[2].map(c=>`<li><b>${esc(c[0])}</b>${personLink(c[1])} <small>${esc(c[2])}</small></li>`).join('')}</ul>`+
+    (pl.length?`<h2 style="margin-top:34px">Places named in these items</h2><ul class="chips">${pl.map(([p,k])=>`<li><a href="#/items?q=${enc(p)}">${esc(p)}${k>1?` (${k})`:''}</a></li>`).join('')}</ul>`:'')+LIST;
+    if(l.length)list($('list'),l,{filters:['topic','kind','meeting']});
+  },
+  people(){
+    const rows=DATA.people.filter(p=>p[1]||byPerson[p[0]]);
+    main.innerHTML=title('Corporators','Elected and nominated members, with the items they proposed. Seats, names and parties come from PMC’s list of elected members; the ten nominated members come from press reports. A party change since the election is not shown.')+finder('Find by name in English or Marathi, ward or party')+`<div class="scroll"><table><thead><tr><th scope="col">Name</th><th scope="col">Seat</th><th scope="col">Party</th><th scope="col" class="r">Matters</th></tr></thead><tbody data-find>${rows.map(p=>`<tr data-t="${esc([...p,wardName[num(p[1])]||''].join(' ').toLowerCase())}"><td>${personLink(p[0])}${p[3]?` <span lang="mr" class="code">${esc(p[3].split(' / ')[0])}</span>`:''}</td><td>${p[1]?`<a href="#/ward/${num(p[1])}">${p[1]}</a>`:''}</td><td>${esc(p[2])}</td><td class="r">${(byPerson[p[0]]||[]).length}</td></tr>`).join('')}</tbody></table></div>`;find();
+  },
+  person([name]){
+    const p=people[name],l=byPerson[name]||[];if(!p)return pages.none();const sc=of('SC',l);
+    main.innerHTML=crumbs([['#/people','Corporators'],['',name]])+title(name,[p[1]?wardLink(p[1]):p[2]?'Nominated member':'Named in agendas, but not found in the lists of members',esc(p[2])].filter(Boolean).join(' · '))+(p[3]?`<p class="marathi" lang="mr">${esc(p[3])}</p>`:'')+(p[4]?`<p class="note">On <a href="${WINNERS}" target="_blank" rel="noopener">PMC’s list of elected members</a> as ${esc(p[4])}, ${esc(PARTY[p[2]]||p[2])}.</p>`:p[2]?'<p class="note">Name and party from press reports of March 2026.</p>':'')+
+    figs([[of('SC',l).length,'matters in the Standing Committee'],[of('GB',l).length,'in the General Body'],add(sc,'transfer')&&[round(add(sc,'transfer')),'in budget transfers asked of the Standing Committee, some jointly']])+(l.length?LIST:'<p class="empty">No items found with this name as the proposer.</p>');
+    if(l.length)list($('list'),l,{filters:['topic','kind','ward','meeting']});
+  },
+  firms(){
+    const rows=Object.entries(byFirm).map(([n,l])=>[n,l.length,add(of('SC',l),'contract')]).sort((a,b)=>b[2]-a[2]||a[0].localeCompare(b[0]));
+    main.innerHTML=title('Contractors and organisations','Firms and bodies named in agenda items. Amounts were put up for approval, and may not have been approved.')+finder('Find by name')+`<div class="scroll"><table><thead><tr><th scope="col">Name</th><th scope="col" class="r">Matters</th><th scope="col" class="r">Contracts and payments</th></tr></thead><tbody data-find>${rows.map(([n,c,a])=>`<tr data-t="${esc(n.toLowerCase())}"><td><a href="#/firm/${enc(n)}">${esc(n)}</a></td><td class="r">${c}</td><td class="r">${a?money(a):''}</td></tr>`).join('')}</tbody></table></div>`;find();
+  },
+  firm([name]){const l=byFirm[name];if(!l)return pages.none();const a=add(of('SC',l),'contract');main.innerHTML=crumbs([['#/firms','Contractors'],['',name]])+title(name)+figs([[l.length,'matters'],a&&[money(a),'in contracts and payments put to the Standing Committee']])+LIST;list($('list'),l)},
+  about(){
+    const cover=['SC','GB'].filter(b=>of(b).length).map(b=>{const d=meetingList(b);return `${itemCount(of(b)).toLocaleString('en-IN')} ${BODY[b]} items from ${plural(d.length,'meeting')}, ${day(d[d.length-1])} to ${day(d[0])}.`}).join(' ');
+    main.innerHTML=title('About the data')+`<div class="about">
+      <div><h3>What is covered</h3><p>${cover} PMC does not publish every agenda, so some item numbers are missing.${DATA.unread?` ${DATA.unread} more agenda PDFs are waiting to be read.`:''}</p></div>
+      <div><h3>The two bodies</h3><p>The Standing Committee meets about once a week. The General Body, made up of all corporators, meets monthly. When a General Body agenda cites a Standing Committee resolution, we link the two items.</p></div>
+      <div><h3>How amounts work</h3><p>Amounts are what the agenda states. A budget transfer moves money already in the budget; it is not new spending. A matter that came back is counted once. Contract totals leave out fees paid to PMC, unit rates and later-year commitments.</p></div>
+      <div><h3>Ward numbers</h3><p>Some tenders print a ward number that does not fit the place today, probably from before the ward boundaries changed.</p></div>
+      <div><h3>How the items were read</h3><p>Claude, an AI model, reads PMC’s Marathi agendas and writes the English text. Item numbers, wards and amounts are compared with the PDF’s own text. In a second, separate reading, Claude compares everything shown here with the PDF pages. Errors found are corrected, and an item with an open doubt carries a note. No person has checked every item.${DATA.unverified?` ${DATA.unverified} items have not had the second reading yet.`:''} Names and descriptions may still be wrong, so open the PDF before relying on one.</p></div>
+      <div><h3>People who are not named</h3><p>Items about one employee’s discipline, pay or transfer, and about private landowners, are summarised without the person’s name.</p></div></div>`;
+  },
+  none(){main.innerHTML=title('Not found','This page does not exist. <a href="#/items">See all items</a>.')}
+};
+const finder=t=>`<label class="find">${t}<input type="search" id="find" autocomplete="off"></label><p id="nofind" hidden>No match.</p>`;
+function find(){const rows=[...main.querySelectorAll('[data-find]>*')];$('find').oninput=e=>{const w=e.target.value.toLowerCase().split(/\s+/).filter(Boolean);let n=0;rows.forEach(r=>{r.hidden=!w.every(x=>r.dataset.t.includes(x));n+=!r.hidden});$('nofind').hidden=n>0}}
+
+let first=true;
+function go(){
+  const [path,qs]=location.hash.replace(/^#\/?/,'').split('?');let parts=path.split('/');
+  try{parts=parts.map(decodeURIComponent)}catch(e){parts=['none']}
+  const [name,...rest]=parts;
+  $('hero').hidden=name!=='';(Object.hasOwn(pages,name)?pages[name]:pages.none)(rest,new URLSearchParams(qs));
+  const h=main.querySelector('h1');document.title=(h?h.textContent+' | ':'')+'Pune Civic Dashboard';
+  const top={item:'items',meeting:'meetings',ward:'wards',person:'people',firm:'firms'}[name]||name;
+  document.querySelectorAll('.nav nav a').forEach(a=>a.getAttribute('href')==='#/'+top?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(!first){scrollTo(0,0);(h||document.querySelector('#hero h1')).focus({preventScroll:true})}first=false;
+}
+$('checked').textContent=DATA.checked;
+const everyDay=uniq(ALL.flatMap(m=>m.h.filter(h=>h.n).map(h=>h.d))).sort();
+$('stats').innerHTML=[[itemCount(ALL).toLocaleString('en-IN'),'agenda items, '+day(everyDay[0],false)+' to '+day(everyDay[everyDay.length-1])],[ALL.filter(m=>m.h.length>1).length,'matters that came back at a later meeting'],[round(add(of('SC'),'contract')),'in contracts and payments put to the Standing Committee'],[round(add(of('SC'),'transfer')),'in budget transfers put to the Standing Committee']].map(([n,l])=>`<div><dt>${l}</dt><dd>${n}</dd></div>`).join('');
+$('searchForm').onsubmit=e=>{e.preventDefault();location.hash='#/items?q='+enc($('hq').value.trim())};
+addEventListener('hashchange',go);go();
+</script>
+</body>
+</html>

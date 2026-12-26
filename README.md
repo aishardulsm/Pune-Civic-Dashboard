@@ -1,0 +1,33 @@
+# Pune Civic Dashboard
+
+Shows what Pune's Standing Committee and General Body were asked to decide, from PMC's published agendas. Unofficial.
+
+## How it updates itself
+
+`.github/workflows/update.yml` runs these steps:
+
+1. `pipeline/fetch.py` asks PMC's website for agenda PDFs it has not seen yet.
+2. `pipeline/extract.py` sends each new PDF to Claude, a few pages at a time, and stores one record per agenda item in `data/extracted/`.
+3. `pipeline/build.py` compares numbers, wards and amounts with the PDF's own text, links matters that came back, and writes `index.html` and the detail files in `site/`. Anything doubtful goes in `data/review.md`. An item number that PMC misprinted can be corrected in `data/misprints.json`.
+4. `pipeline/verify.py` has Claude compare everything the site shows with the PDF pages, in a separate reading that does not see how the text was made. Fixes go in `data/corrections.json` and are checked again. An open doubt becomes a note on the item's page.
+5. `pipeline/crosscheck.py` repeats that check with Google's Gemini, if the repository secret `GEMINI_PMCDASHBOARD` exists. Its objections are listed for you and noted on the item's page, never applied by themselves. On Google's free plan each run stops at the daily limit and the next run goes on from there.
+6. The job opens a pull request. **Nothing changes on the website until you merge it.**
+
+## Setting it up
+
+1. Settings > Secrets and variables > Actions > New repository secret: `CLAUDE_PMCDASHBOARD`, holding a Claude API key.
+2. Settings > Actions > General > Workflow permissions: tick "Allow GitHub Actions to create and approve pull requests".
+3. Actions > Update agendas > Run workflow. Leave the limit at 10 for a small test. The log shows the cost.
+4. When the test looks right, run it again with limit 0 and a higher dollar limit to read every waiting agenda.
+5. To let it run every morning, add the repository variable `AUTO_UPDATE` with the value `on` (same page as the secret, "Variables" tab).
+
+## Changing things
+
+- Instructions to Claude: `pipeline/prompt.md`
+- Names and seats of corporators: `pipeline/corporators.csv`
+- The page's design and wording: `pipeline/template.html` (never edit `index.html`, it is rebuilt)
+- To have one PDF read again, set its `status` to `new` in `data/sources.json`.
+
+`data/corrections.json` holds fixes found by the second reading. You can also add your own there; the names of the fields are at the top of `correct` in `pipeline/build.py`.
+
+`pipeline/corporators.csv` holds the members. Seats, names and parties come from [PMC's list of elected members](https://www.pmc.gov.in/en/b/winning-candidate-list-2026), the ten nominated members from press reports of March 2026.

@@ -1,0 +1,294 @@
+{
+ "key": "SC_2026-04_Standing-Committee-Agenda-16-04-2026",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-04-16",
+ "adjournments": [],
+ "items": [
+  {
+   "number": 54,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Land acquisition in Erandwane to link riverbed road with DP Road",
+   "title_marathi": "नदीपात्रातील रस्ता डी. पी. रस्त्यास जोडण्यासाठी एरंडवणे येथील सर्वे नं. ३ पै जमिनीचे भूसंपादन करणे",
+   "summary": "A corporator asks the committee to agree to acquire land in Erandwane, so that the riverbed road from Deccan can run under Mhatre Bridge and join DP Road in Karvenagar. The aim is to ease traffic jams in central Pune.",
+   "details": "The letter says central Pune suffers severe traffic congestion. To reduce it and connect the Kharadi-Shivane road, it calls for extending the riverbed road from Deccan under Mhatre Bridge in Erandwane. The road would join the DP Road in Karvenagar, opposite the Erandwane sewage treatment plant (STP). This needs urgent acquisition of land forming part of Survey No. 3, Erandwane. The committee is asked to agree to acquire the property either through land acquisition or through a negotiated settlement with the landowner.",
+   "kind": "member",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Erandwane",
+    "Deccan",
+    "Mhatre Bridge",
+    "Karvenagar",
+    "DP Road",
+    "Erandwane STP plant",
+    "Kharadi-Shivane road"
+   ],
+   "movers": [
+    "Sunil Pande"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Land",
+     "value": "Part of Survey No. 3, Erandwane"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The name printed before 'DP Road' in Karvenagar is unclear and has been left out."
+  },
+  {
+   "number": 55,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Supply of 3 to 4 year old saplings for planting",
+   "title_marathi": "३ ते ४ वर्षांची रोपे लागवडीकरिता पुरविणे व तदनुषंगिक कामे करणे",
+   "summary": "The committee is asked to agree to a contract for supplying 3 to 4 year old saplings for planting, with related work. Two bids came in, and the lower one is 6.66% below the estimate.",
+   "details": "The contractor would supply saplings aged 3 to 4 years for planting and carry out related work. The work would be done up to the limit of the funds available. The price escalation formula would be left out because this is horticultural maintenance and repair work. The committee is asked to agree to have the work done by the lower bidder and to sign a contract with the firm. The agenda does not say where the saplings would be planted.",
+   "kind": "contract",
+   "topic": "Parks & sports",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": 5600349.6,
+   "amount_label": "contract value",
+   "organisation": "Jay Ganesh Developers",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bids received",
+     "value": "2"
+    },
+    {
+     "label": "Estimate",
+     "value": "₹59,99,946"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "6.66% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹56,00,349.60"
+    }
+   ],
+   "letter_number": "11",
+   "letter_date": "2026-04-08",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 56,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Fruit and vegetables for animals at Rajiv Gandhi Zoo",
+   "title_marathi": "राजीव गांधी प्राणीसंग्रहालय येथे प्राण्यांच्या खाद्यासाठी फळे व भाजीपाला पुरवठा करणे",
+   "summary": "The committee is asked to agree to a contract for supplying fruit and vegetables to feed the animals at Rajiv Gandhi Zoo. Three bids came in, and the lowest, after negotiation, is 2% above the estimate.",
+   "details": "The contractor would supply fruit and vegetables as feed for the animals at Rajiv Gandhi Zoo. The rate 2% above the estimate was reached by negotiation. The committee is asked to agree to a contract with the firm under the tender terms and conditions. It is also asked to agree that the work start from the date the 'B' packet of the tender was opened, which is earlier than this meeting.",
+   "kind": "contract",
+   "topic": "Parks & sports",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Rajiv Gandhi Zoo"
+   ],
+   "movers": [],
+   "amount_rupees": 7823830.95,
+   "amount_label": "contract value",
+   "organisation": "Gururaj Enterprises",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bids received",
+     "value": "3"
+    },
+    {
+     "label": "Estimate",
+     "value": "₹76,70,422.50"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "2.00% above (after negotiation)"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹78,23,830.95"
+    },
+    {
+     "label": "Work starts from",
+     "value": "26 February 2026"
+    }
+   ],
+   "letter_number": "15",
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 57,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Commissioner's reply on an encroachment department matter raised by four corporators",
+   "title_marathi": "मा. स्थायी समिती ठराव क्र. १९८७ अन्वये मागविण्यात आलेला मा. महापालिका आयुक्त यांचा अभिप्राय विचारासाठी",
+   "summary": "The committee is asked to consider the commissioner's reply to a proposal made by four corporators in March 2026. The reply carries an encroachment department reference, but the agenda does not say what the proposal was about.",
+   "details": "The four corporators wrote a letter dated 11 March 2026. The Standing Committee passed Resolution No. 1987 on that letter on 13 March 2026, calling for the commissioner's opinion. The commissioner's opinion is now placed before the committee for consideration.",
+   "kind": "opinion",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Smita Kondhre",
+    "Vaishali Bankar",
+    "Suhas Tingre",
+    "Amol Balwadkar"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Corporators' letter",
+     "value": "11 March 2026"
+    },
+    {
+     "label": "Earlier Standing Committee resolution",
+     "value": "No. 1987, 13 March 2026"
+    }
+   ],
+   "letter_number": "14",
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": "The agenda does not state the subject of the proposal; only the letter reference points to the encroachment department."
+  },
+  {
+   "number": 58,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Footpath repairs on Pune-Nagar Road",
+   "title_marathi": "पुणे नगर रस्त्यावरील फुटपाथची दुरुस्ती करणे",
+   "summary": "The committee is asked to agree to a contract for repairing footpaths on Pune-Nagar Road. Fourteen bids came in, and the lowest is 36.99% below the estimate.",
+   "details": "The contractor would repair the footpaths along Pune-Nagar Road. GST, royalty charges and material testing charges would be paid on top of the bid amount, each up to a stated limit. The committee is asked to agree to a contract with the lowest bidder. It is also asked to agree that the work be counted from the date the 'B' packet of the tender was opened, which is earlier than this meeting. The item was put off to the next meeting on 9 April 2026.",
+   "kind": "contract",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Pune-Nagar Road"
+   ],
+   "movers": [],
+   "amount_rupees": 6360819.05,
+   "amount_label": "total payable",
+   "organisation": "M/s. B. N. Chavan",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Bids received",
+     "value": "14"
+    },
+    {
+     "label": "Estimate",
+     "value": "₹83,35,377"
+    },
+    {
+     "label": "Bid compared with estimate",
+     "value": "36.99% below"
+    },
+    {
+     "label": "Bid amount",
+     "value": "₹52,52,121.05"
+    },
+    {
+     "label": "GST",
+     "value": "₹9,45,382"
+    },
+    {
+     "label": "Royalty charges",
+     "value": "₹1,21,061"
+    },
+    {
+     "label": "Material testing",
+     "value": "₹42,255"
+    },
+    {
+     "label": "Total payable",
+     "value": "₹63,60,819.05"
+    },
+    {
+     "label": "Work starts from",
+     "value": "30 October 2025"
+    }
+   ],
+   "letter_number": "2053",
+   "letter_date": "2026-03-27",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": "2026-04-09",
+   "unsure": null
+  },
+  {
+   "number": 59,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Wider road line for Tilekar Nagar road in Kondhwa Budruk",
+   "title_marathi": "कोंढवा बु. स.नं. ५५ व ५६ मधील टिळेकर नगरकडे जाणाऱ्या रस्त्याची १२.०० मी. रुंदीची रस्ताप्रमाणरेषा निश्चित करणे",
+   "summary": "The committee is asked to agree to fix a 12-metre-wide road line for the existing 6-metre road leading to Tilekar Nagar in Kondhwa Budruk.",
+   "details": "The existing road runs through Survey Nos. 55 and 56 of Kondhwa Budruk towards Tilekar Nagar. The new road line would follow the red marking on the map submitted by the Building Development Department. It would be fixed under Section 210(1)(a) of the Maharashtra Municipal Corporations Act. The committee is asked to agree to the commissioner's proposal.",
+   "kind": "admin",
+   "topic": "Roads & traffic",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Kondhwa Budruk",
+    "Tilekar Nagar"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Survey numbers",
+     "value": "55 and 56, Kondhwa Budruk"
+    },
+    {
+     "label": "Existing road width",
+     "value": "6.00 m"
+    },
+    {
+     "label": "Proposed road line width",
+     "value": "12.00 m"
+    }
+   ],
+   "letter_number": "13",
+   "letter_date": "2026-04-09",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}

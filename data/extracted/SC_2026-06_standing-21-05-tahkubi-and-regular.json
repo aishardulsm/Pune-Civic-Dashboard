@@ -1,0 +1,268 @@
+{
+ "key": "SC_2026-06_standing-21-05-tahkubi-and-regular",
+ "model": "claude-opus-5-6",
+ "meeting_date": "2026-05-27",
+ "adjournments": [
+  {
+   "meeting_date": "2026-05-21",
+   "adjourned_to": "2026-05-27"
+  }
+ ],
+ "items": [
+  {
+   "number": 211,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "April 2026 work report of Zone 1 ward offices",
+   "title_marathi": "परिमंडळ विभाग क्र. १ नियंत्रणाखालील क्षेत्रीय कार्यालयांकडील माहे एप्रिल २०२६ चा मासिक अहवाल निदर्शनास आणणेबाबत",
+   "summary": "The monthly report for April 2026 of the ward offices under Zone 1, covering Dhole Patil, Yerawada, Vadgaonsheri, Nagar Road and Wagholi, is placed before the committee for review.",
+   "details": "The report is placed under the heading reviewing the work of the deputy commissioner and ward offices, through a letter from the Additional Municipal Commissioner (J).",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Dhole Patil",
+    "Yerawada",
+    "Vadgaonsheri",
+    "Nagar Road",
+    "Wagholi"
+   ],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "April 2026"
+    }
+   ],
+   "letter_number": "122",
+   "letter_date": "2026-05-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 212,
+   "overall_number": null,
+   "page": 1,
+   "complete": true,
+   "title": "Lease of Bavdhan municipal school for night school and college",
+   "title_marathi": "स्वामी विवेकानंद ई लर्निंग स्कूल बावधन ही शाळा रात्र शाळा व कॉलेजसाठी भाडेतत्वावर देणे",
+   "summary": "Two members ask that Shri Swami Samarth Education Foundation be allowed to rent six classrooms at the municipal Swami Vivekanand E-Learning School in Bavdhan for 30 years, to run a night school and college.",
+   "details": "The letter says the foundation has worked in education in the Pune area for 16 years and also does social work. It says children are being kept out of education by their families' financial situation, and that the night school and college would be for them. The request is for six classrooms for 85 students. No rent is stated. The committee is asked to give its consent to the foundation running the night school and college there on a rental basis.",
+   "kind": "member",
+   "topic": "Education",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [
+    "Bavdhan",
+    "Swami Vivekanand E-Learning School"
+   ],
+   "movers": [
+    "Nilesh Kondhalkar",
+    "Alpana Varpe"
+   ],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": "Shri Swami Samarth Education Foundation",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Classrooms requested",
+     "value": "6"
+    },
+    {
+     "label": "Students",
+     "value": "85"
+    },
+    {
+     "label": "Period",
+     "value": "30 years"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 213,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Municipal works without tender for Kalyan self-employment cooperative",
+   "title_marathi": "कल्याण स्वयंरोजगार सेवा सहकारी संस्थेला रुपये ३ लाख पर्यंतचे कामे विना निविदा मिळणेबाबत",
+   "summary": "Two members ask that Kalyan Swayamrojgar Seva Sahakari Sanstha, a self-employment cooperative, be given municipal works worth up to ₹3 lakh without a tender.",
+   "details": "The letter asks the committee to pass a resolution allowing this. It does not say what kind of works are meant, where they would be, or for how long the arrangement would run. No reasons are given.",
+   "kind": "member",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [
+    "Pooja Jagade",
+    "Nisha Manavatkar"
+   ],
+   "amount_rupees": 300000.0,
+   "amount_label": "upper limit for works without tender",
+   "organisation": "Kalyan Swayamrojgar Seva Sahakari Sanstha",
+   "lines": [],
+   "facts": [
+    {
+     "label": "Limit for works without tender",
+     "value": "₹3,00,000"
+    }
+   ],
+   "letter_number": null,
+   "letter_date": "2026-05-22",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 214,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Weekly fire report, 27 April to 3 May 2026",
+   "title_marathi": "दिनांक २७/०४/२०२६ ते ०३/०५/२०२६ आठवड्यात महानगरपालिकेच्या हद्दीत लागलेल्या एकूण ९१ आगींबाबत अहवाल",
+   "summary": "A report for information on the 91 fires that broke out within the municipal limits in the week from 27 April to 3 May 2026.",
+   "details": "The report was sent by the Additional Municipal Commissioner (E) and is for the committee's information only.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "27 April 2026 to 3 May 2026"
+    },
+    {
+     "label": "Number of fires",
+     "value": "91"
+    }
+   ],
+   "letter_number": "123",
+   "letter_date": "2026-05-19",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 215,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Weekly fire report, 4 to 10 May 2026",
+   "title_marathi": "दिनांक ०४/०५/२०२६ ते १०/०५/२०२६ आठवड्यात महानगरपालिकेच्या हद्दीत लागलेल्या एकूण ८२ आगींबाबत अहवाल",
+   "summary": "A report for information on the 82 fires that broke out within the municipal limits in the week from 4 to 10 May 2026.",
+   "details": "The report was sent by the Additional Municipal Commissioner (E) and is for the committee's information only.",
+   "kind": "report",
+   "topic": "Fire & safety",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "4 May 2026 to 10 May 2026"
+    },
+    {
+     "label": "Number of fires",
+     "value": "82"
+    }
+   ],
+   "letter_number": "125",
+   "letter_date": "2026-05-20",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 216,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Contracts report for Zone 1, April 2026",
+   "title_marathi": "परिमंडळ विभाग क्र.१ अंतर्गत कामांच्या संविदा करार व तदनुषंगिक माहिती निदर्शनास आणणे बाबत",
+   "summary": "A report for information on the contracts made for works under the Deputy Commissioner, Zone 1, during April 2026.",
+   "details": "The information is placed before the committee under section 73(D) of the Maharashtra Municipal Corporations Act, 1949; the list of contracts is attached to the letter and not printed in the agenda.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 April 2026 to 30 April 2026"
+    }
+   ],
+   "letter_number": "111",
+   "letter_date": "2026-05-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  },
+  {
+   "number": 217,
+   "overall_number": null,
+   "page": 2,
+   "complete": true,
+   "title": "Contracts report for Zone 2, March 2026",
+   "title_marathi": "परिमंडळ विभाग क्र.२ अंतर्गत कामांच्या संविदा करार व तदनुषंगिक माहिती निदर्शनास आणणे बाबत",
+   "summary": "A report for information on the contracts made for works under the Deputy Commissioner, Zone 2, during March 2026.",
+   "details": "The information is placed before the committee under section 73(D) of the Maharashtra Municipal Corporations Act; the list of contracts is attached to the letter and not printed in the agenda.",
+   "kind": "report",
+   "topic": "Administration & policy",
+   "wards": [],
+   "old_ward_number": false,
+   "places": [],
+   "movers": [],
+   "amount_rupees": null,
+   "amount_label": null,
+   "organisation": null,
+   "lines": [],
+   "facts": [
+    {
+     "label": "Period covered",
+     "value": "1 March 2026 to 31 March 2026"
+    }
+   ],
+   "letter_number": "112",
+   "letter_date": "2026-05-18",
+   "committee_resolution_number": null,
+   "committee_resolution_date": null,
+   "put_off_on": null,
+   "unsure": null
+  }
+ ]
+}
