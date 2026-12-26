@@ -145,7 +145,9 @@ const money=a=>{const f=n=>n.toLocaleString('en-IN',{maximumFractionDigits:2});r
 const round=a=>a>=1e8?money(Math.round(a/1e7)*1e7):money(a);
 const num=w=>w.replace(/\D/g,''),plural=(n,s)=>n.toLocaleString('en-IN')+' '+s+(n===1?'':'s');
 const uniq=l=>[...new Set(l)],of=(b,l=ALL)=>l.filter(m=>m.b===b);
-const add=(l,k)=>l.filter(m=>m.k===k&&m.a).reduce((t,m)=>t+m.a,0);
+// Money coming in, unit rates and later-year commitments for a contract that is listed on its own are not contract values.
+const notValue=/commitment|liability|to PMC|\brate\b/i;
+const add=(l,k)=>l.filter(m=>m.k===k&&m.a&&!(k==='contract'&&notValue.test(m.al||''))).reduce((t,m)=>t+m.a,0);
 const wardName=Object.fromEntries(DATA.wards.map(w=>[w[0],w[1]])),people=Object.fromEntries(DATA.people.map(p=>[p[0],p]));
 
 // ---------- indexes ----------
@@ -306,7 +308,7 @@ const pages={
     main.innerHTML=title('About the data')+`<div class="about">
       <div><h3>What is covered</h3><p>${cover} PMC does not publish every agenda, so some item numbers are missing.${DATA.unread?` ${DATA.unread} more agenda PDFs are waiting to be read.`:''}</p></div>
       <div><h3>The two bodies</h3><p>The Standing Committee meets about once a week. The General Body, made up of all corporators, meets monthly. When a General Body agenda cites a Standing Committee resolution, we link the two items.</p></div>
-      <div><h3>How amounts work</h3><p>Amounts are what the agenda states. A budget transfer moves money already in the budget; it is not new spending. A matter that came back is counted once.</p></div>
+      <div><h3>How amounts work</h3><p>Amounts are what the agenda states. A budget transfer moves money already in the budget; it is not new spending. A matter that came back is counted once. Contract totals leave out fees paid to PMC, unit rates and later-year commitments.</p></div>
       <div><h3>Ward numbers</h3><p>Some tenders print a ward number that does not fit the place today, probably from before the ward boundaries changed.</p></div>
       <div><h3>How the items were read</h3><p>Claude, an AI model, reads PMC’s Marathi agendas and writes the English text. Item numbers, wards and amounts are compared with the PDF’s own text, and an item that does not match carries a note. Names and descriptions may still be wrong, so open the PDF before relying on one.</p></div>
       <div><h3>People who are not named</h3><p>Items about one employee’s discipline, pay or transfer, and about private landowners, are summarised without the person’s name.</p></div></div>`;

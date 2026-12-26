@@ -14,7 +14,7 @@ from datetime import date
 
 import pypdfium2
 
-from common import EXTRACTED, REVIEW, ROOT, SEED, SOURCES, START, load
+from common import DATA, EXTRACTED, REVIEW, ROOT, SEED, SOURCES, START, load
 from fetch import pdf_path
 
 DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
@@ -23,7 +23,9 @@ TITLE_DATE = re.compile(r"(?<!\d)(\d{1,2})[ ./_-]+(\d{1,2})[ ./_-]+(20)?(\d\d)(?
 
 SITE = ROOT / "site"
 DETAIL = ("tm", "dt", "l", "f", "uq")      # shown only on an item's own page
-ALIAS = {"Pramod Oswal": "Bala Oswal"}  # printed both ways by PMC
+ALIAS = {   # printed in several ways by PMC
+    "Pramod Oswal": "Bala Oswal", "Sayyad Fakrul": "Kashif Sayyad", "Vishwas Nanavare": "Vishwas Nanaware",
+}
 LINKING = ("ln", "ld", "rn", "rd")   # used here, not on the page
 
 
@@ -38,8 +40,11 @@ def numbers_in(text):
     return {round(float(x), 2) for x in re.findall(r"\d+(?:\.\d+)?", text)}
 
 
-def amount_found(amount, numbers):
-    """The agenda may print rupees, lakh (100,000) or crore (10,000,000)."""
+def amount_found(amount, numbers, text=""):
+    """The agenda may print rupees, lakh (100,000), crore (10,000,000) or "1 crore 70 lakh"."""
+    crore, lakh = int(amount // 1e7), round(amount % 1e7 / 1e5, 2)
+    if crore and lakh and re.search(rf"(?<!\d){crore}\D{{1,14}}{lakh:g}(?!\d)", text):
+        return True
     return any(round(v, 2) in numbers for v in (amount, amount / 1e5, amount / 1e7, float(int(amount))))
 
 
@@ -48,11 +53,12 @@ def check(item, pages):
     first = item["page"] - 1
     if not 0 <= first < len(pages):
         return ["the page number is outside the PDF"]
-    near = numbers_in(" ".join(pages[first:first + 3]))
+    text = " ".join(pages[first:first + 3])
+    near = numbers_in(text)
     why = []
     if item["number"] not in numbers_in(pages[first]):
         why.append(f"item number {item['number']} is not on page {item['page']}")
-    if item["amount_rupees"] and not amount_found(item["amount_rupees"], near):
+    if item["amount_rupees"] and not amount_found(item["amount_rupees"], near, text):
         why.append(f"amount {item['amount_rupees']:,.0f} is not in the PDF text")
     for ward in item["wards"]:
         if int(re.sub(r"\D", "", ward) or 0) not in near:
@@ -108,6 +114,7 @@ def meeting_day(source, found, notes):
 def read_new(notes):
     """New records in the format the page uses, plus notices of adjourned meetings."""
     records, moved = {}, {}
+    misprint = load(DATA / "misprints.json", {})
     members = {r["name"] for r in csv.DictReader(open(ROOT / "pipeline" / "corporators.csv", encoding="utf-8"))}
     for source in load(SOURCES, []):
         path = EXTRACTED / f"{source['key']}.json"
@@ -116,7 +123,8 @@ def read_new(notes):
         found = load(path, None)
         for a in found["adjournments"]:
             if iso(a["meeting_date"]) and iso(a["adjourned_to"]):
-                moved[(source["body"], a["meeting_date"])] = a["adjourned_to"]
+                at = (source["body"], a["meeting_date"])
+                moved[at] = max(moved.get(at, ""), a["adjourned_to"])   # some were adjourned twice
         if not found["items"]:
             continue
         day = meeting_day(source, found, notes)
@@ -129,7 +137,7 @@ def read_new(notes):
             notes.append(f"- {source['key']}: the PDF could not be opened for checking ({error}). Its items are left out.")
             continue
         for it in found["items"]:
-            number = it["overall_number"] or it["number"]
+            number = misprint.get(f"{source['key']}/{it['number']}") or it["overall_number"] or it["number"]
             urgent = it["overall_number"] is not None
             if before and number > before + 1:
                 notes.append(f"- {source['key']}: numbers jump from {before} to {number}. Items may be missing.")

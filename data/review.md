@@ -17,7 +17,6 @@
 - SC_2026-05_Standing-Committee-Agenda-dakhal-16-04-2026 item 62, page 2: Claude was unsure: The agenda does not say what the 0.5% rent rate is a percentage of.
 - SC_2026-05_Standing-Committee-Agenda-dakhal-16-04-2026 item 63, page 2: Claude was unsure: The firm's name is printed only in Marathi, so its English spelling is a transliteration.
 - SC_2026-05_Standing-Committee-Agenda-dakhal-16-04-2026 item 64, page 2: Claude was unsure: The source rows place Bibwewadi in Ward 22C, while the new works place it in Ward 20C.
-- SC_2026-05_Standing-Committee-Agenda-dakhal-16-04-2026 item 68, page 4: amount 22,500,000 is not in the PDF text
 - SC_2026-05_Standing-Committee-Agenda-dakhal-16-04-2026 item 70, page 4: Claude was unsure: The locality is printed as "उरीट नगर"; its usual English spelling is uncertain.
 - SC_2026-05_Standing-Committee-Agenda-dakhal-16-04-2026 item 75, page 6: Claude was unsure: This is an employee's own appeal, so the category "admin" is only the closest fit.
 - SC_2026-05_Standing-Committee-Agenda-dakhal-16-04-2026 item 76, page 6: Claude was unsure: The agenda does not state the subject of the resolution, so the topic is a guess.
@@ -37,7 +36,7 @@
 - GB_2026-04_Microsoft-Word-Mukhya-Sabha-Dakhal-Vishay-April-2026 item 15, page 1: Claude was unsure: The royalty charge is printed with misplaced commas as 50,87,08; it is read as ₹5,08,708, which fits the printed total.
 - GB_2026-04_Microsoft-Word-Mukhya-Sabha-Dakhal-Vishay-April-2026 item 18, page 2: Claude was unsure: The money is taken from works printed under Ward 22C, which appears to be an old ward number for Bibwewadi.
 - GB_2026-04_Microsoft-Word-Mukhya-Sabha-Dakhal-Vishay-April-2026 item 19, page 3: the item runs past the pages that were read; Claude was unsure: The table runs past the last page supplied, no overall total is printed, and the spelling of some society and lane names is uncertain.
-- GB_2026-04_Microsoft-Word-Mukhya-Sabha-Dakhal-Vishay-April-2026 item 22, page 10: amount 22,500,000 is not in the PDF text; Claude was unsure: The spelling of some small local landmarks, such as Ranaj Rifle and Dumas Company, is uncertain.
+- GB_2026-04_Microsoft-Word-Mukhya-Sabha-Dakhal-Vishay-April-2026 item 22, page 10: Claude was unsure: The spelling of some small local landmarks, such as Ranaj Rifle and Dumas Company, is uncertain.
 - SC_2026-05_23-04-26-Dakhal-agenda item 97, page 1: Claude was unsure: The firm's name is printed only in Marathi, so its English spelling may differ.
 - SC_2026-05_23-04-26-Dakhal-agenda item 98, page 2: Claude was unsure: The wording on the sponsor banks' exact role in the printing is ambiguous.
 - SC_2026-05_23-04-26-Dakhal-agenda item 99, page 2: Claude was unsure: It is unclear how much of the text is the commissioner's reply and how much is the earlier resolution.
@@ -149,7 +148,7 @@
 - SC_2026-07_standing-30-07-26-regular item 552, page 5: Claude was unsure: The last two new works are both printed as "Part 1"; the second is probably meant to be Part 2.
 - SC_2026-07_standing-30-07-26-regular item 565, page 11: Claude was unsure: Some budget codes, such as CE20B102/512-1784 and FE17A277/SVL-294 323, look misprinted and are copied as printed.
 - SC_2026-07_standing-30-07-26-regular item 570, page 14: Claude was unsure: The two printed amounts add up to slightly less than the printed total.
-- SC_2026-08_standing-06-08-26-regular item 598, page 1: Claude was unsure: The second mover is printed as Sayyad Fakrul, a name that does not match the list of members.; Sayyad Fakrul is not in the list of members
+- SC_2026-08_standing-06-08-26-regular item 598, page 1: Claude was unsure: The second mover is printed as Sayyad Fakrul, a name that does not match the list of members.
 - SC_2026-08_standing-06-08-26-regular item 605, page 6: Claude was unsure: The survey number behind Anandnagar is printed as 579 here but as 279 in item 607.
 - SC_2026-08_standing-06-08-26-regular item 607, page 6: Claude was unsure: The survey number behind Anandnagar is printed as 279 here but as 579 in item 605.
 - SC_2026-08_standing-06-08-26-regular item 608, page 7: Claude was unsure: The first survey number, printed as 63/3ट 9, is ambiguous.
@@ -184,7 +183,7 @@
 - SC_2026-08_standing-14-08-26-regular item 748, page 20: Claude was unsure: The English spellings of some small localities, such as Agawali Chawl and Failwali Chawl, are uncertain.
 - SC_2026-08_standing-14-08-26-regular item 755, page 23: Claude was unsure: The landmark names in the first new road work (Dangi old mill, Jain Mandir, Atal 12) are ambiguous in the original.
 - SC_2026-08_standing-14-08-26-regular item 757, page 24: Claude was unsure: The same budget code is printed for the library and bucket rows, and 'Velewadi' may be a misprint for Kelewadi.
-- SC_2026-08_standing-14-08-26-regular item 758, page 25: Claude was unsure: The English spellings of Vishwas Nanavare and of some small localities, such as Khorad Vasti, are transliterated from the Marathi.; Vishwas Nanavare is not in the list of members
+- SC_2026-08_standing-14-08-26-regular item 758, page 25: Claude was unsure: The English spellings of Vishwas Nanavare and of some small localities, such as Khorad Vasti, are transliterated from the Marathi.; Vishwas Nanaware is not in the list of members
 - SC_2026-08_standing-14-08-26-regular item 760, page 27: Claude was unsure: The item prints the budget year as 2025-26, while other items on these pages use 2026-27.
 - SC_2026-08_standing-14-08-26-regular item 766, page 30: Claude was unsure: The English spellings of Ambekar Hotel and Palace Orchard are read from unclear Marathi spellings.
 - SC_2026-08_standing-14-08-26-regular item 771, page 33: Claude was unsure: The spelling of the place name Vasalyapuram is uncertain in the printed text.
@@ -193,13 +192,12 @@
 - SC_2026-08_standing-14-08-26-regular item 780, page 39: Claude was unsure: The budget code is copied as printed but appears to contain a misprint.
 - SC_2026-08_standing-14-08-26-regular item 781, page 40: Claude was unsure: Some budget codes appear misprinted in the agenda and are copied as printed; the first row does not state the type of work.
 - SC_2026-08_standing-14-08-26-regular item 785, page 43: Claude was unsure: The agenda does not say that ₹30 lakh is the culvert's whole budget, only that this amount would be taken from it.
-- SC_2026-08_standing-14-08-26-regular item 786, page 43: Claude was unsure: The second mover, printed as Sayyad Fakrul, does not match any name in the list of members.; Sayyad Fakrul is not in the list of members
+- SC_2026-08_standing-14-08-26-regular item 786, page 43: Claude was unsure: The second mover, printed as Sayyad Fakrul, does not match any name in the list of members.
 - SC_2026-08_standing-14-08-26-regular item 792, page 48: Claude was unsure: The agenda's wording for the fire station is plural ("केंद्रे"), so more than one unit may be meant.
 - SC_2026-08_standing-14-08-26-regular item 793, page 48: Claude was unsure: The survey number is printed as 579 here, but item 795 prints 279 for a similar sports complex behind Anandnagar.
 - SC_2026-08_standing-14-08-26-regular item 796, page 49: Claude was unsure: The first survey number is printed unclearly, as "63/3ट 9".
 - SC_2026-08_standing-14-08-26-regular item 797, page 50: Claude was unsure: The ₹40 lakh taken away is printed once for two works, so each work's share is not known.
 - SC_2026-08_standing-14-08-26-regular item 806, page 53: Claude was unsure: The paise in the bid amount are printed as a single digit (=6), so they could mean 6 or 60 paise.
-- SC_2026-08_standing-20-08-26-regular item 873, page 1: amount 25,000,000 is not in the PDF text
 - SC_2026-08_standing-20-08-26-regular item 874, page 2: Claude was unsure: The earlier representation is printed with the date 22.5.2027, which is after this meeting and appears to be a misprint.
 - SC_2026-08_standing-20-08-26-regular item 877, page 4: Claude was unsure: The introduction names Ward 22C, but the table names Wards 37 and 39B.
 - SC_2026-08_standing-20-08-26-regular item 878, page 5: Claude was unsure: The agenda does not say what the reply is about; the topic is taken from the department in the letter reference.
@@ -217,15 +215,12 @@
 - SC_2026-08_standing-20-08-26-regular item 917, page 15: Claude was unsure: The agenda prints only the abbreviation BRC; that these are vehicles is inferred from the waste transport purpose.
 - GB_2026-08_Microsoft-Word-August-2026-Dakhal-Karun-Ghelele-Vishay item 204, page 5: Claude was unsure: The second mover, printed as विश्वास ननावरे, is not in the member list, so the English spelling is a transliteration.; Vishwas Nanaware is not in the list of members
 - GB_2026-08_Microsoft-Word-August-2026-Dakhal-Karun-Ghelele-Vishay item 215, page 6: Claude was unsure: The agenda prints Ward 36D, but both movers represent Ward 11, so the ward number may be a misprint.
-- GB_2026-08_Microsoft-Word-August-2026-Dakhal-Karun-Ghelele-Vishay item 226, page 7: amount 17,000,000 is not in the PDF text
 - GB_2026-08_Microsoft-Word-August-2026-Dakhal-Karun-Ghelele-Vishay item 230, page 8: Claude was unsure: The second mover is printed as "Sayyad Fakrul", taken here to be Kashif Sayyad.
 - GB_2026-08_Microsoft-Word-August-2026-Dakhal-Karun-Ghelele-Vishay item 256, page 11: amount 30,500,000 is not in the PDF text
-- GB_2026-08_Microsoft-Word-August-2026-Dakhal-Karun-Ghelele-Vishay item 260, page 11: amount 29,000,000 is not in the PDF text
 - GB_2026-08_Microsoft-Word-August-2026-Dakhal-Karun-Ghelele-Vishay item 272, page 12: Claude was unsure: The second mover is printed as "Aba Shilimkar", which does not match the members' list and may be a nickname of Rajendra Shilimkar.; Aba Shilimkar is not in the list of members
 - GB_2026-08_Microsoft-Word-August-2026-Dakhal-Karun-Ghelele-Vishay item 274, page 13: Claude was unsure: The item refers to a table of the transfer, but none is printed.
 - GB_2026-08_Microsoft-Word-August-2026-Dakhal-Karun-Ghelele-Vishay item 275, page 13: Claude was unsure: The firm's name is printed only in Marathi, so its English spelling is a transliteration.
 - GB_2026-08_Microsoft-Word-August-2026-Dakhal-Karun-Ghelele-Vishay item 279, page 13: Claude was unsure: The wording "2 batch mix plant" is ambiguous; it is read here as two plants.
-- SC_2026-08_standing-27-08-26 item 974, page 3: amount 17,000,000 is not in the PDF text
 - SC_2026-08_standing-27-08-26 item 983, page 5: Claude was unsure: The agenda calls ₹61,06,005 the 'one and a half times' amount, though it is half the original tender and the total is one and a half times.
 - SC_2026-08_standing-27-08-26 item 984, page 5: Claude was unsure: The agenda calls ₹58,15,243 the 'one and a half times' amount, though it is half the original tender and the total is one and a half times.
 - SC_2026-08_standing-27-08-26 item 985, page 5: Claude was unsure: The firm's name is printed only in Marathi, so its English spelling is a transliteration.
@@ -236,12 +231,11 @@
 - SC_2026-09_standing-03-09-26 item 1042, page 2: Claude was unsure: The paise are printed as "=5", read here as 50 paise.
 - SC_2026-09_standing-03-09-26 item 1044, page 2: Claude was unsure: The printed total is higher than the sum of the printed bid, GST and testing charges.
 - GB_2026-09_GB-Sept-2026-Agenda-0 item 284, page 4: Claude was unsure: The text speaks of one batch mix plant in one place and of "2 batch mix plant" in another, so the number of plants is unclear.
-- GB_2026-09_GB-Sept-2026-Agenda-0 item 285, page 4: amount 99,000,000 is not in the PDF text; the lines for money taken away add up to 98,500,000, not 99,000,000; Claude was unsure: The printed reductions appear to add up to ₹9.85 crore, ₹5 lakh less than the stated ₹9.90 crore.
-- GB_2026-09_GB-Sept-2026-Agenda-0 item 286, page 9: amount 16,000,000 is not in the PDF text
+- GB_2026-09_GB-Sept-2026-Agenda-0 item 285, page 4: the lines for money taken away add up to 98,500,000, not 99,000,000; Claude was unsure: The printed reductions appear to add up to ₹9.85 crore, ₹5 lakh less than the stated ₹9.90 crore.
 - GB_2026-09_GB-Sept-2026-Agenda-0 item 313, page 24: Claude was unsure: Some survey numbers in the table are in small print and were hard to read.
 - SC_2026-09_standing-09-09-26 item 1110, page 1: Claude was unsure: The first budget code is printed as CE19A1154, which may be a misprint for CE19A154.
 - SC_2026-09_standing-09-09-26 item 1111, page 1: Claude was unsure: The firm's name is printed in Marathi, so its English spelling is a transliteration.
-- SC_2026-09_standing-09-09-26 item 1112, page 3: amount 24,500,000 is not in the PDF text; Claude was unsure: Several budget codes are printed with an 8 where a B or A seems intended, and the second mover, Sachin Mote, is not in the members list.; Sachin Mote is not in the list of members
+- SC_2026-09_standing-09-09-26 item 1112, page 3: Claude was unsure: Several budget codes are printed with an 8 where a B or A seems intended, and the second mover, Sachin Mote, is not in the members list.; Sachin Mote is not in the list of members
 - SC_2026-09_standing-09-09-26 item 1113, page 6: Claude was unsure: The ward seat letter in the Jakat Naka row is printed as 'व' and was read as 'ब' (B).
 - SC_2026-09_standing-09-09-26 item 1117, page 8: Claude was unsure: The printed week runs from 17/08/2026 to 13/08/2026, so one of the two dates must be a misprint.
 - SC_2026-09_standing-09-09-26 item 1130, page 11: Claude was unsure: The agenda prints the bid as "0.72" below the estimate without a per cent sign.
@@ -294,17 +288,14 @@
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 347, page 13: Claude was unsure: The budget code is printed as C112A422, which may be a misprint for CL12A422.
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 350, page 14: Claude was unsure: The English spelling of the Paytha Ganpati temple is uncertain.
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 351, page 15: Claude was unsure: The English spelling of the Paytha Ganpati temple is uncertain.
-- GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 354, page 16: amount 12,000,000 is not in the PDF text
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 357, page 19: the lines for money taken away add up to 5,000,000, not 4,500,000; Claude was unsure: The printed total is ₹45 lakh, but the two rows of money taken away come to ₹50 lakh.
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 362, page 22: Claude was unsure: The English spelling of the Katraj housing complex (सेराटेक) is uncertain.
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 365, page 23: Claude was unsure: The English spelling of the society printed as ओव्हलनेस्ट is uncertain.
-- GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 367, page 24: amount 12,000,000 is not in the PDF text
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 369, page 25: Claude was unsure: The first new work prints 'रिलेज लाईन', which is probably a misprint for drainage line.
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 372, page 27: Claude was unsure: The agenda prints both a calculated sum and a higher demand, and does not clearly state the final compensation.
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 375, page 29: Claude was unsure: The place is printed as "पुणे पेठ धायरी", which may be a misprint; it is read here as Dhayari.
 - GB_2026-10_Mukhya-Sabha-Oct-2026-Karyaptrika item 377, page 2: Claude was unsure: The last year in the table is misprinted as "20476-47" and is read here as 2046-47; the firm's name is printed only in Marathi.
 - GB_2026-10_Mukhya-Sabha-Oct-2026-Karyaptrika item 379, page 3: Claude was unsure: The company's name is printed only in Marathi, so its English spelling is uncertain.
-- GB_2026-10_Mukhya-Sabha-Oct-2026-Karyaptrika item 382, page 4: amount 24,500,000 is not in the PDF text
 - GB_2026-10_Mukhya-Sabha-Oct-2026-Karyaptrika item 386, page 8: Claude was unsure: The new work is worded as "new drainage line repair works", so it is unclear whether a new line or repairs are meant.
 - GB_2026-10_Mukhya-Sabha-Oct-2026-Karyaptrika item 389, page 9: Claude was unsure: The village is printed as "Manjarai", which may refer to Manjari.
 - GB_2026-10_Mukhya-Sabha-Oct-2026-Karyaptrika item 393, page 11: Claude was unsure: The purpose of the buckets is not stated, so the topic is a best guess.
@@ -370,9 +361,7 @@
 - GB_2026-11_Mukhya-Sabha-Nov-2026-Karyaptrika item 494, page 44: Claude was unsure: The agenda abbreviates the housing board as "म.हौसिंग बोर्ड", read here as Maharashtra Housing Board.
 - GB_2026-11_Mukhya-Sabha-Nov-2026-Karyaptrika item 496, page 45: Claude was unsure: The e-learning school row is printed twice with the same amount, and it is unclear whether this is intended.
 - GB_2026-11_Mukhya-Sabha-Nov-2026-Karyaptrika item 499, page 47: Claude was unsure: One sub-division letter in the Katraj survey number (2B) is hard to read.
-- GB_2026-11_Mukhya-Sabha-Nov-2026-Karyaptrika item 500, page 48: amount 12,500,000 is not in the PDF text
 - GB_2026-11_Mukhya-Sabha-Nov-2026-Karyaptrika item 512, page 54: Claude was unsure: The wording of the statue work is ambiguous: it may mean a Bhakti Shakti statue or a statue on the stretch up to Bhakti Shakti.
-- GB_2026-11_Mukhya-Sabha-Nov-2026-Karyaptrika item 514, page 55: amount 14,000,000 is not in the PDF text
 - GB_2026-11_Mukhya-Sabha-Nov-2026-Karyaptrika item 518, page 59: Claude was unsure: The year of the related writ petition No. 1754 is printed as 2016 in one place and 2009 in another.
 - SC_2026-11_SC-Karyapatrika-33-12-11-26 item 1646, page 4: Claude was unsure: The names Shell pump, Shobhapuram and Hill View Society are readings of unclear Marathi spellings.
 - SC_2026-11_SC-Karyapatrika-33-12-11-26 item 1648, page 5: Claude was unsure: The agenda does not state the subject of the resolution; only the Tree Authority reference in the letter number hints at it.
@@ -384,8 +373,7 @@
 - SC_2026-11_SC-Karyapatrika-35-27-11-26 item 1755, page 5: Claude was unsure: The agenda prints no total for this transfer, and the English spelling of "Vekars Point" is uncertain.
 - SC_2026-11_SC-Karyapatrika-35-27-11-26 item 1756, page 6: Claude was unsure: The agenda spells one locality both as Amrutnagar and Amrutanagar.
 - SC_2026-11_SC-Karyapatrika-35-27-11-26 item 1757, page 7: Claude was unsure: The text prints the amount as "59,50,000 lakh" and the table as "59.50000"; it is read here as ₹59.5 lakh.
-- SC_2026-11_SC-Karyapatrika-35-27-11-26 item 1558, page 7: Claude was unsure: The item number is printed as 1558, but it stands between 1757 and 1759 and is probably meant to be 1758.
-- SC_2026-11_SC-Karyapatrika-35-27-11-26: numbers jump from 1558 to 1759. Items may be missing.
+- SC_2026-11_SC-Karyapatrika-35-27-11-26 item 1758, page 7: Claude was unsure: The item number is printed as 1558, but it stands between 1757 and 1759 and is probably meant to be 1758.
 - SC_2026-11_SC-Karyapatrika-35-27-11-26 item 1761, page 8: Claude was unsure: The printed total of ₹99,99,511 is higher than the bid of ₹84,74,162, although GST and other charges are printed as zero.
 - SC_2026-11_SC-Karyapatrika-35-27-11-26 item 1763, page 8: Claude was unsure: The subject is not stated; the topic is taken from the word "tax" in the letter reference.
 - SC_2026-12_SC-Karyapatrika-37-10-12-26 item 1914, page 3: Claude was unsure: The printed total differs by a fraction of a rupee from the sum of the printed parts.

@@ -8,7 +8,7 @@ Shows what Pune's Standing Committee and General Body were asked to decide, from
 
 1. `pipeline/fetch.py` asks PMC's website for agenda PDFs it has not seen yet.
 2. `pipeline/extract.py` sends each new PDF to Claude, a few pages at a time, and stores one record per agenda item in `data/extracted/`.
-3. `pipeline/build.py` compares numbers, wards and amounts with the PDF's own text, links matters that came back, and writes `index.html` and the detail files in `site/`. Anything doubtful goes in `data/review.md`.
+3. `pipeline/build.py` compares numbers, wards and amounts with the PDF's own text, links matters that came back, and writes `index.html` and the detail files in `site/`. Anything doubtful goes in `data/review.md`. An item number that PMC misprinted can be corrected in `data/misprints.json`.
 4. The job opens a pull request. **Nothing changes on the website until you merge it.**
 
 ## Setting it up
