@@ -36,9 +36,9 @@ def ask(model, params):
         f"{BASE}/v1beta/models/{model}:generateContent", json.dumps(body).encode(),
         {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
     began = time.time()
-    for wait in (15, 60, 120, 0):
+    for wait in (60, 300, 600, 0):  # a refused call may count towards the daily limit, so do not hurry
         try:
-            with urllib.request.urlopen(request, timeout=400) as reply:
+            with urllib.request.urlopen(request, timeout=900) as reply:
                 answer = json.load(reply)
             break
         except urllib.error.HTTPError as error:
