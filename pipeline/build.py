@@ -115,7 +115,7 @@ def meeting_day(source, found, notes):
 def read_new(notes):
     """New records in the format the page uses, plus notices of adjourned meetings."""
     records, moved = {}, {}
-    misprint = load(DATA / "misprints.json", {})
+    misprint, corrections = load(DATA / "misprints.json", {}), load(CORRECTIONS, {})
     members = {r["name"] for r in csv.DictReader(open(ROOT / "pipeline" / "corporators.csv", encoding="utf-8"))}
     for source in load(SOURCES, []):
         path = EXTRACTED / f"{source['key']}.json"
@@ -143,6 +143,7 @@ def read_new(notes):
             if before and number > before + 1:
                 notes.append(f"- {source['key']}: numbers jump from {before} to {number}. Items may be missing.")
             before = number
+            it["page"] = corrections.get(f"{source['body']}-{number}", {}).get("p", it["page"])
             why = check(it, pages)
             taken = [f"The agenda prints “{m}”, taken here to be {ALIAS[m]}." for m in it["movers"] if m in ALIAS]
             it["movers"] = [ALIAS.get(m, m) for m in it["movers"]]

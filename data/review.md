@@ -280,7 +280,7 @@
 - SC_2026-10_SC-Tahkubi-and-Karyapatrika-28-08-10-26 item 1319, page 6: Claude was unsure: The printed ward number 19 appears to be from before the ward boundaries changed, as Sonawane Hospital is in the Bhavani Peth area.
 - SC_2026-10_SC-Tahkubi-and-Karyapatrika-28-08-10-26 item 1320, page 7: Claude was unsure: The total written in words is garbled and does not exactly match the total in figures; the figures are used.
 - SC_2026-10_SC-Tahkubi-and-Karyapatrika-28-08-10-26 item 1324, page 8: Claude was unsure: The total in words reads one crore forty lakh, not forty-seven lakh as in the figures; the figures are used.
-- GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 321, page 2: letter number 239 is not in the PDF text; Claude was unsure: The heading is at the foot of page 1 and the text continues on page 2.
+- GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 321, page 1: Claude was unsure: The heading is at the foot of page 1 and the text continues on page 2.
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 327, page 4: Claude was unsure: The agenda prints "thermometer paint" for the side strips; this is read as thermoplastic road-marking paint.
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 332, page 6: Claude was unsure: The fire equipment is printed as "fire prevention aparts (FCO)" and its exact meaning is unclear.
 - GB_2026-10_Microsoft-Word-Sept-2026-Dakhal-Karun-Ghetlele-Vishay item 339, page 10: Claude was unsure: The names of the housing societies in the first row run together and may be divided differently.
@@ -381,7 +381,6 @@
 - SC_2026-12_SC-Karyapatrika-37-10-12-26 item 1918, page 4: Claude was unsure: The agenda does not print the amount that the 39.39% is measured against, or say whether the offer is per year.
 - SC_2026-12_SC-Karyapatrika-37-10-12-26 item 1925, page 6: Claude was unsure: The agenda does not say how the amount is split between the two budget heads.
 - GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 593, page 1: Claude was unsure: The English spelling of the campus name (बंटर कॅम्पस) is uncertain.
-- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 594, page 2: item number 594 is not on page 2
 - GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 595, page 2: Claude was unsure: CTS no. 3371 is printed twice, the second time marked as part.
 - GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 599, page 5: Claude was unsure: The English spelling of "Wakers Point" (वेकर्स पॉईट) is uncertain.
 - GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 606, page 9: Claude was unsure: The name of the product or method for biological sewer cleaning ("Drangine") is unclear in the agenda.
@@ -412,19 +411,19 @@
 - SC item 281: not yet checked against the PDF in a second reading.
 - SC item 520: not yet checked against the PDF in a second reading.
 - SC item 553: not yet checked against the PDF in a second reading.
-- SC item 626, unclear, figures: the site says “Work starts from: 2026-05-07”. PDF: The sentence is garbled: 'करारनामा करून, या दिनांका (०७-०५-२०२६) काम करून घेणेस' (having made an agreement, 'this date' (07-05-2026), to have the work done). The word 'from' (पासून) is not printed, and the page does not say that this is the day work starts. The details field reads the date the same way.
+- SC item 626: not yet checked against the PDF in a second reading.
 - SC item 758: not yet checked against the PDF in a second reading.
 - SC item 777: not yet checked against the PDF in a second reading.
 - SC item 779: not yet checked against the PDF in a second reading.
 - SC item 780: not yet checked against the PDF in a second reading.
 - SC item 781: not yet checked against the PDF in a second reading.
 - SC item 785: not yet checked against the PDF in a second reading.
-- GB item 138, unclear, figures: the site says “Offer above PMC's amount: ₹19,63,928.778 (46.227%)”. PDF: The page does print 46.227% (४६.२२७%), but its own amounts do not give that figure: ₹19,63,928.778 over ₹42,43,855 is about 46.277%. The percentage looks like a misprint in the agenda. The same percentage is repeated in the summary.
+- GB item 138: not yet checked against the PDF in a second reading.
 - GB item 139: not yet checked against the PDF in a second reading.
 - SC item 874: not yet checked against the PDF in a second reading.
 - SC item 904: not yet checked against the PDF in a second reading.
 - GB item 284: not yet checked against the PDF in a second reading.
-- GB item 295, unclear, details: the site says “The source work is on page 65 of part 1 of the budget.”. PDF: The entry reads "...दुरूस्ती विषयक कामे करणे.भाग-१,बजेट कोड-ZE16B102/SD2-5083, पान क्र.६५". "Part 1" (भाग-१) follows the name of the work and comes before the budget code, so it may mean part 1 of the work and not part 1 of the budget. Only page number 65 is clear.
+- GB item 295: not yet checked against the PDF in a second reading.
 - GB item 339: not yet checked against the PDF in a second reading.
 - GB item 362: not yet checked against the PDF in a second reading.
 - GB item 372: not yet checked against the PDF in a second reading.
@@ -440,4 +439,4 @@
 - GB item 489: not yet checked against the PDF in a second reading.
 - GB item 490: not yet checked against the PDF in a second reading.
 - GB item 514: not yet checked against the PDF in a second reading.
-- GB item 649, unclear, details: the site says “Bal Gandharva Rangmandir would host the opening, a book exhibition, plays, film shows and costume and rangoli contests.”. PDF: The page contradicts itself on the book exhibition (row 3 of the table). The event column says it is to be held at Ganesh Kala Krida Kendra (गणेश कला क्रीडा केंद्र येथे ... पुस्तकांचे प्रदर्शन), while the venue column says Bal Gandharva Rangmandir (बालगंधर्व रंगमंदिर).
+- GB item 649: not yet checked against the PDF in a second reading.
