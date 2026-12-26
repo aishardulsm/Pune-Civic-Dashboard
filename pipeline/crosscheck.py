@@ -29,7 +29,7 @@ def ask(model, params):
         "contents": [{"role": "user", "parts": [
             {"inlineData": {"mimeType": "application/pdf", "data": pdf["source"]["data"]}}, {"text": text["text"]}]}],
         "generationConfig": {"responseFormat": {"text": {
-            "mimeType": "application/json", "schema": params["output_config"]["format"]["schema"]}}},
+            "mimeType": "APPLICATION_JSON", "schema": params["output_config"]["format"]["schema"]}}},
     }
     request = urllib.request.Request(
         f"{BASE}/v1beta/models/{model}:generateContent", json.dumps(body).encode(),
