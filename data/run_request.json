@@ -1,5 +1,6 @@
 {
  "limit": 18,
  "max_dollars": 5,
+ "run": 2,
  "note": "Changing this file on a branch starts a run there."
 }

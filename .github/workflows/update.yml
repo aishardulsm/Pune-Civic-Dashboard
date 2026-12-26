@@ -69,7 +69,7 @@ jobs:
           python pipeline/fetch.py 2>&1 | tee data/last_run.txt
       - name: Read them with Claude
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.CLAUDE_PMCDASHBOARD }}
         run: |
           set -o pipefail
           python pipeline/extract.py --limit "$LIMIT" --max-dollars "$MAX_DOLLARS" --wait-minutes 300 2>&1 | tee -a data/last_run.txt
