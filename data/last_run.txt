@@ -1,14 +1,150 @@
 0 new agenda PDFs, 71 known
 Nothing new to read.
-11 requests, 12 items to check
-About 30,448 input tokens per request. Estimated cost $1.05
-Sent batch msgbatch_01Koj5XPp1kHKtvyaq6G2mM9
-Cost of this check: $0.58 for 11 requests, 0 repeated, 0 items without an answer
-Corrected 2 items
-2 requests, 2 items to check
-About 25,850 input tokens per request. Estimated cost $0.17
-Sent batch msgbatch_01TRnZavXxuKamgGDDudmNJE
-Cost of this check: $0.08 for 2 requests, 0 repeated, 0 items without an answer
+Everything on the site has been checked already.
 Corrected 0 items
-No GEMINI_API_KEY, so the check by a second company's model is skipped.
-1474 matters (1795 items read), 0 not checked yet, 404 notes in data/review.md
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+gemini-4-hydrogen found 0 of 0 planted errors () and flagged 0 of 0 untouched records
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini refused a request: 400 {
+  "error": {
+    "code": 400,
+    "message": "Invalid value at 'generation_config.response_format.text.mime_type' (type.googleapis.com/google.ai.generativelanguage.v1beta.TextResponseFormat.MimeType), \"application/json\"",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type"
+Gemini answered none of the requests.
