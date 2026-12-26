@@ -114,27 +114,10 @@
   "problems": []
  },
  "339": {
-  "mark": "3433d2d03186",
+  "mark": "4d4afb4c2e73",
   "page": 10,
   "private": false,
-  "problems": [
-   {
-    "field": "places",
-    "site_says": "Silver Height",
-    "pdf_says": "The page prints 'सिल्व्हन हाईट' (Silvan Height), not 'Silver'.",
-    "correct_value": "[\"Pushpak Park\", \"Mangesh Sosa\", \"Kumar Classic\", \"Pinak Kanchanganga\", \"Silvan Height\", \"Manaji Baug\", \"Sanewadi\"]",
-    "severity": "minor",
-    "reader_note": null
-   },
-   {
-    "field": "lines",
-    "site_says": "Asphalting the road at Pushpak Park, Mangesh Sosa, Kumar Classic, Pinak Kanchanganga, Silver Height and Manaji Baug",
-    "pdf_says": "The page prints 'सिल्व्हन हाईट' (Silvan Height), not 'Silver'.",
-    "correct_value": "{\"direction\": \"from\", \"work\": \"Asphalting the road at Pushpak Park, Mangesh Sosa, Kumar Classic, Pinak Kanchanganga, Silvan Height and Manaji Baug\", \"ward\": \"8B\", \"amount_rupees\": 3000000.0, \"budget_code\": \"CE20A102/SA2-2748\"}",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "340": {
   "mark": "eef1ddea0024",
@@ -269,43 +252,10 @@
   "problems": []
  },
  "362": {
-  "mark": "f2b60f15357c",
+  "mark": "3f2b854e2cf3",
   "page": 22,
   "private": false,
-  "problems": [
-   {
-    "field": "headline",
-    "site_says": "health centre works",
-    "pdf_says": "Repair and development of 'आरोग्य कोठी' (arogya kothi), the PMC's local depots for sanitation staff, not health centres (आरोग्य केंद्र).",
-    "correct_value": "Badminton hall, amenity building and sanitation depot works in Ward 38E",
-    "severity": "wrong",
-    "reader_note": "The agenda proposes repairs to \"arogya kothi\", which are depots for sanitation staff, not health centres or clinics."
-   },
-   {
-    "field": "summary",
-    "site_says": "health centre repairs",
-    "pdf_says": "'आरोग्य कोठी दुरूस्ती करणे व विकसित करणे': repair and development of arogya kothi (sanitation staff depots), not health centres.",
-    "correct_value": "Money set aside for a PMC office building and Shivaji Maharaj memorial at Gujar Nimbalkarwadi would go instead to a badminton hall at a Katraj-area swimming pool, a multipurpose building in Katraj, and repairs to sanitation staff depots (arogya kothi).",
-    "severity": "wrong",
-    "reader_note": "The agenda proposes repairs to \"arogya kothi\", which are depots for sanitation staff, not health centres or clinics."
-   },
-   {
-    "field": "details",
-    "site_says": "Health centres at Gujar Nimbalkarwadi and various other places would be repaired and developed.",
-    "pdf_says": "'गुजर निंबाळकरवाडी व विविध ठिकाणी आरोग्य कोठी दुरूस्ती करणे व विकसित करणे': arogya kothi (sanitation staff depots) at Gujar Nimbalkarwadi and various places are to be repaired and developed.",
-    "correct_value": "The Standing Committee recommends that the General Body approve this budget transfer for development works in Ward 38E. The badminton hall and civil works would be at the late Shankarrao Kadam swimming pool, S.No. 8/1+2/1 to 65. In Katraj, the money would pay for construction of the P+2 floors of a multipurpose building on the amenity space of the Seratech housing complex, Survey No. 45/2. Sanitation staff depots (arogya kothi) at Gujar Nimbalkarwadi and various other places would be repaired and developed. The General Body is asked to approve the transfer.",
-    "severity": "wrong",
-    "reader_note": "The agenda proposes repairs to \"arogya kothi\", which are depots for sanitation staff, not health centres or clinics."
-   },
-   {
-    "field": "lines",
-    "site_says": "Repair and development of health centres at Gujar Nimbalkarwadi and various places",
-    "pdf_says": "'आरोग्य कोठी दुरूस्ती करणे व विकसित करणे': repair and development of arogya kothi (sanitation staff depots) at Gujar Nimbalkarwadi and various places, ₹25 lakh.",
-    "correct_value": "{\"direction\": \"to\", \"work\": \"Repair and development of sanitation staff depots (arogya kothi) at Gujar Nimbalkarwadi and various places\", \"ward\": \"38E\", \"amount_rupees\": 2500000.0, \"budget_code\": \"\"}",
-    "severity": "wrong",
-    "reader_note": "The ₹25 lakh is for \"arogya kothi\", which are depots for sanitation staff, not health centres or clinics."
-   }
-  ]
+  "problems": []
  },
  "363": {
   "mark": "904b33458b21",
@@ -362,27 +312,10 @@
   "problems": []
  },
  "372": {
-  "mark": "c0b850a86656",
+  "mark": "e017924d342d",
   "page": 27,
   "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "a hairdressing shop run there for three generations was demolished overnight",
-    "pdf_says": "The shop suddenly fell in one night ('अचानक एका रात्रीत दुकान पडल्याने'). The page prints 'पडल्याने' (fell), not 'पाडल्याने' (was demolished), and does not say that anyone pulled it down.",
-    "correct_value": "The property is at City Survey Nos. 1226 and 1227 and would be acquired by agreement under Section 77 of the Maharashtra Municipal Corporation Act. The Standing Committee was to fix a reasonable compensation under that section. The payment would come from the Building Construction department's budget. PMC would separately bear stamp duty, registration, document search, public notice, income tax and other related charges. If the owners or tenants later claim back income tax, PMC would pay the amount shown on their tax receipts. An amendment by Vishal Dhanawade and Rupali Dhadwe says a hairdressing shop run there for three generations suddenly fell in one night. It asks for payments to three members of the family that ran it, for their loss of livelihood. The Standing Committee recommends these points to the General Body.",
-    "severity": "wrong",
-    "reader_note": "The agenda says the shop suddenly fell in one night; it does not say that anyone demolished it."
-   },
-   {
-    "field": "proposed_by",
-    "site_says": "Vishal Dhanawade, Rupali Dhadwe",
-    "pdf_says": "The acquisition and compensation proposal comes from the Municipal Commissioner (letter मआ/माव्य/558 of 3/9/2026). The two members moved only the amendment (उपसूचना) about payments to the shop family.",
-    "correct_value": null,
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "373": {
   "mark": "848cfd6cb4f0",
@@ -417,6 +350,7 @@
   342,
   343,
   344,
+  345,
   346,
   348,
   349,
@@ -426,9 +360,11 @@
   361,
   363,
   364,
+  365,
   366,
   367,
   368,
+  369,
   370,
   371,
   373,

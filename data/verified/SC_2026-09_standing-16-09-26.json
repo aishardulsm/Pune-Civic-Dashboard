@@ -66,30 +66,22 @@
   "problems": []
  },
  "1155": {
-  "mark": "581ddb0925d2",
+  "mark": "f5ae16a776b4",
   "page": 7,
   "private": false,
   "problems": [
    {
-    "field": "details",
-    "site_says": "scrabbling work",
-    "pdf_says": "\"Scabbling work\" (स्कॅब्लिंग वर्क), the usual term for roughening a hard surface such as concrete; there is no \"r\" sound after the \"k\" in the Marathi.",
-    "correct_value": "The money now set aside is for developing the road through Kirkatwadi, Nandoshi and Sanaswadi, including land acquisition. The new Sinhagad Road ward office would be built at Vadgaon Budruk on land already in the corporation's possession. The agenda lists this land under old and new survey numbers that are parts of 17 and 18. The road works are described as scabbling work (roughening the surface) and traffic safety works along with road development. The wardens could be traffic, security or cleanliness wardens. The agenda notes that funds for wardens usually sit in ward-level funds or under the road, traffic planning or security departments. The committee is asked to agree to the transfer.",
-    "severity": "minor",
-    "reader_note": null
-   },
-   {
     "field": "lines",
-    "site_says": "Road development with scrabbling and traffic safety works (34C)",
-    "pdf_says": "\"Scabbling work\" (स्कॅब्लिंग वर्क) and traffic safety works, Ward 34C",
+    "site_says": "Road development with scabbling and traffic safety works in the Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar area; ward 33A; amount_rupees 10000000.0 (second \"to\" line)",
+    "pdf_says": "New work no. 2 is for ward 34C (प्रभाग क्र.34 क) and the amount is ₹1 crore 50 lakh (१ कोटी ५० लक्ष). Only work no. 4 is for ward 33A (प्रभाग क्र.33 अ) at ₹1 crore. With ₹1.5 crore here, the new works add up to the ₹5 crore being moved.",
     "correct_value": "{\"direction\": \"to\", \"work\": \"Road development with scabbling and traffic safety works in the Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar area\", \"ward\": \"34C\", \"amount_rupees\": 15000000.0, \"budget_code\": \"\"}",
-    "severity": "minor",
-    "reader_note": null
+    "severity": "wrong",
+    "reader_note": "The agenda gives ₹1.5 crore for these road works in ward 34C, not ₹1 crore in ward 33A; a separate ₹1 crore is for ward 33A."
    },
    {
     "field": "lines",
-    "site_says": "Road development with scrabbling and traffic safety works (33A)",
-    "pdf_says": "\"Scabbling work\" (स्कॅब्लिंग वर्क) and traffic safety works, Ward 33A",
+    "site_says": "Road development with scrabbling and traffic safety works",
+    "pdf_says": "The word printed in work no. 4 is \"scabbling work\" (स्कॅब्लिंग वर्क), the same as in work no. 2.",
     "correct_value": "{\"direction\": \"to\", \"work\": \"Road development with scabbling and traffic safety works in the Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar area\", \"ward\": \"33A\", \"amount_rupees\": 10000000.0, \"budget_code\": \"\"}",
     "severity": "minor",
     "reader_note": null
@@ -97,8 +89,8 @@
    {
     "field": "reading_note",
     "site_says": "The term printed as \"scrabbling work\" is unclear",
-    "pdf_says": "The printed term is स्कॅब्लिंग वर्क, \"scabbling work\"",
-    "correct_value": "The survey numbers are printed irregularly.",
+    "pdf_says": "The term printed is \"scabbling work\" (स्कॅब्लिंग वर्क).",
+    "correct_value": "The term printed as \"scabbling work\" is unclear, and the survey numbers are printed irregularly.",
     "severity": "minor",
     "reader_note": null
    }
@@ -289,6 +281,8 @@
   1150,
   1152,
   1153,
+  1154,
+  1156,
   1157,
   1158,
   1159,

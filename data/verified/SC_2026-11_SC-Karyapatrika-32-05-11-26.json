@@ -108,19 +108,10 @@
   "problems": []
  },
  "1539": {
-  "mark": "36a4bd7811a8",
+  "mark": "c036d2ca8294",
   "page": 5,
   "private": false,
-  "problems": [
-   {
-    "field": "figures",
-    "site_says": "Work starts from: 3 July 2026 (date the B packet was opened)",
-    "pdf_says": "The page gives 03-07-2026 only as the date the B packet was opened, and asks for approval to make an agreement and get the work done from that date (ब पाकीट उघडलेचे दिनांक (०३-०७-२०२६) पासून त्यांचेशी करारनामा करून काम करून घेणेस मान्यता). It does not say that work starts or started on that day.",
-    "correct_value": "B packet opened: 3 July 2026 (the agreement is counted from this date)",
-    "severity": "unclear",
-    "reader_note": "The agenda gives 3 July 2026 as the date the B packet was opened; it does not clearly say that work starts on that day."
-   }
-  ]
+  "problems": []
  },
  "1540": {
   "mark": "fa6c9345e48b",
@@ -180,6 +171,7 @@
   1529,
   1530,
   1531,
+  1532,
   1533,
   1534,
   1535,

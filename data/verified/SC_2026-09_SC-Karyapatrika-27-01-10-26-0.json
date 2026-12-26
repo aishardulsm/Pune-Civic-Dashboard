@@ -48,19 +48,10 @@
   "problems": []
  },
  "1279": {
-  "mark": "737d8fae1c41",
+  "mark": "d837c6f592ee",
   "page": 5,
   "private": false,
-  "problems": [
-   {
-    "field": "headline",
-    "site_says": "Ratnamala Satav's proposal to the electrical department",
-    "pdf_says": "The item mentions only Ratnamala Satav's letter (पत्र) of 23/07/2026, on which the Standing Committee passed resolution no. 555. It does not say the letter was a proposal to the electrical department. The word विद्युत appears only in the reference number of the Commissioner's reply (मआ/विद्युत/६२९).",
-    "correct_value": "Commissioner's reply to committee resolution on Ratnamala Satav's letter",
-    "severity": "wrong",
-    "reader_note": "The agenda does not say the corporator made a proposal to the electrical department; that department appears only in the reference number of the Commissioner's reply."
-   }
-  ]
+  "problems": []
  },
  "1280": {
   "mark": "d895ec7853aa",
@@ -224,11 +215,14 @@
   1274,
   1275,
   1276,
+  1277,
   1278,
   1280,
+  1281,
   1282,
   1283,
   1284,
+  1285,
   1286,
   1287,
   1288,

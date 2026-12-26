@@ -400,43 +400,8 @@
 - SC item 633: could continue any of items 429, 430. Not linked.
 - SC item 710: could continue any of items 605, 606. Not linked.
 - SC item 751: could continue any of items 429, 633, 634. Not linked.
-- SC item 36: not yet checked against the PDF in a second reading.
-- SC item 39: not yet checked against the PDF in a second reading.
-- SC item 46: not yet checked against the PDF in a second reading.
-- SC item 74: not yet checked against the PDF in a second reading.
-- GB item 18: not yet checked against the PDF in a second reading.
-- SC item 181: not yet checked against the PDF in a second reading.
-- SC item 185: not yet checked against the PDF in a second reading.
-- SC item 192: not yet checked against the PDF in a second reading.
-- SC item 281: not yet checked against the PDF in a second reading.
-- SC item 520: not yet checked against the PDF in a second reading.
-- SC item 553: not yet checked against the PDF in a second reading.
-- SC item 626: not yet checked against the PDF in a second reading.
-- SC item 758: not yet checked against the PDF in a second reading.
-- SC item 777: not yet checked against the PDF in a second reading.
-- SC item 779: not yet checked against the PDF in a second reading.
-- SC item 780: not yet checked against the PDF in a second reading.
-- SC item 781: not yet checked against the PDF in a second reading.
-- SC item 785: not yet checked against the PDF in a second reading.
-- GB item 138: not yet checked against the PDF in a second reading.
-- GB item 139: not yet checked against the PDF in a second reading.
-- SC item 874: not yet checked against the PDF in a second reading.
-- SC item 904: not yet checked against the PDF in a second reading.
-- GB item 284: not yet checked against the PDF in a second reading.
-- GB item 295: not yet checked against the PDF in a second reading.
-- GB item 339: not yet checked against the PDF in a second reading.
-- GB item 362: not yet checked against the PDF in a second reading.
-- GB item 372: not yet checked against the PDF in a second reading.
-- SC item 1155: not yet checked against the PDF in a second reading.
-- SC item 1279: not yet checked against the PDF in a second reading.
-- SC item 1347: not yet checked against the PDF in a second reading.
-- GB item 403: not yet checked against the PDF in a second reading.
-- GB item 412: not yet checked against the PDF in a second reading.
-- SC item 1357: not yet checked against the PDF in a second reading.
-- SC item 1378: not yet checked against the PDF in a second reading.
-- SC item 1539: not yet checked against the PDF in a second reading.
-- GB item 422: not yet checked against the PDF in a second reading.
-- GB item 489: not yet checked against the PDF in a second reading.
-- GB item 490: not yet checked against the PDF in a second reading.
-- GB item 514: not yet checked against the PDF in a second reading.
-- GB item 649: not yet checked against the PDF in a second reading.
+- SC item 781, unclear, lines: the site says “Buckets for disposal of wet and dry waste across the ward”. PDF: Row 7 prints "ओला व सुका कचऱ्याचे विल्हेवाट लावणेसाठी बँकेत वापरणे", literally "to use in the bank for disposal of wet and dry waste"; "बँकेत" is probably a misprint for "बकेट" (bucket), but the page does not say so.
+- GB item 138, unclear, figures: the site says “Offer above PMC's amount: ₹19,63,928.778 (46.227%)”. PDF: The page prints 46.227% (४६.२२७% ने जास्त), but its own amounts, ₹19,63,928.778 over ₹42,43,855, work out to about 46.277%. The percentage looks like a misprint in the agenda; the summary repeats it.
+- SC item 1155, wrong, lines: the site says “Road development with scabbling and traffic safety works in the Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar area; ward 33A; amount_rupees 10000000.0 (second "to" line)”. PDF: New work no. 2 is for ward 34C (प्रभाग क्र.34 क) and the amount is ₹1 crore 50 lakh (१ कोटी ५० लक्ष). Only work no. 4 is for ward 33A (प्रभाग क्र.33 अ) at ₹1 crore. With ₹1.5 crore here, the new works add up to the ₹5 crore being moved.
+- GB item 403, wrong, lines: the site says “Developing roads, with scabbling work and traffic safety works, in Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar; ward 33A; amount_rupees 10000000.0 (second 'to' line)”. PDF: This row is for ward 34C (प्रभाग क्र.३४क) and the increase is ₹1 crore 50 lakh (१ कोटी ५० लक्ष). Only the last row of the table is for ward 33A with ₹1 crore. With ₹1.5 crore here, the four increases add up to the ₹5 crore being moved.
+- GB item 649, unclear, details: the site says “Bal Gandharva Rangmandir would host the opening, a book exhibition, plays, film shows and costume and rangoli contests.”. PDF: Row 3 of the table contradicts itself on the book exhibition: the programme column places it at Ganesh Kala Krida Kendra ("गणेश कला क्रीडा केंद्र येथे ... पुस्तकांचे प्रदर्शन"), while the venue column says Bal Gandharva Rangmandir ("बालगंधर्व रंगमंदिर").

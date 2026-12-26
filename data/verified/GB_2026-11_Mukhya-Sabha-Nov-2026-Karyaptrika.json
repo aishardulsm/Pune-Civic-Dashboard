@@ -36,19 +36,10 @@
   "problems": []
  },
  "422": {
-  "mark": "ae198fde9768",
+  "mark": "9d8a4d4f9f83",
   "page": 4,
   "private": false,
-  "problems": [
-   {
-    "field": "figures",
-    "site_says": "Rate compared with estimate: 9.95% below",
-    "pdf_says": "The page says the work was done at the firm's tender rate, 'म्हणजेच ९.९५% कमी दराने' (that is, at a 9.95% lower rate). It does not say what the rate is lower than, and no estimate is mentioned.",
-    "correct_value": "Tender rate: 9.95% below (the agenda does not say below what)",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "423": {
   "mark": "c3f75fe3c4e0",
@@ -447,34 +438,16 @@
   "problems": []
  },
  "489": {
-  "mark": "1abb54cb2643",
+  "mark": "dc1f5b899bd1",
   "page": 42,
   "private": false,
-  "problems": [
-   {
-    "field": "lines",
-    "site_says": "'revals' (as printed)",
-    "pdf_says": "The printed word is 'रेवलर्स', which reads 'revlars', not 'revals'.",
-    "correct_value": "{\"direction\": \"from\", \"work\": \"Installing speed breakers and 'revlars' (as printed), painting stripes and putting up traffic improvement boards in Ambegaon Gaothan\", \"ward\": \"38D\", \"amount_rupees\": 500000.0, \"budget_code\": \"CE20B102/ST2-1819\"}",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "490": {
-  "mark": "aac28d630469",
+  "mark": "5a5caae78d31",
   "page": 43,
   "private": false,
-  "problems": [
-   {
-    "field": "headline",
-    "site_says": "three housing societies",
-    "pdf_says": "The table names four societies: Nirman Aura (निर्माण औरा सोसायटी), Vishwa Vihar (विश्व विहार सोसायटी), Balaji Housing Society (बालाजी गृहरचना संस्था मर्यादित) and Meriton (मेरीटॉन सोसायटी). There are three budget rows, but the third covers two societies.",
-    "correct_value": "Developing amenity spaces near four housing societies in Ward 38D",
-    "severity": "wrong",
-    "reader_note": "The agenda names four housing societies, not three; Balaji and Meriton share one of the three budget rows."
-   }
-  ]
+  "problems": []
  },
  "491": {
   "mark": "7816cc911c50",
@@ -615,19 +588,10 @@
   "problems": []
  },
  "514": {
-  "mark": "c5f27b74042d",
+  "mark": "46dabbab7c46",
   "page": 55,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "Money for unfinished work at a clinic, school, blood bank and study room, among others",
-    "pdf_says": "The clinic, school and blood bank entries are described as unfinished (अर्धवट), but the study room entry says only \"works at the study room in Laxminagar\" (लक्ष्मीनगर येथील अभ्यासिकेची कामे करणे).",
-    "correct_value": "The General Body is asked to move ₹1.40 crore within Ward 27B. Money for unfinished work at a clinic, school and blood bank, and for works at a study room, among others, would go to traffic, road, paving and drain-chamber works.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "515": {
   "mark": "686adc7f97f0",
@@ -690,6 +654,7 @@
   419,
   420,
   423,
+  424,
   425,
   426,
   427,
@@ -716,14 +681,18 @@
   480,
   481,
   482,
+  483,
   484,
   485,
   486,
   487,
   488,
   491,
+  492,
   493,
+  494,
   495,
+  496,
   497,
   498,
   500,
@@ -734,6 +703,7 @@
   509,
   510,
   511,
+  513,
   515,
   516,
   517,

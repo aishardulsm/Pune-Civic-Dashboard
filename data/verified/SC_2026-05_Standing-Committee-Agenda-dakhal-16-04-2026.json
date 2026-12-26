@@ -84,19 +84,10 @@
   "problems": []
  },
  "74": {
-  "mark": "02fa20875913",
+  "mark": "2f55b940e65d",
   "page": 6,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "₹404.53 crore",
-    "pdf_says": "The total is ₹404,53,53,596, which rounds to ₹404.54 crore; the summary cuts the figure off instead of rounding it.",
-    "correct_value": "The chief auditor tells the committee that the licence and sky-sign department has not said how much it has collected of ₹404.54 crore recoverable for advertising hoardings, up to the end of February 2026.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "75": {
   "mark": "08438d4c8c9d",
@@ -176,5 +167,14 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  75,
+  76
+ ]
 }

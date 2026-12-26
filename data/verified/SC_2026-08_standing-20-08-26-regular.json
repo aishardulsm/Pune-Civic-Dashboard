@@ -6,19 +6,10 @@
   "problems": []
  },
  "874": {
-  "mark": "cd6c0a69b3f3",
+  "mark": "40eb5c0ee5ae",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "These would be urgent, unforeseen and regular jobs under ₹3 lakh each",
-    "pdf_says": "Along with urgent and unforeseen works, regular works but under ₹3 lakh (तातडीचे व आकस्मित कामाबरोबरच नियमित परंतू ३ लाखाच्या आतील कामे); the limit is attached to the regular works.",
-    "correct_value": "A corporator proposes that two self-employment cooperatives, Adarsh and Shram, be given municipal works without tender. These would be urgent and unforeseen jobs, as well as regular jobs under ₹3 lakh each, with a yearly limit on the number of works.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "875": {
   "mark": "575b754719e4",
@@ -195,19 +186,10 @@
   "problems": []
  },
  "904": {
-  "mark": "5b489f841537",
+  "mark": "1579c9b1bde7",
   "page": 11,
   "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "The item was put off to the next meeting on 14 August 2026.",
-    "pdf_says": "The note says it was decided at the meeting of 14/08/2026 that the item be considered at the next meeting (सदर विषयाचा विचार पुढील सभेत करण्यात यावा असे दि.१४/०८/२०२६ च्या सभेत ठरले होते). The site's wording can be read as if the next meeting was on 14 August.",
-    "correct_value": "The money would come from five works in the 2026-27 budget, all in Ward 28B. It would go to three newly suggested works in the same ward. The sewer cleaning and upkeep would cover the main sewer in lanes 1 to 108 of Janata Vasahat. The committee is asked to approve the transfer. At its meeting on 14 August 2026, the committee put the item off to the next meeting.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "905": {
   "mark": "4ac412e9369c",
@@ -313,9 +295,11 @@
   899,
   900,
   901,
+  902,
   903,
   905,
   906,
+  907,
   908,
   909,
   910,

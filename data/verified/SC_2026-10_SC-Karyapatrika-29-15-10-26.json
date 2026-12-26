@@ -108,19 +108,10 @@
   "problems": []
  },
  "1347": {
-  "mark": "14a36eb35429",
+  "mark": "98fa89175c88",
   "page": 10,
   "private": false,
-  "problems": [
-   {
-    "field": "marathi_subject",
-    "site_says": "पत्रा मांडप, मांडप विषयक कामे",
-    "pdf_says": "The page prints the word for pavilion as मंडप: \"पत्रा मंडप, मंडप विषयक कामे\".",
-    "correct_value": "प्र.क्र. २४ ड येथे पालखी सोहळ्यामधील वारकरी व भाविकांसाठी पत्रा मंडप, मंडप विषयक कामे आणि इतर व्यवस्था करणे",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "1348": {
   "mark": "fc83ec1cea3a",
@@ -130,6 +121,7 @@
  },
  "missing": [
   1337,
-  1346
+  1346,
+  1348
  ]
 }

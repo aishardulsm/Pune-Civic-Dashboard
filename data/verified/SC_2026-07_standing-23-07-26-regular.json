@@ -84,19 +84,10 @@
   "problems": []
  },
  "520": {
-  "mark": "55dd42e57b6c",
+  "mark": "49cc12061e50",
   "page": 6,
   "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "The item was held over to the next meeting on 16 July 2026.",
-    "pdf_says": "The note says that the meeting of 16 July 2026 decided to consider the item at the next meeting (पुढील सभेत करण्यात यावा असे दि.१६/०७/२०२६ च्या सभेत ठरले होते). The site's wording can be read as if the next meeting was on 16 July.",
-    "correct_value": "The waste would be collected from the corporation's ramps, transfer stations or any other suitable location. It would be scientifically processed and disposed of at cement industries. Only one tender was received, from Bhumi Green Energy Envirocare LLP. The agenda calls the work essential and asks that it be done from 1 July 2026, a date before the commissioner's office letter. The committee is asked to allow the work up to the stated amount and an agreement with the firm. At its meeting on 16 July 2026, the committee held the item over to the next meeting.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "521": {
   "mark": "e567b6487d16",
@@ -123,6 +114,18 @@
   "problems": []
  },
  "missing": [
+  508,
+  509,
+  510,
+  511,
+  512,
+  513,
+  514,
+  515,
+  516,
+  517,
+  518,
+  519,
   522
  ]
 }

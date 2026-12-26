@@ -1,18 +1,9 @@
 {
  "36": {
-  "mark": "0e7dfd5d362a",
+  "mark": "dc9190621cb4",
   "page": 1,
   "private": false,
-  "problems": [
-   {
-    "field": "headline",
-    "site_says": "Repair of worn road",
-    "pdf_says": "The road is described as sunken or caved in (खचलेल्या रस्ता), not worn.",
-    "correct_value": "Repair of sunken road to PA Inamdar School, Vadgaon Sheri",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "37": {
   "mark": "54810cbd8bf9",
@@ -27,19 +18,10 @@
   "problems": []
  },
  "39": {
-  "mark": "253d70bf0990",
+  "mark": "db23a899975a",
   "page": 1,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "two annual pay increments",
-    "pdf_says": "The letter says only two pay increments (दोन वेतनवाढ); it does not call them annual.",
-    "correct_value": "A corporator asks that two pay increments, stopped earlier for a municipal employee, be restored.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "40": {
   "mark": "66c61fab8d53",
@@ -78,19 +60,10 @@
   "problems": []
  },
  "46": {
-  "mark": "d2cdd785ff78",
+  "mark": "dcc4f3562b38",
   "page": 5,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "so that streets do not flood",
-    "pdf_says": "The letter speaks of water collecting in low-lying areas (सखल भागात पाणी साचण्याच्या घटना) and of sparing citizens trouble in the monsoon; it does not mention streets.",
-    "correct_value": "A member asks for urgent work before the monsoon to clear standing water and silt from low-lying areas and to clean the city's drains, using workers and machines, so that residents are spared trouble from waterlogging.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "47": {
   "mark": "fd956b1d066a",
@@ -134,5 +107,19 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  37,
+  38,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  47,
+  48,
+  49,
+  50,
+  51
+ ]
 }

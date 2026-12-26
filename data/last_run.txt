@@ -1,24 +1,12 @@
 0 new agenda PDFs, 71 known
 Nothing new to read.
 39 requests, 44 items to check
-Traceback (most recent call last):
-  File "/home/runner/work/Pune-Civic-Dashboard/Pune-Civic-Dashboard/pipeline/verify.py", line 272, in <module>
-    main()
-  File "/home/runner/work/Pune-Civic-Dashboard/Pune-Civic-Dashboard/pipeline/verify.py", line 263, in main
-    if PENDING.exists() and not args.dry_run or submit(client, args.limit, args.max_dollars, args.dry_run):
-                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Pune-Civic-Dashboard/Pune-Civic-Dashboard/pipeline/verify.py", line 108, in submit
-    counted = [client.messages.count_tokens(model=p["model"], system=p["system"], messages=p["messages"],
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/resources/messages/messages.py", line 1678, in count_tokens
-    return self._post(
-           ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1845, in post
-    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
-                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1367, in request
-    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1472, in _request
-    raise self._make_status_error_from_response(response) from None
-anthropic.BadRequestError: 400 You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC. (request_id: req_011CiPnbWwcmk3fz8nJD9PNC, path: /v1/messages/count_tokens, type: invalid_request_error)
+About 31,346 input tokens per request. Estimated cost $3.81
+Sent batch msgbatch_017dD25DAQ7YrfkU1kmud1nU
+Cost of this check: $2.05 for 39 requests, 0 repeated, 0 items without an answer
+Corrected 2 items
+Everything on the site has been checked already.
+Corrected 2 items
+Everything on the site has been checked already.
+Corrected 2 items
+1474 matters (1795 items read), 0 not checked yet, 405 notes in data/review.md

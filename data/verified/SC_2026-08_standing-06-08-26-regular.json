@@ -48,19 +48,10 @@
   "problems": []
  },
  "606": {
-  "mark": "b26d01fac8a7",
+  "mark": "68d0ea90d960",
   "page": 6,
   "private": false,
-  "problems": [
-   {
-    "field": "same_matter_as",
-    "site_says": "Two members ask to move ₹50 lakh from building a community hall at 276 Ota, Bibwewadi. It would go to repairs at the recreation centre in the badminton hall and a sports complex behind Anandnagar.",
-    "pdf_says": "Item 606 is a different matter: Mansi Deshpande and Manisha Chorbele ask to move ₹50 lakh from laying a large-diameter line from Gangadham Chowk to Zala Complex (गंगाधाम चौक ते झाला कॉम्प्लेक्स पर्यंत मोठ्या व्यासाची लाईन टाकणे, ZE16B102/SD2-4882). ₹25 lakh would go to drainage lines around Zala Complex and ₹25 lakh to drainage line repairs in the Anandnagar slum area. It mentions no community hall, badminton hall or sports complex.",
-    "correct_value": null,
-    "severity": "wrong",
-    "reader_note": "Item 606 on this agenda is about moving ₹50 lakh between drainage works in Ward 20C, not about a community hall, badminton hall or sports complex."
-   }
-  ]
+  "problems": []
  },
  "607": {
   "mark": "fb2e72cb52e8",
@@ -176,6 +167,12 @@
   "private": false,
   "problems": []
  },
+ "626": {
+  "mark": "1934d3da7236",
+  "page": 13,
+  "private": false,
+  "problems": []
+ },
  "627": {
   "mark": "161e9944e642",
   "page": 13,
@@ -255,7 +252,7 @@
   "problems": []
  },
  "640": {
-  "mark": "4d714a4596e7",
+  "mark": "daa49b172ace",
   "page": 21,
   "private": false,
   "problems": []
@@ -381,7 +378,7 @@
   "problems": []
  },
  "661": {
-  "mark": "e0cf12eed445",
+  "mark": "ad961019b307",
   "page": 35,
   "private": false,
   "problems": []
@@ -451,16 +448,24 @@
   602,
   603,
   604,
+  605,
   607,
   608,
   609,
   610,
   611,
   612,
+  625,
   626,
   627,
   628,
   629,
-  630
+  630,
+  637,
+  638,
+  639,
+  660,
+  662,
+  663
  ]
 }

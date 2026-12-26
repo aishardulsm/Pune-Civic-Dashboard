@@ -114,19 +114,10 @@
   "problems": []
  },
  "281": {
-  "mark": "ed73ac2f9619",
+  "mark": "5cf3e4abef38",
   "page": 10,
   "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "PMC filed a police case over forged signatures involving two of its employees",
-    "pdf_says": "The case was filed against two employees of the company, not of PMC: \"या कंपनीच्या २ कर्मचारी यांच्या वर बनावट स्वाक्षरी प्रकरणी मनपाने गुन्हा दाखल केलेला आहे\".",
-    "correct_value": "The letter says the administration has prepared a proposal to approve the tender for a tree census across the municipal area. It says the last census began in 2017 and was completed in 2024. It argues that the tree authority department already holds records of tree-felling permissions and new plantings from 2017 to 2026, so only villages merged after 2017 need counting. The movers allege that the company made 88% errors in GIS mapping work for the property tax department. They also state that PMC filed a police case against two of the company's employees over forged signatures, blacklisted the company and seized ₹12 crore from it. The committee is asked to cancel the tender and invite new bids for the merged villages only. Consideration was earlier put off until after the election code of conduct.",
-    "severity": "wrong",
-    "reader_note": "The letter says the forged-signature case was filed against two employees of the company, not employees of PMC."
-   }
-  ]
+  "problems": []
  },
  "282": {
   "mark": "853d5cddd9cb",
@@ -185,6 +176,14 @@
  "missing": [
   263,
   271,
-  289
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290
  ]
 }

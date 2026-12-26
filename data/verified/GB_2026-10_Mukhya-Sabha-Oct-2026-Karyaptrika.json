@@ -162,30 +162,22 @@
   "problems": []
  },
  "403": {
-  "mark": "9c23ffe0bf3f",
+  "mark": "c27b136dcfaa",
   "page": 16,
   "private": false,
   "problems": [
    {
-    "field": "details",
-    "site_says": "scrabbling work",
-    "pdf_says": "The page has \"स्कॅब्लिंग वर्क\", which is scabbling work (roughening a road surface), not \"scrabbling\".",
-    "correct_value": "The road that would lose the money was to be developed together with land acquisition. The new Sinhagad Road ward office would stand on land in the Municipal Corporation's possession at Vadgaon Budruk, old survey numbers 17/1+2+3+5+6+7+8+18/2+18/10/2+18/10/3. The road works include scabbling work (roughening the road surface) and traffic safety works. The wardens could be traffic, security or cleanliness wardens; the agenda says such provision is mainly included under ward-level funds, the road department, traffic planning or the security department. The Standing Committee has recommended the transfer, and the General Body is asked to approve it.",
-    "severity": "minor",
-    "reader_note": null
-   },
-   {
     "field": "lines",
-    "site_says": "Developing roads, with scrabbling work and traffic safety works (ward 34C)",
-    "pdf_says": "The page has \"स्कॅब्लिंग वर्क\", which is scabbling work, in the row for ward 34C (प्रभाग क्र.३४क).",
+    "site_says": "Developing roads, with scabbling work and traffic safety works, in Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar; ward 33A; amount_rupees 10000000.0 (second 'to' line)",
+    "pdf_says": "This row is for ward 34C (प्रभाग क्र.३४क) and the increase is ₹1 crore 50 lakh (१ कोटी ५० लक्ष). Only the last row of the table is for ward 33A with ₹1 crore. With ₹1.5 crore here, the four increases add up to the ₹5 crore being moved.",
     "correct_value": "{\"direction\": \"to\", \"work\": \"Developing roads, with scabbling work and traffic safety works, in Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar\", \"ward\": \"34C\", \"amount_rupees\": 15000000.0, \"budget_code\": \"\"}",
-    "severity": "minor",
-    "reader_note": null
+    "severity": "wrong",
+    "reader_note": "The agenda gives ₹1.5 crore for these road works in ward 34C, not ₹1 crore in ward 33A, which is a separate entry."
    },
    {
     "field": "lines",
-    "site_says": "Developing roads, with scrabbling work and traffic safety works (ward 33A)",
-    "pdf_says": "The page has \"स्कॅब्लिंग वर्क\", which is scabbling work, in the row for ward 33A (प्रभाग क्र.३३अ).",
+    "site_says": "Developing roads, with scrabbling work and traffic safety works",
+    "pdf_says": "The page says 'scabbling work' (स्कॅब्लिंग वर्क), the same term as in the ward 34C row.",
     "correct_value": "{\"direction\": \"to\", \"work\": \"Developing roads, with scabbling work and traffic safety works, in Sinhagad Road, Dhayari, Khadakwasla, Shivane and Uttamnagar\", \"ward\": \"33A\", \"amount_rupees\": 10000000.0, \"budget_code\": \"\"}",
     "severity": "minor",
     "reader_note": null
@@ -241,27 +233,10 @@
   "problems": []
  },
  "412": {
-  "mark": "a07ecd34e825",
+  "mark": "ea8288e280bd",
   "page": 21,
   "private": false,
-  "problems": [
-   {
-    "field": "figures",
-    "site_says": "Open plot (40% of net area): 2,002.96 sq m; Built-up school area (50% of net area): 2,485.68 sq m",
-    "pdf_says": "The page prints both figures as shares of the net area (निव्वळ क्षेत्र): 40% = 2002.96 sq m and 50% = 2485.68 sq m. The first implies a net area of about 5,007 sq m, the second about 4,971 sq m, so the two do not agree.",
-    "correct_value": null,
-    "severity": "unclear",
-    "reader_note": "The agenda gives 2,002.96 sq m as 40% and 2,485.68 sq m as 50% of the net area, but these imply slightly different net areas."
-   },
-   {
-    "field": "details",
-    "site_says": "Nearby land at Survey No. 135/1, Pashan (Plots A and B)",
-    "pdf_says": "The page says only \"तसेच मौजे पाषाण स.नं.१३५/१ पैकी\" (also, out of Survey No. 135/1, Mauje Pashan); it does not say how near the land is to the school.",
-    "correct_value": "There are three primary schools on the premises, and Class 8 enrolment keeps rising, so pupil numbers are expected to grow. Land at Survey No. 135/1, Pashan (Plots A and B) is reserved for a primary school and high school (PM and HS-53). On 3 March 2023 the commissioner agreed to develop that reservation under the Accommodation Reservation principle. Under it, an open plot and a built-up school building are reserved for municipal primary and secondary schools. The commissioner's opinion is that it would therefore not be appropriate to reserve one floor for a junior college. The body is asked both to accept that opinion and to agree to start the junior college at Sant Tukaram Secondary School.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "413": {
   "mark": "dd9aab201916",
@@ -304,6 +279,8 @@
   406,
   407,
   408,
-  410
+  409,
+  410,
+  411
  ]
 }

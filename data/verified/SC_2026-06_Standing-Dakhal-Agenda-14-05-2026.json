@@ -90,19 +90,10 @@
   "problems": []
  },
  "181": {
-  "mark": "8449bc6aed78",
+  "mark": "f3988a466b9d",
   "page": 5,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "so that waste is no longer sorted on the highway service road",
-    "pdf_says": "The letter speaks of waste being collected (कचरा संकलन) on the road, and of collection and fallen waste no longer being visible to highway travellers; it does not mention sorting.",
-    "correct_value": "A member asks that part of the vacant PMPML bus depot land in Balewadi be given to the waste collection centre next to it, so that waste is no longer collected on the highway service road.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "182": {
   "mark": "a11c99d196e4",
@@ -123,19 +114,10 @@
   "problems": []
  },
  "185": {
-  "mark": "d4f25f8e04b9",
+  "mark": "7f544fb14274",
   "page": 7,
   "private": false,
-  "problems": [
-   {
-    "field": "headline",
-    "site_says": "Lohegaon-Wagholi Road to be developed as a \"world-class\" road",
-    "pdf_says": "The letter only asks that the road be developed as a \"world-class\" road (\"विकसित करण्यात यावा\") and that administrative approval be given; nothing is decided yet.",
-    "correct_value": "Proposal to develop Lohegaon-Wagholi Road as a \"world-class\" road",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "186": {
   "mark": "6a7985e0e3c2",
@@ -174,19 +156,10 @@
   "problems": []
  },
  "192": {
-  "mark": "20a7680a7451",
+  "mark": "8f18709d00d9",
   "page": 9,
   "private": false,
-  "problems": [
-   {
-    "field": "headline",
-    "site_says": "Closed public dispensary in Lohegaon to be given to two organisations",
-    "pdf_says": "The letter only asks that the dispensary premises be made available to the two organisations (\"उपलब्ध करून द्यावी\"); nothing is decided yet.",
-    "correct_value": "Proposal to give closed public dispensary in Lohegaon to two organisations",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "193": {
   "mark": "6e6ac4687137",
@@ -230,5 +203,20 @@
   "private": false,
   "problems": []
  },
- "missing": []
+ "missing": [
+  176,
+  177,
+  178,
+  179,
+  180,
+  182,
+  183,
+  184,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191
+ ]
 }

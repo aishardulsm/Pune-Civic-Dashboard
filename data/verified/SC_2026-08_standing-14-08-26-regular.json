@@ -294,19 +294,10 @@
   "problems": []
  },
  "758": {
-  "mark": "fc41d8319baf",
+  "mark": "723e007b7e95",
   "page": 25,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "mostly in Sahakarnagar, Janata Vasahat and Ghorpade Peth",
-    "pdf_says": "Only about 10 of the 25 works name these three localities (works 1-3, 4, 18 and 7-11). The others are elsewhere in Wards 20B, 26, 28A and 36, or name only a locality or the Parvati constituency.",
-    "correct_value": "The committee is asked to move ₹2.5 crore from nominated member Vishwas Nanavare's citywide development fund to 25 works of ₹10 lakh each, including drainage, debris removal, repairs and benches, in places such as Sahakarnagar, Janata Vasahat and Ghorpade Peth.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "759": {
   "mark": "7f7084ab63a2",
@@ -417,19 +408,10 @@
   "problems": []
  },
  "777": {
-  "mark": "76f85f9956ce",
+  "mark": "57236c8685cf",
   "page": 37,
   "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "The committee put the item off to its next meeting on 6 August 2026.",
-    "pdf_says": "The note says it was decided at the meeting of 06/08/2026 to consider the item at the next meeting (पुढील सभेत करण्यात यावा असे दि.०६/०८/२०२६ च्या सभेत ठरले होते). The wording can be read as if the next meeting was on 6 August.",
-    "correct_value": "The transfer is within the 2026-27 budget. The money would come from the budget list for developing city roads in concrete. The streams (nallas) would be cleaned with a spider machine, and narrow ones would be deepened and widened. The women's schemes with health camps and the stream works are each split into two parts. At its meeting on 6 August 2026, the committee put the item off to its next meeting. It is now asked to approve the transfer.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "778": {
   "mark": "bf08b1f963be",
@@ -438,63 +420,29 @@
   "problems": []
  },
  "779": {
-  "mark": "ecba222a55fa",
+  "mark": "108d748cc9f7",
   "page": 39,
   "private": false,
-  "problems": [
-   {
-    "field": "summary",
-    "site_says": "computer hardware at Thorve School",
-    "pdf_says": "The page says only educational \"IN BUILD HARDWARE\" (शैक्षणिक IN BUILD HARDWARE बसविणे) at Thorve School No. 162. It does not mention computers.",
-    "correct_value": "Two members ask to move ₹45 lakh from educational in-built hardware at Thorve School and drainage chamber repairs in Dhankawadi-Katraj Dairy to hiring labourers for ward depots and for cleaning drains and removing silt.",
-    "severity": "wrong",
-    "reader_note": "The agenda mentions only educational \"IN BUILD HARDWARE\" for Thorve School and does not say that it is computer hardware."
-   },
-   {
-    "field": "details",
-    "site_says": "The item was put off to the next meeting on 6 August 2026.",
-    "pdf_says": "The note says it was decided at the meeting of 06/08/2026 to consider the item at the next meeting (पुढील सभेत करण्यात यावा असे दि.०६/०८/२०२६ च्या सभेत ठरले होते). The wording can be read as if the next meeting was on 6 August.",
-    "correct_value": "The school work that would lose funds is the installation of educational in-built hardware at Thorve School No. 162. The other is levelling and repairing chambers at various places in the ward. Labourers would be supplied to the various depots (kothis) in the ward and for drain cleaning and silt removal. The committee is asked to agree to the transfer in anticipation of the General Body's approval. At its meeting on 6 August 2026, the committee put the item off to its next meeting.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "780": {
-  "mark": "969b9bf0746d",
+  "mark": "33d90f088c12",
   "page": 39,
   "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "The committee put the item off to its next meeting on 6 August 2026.",
-    "pdf_says": "The note says it was decided at the meeting of 06/08/2026 to consider the item at the next meeting (पुढील सभेत करण्यात यावा असे दि.०६/०८/२०२६ च्या सभेत ठरले होते). The wording can be read as if the next meeting was on 6 August.",
-    "correct_value": "The road is in Ward 38B. The whole amount would stay on the same road, but the surface would change from concrete to asphalt. The agenda gives no reason for the change. At its meeting on 6 August 2026, the committee put the item off to its next meeting. It is now asked to agree to the transfer.",
-    "severity": "minor",
-    "reader_note": null
-   }
-  ]
+  "problems": []
  },
  "781": {
-  "mark": "80f6e02ad529",
+  "mark": "60fdb95b4374",
   "page": 40,
   "private": false,
   "problems": [
    {
     "field": "lines",
     "site_says": "Buckets for disposal of wet and dry waste across the ward",
-    "pdf_says": "The page prints \"ओला व सुका कचऱ्याचे विल्हेवाट लावणेसाठी बँकेत वापरणे\", literally \"use in bank\" for disposal of wet and dry waste. \"बँकेत\" may be a misprint for \"बकेट\" (bucket), but the page does not say so.",
+    "pdf_says": "Row 7 prints \"ओला व सुका कचऱ्याचे विल्हेवाट लावणेसाठी बँकेत वापरणे\", literally \"to use in the bank for disposal of wet and dry waste\"; \"बँकेत\" is probably a misprint for \"बकेट\" (bucket), but the page does not say so.",
     "correct_value": null,
     "severity": "unclear",
-    "reader_note": "The agenda's wording for the wet and dry waste work is garbled: it literally says \"use in bank\", and \"buckets\" is only a likely reading."
-   },
-   {
-    "field": "lines",
-    "site_says": "PMC School No. 1, Sitaram Abaji Bibwe Primary School",
-    "pdf_says": "The page gives the school number as \"मनपा शाळा क्र १जी\" (No. 1G).",
-    "correct_value": "{\"direction\": \"from\", \"work\": \"Building repairs and new toilets at PMC School No. 1G, Sitaram Abaji Bibwe Primary School, Bibwewadi\", \"ward\": \"20D\", \"amount_rupees\": 1000000.0, \"budget_code\": \"CE12A422/SJ2-1379\"}",
-    "severity": "minor",
-    "reader_note": null
+    "reader_note": "The agenda's wording for the ₹10 lakh wet and dry waste work appears misprinted; \"buckets\" is a likely reading, not what is literally printed."
    }
   ]
  },
@@ -517,19 +465,10 @@
   "problems": []
  },
  "785": {
-  "mark": "4e966760dacb",
+  "mark": "b43a07340d0c",
   "page": 43,
   "private": false,
-  "problems": [
-   {
-    "field": "details",
-    "site_says": "The full amount set aside for the Undri culvert would be moved.",
-    "pdf_says": "The table only shows ₹30 lakh (३० लक्ष) in the 'less' (कमी) column for the culvert at Mahalaxmi Vihar, Undri. It does not give the culvert's total budget or say that all of it would be moved.",
-    "correct_value": "The proposal comes from a corporator's letter. ₹30 lakh would be taken from the Undri culvert work; the agenda does not say whether this is its whole budget. The drainage work is listed as two separate entries with the same description. The agenda does not name the villages or the exact spots. The committee is asked to approve the budget transfer.",
-    "severity": "wrong",
-    "reader_note": "The agenda says ₹30 lakh would be taken from the Undri culvert, but does not say this is the full amount set aside for it."
-   }
-  ]
+  "problems": []
  },
  "786": {
   "mark": "052badcd099c",
@@ -739,6 +678,7 @@
   754,
   756,
   759,
+  760,
   761,
   762,
   763,
@@ -753,6 +693,7 @@
   782,
   783,
   784,
+  786,
   787,
   788,
   789,

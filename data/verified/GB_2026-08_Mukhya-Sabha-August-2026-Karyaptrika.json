@@ -5,20 +5,26 @@
   "private": false,
   "problems": []
  },
- "139": {
-  "mark": "0c0de2b53c1f",
-  "page": 3,
+ "138": {
+  "mark": "417da5980f78",
+  "page": 2,
   "private": false,
   "problems": [
    {
-    "field": "details",
-    "site_says": "was suddenly pulled down one night",
-    "pdf_says": "The shop suddenly fell down (collapsed) in one night: \"अचानक एका रात्रीत दुकान पडल्याने\". The word is \"पडल्याने\" (fell), not \"पाडल्याने\" (was pulled down). The page does not say that anyone demolished it.",
-    "correct_value": "The properties are city survey numbers 1226 and 1227, to be acquired under Section 77 of the Maharashtra Municipal Corporations Act. The owners expect much more than the calculated compensation. The proposal therefore says the payable amount should be fixed close to the higher-value registered sales of the last three years in the area or the ready reckoner average, as a one-time exception. PMC took preliminary possession on 3 July 2026. Before payment, the legal department would check ownership and a transfer deed would be registered in PMC's favour. The money would come from the building construction department's budget, and the site would be handed to that department for development. An amendment by two members says a family's hair-cutting shop had run there for three generations and suddenly collapsed one night. It asks for payments to three family members because their livelihood is affected. The Standing Committee has recommended the proposal to the General Body.",
-    "severity": "wrong",
-    "reader_note": "The agenda says the family's shop suddenly fell down one night; it does not say that anyone pulled it down."
+    "field": "figures",
+    "site_says": "Offer above PMC's amount: ₹19,63,928.778 (46.227%)",
+    "pdf_says": "The page prints 46.227% (४६.२२७% ने जास्त), but its own amounts, ₹19,63,928.778 over ₹42,43,855, work out to about 46.277%. The percentage looks like a misprint in the agenda; the summary repeats it.",
+    "correct_value": null,
+    "severity": "unclear",
+    "reader_note": "The agenda says the offer is 46.227% above PMC's amount, but the rupee figures it gives work out to about 46.277%."
    }
   ]
+ },
+ "139": {
+  "mark": "a4359f0cef00",
+  "page": 3,
+  "private": false,
+  "problems": []
  },
  "140": {
   "mark": "f3a8ffd6d48b",

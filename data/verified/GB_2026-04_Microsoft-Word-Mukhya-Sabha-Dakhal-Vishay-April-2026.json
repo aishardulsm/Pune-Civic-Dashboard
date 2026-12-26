@@ -24,19 +24,10 @@
   "problems": []
  },
  "18": {
-  "mark": "cdd3d427b5b5",
+  "mark": "4ac18419b7a9",
   "page": 2,
   "private": false,
-  "problems": [
-   {
-    "field": "ward_note",
-    "site_says": "That does not fit the places named, so it is probably an old ward number, and the item is not filed under that ward.",
-    "pdf_says": "The item is for Ward 20C, Bibwewadi (प्रभाग क्र.२०क, बिबवेवाडी). Today's Ward 20 is Shankar Maharaj-Bibwewadi, so the ward number fits the place named. Only the 22C printed in the source budget lines does not fit.",
-    "correct_value": "PMC's agenda says Ward 20C, which fits Bibwewadi: today's Ward 20 is Shankar Maharaj-Bibwewadi. The budget lines the money is taken from are printed under Ward 22C, which does not fit Bibwewadi today.",
-    "severity": "wrong",
-    "reader_note": "Ward 20C does fit Bibwewadi, which lies in today's Ward 20; only the Ward 22C printed beside the source budget lines does not match."
-   }
-  ]
+  "problems": []
  },
  "19": {
   "mark": "c84736d17f2d",
@@ -70,7 +61,9 @@
  },
  "missing": [
   14,
+  15,
   16,
-  17
+  17,
+  19
  ]
 }
