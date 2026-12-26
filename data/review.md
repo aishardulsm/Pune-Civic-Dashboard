@@ -1,3 +1,22 @@
 # To check by hand
 
-Nothing was flagged.
+- SC_2026-11_SC-Karyapatrika-34-18-11-26 item 1681, page 3: Claude was unsure: The subject of the original letter is not printed; the Tree Authority link comes only from the letter reference.
+- SC_2026-11_SC-Karyapatrika-34-18-11-26 item 1684, page 3: Claude was unsure: The firm's name is printed only in Marathi, so its English spelling is a transliteration.
+- SC_2026-12_SC-Karyapatrika-37-10-12-26 item 1917, page 4: Claude was unsure: The agenda does not say whether the offer is for one year or for all three years.
+- SC_2026-12_SC-Karyapatrika-37-10-12-26 item 1918, page 4: Claude was unsure: The amount is printed with three decimals, and the agenda does not state the figure that the 39.39% is measured against.
+- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 593, page 1: Claude was unsure: The English spelling of the campus name (बंटर कॅम्पस) and of the audit firm is uncertain.
+- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 595, page 2: Claude was unsure: CTS no. 3371 is printed twice, the second time marked as part.
+- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 599, page 5: Claude was unsure: The covering text names Ward 33D but the new works are in Ward 19, and the English form of "Workers Point" (वेकर्स पॉईट) is uncertain.
+- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 606, page 9: Claude was unsure: The product name for sewer cleaning is printed only in Marathi (ड्रेन्जाइन), so the spelling 'Drainzyme' is a guess.
+- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 610, page 12: Claude was unsure: The English spellings of the firms are transliterated from Marathi, and the firm name for the Hadapsar school site was hard to render.
+- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 618, page 15: Claude was unsure: Priyanka Shedge-Shinde is not in the list of members, so her name is transliterated as printed.; Priyanka Shedge-Shinde is not in the list of members
+- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 619, page 16: Claude was unsure: Priyanka Shedge-Shinde and Amar Awale are not in the members list, so their names are spelled as printed.; Priyanka Shedge-Shinde is not in the list of members; Amar Awale is not in the list of members
+- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 627, page 19: Claude was unsure: The second mover is printed as Pramod Oswal, a name that is not in the list of members.; Pramod Oswal is not in the list of members
+- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 636, page 23: Claude was unsure: The second mover is printed as Pramod Oswal, a name not in the members list, which has Bala Oswal for Ward 39D.; Pramod Oswal is not in the list of members
+- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 637, page 23: Claude was unsure: The second mover is printed as Pramod Oswal, a name not in the members list, which has Bala Oswal for Ward 39D.; Pramod Oswal is not in the list of members
+- GB_2026-12_Mukhya-Sabha-Dec-2026-Karyaptrika item 649, page 27: the item runs past the pages that were read; Claude was unsure: The table of events runs to the foot of the last page supplied and may continue beyond it.
+- SC_2026-12_SC-Karyapatrika-38-17-12-26 item 2011, page 4: Claude was unsure: The agenda does not state the subject of the proposal, so the topic is a guess.
+- SC_2026-12_SC-Karyapatrika-38-17-12-26 item 2013, page 4: Claude was unsure: The ward number 22 is as printed and may follow an older ward map; the printed total excludes GST and other charges.
+- SC_2026-12_SC-Karyapatrika-38-17-12-26 item 2016, page 5: Claude was unsure: The agenda does not say whether the amount offered is per year or for the full three years.
+- SC_2026-12_SC-Karyapatrika-38-17-12-26 item 2017, page 5: Claude was unsure: The amount is printed with three decimals (=014), and the agenda does not say whether it is per year or for three years.
+- SC_2026-12_SC-Karyapatrika-38-17-12-26 item 2030, page 8: Claude was unsure: The locality is printed only as "Pune Peth Khurd", so part of the place name may be missing.
