@@ -1,3 +1,7 @@
 {
- "GB-40": "Gemini read the firm as \"Blue Range\". The page prints मे.ब्ल्यू.रेज, without the nasal dot that \"Range\" needs, so \"Blue Rage\" stays. It is a transliteration of a Marathi name."
+ "GB-40": "Gemini read the firm as \"Blue Range\". The page prints मे.ब्ल्यू.रेज, without the nasal dot that \"Range\" needs, so \"Blue Rage\" stays. It is a transliteration of a Marathi name.",
+ "GB-127": "The page prints परूळेकर, as the site has it.",
+ "SC-805": "Gemini misread ५९ as १९. The page prints 6465283=59 twice, which is also what the bid works out to.",
+ "SC-2017": "The page prints three digits after the decimal sign. The site repeats the figure as printed.",
+ "SC-2029": "₹10.22 crore is ₹10,21,71,500 rounded; the exact amount is shown in the item's figures."
 }

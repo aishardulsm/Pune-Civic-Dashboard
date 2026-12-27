@@ -3,9 +3,9 @@
  "check_limit": 0,
  "test_checker": 0,
  "max_dollars": 60,
- "run": 16,
- "note": "Changing this file on a branch starts a run there.",
- "gemini_limit": 0,
+ "run": 17,
+ "note": "Check the corrected item 376; Gemini's daily limit is used up",
+ "gemini_limit": -1,
  "gemini_test": 0,
  "gemini_models": "gemini-4-hydrogen,gemini-3.8-flash"
 }
