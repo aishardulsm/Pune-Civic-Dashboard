@@ -629,6 +629,101 @@
    "problem": "'Gavani' is not a kind of work: the row's गवनि is the abbreviation ग.व.नि. (slum clearance/improvement), and the amount is in the slum column, so the English hides that these are slum improvement works.",
    "en": "Carry out slum improvement works at various places in Dandekar Pul, Panmala and Rajiv Gandhi Nagar",
    "ward": "28"
+  },
+  "316.50": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay drainage lines in slum areas",
+   "ward": "27A"
+  },
+  "316.51": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay drainage lines, paving and concrete in slum areas",
+   "ward": "27B"
+  },
+  "384.6": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Repair drainage lines in the slum parts of the Audumbar Vasahat and Bhavsar Mangal Karyalaya area in Ward 26",
+   "ward": "26"
+  },
+  "384.22": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Repair drainage lines and lay concrete in the slum areas of Dattawadi and Hanumannagar",
+   "ward": "27"
+  },
+  "384.23": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Clean drainage lines with a 'champiyan' machine and do related works in Parvati, Dattawadi, Dandekar Pul and the slum areas of the ward",
+   "ward": "27"
+  },
+  "384.24": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay concrete and repair drainage lines in the slum areas of Parvati Darshan and Rajendranagar",
+   "ward": "27"
+  },
+  "162.40": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay concrete and replace floor tiles in slum areas",
+   "ward": "27A"
+  },
+  "251.48": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out repairs and related works in the slum part of the Dhayari area",
+   "ward": "34D"
+  },
+  "370.20": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Repair toilets and do various slum improvement works in Ward 41",
+   "ward": "41"
+  },
+  "426.5": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Concrete the lanes and alleys in slum areas, Ward 32",
+   "ward": "32"
+  },
+  "426.6": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay a drainage line and carry out incidental works in slum areas, Ward 32",
+   "ward": "32"
+  },
+  "247.41": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out slum improvement works in the Janata Vasahat area",
+   "ward": "28B"
+  },
+  "247.42": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out repairs at various places under slum improvement",
+   "ward": "13A"
+  },
+  "247.43": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out slum improvement works in the Pune Lok Sabha constituency",
+   "ward": null
+  },
+  "287.24": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay water lines in the slum and settlement (vasti) areas",
+   "ward": "27D"
+  },
+  "285.26": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Replace bad water lines in slum areas",
+   "ward": "29B"
+  },
+  "429.33": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out slum improvement works in Rajiv Gandhi Vasahat",
+   "ward": "18"
+  },
+  "429.34": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out slum improvement works in Siddharthnagar",
+   "ward": "18"
+  },
+  "359.33": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Repair concrete in slum areas in Ward 30",
+   "ward": "30"
   }
  },
  "pages": [

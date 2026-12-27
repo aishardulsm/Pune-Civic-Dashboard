@@ -238,7 +238,7 @@ def second_reading(rows, max_dollars, minutes):
             checked["pages"] += pages_of[name]
             checked["fixes"].update({f.id: f.model_dump(exclude={"id"}) for f in reply.fixes if f.id in known})
     save(CHECKED, checked)
-    print(f"{len(checked['pages'])} pages checked, {len(checked['fixes'])} works corrected. "
+    print(f"{len(checked['pages'])} pages checked, {len(checked['fixes'])} remarks. "
           f"Test: {caught} of {sum(map(len, planted.values()))} planted errors found.")
 
 
@@ -270,14 +270,14 @@ def publish(rows):
     for row in filter(is_work, rows):
         page, said = row["p"], english[row["id"]]
         fix = checked["fixes"].get(row["id"])
-        if fix:
+        if fix and fix["en"] != said["en"]:      # the other fixes repeat the ward column, which ward_of() reads itself
             said = said | {"en": fix["en"], "ward": fix["ward"], "unsure": None,
                            "places": [p for p in said["places"] if p in fix["en"]]}
         ward, seat, note = ward_of(row | {"english": said["en"]}, said["ward"])
         rupees = round(row["n"][-1] * (100000 if page in WARD_OFFICE else 1))
         works.append(dict(code=row["code"], work=said["en"].rstrip(" :"), ward=ward, seat=seat or None, topic=said["topic"],
                           rupees=rupees, places=said["places"], page=page,
-                          note="; ".join(filter(None, [note, said["unsure"]])) or None))
+                          note=" ".join(filter(None, [note, said["unsure"]])) or None))
     save(BUDGET / "works.json", works)
     print(f"{len(works)} works, ₹{sum(w['rupees'] for w in works) / 1e7:,.1f} crore; "
           f"{sum(w['ward'] is not None for w in works)} name a ward, "

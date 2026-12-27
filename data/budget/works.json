@@ -8279,7 +8279,7 @@
    "Kumjai Mat Mandir"
   ],
   "page": 119,
-  "note": "The book prints ward 38, which may be an old ward number.; Temple name 'Kumjai Mat' transliterated as printed"
+  "note": "The book prints ward 38, which may be an old ward number. Temple name 'Kumjai Mat' transliterated as printed"
  },
  {
   "code": "CE20A102/A2-2640",
@@ -8295,7 +8295,7 @@
    "Rajas Society"
   ],
   "page": 119,
-  "note": "The book prints ward 39, which may be an old ward number.; Stray letter 'म' before Lake Town"
+  "note": "The book prints ward 39, which may be an old ward number. Stray letter 'म' before Lake Town"
  },
  {
   "code": "CE20A102/A2-2641",
@@ -8424,7 +8424,7 @@
    "Daruwala Pul"
   ],
   "page": 119,
-  "note": "The book prints ward 17, an old ward number.; Ward 17 is an old ward number"
+  "note": "The book prints ward 17, an old ward number. Ward 17 is an old ward number"
  },
  {
   "code": "CE20A102/A2-2650",
@@ -8438,7 +8438,7 @@
    "Nana Peth"
   ],
   "page": 119,
-  "note": "The book prints ward 17, an old ward number.; Ward 17 is an old ward number"
+  "note": "The book prints ward 17, an old ward number. Ward 17 is an old ward number"
  },
  {
   "code": "CE20A102/A2-2651",
@@ -8966,7 +8966,7 @@
  },
  {
   "code": "CE20A102/A2-2025",
-  "work": "Acquire land, prepare detailed project reports (DPR) and develop missing link / DP roads and the existing Intermediate Ring Road (central circular route):",
+  "work": "Acquire land, prepare detailed project reports (DPR) and develop missing link / DP roads and the existing Intermediate Ring Road (central circular route)",
   "ward": null,
   "seat": null,
   "topic": "Roads & traffic",
@@ -30513,7 +30513,7 @@
  {
   "code": "CE20A884/A10-162",
   "work": "Develop the road from Teen Hatti Chowk to Panchavati to Chavan Nagar, Ward 35, with asphalt, concrete, footpaths and a stormwater drain",
-  "ward": 36,
+  "ward": null,
   "seat": null,
   "topic": "Roads & traffic",
   "rupees": 29750000,
@@ -30523,7 +30523,7 @@
    "Chavan Nagar"
   ],
   "page": 150,
-  "note": null
+  "note": "The book prints ward 35, which may be an old ward number. Ward column says 36, but the row text says Ward 35"
  },
  {
   "code": "CE20A884/A10-163",
@@ -32799,7 +32799,7 @@
  },
  {
   "code": "CE20A1248/A5-18",
-  "work": "Acquire land within the Pune Municipal Corporation area:",
+  "work": "Acquire land within the Pune Municipal Corporation area",
   "ward": null,
   "seat": null,
   "topic": "Roads & traffic",
@@ -33154,7 +33154,7 @@
  {
   "code": "CE20A1262/A15-433",
   "work": "Concrete the road from Juna Motor Stand Chowk to Alankar Medical in Ward 19, and do related works",
-  "ward": 22,
+  "ward": null,
   "seat": null,
   "topic": "Roads & traffic",
   "rupees": 33150000,
@@ -33162,7 +33162,7 @@
    "Juna Motor Stand Chowk"
   ],
   "page": 155,
-  "note": null
+  "note": "The book prints ward 19, which may be an old ward number. Ward column says 22, row text says 19"
  },
  {
   "code": "CE20A1262/A15-434",
@@ -39144,16 +39144,14 @@
  },
  {
   "code": "CE20A1262/SA15-2226",
-  "work": "Lay concrete and replace floor tiles in the Gavani area",
+  "work": "Lay concrete and replace floor tiles in slum areas",
   "ward": 27,
   "seat": "A",
   "topic": "Roads & traffic",
   "rupees": 1000000,
-  "places": [
-   "Gavani"
-  ],
+  "places": [],
   "page": 162,
-  "note": "Place name \"Gavani\" is unclear"
+  "note": null
  },
  {
   "code": "CE20A1262/SA15-2227",
@@ -44833,7 +44831,7 @@
    "Mahatma Phule Society"
   ],
   "page": 169,
-  "note": "The book prints ward 19, which may be an old ward number.; Link between the concrete work and rainwater harvesting is unclear"
+  "note": "The book prints ward 19, which may be an old ward number. Link between the concrete work and rainwater harvesting is unclear"
  },
  {
   "code": "CE20A1266/A18-159",
@@ -49419,7 +49417,7 @@
    "Nana Nani Garden Road"
   ],
   "page": 176,
-  "note": "The book prints ward 15, which may be an old ward number.; \"Sai Midoj\" transliterated; name uncertain"
+  "note": "The book prints ward 15, which may be an old ward number. \"Sai Midoj\" transliterated; name uncertain"
  },
  {
   "code": "CE20C352/B5-547",
@@ -49435,7 +49433,7 @@
    "Patil Nagar"
   ],
   "page": 176,
-  "note": "The book prints ward 10, which may be an old ward number.; Row says only \"5 lighting\"; what the 5 counts is unclear"
+  "note": "The book prints ward 10, which may be an old ward number. Row says only \"5 lighting\"; what the 5 counts is unclear"
  },
  {
   "code": "CE20C352/B5-548",
@@ -62051,7 +62049,7 @@
    "Nana Peth"
   ],
   "page": 194,
-  "note": "The book prints ward 23, an old ward number.; Ward 23 is the old ward number"
+  "note": "The book prints ward 23, an old ward number. Ward 23 is the old ward number"
  },
  {
   "code": "CE20E101/F1-61",
@@ -64277,7 +64275,7 @@
    "Dr. Babasaheb Ambedkar Primary School"
   ],
   "page": 198,
-  "note": "The book prints ward 57, an old ward number.; Word for 'school' is misprinted in the row"
+  "note": "The book prints ward 57, an old ward number. Word for 'school' is misprinted in the row"
  },
  {
   "code": "CE12A420+",
@@ -64314,7 +64312,7 @@
   "rupees": 68000000,
   "places": [],
   "page": 199,
-  "note": "The book prints ward 42, an old ward number."
+  "note": null
  },
  {
   "code": "CE12A422/SJ2-108",
@@ -69907,7 +69905,7 @@
    "Seratek housing complex"
   ],
   "page": 208,
-  "note": "The book prints ward 38, which may be an old ward number.; Spelling of the housing complex name uncertain"
+  "note": "The book prints ward 38, which may be an old ward number. Spelling of the housing complex name uncertain"
  },
  {
   "code": "CE22A548/J10-159",
@@ -95652,7 +95650,7 @@
  },
  {
   "code": "FE14A101/SG1-456",
-  "work": "Carry out slum improvement (Gavani) works in the Janata Vasahat area",
+  "work": "Carry out slum improvement works in the Janata Vasahat area",
   "ward": 28,
   "seat": "B",
   "topic": "Ward works (mixed)",
@@ -95661,29 +95659,29 @@
    "Janata Vasahat"
   ],
   "page": 247,
-  "note": "Abbreviation गवनि not spelled out; read as slum improvement"
+  "note": null
  },
  {
   "code": "FE14A101/SG1-457",
-  "work": "Carry out repairs at various places under slum improvement (Gavani)",
+  "work": "Carry out repairs at various places under slum improvement",
   "ward": 13,
   "seat": "A",
   "topic": "Ward works (mixed)",
   "rupees": 5000000,
   "places": [],
   "page": 247,
-  "note": "Abbreviation गवनि not spelled out; read as slum improvement"
+  "note": null
  },
  {
   "code": "FE14A101/SG1-458",
-  "work": "Carry out slum improvement (Gavani) works in the Pune Lok Sabha constituency",
+  "work": "Carry out slum improvement works in the Pune Lok Sabha constituency",
   "ward": null,
   "seat": null,
   "topic": "Ward works (mixed)",
   "rupees": 100000000,
   "places": [],
   "page": 247,
-  "note": "Abbreviation गवनि not spelled out; read as slum improvement"
+  "note": null
  },
  {
   "code": "FE14A105/SG2-371",
@@ -98810,7 +98808,7 @@
  },
  {
   "code": "FE14A105/SG2-609",
-  "work": "Carry out repairs and related works in the 'gavani' part of the Dhayari area",
+  "work": "Carry out repairs and related works in the slum part of the Dhayari area",
   "ward": 34,
   "seat": "D",
   "topic": "Waste & sanitation",
@@ -98819,7 +98817,7 @@
    "Dhayari"
   ],
   "page": 251,
-  "note": "Word 'gavani' unclear; the row does not say what is repaired"
+  "note": null
  },
  {
   "code": "FE14A105/SG2-610",
@@ -103765,7 +103763,7 @@
    "Satavnagar"
   ],
   "page": 279,
-  "note": "The book prints ward 26, an old ward number.; Row says old ward 26, not today's ward 26"
+  "note": "The book prints ward 26, an old ward number. Row says old ward 26, not today's ward 26"
  },
  {
   "code": "ZE16A103/P1-436",
@@ -104035,7 +104033,7 @@
    "Yasin Jhuk Dargah"
   ],
   "page": 280,
-  "note": "The book prints ward 22, which may be an old ward number.; Dargah name transliterated"
+  "note": "The book prints ward 22, which may be an old ward number. Dargah name transliterated"
  },
  {
   "code": "ZE16A103/P1-456",
@@ -106980,16 +106978,14 @@
  },
  {
   "code": "ZE16A104/SP2-2628",
-  "work": "Replace bad water lines in the Gavani area",
+  "work": "Replace bad water lines in slum areas",
   "ward": 29,
   "seat": "B",
   "topic": "Water supply",
   "rupees": 1000000,
-  "places": [
-   "Gavani"
-  ],
+  "places": [],
   "page": 285,
-  "note": "Place name गवनि is unclear; transliterated"
+  "note": null
  },
  {
   "code": "ZE16A104/SP2-2629",
@@ -108363,14 +108359,14 @@
  },
  {
   "code": "ZE16A104/SP2-2732",
-  "work": "Lay water lines in the \"Gavani\" and settlement (vasti) areas",
+  "work": "Lay water lines in the slum and settlement (vasti) areas",
   "ward": 27,
   "seat": "D",
   "topic": "Water supply",
   "rupees": 1000000,
   "places": [],
   "page": 287,
-  "note": "Word \"गवनि\" (Gavani) is unclear"
+  "note": null
  },
  {
   "code": "ZE16A104/SP2-2733",
@@ -126694,29 +126690,25 @@
  },
  {
   "code": "ZE16B102/SD2-5408",
-  "work": "Lay drainage lines in the Gavani area",
+  "work": "Lay drainage lines in slum areas",
   "ward": 27,
   "seat": "A",
   "topic": "Waste & sanitation",
   "rupees": 1500000,
-  "places": [
-   "Gavani"
-  ],
+  "places": [],
   "page": 316,
-  "note": "Place name 'Gavani' transliterated; spelling uncertain"
+  "note": null
  },
  {
   "code": "ZE16B102/SD2-5409",
-  "work": "Lay drainage lines, paving and concrete in the Gavani area",
+  "work": "Lay drainage lines, paving and concrete in slum areas",
   "ward": 27,
   "seat": "B",
   "topic": "Waste & sanitation",
   "rupees": 1000000,
-  "places": [
-   "Gavani"
-  ],
+  "places": [],
   "page": 316,
-  "note": "Place name 'Gavani' transliterated; spelling uncertain"
+  "note": null
  },
  {
   "code": "ZE16B102/SD2-5410",
@@ -140687,7 +140679,7 @@
    "Kasba"
   ],
   "page": 338,
-  "note": "The book prints ward 15, which may be an old ward number.; The \"2\" may be a count or a part number"
+  "note": "The book prints ward 15, which may be an old ward number. The \"2\" may be a count or a part number"
  },
  {
   "code": "ZE16D102/MP2-402",
@@ -148855,14 +148847,14 @@
  },
  {
   "code": "RE14B301/W5-1563",
-  "work": "Repair concrete in the \"gavani\" area in Ward 30",
+  "work": "Repair concrete in slum areas in Ward 30",
   "ward": 30,
   "seat": null,
   "topic": "Roads & traffic",
   "rupees": 500000,
   "places": [],
   "page": 359,
-  "note": "\"gavani\" (गवनि) unclear; may be a misprint"
+  "note": null
  },
  {
   "code": "RE14B301/W5-1564",
@@ -152998,14 +152990,14 @@
  },
  {
   "code": "RE14B301/W5-1596",
-  "work": "Repair toilets and do various \"gavani\" development works in Ward 41",
+  "work": "Repair toilets and do various slum improvement works in Ward 41",
   "ward": 41,
   "seat": null,
   "topic": "Waste & sanitation",
   "rupees": 1000000,
   "places": [],
   "page": 370,
-  "note": "Word printed as \"gavani\" is unclear"
+  "note": null
  },
  {
   "code": "RE20C301/W1-1768",
@@ -158431,7 +158423,7 @@
  },
  {
   "code": "XE23A301/W7-3031",
-  "work": "Repair drainage lines in the slum (gavani) parts of the Audumbar Vasahat and Bhavsar Mangal Karyalaya area in Ward 26",
+  "work": "Repair drainage lines in the slum parts of the Audumbar Vasahat and Bhavsar Mangal Karyalaya area in Ward 26",
   "ward": 26,
   "seat": null,
   "topic": "Drainage & flooding",
@@ -158441,7 +158433,7 @@
    "Bhavsar Mangal Karyalaya"
   ],
   "page": 384,
-  "note": "'गवनि' taken as gavani (slum) area"
+  "note": null
  },
  {
   "code": "XE23A301/W7-3032",
@@ -158612,7 +158604,7 @@
  },
  {
   "code": "RE14B301/W5-1639",
-  "work": "Repair drainage lines and lay concrete in the slum (gavani) areas of Dattawadi and Hanumannagar",
+  "work": "Repair drainage lines and lay concrete in the slum areas of Dattawadi and Hanumannagar",
   "ward": 27,
   "seat": null,
   "topic": "Drainage & flooding",
@@ -158622,11 +158614,11 @@
    "Hanumannagar"
   ],
   "page": 384,
-  "note": "'गवनी' taken as gavani (slum) area"
+  "note": null
  },
  {
   "code": "RE14B301/W5-1640",
-  "work": "Clean drainage lines with a 'champiyan' machine and do related works in Parvati, Dattawadi, Dandekar Pul and the slum (gavani) areas of the ward",
+  "work": "Clean drainage lines with a 'champiyan' machine and do related works in Parvati, Dattawadi, Dandekar Pul and the slum areas of the ward",
   "ward": 27,
   "seat": null,
   "topic": "Drainage & flooding",
@@ -158637,11 +158629,11 @@
    "Dandekar Pul"
   ],
   "page": 384,
-  "note": "'गवनी' taken as gavani (slum) area"
+  "note": null
  },
  {
   "code": "RE14B301/W5-1641",
-  "work": "Lay concrete and repair drainage lines in the slum (gavani) areas of Parvati Darshan and Rajendranagar",
+  "work": "Lay concrete and repair drainage lines in the slum areas of Parvati Darshan and Rajendranagar",
   "ward": 27,
   "seat": null,
   "topic": "Drainage & flooding",
@@ -158651,7 +158643,7 @@
    "Rajendranagar"
   ],
   "page": 384,
-  "note": "'गवनी' taken as gavani (slum) area"
+  "note": null
  },
  {
   "code": "RE14B301/W5-1642",
@@ -161989,7 +161981,7 @@
    "Gokulmagar"
   ],
   "page": 398,
-  "note": null
+  "note": "Place is printed \"Gokulmagar\"; possibly a misprint for Gokulnagar"
  },
  {
   "code": "RE20A302/C2-2675",
@@ -171332,29 +171324,25 @@
  },
  {
   "code": "CE20A119/C2-2677",
-  "work": "Concrete the lanes and alleys in the Gavani area, Ward 32",
+  "work": "Concrete the lanes and alleys in slum areas, Ward 32",
   "ward": 32,
   "seat": null,
   "topic": "Roads & traffic",
   "rupees": 500000,
-  "places": [
-   "Gavani"
-  ],
+  "places": [],
   "page": 426,
-  "note": "Place name 'Gavani' transliterated"
+  "note": null
  },
  {
   "code": "FE14A121/C5-1476",
-  "work": "Lay a drainage line and carry out incidental works in the Gavani area, Ward 32",
+  "work": "Lay a drainage line and carry out incidental works in slum areas, Ward 32",
   "ward": 32,
   "seat": null,
   "topic": "Waste & sanitation",
   "rupees": 500000,
-  "places": [
-   "Gavani"
-  ],
+  "places": [],
   "page": 426,
-  "note": "Place name 'Gavani' transliterated"
+  "note": null
  },
  {
   "code": "ZE16B130/C7-2704",
@@ -172474,7 +172462,7 @@
  },
  {
   "code": "FE14A121/C5-1477",
-  "work": "Carry out slum improvement (Gavani) works in Rajiv Gandhi Vasahat",
+  "work": "Carry out slum improvement works in Rajiv Gandhi Vasahat",
   "ward": 18,
   "seat": null,
   "topic": "Ward works (mixed)",
@@ -172483,11 +172471,11 @@
    "Rajiv Gandhi Vasahat"
   ],
   "page": 429,
-  "note": "Abbreviation 'गवनि' taken to mean slum improvement"
+  "note": null
  },
  {
   "code": "FE14A121/C5-1478",
-  "work": "Carry out slum improvement (Gavani) works in Siddharthnagar",
+  "work": "Carry out slum improvement works in Siddharthnagar",
   "ward": 18,
   "seat": null,
   "topic": "Ward works (mixed)",
@@ -172496,7 +172484,7 @@
    "Siddharthnagar"
   ],
   "page": 429,
-  "note": "Abbreviation 'गवनि' taken to mean slum improvement"
+  "note": null
  },
  {
   "code": "ZE16B130/C7-2745",
