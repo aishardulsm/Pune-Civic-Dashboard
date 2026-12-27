@@ -1,0 +1,56 @@
+{
+ "40": {
+  "mark": "f7571e172e18",
+  "page": 10,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "Blue Rage Developers LLP",
+    "pdf_says": "The agenda names the firm in Marathi as M/s Bluerange Developers LLP (मे.ब्ल्यूरेंज डेव्हलपर्स एल.एल.पी.).",
+    "correct_value": "For information: in March 2026 the PMC issued a development rights certificate, which gives extra building rights, to Blue Range Developers LLP for a slum rehabilitation scheme in Dhanori.",
+    "severity": "wrong",
+    "reader_note": "The agenda names the firm as Bluerange (मे.ब्ल्यूरेंज) Developers LLP, not Blue Rage Developers LLP."
+   },
+   {
+    "field": "organisation",
+    "site_says": "Blue Rage Developers LLP",
+    "pdf_says": "The agenda names the firm in Marathi as M/s Bluerange Developers LLP (मे.ब्ल्यूरेंज डेव्हलपर्स एल.एल.पी.).",
+    "correct_value": "Blue Range Developers LLP",
+    "severity": "wrong",
+    "reader_note": "The agenda names the firm as Bluerange (मे.ब्ल्यूरेंज) Developers LLP, not Blue Rage Developers LLP."
+   }
+  ]
+ },
+ "41": {
+  "mark": "277639ea2812",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "42": {
+  "mark": "3516af6f7146",
+  "page": 10,
+  "private": false,
+  "problems": []
+ },
+ "43": {
+  "mark": "6620ea01dd0e",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "44": {
+  "mark": "85363c2bd565",
+  "page": 11,
+  "private": false,
+  "problems": []
+ },
+ "45": {
+  "mark": "245680467676",
+  "page": 12,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

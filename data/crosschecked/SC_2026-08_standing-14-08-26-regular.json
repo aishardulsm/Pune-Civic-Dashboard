@@ -1,0 +1,94 @@
+{
+ "802": {
+  "mark": "06102a65f229",
+  "page": 52,
+  "private": false,
+  "problems": []
+ },
+ "803": {
+  "mark": "d56195181f47",
+  "page": 52,
+  "private": false,
+  "problems": []
+ },
+ "804": {
+  "mark": "221fc820ccbe",
+  "page": 52,
+  "private": false,
+  "problems": []
+ },
+ "805": {
+  "mark": "642664a3e15f",
+  "page": 52,
+  "private": false,
+  "problems": [
+   {
+    "field": "amount_rupees",
+    "site_says": "6465283.59",
+    "pdf_says": "The printed text gives the bid and total amount as ₹64,65,283.19 (र.रु.६४६५२८३=१९), though 13.789% below the ₹74,99,372 estimate equals ₹64,65,283.59.",
+    "correct_value": null,
+    "severity": "unclear",
+    "reader_note": "The agenda prints ₹64,65,283.19, though 13.789% below the ₹74,99,372 estimate works out to ₹64,65,283.59."
+   },
+   {
+    "field": "figures",
+    "site_says": "Bid amount: ₹64,65,283.59",
+    "pdf_says": "The printed text gives the bid amount as ₹64,65,283.19 (र.रु.६४६५२८३=१९), though 13.789% below ₹74,99,372 equals ₹64,65,283.59.",
+    "correct_value": null,
+    "severity": "unclear",
+    "reader_note": "The agenda prints ₹64,65,283.19 for the bid amount, though 13.789% below ₹74,99,372 equals ₹64,65,283.59."
+   },
+   {
+    "field": "figures",
+    "site_says": "Total payable: ₹64,65,283.59",
+    "pdf_says": "The printed text gives the total payable as ₹64,65,283.19 (र.रु.६४६५२८३=१९), though 13.789% below ₹74,99,372 equals ₹64,65,283.59.",
+    "correct_value": null,
+    "severity": "unclear",
+    "reader_note": "The agenda prints ₹64,65,283.19 for the total payable, though 13.789% below ₹74,99,372 equals ₹64,65,283.59."
+   }
+  ]
+ },
+ "806": {
+  "mark": "1f30fb11fcd7",
+  "page": 53,
+  "private": false,
+  "problems": []
+ },
+ "807": {
+  "mark": "7588727dba27",
+  "page": 53,
+  "private": false,
+  "problems": []
+ },
+ "808": {
+  "mark": "377ddc671a43",
+  "page": 53,
+  "private": false,
+  "problems": []
+ },
+ "809": {
+  "mark": "bd49d9d3152a",
+  "page": 53,
+  "private": false,
+  "problems": []
+ },
+ "810": {
+  "mark": "5ec915e853c1",
+  "page": 54,
+  "private": false,
+  "problems": []
+ },
+ "811": {
+  "mark": "c6f1f6e2c56f",
+  "page": 54,
+  "private": false,
+  "problems": []
+ },
+ "812": {
+  "mark": "e8bdfd41fc8b",
+  "page": 54,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}
