@@ -6,7 +6,7 @@
 <title>Pune Civic Dashboard</title>
 <meta name="description" content="Find out what's happening in your Pune ward. PMC's own council meeting records, digitised, with links to the original documents. Unofficial.">
 <meta name="robots" content="noindex">
-<meta name="claude:search" content="A civic dashboard for Pune. The landing page asks for your area or ward, then shows topics, wards, contracts and recent meetings. It lists Standing Committee and General Body agenda items from April 2026, with a page for every item, meeting, ward, corporator and contractor, plus search and filters, amounts, and links to PMC agenda PDFs. Navy header on a paper-coloured page. Unofficial.">
+<meta name="claude:search" content="A civic dashboard for Pune. The landing page asks for your area or ward, then shows topics, wards, contracts and recent meetings. It lists Standing Committee and General Body agenda items from April 2026 and the works in the 2026-27 city budget, with a page for every item, budgeted work, meeting, ward, corporator and contractor, plus search and filters, amounts, and links to PMC agenda PDFs. Navy header on a paper-coloured page. Unofficial.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Devanagari:wght@400;500&display=swap" rel="stylesheet">
@@ -47,7 +47,7 @@ header{background:var(--ink);color:var(--paper)}
 .glance b{display:block;font:600 34px/1.15 'Zilla Slab',Georgia,serif}.glance span{color:var(--grey);font-size:15px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:44px 56px;margin-top:52px}
 .two .sub{font-size:15px;margin:4px 0 14px}
-.bars{list-style:none;margin:0;padding:0}.bars a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:8px 0;text-decoration:none}
+.bars{list-style:none;margin:6px 0 0;padding:0}.bars a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:8px 0;text-decoration:none}
 .bars a:hover span{text-decoration:underline}.bars b{font-weight:500;font-variant-numeric:tabular-nums}
 .bars i{grid-column:1/-1;height:8px;background:var(--paper-2)}.bars i::before{content:"";display:block;height:100%;width:var(--w);background:var(--ink)}
 .big5{list-style:none;margin:0;padding:0}.big5 li{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
@@ -132,12 +132,12 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#/">Pune Civic Dashboard<span lang="mr">पुणे सिव्हिक डॅशबोर्ड</span></a>
-    <nav aria-label="Main"><a href="#/items">All records</a><a href="#/meetings">Meetings</a><a href="#/wards">Wards</a><a href="#/people">Corporators</a><a href="#/firms">Contractors</a><a href="#/about">About</a></nav>
+    <nav aria-label="Main"><a href="#/items">All records</a><a href="#/budget">Budget</a><a href="#/meetings">Meetings</a><a href="#/wards">Wards</a><a href="#/people">Corporators</a><a href="#/firms">Contractors</a><a href="#/about">About</a></nav>
   </div>
   <div class="wrap hero" id="hero">
     <h1 tabindex="-1">Find out what’s happening in your ward</h1>
     <p class="mr" lang="mr">तुमच्या प्रभागात काय चालले आहे?</p>
-    <p>Roads, drains, parks, contracts: see what has been put before Pune’s city council for your neighbourhood. These are PMC’s own meeting records, digitised and explained in plain English.</p>
+    <p>Roads, drains, parks, contracts: see what is budgeted for your neighbourhood and what has been put before Pune’s city council. These are PMC’s own records, digitised and explained in plain English.</p>
     <form class="search" id="searchForm" role="search">
       <label for="hq">Your area or ward number</label>
       <div class="ask"><input id="hq" type="search" placeholder="Kothrud, Hadapsar, 12…" autocomplete="off" aria-controls="hits"><button>Show me</button></div>
@@ -247,6 +247,8 @@ function list(el,base,o={}){
   draw();
 }
 const topics=l=>{const c={};l.forEach(m=>c[m.c]=(c[m.c]||0)+1);return Object.entries(c).sort((a,b)=>b[1]-a[1])};
+const bars=(rows,of)=>`<ul class="bars">${rows.map(([h,t,n,x])=>`<li><a href="${h}"><span>${esc(t)}</span><b>${x||n}</b><i style="--w:${100*n/of}%"></i></a></li>`).join('')}</ul>`;
+const topicName=c=>c==='Ward works (mixed)'?'Mixed works in a ward':c;
 const LIST='<section id="list" style="margin-top:34px"></section>';
 
 // ---------- detail files, one per body and month ----------
@@ -254,14 +256,44 @@ const files={};
 const details=m=>{const k=m.b+'-'+m.d.slice(0,7);return (files[k]=files[k]||fetch(`site/${k}.json?${DATA.stamp}`).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete files[k];throw e})).then(j=>j[m.id])};
 function table(rows,head){
   const t=rows.reduce((a,l)=>a+(l.a||0),0);
-  return `<h2>${head} <small>(${plural(rows.length,'line')}${rows.length>1&&t?', '+money(t):''})</small></h2><div class="scroll"><table><thead><tr><th scope="col">Work</th><th scope="col">Ward</th><th scope="col" class="r">Amount</th></tr></thead><tbody>${rows.map(l=>`<tr><td>${esc(l.w)}${l.c?`<span class="code">Budget code ${esc(l.c)}</span>`:''}</td><td>${l.d?(wardName[num(l.d)]?`<a href="#/ward/${num(l.d)}">${esc(l.d)}</a>`:esc(l.d)):''}</td><td class="r">${l.a?money(l.a):''}</td></tr>`).join('')}</tbody></table></div>`;
+  return `<h2>${head} <small>(${plural(rows.length,'line')}${rows.length>1&&t?', '+money(t):''})</small></h2><div class="scroll"><table><thead><tr><th scope="col">Work</th><th scope="col">Ward</th><th scope="col" class="r">Amount</th></tr></thead><tbody>${rows.map(l=>`<tr><td>${esc(l.w)}${l.c?`<span class="code">Budget code ${l.b?`<a href="#/work/${enc(l.c.replace(/ /g,''))}">${esc(l.c)}</a>, ${money(l.b)} in the 2026-27 budget`:esc(l.c)}</span>`:''}</td><td>${l.d?(wardName[num(l.d)]?`<a href="#/ward/${num(l.d)}">${esc(l.d)}</a>`:esc(l.d)):''}</td><td class="r">${l.a?money(l.a):''}</td></tr>`).join('')}</tbody></table></div>`;
+}
+
+// ---------- budget ----------
+const B=DATA.budget,EDITION='This is the Standing Committee’s edition of the budget; its column for the General Body’s approval is empty.';
+const NOLOAD='<p class="note">The budget could not be loaded. Reload the page, or open PMC’s PDF.</p>';
+const budgetPdf=(x,t)=>`<a href="${B.pdf}#page=${x.p}" target="_blank" rel="noopener">${t}</a>`;
+const crore=a=>'₹'+Math.round(a/1e7).toLocaleString('en-IN')+' crore';
+function budgetTopics(k){const l=Object.entries(B.by_topic).sort((a,b)=>b[1][1]-a[1][1]).slice(0,k);return bars(l.map(([c,[,a]])=>['#/budget?topic='+enc(c),topicName(c),a,crore(a)]),l[0][1][1])}
+function budgetWards(k){const l=Object.entries(B.wards).sort((a,b)=>b[1][1]-a[1][1]).slice(0,k);return bars(l.map(([w,[,a]])=>['#/budget?ward='+w,`Ward ${w}, ${wardName[w]}`,a,crore(a)]),l[0][1][1])}
+let worksFile;
+const works=()=>worksFile=worksFile||fetch(`site/budget.json?${DATA.stamp}`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(l=>l.map(([c,t,w,s,a,p,o,pl,i])=>({c,t,w,n:num(w),s:B.topics[s],a,p,o,i,text:[t,c,...pl,w?`ward ${w} ${wardName[num(w)]}`:''].join(' ').toLowerCase()}))).catch(e=>{worksFile=null;throw e});
+function workList(el,W,q0){
+  const opt=(v,t,on)=>`<option value="${esc(v)}"${on===v?' selected':''}>${esc(t)}</option>`;
+  el.innerHTML=`<label class="find">Search<input type="search" id="bq" value="${esc(q0.get('q')||'')}" placeholder="Area, road, school or budget code" autocomplete="off"></label>
+    <div class="filters"><label>Ward<select id="bw"><option value="">All wards</option>${opt('none','City-wide, or no ward given',q0.get('ward'))}${DATA.wards.map(([n,t])=>opt(n,n+' '+t,q0.get('ward'))).join('')}</select></label>
+    <label>Subject<select id="bt"><option value="">All subjects</option>${B.topics.map(c=>opt(c,topicName(c),q0.get('topic'))).join('')}</select></label></div>
+    <div class="bar"><p id="bn" role="status"></p><button class="link" id="bc" type="button" hidden>Clear search and filters</button></div><ul class="items" id="bl"></ul><button class="more" id="bm" type="button" hidden>Show more</button>`;
+  let shown=20;
+  function draw(){
+    const q=$('bq').value.trim(),w=$('bw').value,t=$('bt').value,words=q.toLowerCase().split(/\s+/).filter(Boolean);
+    const r=W.filter(x=>(!w||(w==='none'?!x.w:x.n===w))&&(!t||x.s===t)&&words.every(k=>x.text.includes(k)));
+    $('bn').textContent=r.length?`${plural(r.length,'work')}, ${money(Math.round(r.reduce((s,x)=>s+x.a,0)/1e5)*1e5)}. Largest first.`:'';
+    $('bl').innerHTML=r.slice(0,shown).map(x=>`<li><div><p class="kind"><b>${esc(topicName(x.s))}</b>${x.w?' · '+wardLink(x.w):''}</p><h3><a href="#/work/${enc(x.c)}">${esc(x.t)}</a></h3></div><div class="amt"><strong>${money(x.a)}</strong><span>set aside</span></div><div class="src">Budget code ${esc(x.c)} · ${budgetPdf(x,`PMC’s PDF, page ${x.p}<span class="sr">, for ${esc(x.c)}</span>`)}${x.i.length?` · ${plural(x.i.length,'agenda item')}`:''}</div></li>`).join('')||'<li class="empty"><p class="sum">No budgeted work matches. Try another spelling, or clear the filters.</p></li>';
+    $('bm').hidden=r.length<=shown;$('bc').hidden=!(q||w||t);
+    const p=new URLSearchParams();if(q)p.set('q',q);if(w)p.set('ward',w);if(t)p.set('topic',t);try{history.replaceState(null,'','#/budget'+(p.toString()?'?'+p:''))}catch(e){}
+  }
+  const again=()=>{shown=20;draw()};
+  $('bq').oninput=again;$('bw').onchange=again;$('bt').onchange=again;
+  $('bm').onclick=()=>{const i=shown;shown+=20;draw();$('bl').children[i]?.querySelector('h3 a')?.focus({preventScroll:true})};
+  $('bc').onclick=()=>{$('bq').value=$('bw').value=$('bt').value='';again()};
+  draw();if(['q','ward','topic'].some(k=>q0.get(k)))$('all').scrollIntoView();
 }
 
 // ---------- pages ----------
 const WINNERS='https://www.pmc.gov.in/en/b/winning-candidate-list-2026',PARTY={BJP:'Bharatiya Janata Party',NCP:'Nationalist Congress Party',INC:'Indian National Congress','NCP-SP':'Nationalist Congress Party (Sharadchandra Pawar)','SS (UBT)':'Shiv Sena (Uddhav Balasaheb Thackeray)'};
 const pages={
   ''(){
-    const bars=(rows,of)=>`<ul class="bars">${rows.map(([h,t,n])=>`<li><a href="${h}"><span>${esc(t)}</span><b>${n}</b><i style="--w:${100*n/of}%"></i></a></li>`).join('')}</ul>`;
     const top=topics(ALL).slice(0,8),wards=DATA.wards.map(w=>['#/ward/'+w[0],`Ward ${w[0]}, ${w[1]}`,(byWard[w[0]]||[]).length]).sort((a,b)=>b[2]-a[2]).slice(0,8);
     const costly=of('SC').filter(m=>m.k==='contract'&&m.a&&!notValue.test(m.al||'')).sort((a,b)=>b.a-a.a).slice(0,5);
     const last=['SC','GB'].flatMap(b=>meetingList(b).slice(0,3).map(d=>[b,d])).sort((a,b)=>b[1].localeCompare(a[1])).slice(0,5);
@@ -270,7 +302,8 @@ const pages={
       <a href="#/firms"><b>${round(add(of('SC'),'contract'))}</b><span>in contracts and payments put up for approval</span></a>
       <a href="#/people"><b>${Object.keys(byPerson).length}</b><span>people who made proposals, mostly corporators</span></a>
       <a href="#/meetings"><b>${Object.keys(meetings).length}</b><span>meeting agendas read</span></a></div>
-      <div class="two"><section><h2>What it is about</h2><p class="sub">Number of matters on each subject</p>${bars(top.map(([c,n])=>['#/items?topic='+enc(c),c==='Ward works (mixed)'?'Mixed works in a ward':c,n]),top[0][1])}</section>
+      ${B.count?`<div style="margin-top:52px"><h2>What the city budget sets aside</h2><p class="sub">The Standing Committee’s budget for 2026-27 lists ${B.count.toLocaleString('en-IN')} works. <a href="#/budget">Search them all</a></p></div><div class="two" style="margin-top:22px"><section><h3>Subjects with the most money</h3>${budgetTopics(5)}</section><section><h3>Wards with the most money</h3>${budgetWards(5)}</section></div>`:''}
+      <div class="two"><section><h2>What the council’s agendas are about</h2><p class="sub">Number of matters on each subject</p>${bars(top.map(([c,n])=>['#/items?topic='+enc(c),topicName(c),n]),top[0][1])}</section>
       <section><h2>Wards named most often</h2><p class="sub">Many matters name an area but no ward. <a href="#/wards">See all 41 wards</a></p>${bars(wards,wards[0][2])}</section>
       <section><h2>Biggest contracts put up for approval</h2><p class="sub">From the Standing Committee’s agendas. <a href="#/firms">See all firms</a></p><ul class="big5">${costly.map(m=>`<li><strong>${money(Math.round(m.a/1e5)*1e5)}</strong><div><a href="#/item/${m.id}">${esc(m.t)}</a>${m.v?`<small>${esc(m.v)}</small>`:''}</div></li>`).join('')}</ul></section>
       <section><h2>Latest meetings</h2><p class="sub">The Standing Committee, a smaller group of corporators, looks at spending. In the General Body, all corporators sit together.</p><ul class="big5">${last.map(([b,d])=>`<li><strong>${day(d,false)}</strong><div>${meetLink(b,d,BODY[b])}<small>${plural(meetings[b+'/'+d].length,'item')}</small></div></li>`).join('')}</ul></section></div>`;
@@ -302,15 +335,37 @@ const pages={
     `<div class="scroll" style="margin-top:24px"><table><thead><tr><th scope="col">No.</th><th scope="col">Item</th><th scope="col">Type</th><th scope="col">Ward</th><th scope="col" class="r">Amount</th></tr></thead><tbody>${r.map(({m,h})=>`<tr><td>${h.n}</td><td><a href="#/item/${b}-${h.n}">${esc(m.t||m.s)}</a></td><td>${KIND[m.k]}</td><td>${uniq(m.w).slice(0,4).map(w=>`<a href="#/ward/${num(w)}">${esc(w)}</a>`).join(', ')}</td><td class="r">${m.a?money(m.a):''}</td></tr>`).join('')}</tbody></table></div>
     <div class="pn">${dates[i+1]?meetLink(b,dates[i+1],'‹ '+day(dates[i+1])):'<span></span>'}${dates[i-1]?meetLink(b,dates[i-1],day(dates[i-1])+' ›'):'<span></span>'}</div>`;
   },
-  wards(){main.innerHTML=title('Wards','Many items name an area but no ward number, so also <a href="#/items">search for your area’s name</a>.')+finder('Find a ward by number, area or corporator')+`<ul class="wards" data-find>${DATA.wards.map(([n,t,c])=>`<li data-t="${esc([n,t,...c.map(x=>x[1])].join(' ').toLowerCase())}"><a href="#/ward/${n}"><b>${n}</b><span>${esc(t)}</span><small>${byWard[n]?plural(byWard[n].length,'matter'):'No items yet'}</small></a></li>`).join('')}</ul>`;find()},
+  wards(){main.innerHTML=title('Wards','Many items name an area but no ward number, so also <a href="#/items">search for your area’s name</a>.')+finder('Find a ward by number, area or corporator')+`<ul class="wards" data-find>${DATA.wards.map(([n,t,c])=>`<li data-t="${esc([n,t,...c.map(x=>x[1])].join(' ').toLowerCase())}"><a href="#/ward/${n}"><b>${n}</b><span>${esc(t)}</span><small>${byWard[n]?plural(byWard[n].length,'matter'):'No matters yet'}${B.wards[n]?', '+crore(B.wards[n][1])+' budgeted':''}</small></a></li>`).join('')}</ul>`;find()},
   ward([n]){
     const w=DATA.wards.find(x=>x[0]===n);if(!w)return pages.none();const l=byWard[n]||[],sc=of('SC',l),count={};l.forEach(m=>(m.pl||[]).forEach(p=>count[p]=(count[p]||0)+1));
     const pl=Object.entries(count).sort((a,b)=>b[1]-a[1]).slice(0,24);
     main.innerHTML=crumbs([['#/wards','Wards'],['',`Ward ${n}`]])+title(`Ward ${n}, ${w[1]}`)+figs([[l.length,'matters naming this ward'],add(sc,'transfer')&&[round(add(sc,'transfer')),'in budget transfers put to the Standing Committee']])+
     `<h2 style="margin-top:30px">Corporators</h2><ul class="people" style="margin-top:12px">${w[2].map(c=>`<li><b>${esc(c[0])}</b>${personLink(c[1])} <small>${esc(c[2])}</small></li>`).join('')}</ul>`+
+    (B.wards[n]?`<h2 style="margin-top:34px">Budgeted for this ward, 2026-27</h2><p class="sub">${money(Math.round(B.wards[n][1]/1e5)*1e5)} for ${plural(B.wards[n][0],'work')} that name this ward. City-wide works and works that name only an area are not counted. ${EDITION}</p><div id="wb"><p class="note">Loading the largest works…</p></div>`:'')+
     `<h2 style="margin-top:34px">More about this area</h2><p class="sub">Many matters name an area but no ward number, so they are not in the list below. Search by area:</p><ul class="chips">${w[1].replace(/ \(.*?\)/g,'').split('-').map(a=>`<li><a href="#/items?q=${enc(a)}">${esc(a)}</a></li>`).join('')}</ul>`+
     (pl.length?`<h2 style="margin-top:34px">Places named in these items</h2><ul class="chips">${pl.map(([p,k])=>`<li><a href="#/items?q=${enc(p)}">${esc(p)}${k>1?` (${k})`:''}</a></li>`).join('')}</ul>`:'')+LIST;
     if(l.length)list($('list'),l,{filters:['topic','kind','meeting']});
+    if(B.wards[n])works().then(W=>{if($('wb')&&location.hash==='#/ward/'+n)$('wb').innerHTML=`<ul class="big5">${W.filter(x=>x.n===n).slice(0,5).map(x=>`<li><strong>${money(x.a)}</strong><div><a href="#/work/${enc(x.c)}">${esc(x.t)}</a><small>${esc(topicName(x.s))}</small></div></li>`).join('')}</ul><p><a href="#/budget?ward=${n}">See all ${plural(B.wards[n][0],'work')} budgeted for ward ${n}</a></p>`}).catch(()=>{if($('wb'))$('wb').innerHTML=NOLOAD});
+  },
+  budget(_,q){
+    main.innerHTML=title('City budget 2026-27',`What PMC plans to spend from April 2026 to March 2027, work by work. ${EDITION}`)+
+    figs([['₹15,669 crore','the whole budget'],[round(B.rupees),`for the ${B.count.toLocaleString('en-IN')} works listed here`],[round(Object.values(B.wards).reduce((t,w)=>t+w[1],0)),'of that for works that name one of today’s wards']])+
+    `<p class="note">The book does not break the rest into works. It includes salaries and other running costs. <a href="${B.pdf}" target="_blank" rel="noopener">PMC’s budget PDF</a> (8 MB)</p>
+    <div class="two" style="margin-top:32px"><section><h2>Subjects with the most money</h2>${budgetTopics(8)}</section><section><h2>Wards with the most money</h2>${budgetWards(8)}</section></div>
+    <h2 style="margin-top:48px" id="all">Find a work</h2><div id="works"><p class="note">Loading the works…</p></div>`;
+    works().then(W=>{if($('works')&&location.hash.startsWith('#/budget'))workList($('works'),W,q)}).catch(()=>{if($('works'))$('works').innerHTML=NOLOAD});
+  },
+  work([code]){
+    main.innerHTML=crumbs([['#/budget','City budget 2026-27'],['',code]])+title('Budgeted work')+'<p class="note" id="more">Loading…</p>';
+    works().then(W=>{
+      if(location.hash!=='#/work/'+enc(code))return;const x=W.find(x=>x.c===code);if(!x){pages.none();return}
+      const items=x.i.map(id=>byItem[id]).filter(Boolean);
+      main.innerHTML=crumbs([['#/budget','City budget 2026-27'],...(x.n?[['#/budget?ward='+x.n,'Ward '+x.n]]:[]),['',x.c]])+title(x.t)+
+      `<div class="cols"><div>${x.o?`<p class="note">Reading note: ${esc(x.o)}</p>`:''}<h2>In the council’s agendas</h2>${items.length?`<p class="sub">These agenda items name this budget code.</p><ul class="items">${items.map(card).join('')}</ul>`:'<p class="sub">No agenda item on this site names this budget code.</p>'}
+      <h2>What this amount means</h2><p style="max-width:46em">It is the money set aside for this work in 2026-27, not what has been spent. A work can cost more in all, and money can be moved to or from it during the year. ${EDITION}</p></div>
+      <aside class="side"><dl><dt>Set aside for 2026-27</dt><dd class="big">${money(x.a)}</dd><dd>₹${x.a.toLocaleString('en-IN')}</dd><dt>Subject</dt><dd><a href="#/budget?topic=${enc(x.s)}">${esc(topicName(x.s))}</a></dd>${x.w?`<dt>Ward</dt><dd>${wardLink(x.w)}</dd>`:''}<dt>Budget code</dt><dd>${esc(x.c)}</dd><dt>Source</dt><dd>${budgetPdf(x,`PMC’s budget PDF, page ${x.p}`)}</dd><dt>Checked</dt><dd>Amount and code taken from the PDF’s table. English wording by an AI model, compared with the page in a second AI reading.</dd></dl></aside></div>`;
+      const h=main.querySelector('h1');document.title=h.textContent+' | Pune Civic Dashboard';
+    }).catch(()=>{if($('more'))$('more').outerHTML=NOLOAD});
   },
   people(){
     const rows=DATA.people.filter(p=>p[1]||byPerson[p[0]]);
@@ -336,7 +391,8 @@ const pages={
       <div><h3>How amounts work</h3><p>Amounts are what the agenda states. A budget transfer moves money already in the budget; it is not new spending. A matter that came back is counted once. Contract totals leave out fees paid to PMC, unit rates and later-year commitments.</p></div>
       <div><h3>Ward numbers</h3><p>Some tenders print a ward number that does not fit the place today, probably from before the ward boundaries changed.</p></div>
       <div><h3>How the items were read</h3><p>Claude, an AI model, reads PMC’s Marathi agendas and writes the English text. Item numbers, wards and amounts are compared with the PDF’s own text. In a second, separate reading, Claude compares everything shown here with the PDF pages. Errors found are corrected, and an item with an open doubt carries a note. No person has checked every item.${DATA.unverified?` ${DATA.unverified} items have not had the second reading yet.`:''} Names and descriptions may still be wrong, so open the PDF before relying on one.</p></div>
-      <div><h3>People who are not named</h3><p>Items about one employee’s discipline, pay or transfer, and about private landowners, are summarised without the person’s name.</p></div></div>`;
+      <div><h3>The budget</h3><p>${EDITION} Codes and amounts are taken from the tables of PMC’s PDF by a program, and add up to all 218 list and ward totals printed there. Claude wrote the English wording and compared it with the pages in a second reading. Some older works print old ward numbers, so they are shown without a ward, with a note.</p></div>
+      <div><h3>People who are not named</h3><p>Items about one employee’s discipline, pay or transfer, and about private landowners, are summarised without the person’s name. Budget lines that use someone’s house or shop as a landmark leave out the name.</p></div></div>`;
   },
   none(){main.innerHTML=title('Not found','This page does not exist. <a href="#/items">See all items</a>.')}
 };
@@ -350,7 +406,7 @@ function go(){
   const [name,...rest]=parts;
   $('hero').hidden=name!=='';box.hidden=true;(Object.hasOwn(pages,name)?pages[name]:pages.none)(rest,new URLSearchParams(qs));
   const h=main.querySelector('h1');document.title=(h?h.textContent+' | ':'')+'Pune Civic Dashboard';
-  const top={item:'items',meeting:'meetings',ward:'wards',person:'people',firm:'firms'}[name]||name;
+  const top={item:'items',meeting:'meetings',ward:'wards',person:'people',firm:'firms',work:'budget'}[name]||name;
   document.querySelectorAll('.nav nav a').forEach(a=>a.getAttribute('href')==='#/'+top?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   if(!first){scrollTo(0,0);(h||document.querySelector('#hero h1')).focus({preventScroll:true})}first=false;
 }
@@ -361,7 +417,7 @@ const areas={};ALL.forEach(m=>(m.pl||[]).forEach(p=>areas[p]=(areas[p]||0)+1));
 const areaList=Object.entries(areas).sort((a,b)=>b[1]-a[1]).map(a=>a[0]);
 function hits(q){
   q=q.trim().toLowerCase().replace(/^ward\s*/,'');if(!q)return [];
-  const w=DATA.wards.filter(([n,t])=>/^\d+$/.test(q)?n===q:t.toLowerCase().includes(q)).slice(0,4).map(([n,t])=>['#/ward/'+n,`Ward ${n}, ${t}`,'Corporators, and matters that name this ward']);
+  const w=DATA.wards.filter(([n,t])=>/^\d+$/.test(q)?n===q:t.toLowerCase().includes(q)).slice(0,4).map(([n,t])=>['#/ward/'+n,`Ward ${n}, ${t}`,'Budget, corporators, and matters that name this ward']);
   const a=/^\d+$/.test(q)?[]:areaList.filter(p=>p.toLowerCase().startsWith(q)).slice(0,4).map(p=>['#/items?q='+enc(p),p,'Every matter that names this area']);
   return [...w,...a];
 }

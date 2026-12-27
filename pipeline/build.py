@@ -23,6 +23,8 @@ TITLE_DATE = re.compile(r"(?<!\d)(\d{1,2})[ ./_-]+(\d{1,2})[ ./_-]+(20)?(\d\d)(?
 
 
 SITE = ROOT / "site"
+WORKS = DATA / "budget" / "works.json"          # written by budget.py
+BUDGET_PDF = "https://webadmin.pmc.gov.in/sites/default/files/2026-04/2026-27%20PMC%20Budget%20SC.pdf"
 DETAIL = ("tm", "dt", "l", "f", "uq", "q")      # shown only on an item's own page
 LINKING = ("ln", "ld", "rn", "rd")   # used here, not on the page
 
@@ -304,6 +306,31 @@ def second_reading(matters, notes):
     return unchecked
 
 
+# ---------- budget ----------
+def budget(matters):
+    """The budgeted works for site/budget.json, and totals for the front page. Links works and agenda items by code."""
+    works = load(WORKS, [])
+    by_code = {w["code"]: w for w in works}
+    cited = {}
+    for m in matters:
+        for line in m["l"]:
+            work = by_code.get(line["c"].replace(" ", ""))
+            if work:
+                line["b"] = work["rupees"]
+                cited.setdefault(work["code"], []).append(f"{m['b']}-{m['n']}")
+    topics = sorted({w["topic"] for w in works})
+    rows = [[w["code"], w["work"], f"{w['ward'] or ''}{w['seat'] or ''}", topics.index(w["topic"]), w["rupees"], w["page"],
+             w["note"] or "", [p for p in w["places"] if p not in w["work"]], list(dict.fromkeys(cited.get(w["code"], [])))]
+            for w in sorted(works, key=lambda w: (-w["rupees"], w["page"], w["code"]))]
+    by_topic, by_ward = {}, {}
+    for w in works:
+        for group, key in ((by_topic, w["topic"]), (by_ward, w["ward"])):
+            count, rupees = group.get(key, (0, 0))
+            group[key] = (count + 1, rupees + w["rupees"])
+    return rows, dict(topics=topics, by_topic=by_topic, wards={k: v for k, v in by_ward.items() if k}, count=len(works),
+                      rupees=sum(w["rupees"] for w in works), pdf=BUDGET_PDF)
+
+
 # ---------- page ----------
 def assemble():
     """Every matter as the website shows it, and the notes for a person."""
@@ -335,6 +362,7 @@ def main():
     people += [[name, "", "", "", "", ""] for name in sorted({n for m in matters for n in m["m"]} - listed)]
     names = load(ROOT / "pipeline" / "ward_names.json", {})
     today = date.today()
+    works, budget_totals = budget(matters)
     urls = list(dict.fromkeys(h["u"] for m in matters for h in m["h"] if h.get("u")))
     where = {u: i for i, u in enumerate(urls)}
     files, light = {}, []
@@ -344,13 +372,14 @@ def main():
         slim = {k: v for k, v in m.items() if k not in DETAIL + LINKING and v not in (None, "", 0)}
         slim["h"] = [{k: where[v] if k == "u" else v for k, v in h.items() if v not in (None, 0) or k == "u"} for h in m["h"]]
         light.append(slim)
+    files["budget"] = works
     SITE.mkdir(exist_ok=True)
     for old in SITE.glob("*.json"):
         old.unlink()
     for name, items in sorted(files.items()):
         (SITE / f"{name}.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")), "utf-8")
     stamp = hashlib.sha256(json.dumps(files, sort_keys=True).encode()).hexdigest()[:8]
-    data = dict(matters=light, wards=[[k, v, wards.get(k, [])] for k, v in names.items()], people=people, urls=urls,
+    data = dict(matters=light, wards=[[k, v, wards.get(k, [])] for k, v in names.items()], people=people, urls=urls, budget=budget_totals,
                 unverified=unchecked, checked=f"{today.day} {today:%B %Y}", stamp=stamp,
                 unread=sum(s["status"] == "new" for s in load(SOURCES, [])))
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

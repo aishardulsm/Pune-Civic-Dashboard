@@ -275,7 +275,7 @@ def publish(rows):
                            "places": [p for p in said["places"] if p in fix["en"]]}
         ward, seat, note = ward_of(row | {"english": said["en"]}, said["ward"])
         rupees = round(row["n"][-1] * (100000 if page in WARD_OFFICE else 1))
-        works.append(dict(code=row["code"], work=said["en"], ward=ward, seat=seat or None, topic=said["topic"],
+        works.append(dict(code=row["code"], work=said["en"].rstrip(" :"), ward=ward, seat=seat or None, topic=said["topic"],
                           rupees=rupees, places=said["places"], page=page,
                           note="; ".join(filter(None, [note, said["unsure"]])) or None))
     save(BUDGET / "works.json", works)
