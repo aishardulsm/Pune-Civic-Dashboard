@@ -3,7 +3,7 @@
  "check_limit": 0,
  "test_checker": 0,
  "max_dollars": 60,
- "run": 15,
+ "run": 16,
  "note": "Changing this file on a branch starts a run there.",
  "gemini_limit": 0,
  "gemini_test": 0,
