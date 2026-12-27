@@ -1,3 +1,3 @@
 17713 rows, 13028 works. 218 printed totals match, 0 do not: []
-6 requests, 24,167 tokens in each, about $0.83
-491 rows in English, 0 requests failed, $0.62
+220 requests, 23,289 tokens in each, about $30.05
+17585 rows in English, 0 requests failed, $21.51
