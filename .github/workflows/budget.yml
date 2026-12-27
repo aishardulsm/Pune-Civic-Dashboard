@@ -28,6 +28,7 @@ jobs:
           set -o pipefail
           mkdir -p data/budget
           python pipeline/budget.py --limit "$(jq -r .limit data/budget_request.json)" \
+            $(jq -r 'if .check then "--check" else "" end' data/budget_request.json) \
             --max-dollars "$(jq -r .max_dollars data/budget_request.json)" 2>&1 | tee data/budget/last_run.txt
       - name: Save
         if: always()
