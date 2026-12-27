@@ -30513,7 +30513,7 @@
  {
   "code": "CE20A884/A10-162",
   "work": "Develop the road from Teen Hatti Chowk to Panchavati to Chavan Nagar, Ward 35, with asphalt, concrete, footpaths and a stormwater drain",
-  "ward": null,
+  "ward": 36,
   "seat": null,
   "topic": "Roads & traffic",
   "rupees": 29750000,
@@ -30523,7 +30523,7 @@
    "Chavan Nagar"
   ],
   "page": 150,
-  "note": "The book prints ward 35, which may be an old ward number.; Ward column says 36, but the row text says Ward 35"
+  "note": null
  },
  {
   "code": "CE20A884/A10-163",
@@ -33154,7 +33154,7 @@
  {
   "code": "CE20A1262/A15-433",
   "work": "Concrete the road from Juna Motor Stand Chowk to Alankar Medical in Ward 19, and do related works",
-  "ward": null,
+  "ward": 22,
   "seat": null,
   "topic": "Roads & traffic",
   "rupees": 33150000,
@@ -33162,7 +33162,7 @@
    "Juna Motor Stand Chowk"
   ],
   "page": 155,
-  "note": "The book prints ward 19, which may be an old ward number.; Ward column says 22, row text says 19"
+  "note": null
  },
  {
   "code": "CE20A1262/A15-434",
@@ -64314,7 +64314,7 @@
   "rupees": 68000000,
   "places": [],
   "page": 199,
-  "note": null
+  "note": "The book prints ward 42, an old ward number."
  },
  {
   "code": "CE12A422/SJ2-108",
@@ -115860,17 +115860,16 @@
  },
  {
   "code": "ZE16B102/SD2-4608",
-  "work": "Repair and replace drainage lines in the Janatanagar and Gavliwada area",
+  "work": "Repair and replace drainage lines in the Janatanagar and Gavliwadi area",
   "ward": 6,
   "seat": "B",
   "topic": "Drainage & flooding",
   "rupees": 1000000,
   "places": [
-   "Janatanagar",
-   "Gavliwada"
+   "Janatanagar"
   ],
   "page": 300,
-  "note": "Second place name may be Gavliwada or Gavliwadi"
+  "note": null
  },
  {
   "code": "ZE16B102/SD2-4609",
@@ -149994,7 +149993,7 @@
  },
  {
   "code": "RE14B301/W5-1573",
-  "work": "Carry out 'gavani' works at various places in Dandekar Pul, Panmala and Rajiv Gandhi Nagar",
+  "work": "Carry out slum improvement works at various places in Dandekar Pul, Panmala and Rajiv Gandhi Nagar",
   "ward": 28,
   "seat": null,
   "topic": "Ward works (mixed)",
@@ -150005,7 +150004,7 @@
    "Rajiv Gandhi Nagar"
   ],
   "page": 362,
-  "note": "Word 'gavani' (गवनि) is unclear"
+  "note": null
  },
  {
   "code": "RE20C301/W1-1725",
@@ -161104,14 +161103,14 @@
  },
  {
   "code": "FE14A118/W5-1483",
-  "work": "Carry out maintenance and repairs as needed in the gavani area in Ward 16",
+  "work": "Carry out maintenance and repairs as needed in slum areas in Ward 16",
   "ward": 16,
   "seat": null,
   "topic": "Ward works (mixed)",
   "rupees": 1500000,
   "places": [],
   "page": 393,
-  "note": "Word 'गवनि' unclear; transliterated"
+  "note": null
  },
  {
   "code": "FE14A118/W5-1484",
@@ -161990,7 +161989,7 @@
    "Gokulmagar"
   ],
   "page": 398,
-  "note": "Place is printed \"Gokulmagar\"; possibly a misprint for Gokulnagar"
+  "note": null
  },
  {
   "code": "RE20A302/C2-2675",
@@ -162276,7 +162275,7 @@
  },
  {
   "code": "RE14B302/C5-1473",
-  "work": "Repair toilets at various places near the Adarsh Indiranagar Buddha Vihar and the Co. office, Survey No. 90, Ward 2",
+  "work": "Repair toilets at various places near the Adarsh Indiranagar Buddha Vihar and the Congress office, Survey No. 90, Ward 2",
   "ward": 2,
   "seat": null,
   "topic": "Waste & sanitation",
@@ -162285,7 +162284,7 @@
    "Adarsh Indiranagar"
   ],
   "page": 398,
-  "note": "Abbreviation \"Co.\" (कॉ.) before \"office\" is unclear; possibly Congress"
+  "note": null
  },
  {
   "code": "RE22C302/C4-1833",
