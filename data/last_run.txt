@@ -2,57 +2,48 @@
 Nothing new to read.
 Everything on the site has been checked already.
 Corrected 0 items
-gemini-4-hydrogen answered 503 after 1 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen answered 503 after 6 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen answered 503 after 24 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen took 177 s
-gemini-4-hydrogen answered 503 after 156 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen took 361 s
-gemini-4-hydrogen: The read operation timed out after 416 s
-gemini-4-hydrogen answered 503 after 426 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen answered 503 after 511 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen answered 503 after 549 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-Gemini refused a request: 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen answered 503 after 640 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-Gemini refused a request: 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen took 549 s
-gemini-4-hydrogen: The read operation timed out after 400 s
-gemini-3.8-flash: The read operation timed out after 400 s
-gemini-4-hydrogen answered 503 after 602 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-3.8-flash answered 503 after 417 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen answered 503 after 667 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen answered 503 after 307 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-3.8-flash: The read operation timed out after 400 s
-gemini-3.8-flash answered 503 after 523 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen answered 503 after 791 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-Gemini refused a request: 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-3.8-flash answered 503 after 644 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-Gemini refused a request: 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen answered 503 after 46 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen answered 503 after 635 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-3.8-flash: The read operation timed out after 815 s
-gemini-3.8-flash: The read operation timed out after 400 s
-gemini-4-hydrogen: The read operation timed out after 461 s
-gemini-4-hydrogen answered 503 after 527 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen: The read operation timed out after 1095 s
-gemini-3.8-flash took 1271 s
-gemini-4-hydrogen answered 429 after 1215 s: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exce
-gemini-3.8-flash answered 503 after 2 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-3.8-flash answered 503 after 23 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-3.8-flash: The read operation timed out after 815 s
-gemini-3.8-flash answered 503 after 878 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-3.8-flash answered 503 after 279 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen: The read operation timed out after 1047 s
-gemini-4-hydrogen could not be reached: The read operation timed out
-gemini-3.8-flash answered 503 after 13 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-4-hydrogen took 347 s
-gemini-3.8-flash answered 503 after 1 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-3.8-flash answered 429 after 29 s: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exce
-gemini-3.8-flash answered 503 after 21 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-3.8-flash answered 429 after 399 s: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exce
-gemini-3.8-flash answered 503 after 1397 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-Gemini refused a request: 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
-gemini-3.8-flash: The read operation timed out after 481 s
-gemini-3.8-flash answered 429 after 601 s: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exce
-Gemini checked 27 items in 5 requests; 269 requests are left for the next run, 103,476 tokens in, 44,632 out. Daily limit reached: gemini-3.8-flash, gemini-4-hydrogen
-1474 matters (1795 items read), 0 not checked yet, 406 notes in data/review.md
+gemini-4-hydrogen took 19 s
+gemini-4-hydrogen took 34 s
+gemini-4-hydrogen took 20 s
+gemini-4-hydrogen took 58 s
+gemini-4-hydrogen took 25 s
+gemini-4-hydrogen took 62 s
+gemini-4-hydrogen took 34 s
+gemini-4-hydrogen took 21 s
+gemini-4-hydrogen took 25 s
+gemini-4-hydrogen took 35 s
+gemini-4-hydrogen took 26 s
+gemini-4-hydrogen took 34 s
+gemini-4-hydrogen took 29 s
+gemini-4-hydrogen took 32 s
+gemini-4-hydrogen took 32 s
+gemini-4-hydrogen took 46 s
+gemini-4-hydrogen took 62 s
+gemini-4-hydrogen answered 429 after 0 s: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exce
+gemini-4-hydrogen took 59 s
+gemini-4-hydrogen took 86 s
+gemini-4-hydrogen took 84 s
+gemini-3.8-flash took 135 s
+gemini-3.8-flash answered 503 after 3 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+gemini-3.8-flash took 97 s
+gemini-3.8-flash took 210 s
+gemini-3.8-flash answered 503 after 3 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+gemini-3.8-flash answered 503 after 67 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+gemini-3.8-flash took 272 s
+gemini-3.8-flash answered 503 after 3 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+gemini-3.8-flash answered 503 after 67 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+gemini-3.8-flash took 439 s
+gemini-3.8-flash answered 503 after 402 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+gemini-3.8-flash answered 503 after 370 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+gemini-3.8-flash took 258 s
+gemini-3.8-flash answered 503 after 6 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+gemini-3.8-flash answered 503 after 69 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+gemini-3.8-flash took 505 s
+gemini-3.8-flash answered 503 after 3 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+gemini-3.8-flash answered 503 after 768 s: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+gemini-3.8-flash answered 429 after 369 s: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exce
+gemini-3.8-flash answered 429 after 970 s: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exce
+gemini-3.8-flash took 378 s
+gemini-3.8-flash took 1509 s
+Gemini checked 249 items in 29 requests; 240 requests are left for the next run, 459,865 tokens in, 224,116 out. Daily limit reached: gemini-3.8-flash, gemini-4-hydrogen
+1474 matters (1795 items read), 0 not checked yet, 410 notes in data/review.md
