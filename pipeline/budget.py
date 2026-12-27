@@ -30,6 +30,7 @@ ENGLISH, PENDING = BUDGET / "english.json", BUDGET / "pending_batch.json"
 CODE = re.compile(r"[A-Z]{2}\d{2}[A-Z]\w*(?:/[A-Z]+\d*-[\w+-]*)?[#+]?")
 WORKS, WARD_OFFICE = range(105, 339), range(339, 432)       # work lists in rupees; ward office works in lakh
 SUMMARIES = {339, 386, 397, 423}                            # these list ward offices, which have numbers of their own
+WARDS = range(1, 42)                                        # Pune's wards since the 2026 election
 PAGES = 2                                                   # pages with rows in one request
 
 
@@ -169,6 +170,49 @@ def translate(rows, limit, max_dollars, minutes):
             break
 
 
+def ward_of(row, printed):
+    """Today's ward of a work, the seat and a note. `printed` is the ward Claude read in the row.
+
+    The book mixes today's wards with those from before the 2026 election. Today's are used in the ward office lists,
+    in the members' lists (their names start with S) and in the ward column of the road lists. Elsewhere the places
+    named often lie in another ward, so those works are not tied to one."""
+    named = re.match(r"(\d+)([A-D]?)", printed or "")
+    ward, seat = (int(named[1]), named[2]) if named else (None, "")
+    column = re.match(r"\d+", row["ward"])
+    column = int(column[0]) if column else None
+    if row["p"] in WARD_OFFICE and column:
+        return column, seat, None
+    if not ward:
+        return None, "", None
+    if ward not in WARDS or re.search(r"\bold ward", row["english"], re.I):
+        return None, "", f"The book prints ward {ward}, an old ward number."
+    members = row["code"].split("/")[-1].startswith("S")
+    if (members and not column) or row["p"] <= 114 or (column == ward and row["p"] <= 168):
+        return ward, seat, None
+    return None, "", f"The book prints ward {ward}, which may be an old ward number."
+
+
+def publish(rows):
+    """Write the works, with everything the site or a spreadsheet needs."""
+    english, works = load(ENGLISH, {}), []
+    for row in rows:
+        page = row["p"]
+        if (page not in WORKS and page not in WARD_OFFICE) or page in SUMMARIES or 256 <= page <= 274:
+            continue
+        if not row["code"] or row["code"].endswith("-") or row["n"][-1] is None:     # headings of lists
+            continue
+        said = english[row["id"]]
+        ward, seat, note = ward_of(row | {"english": said["en"]}, said["ward"])
+        rupees = round(row["n"][-1] * (100000 if page in WARD_OFFICE else 1))
+        works.append(dict(code=row["code"], work=said["en"], ward=ward, seat=seat or None, topic=said["topic"],
+                          rupees=rupees, places=said["places"], page=page,
+                          note="; ".join(filter(None, [note, said["unsure"]])) or None))
+    save(BUDGET / "works.json", works)
+    print(f"{len(works)} works, ₹{sum(w['rupees'] for w in works) / 1e7:,.1f} crore; "
+          f"{sum(w['ward'] is not None for w in works)} name a ward, "
+          f"₹{sum(w['rupees'] for w in works if w['ward']) / 1e7:,.1f} crore")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--parse", action="store_true", help="no AI: only read the tables and check them")
@@ -181,6 +225,9 @@ def main():
         sys.exit("The tables were not read correctly.")
     if not args.parse:
         translate(rows, args.limit, args.max_dollars, args.wait_minutes)
+    english = load(ENGLISH, {})
+    if all(r["id"] in english for r in rows if r["mr"]):
+        publish(rows)
 
 
 if __name__ == "__main__":
