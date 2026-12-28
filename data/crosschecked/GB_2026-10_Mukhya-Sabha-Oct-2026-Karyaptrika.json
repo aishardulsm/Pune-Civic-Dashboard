@@ -1,0 +1,42 @@
+{
+ "376": {
+  "mark": "038cfc0a2c7d",
+  "page": 1,
+  "private": false,
+  "problems": [
+   {
+    "field": "summary",
+    "site_says": "The General Body is asked to give after-the-fact approval to pay a contractor for daily cleaning at Kalagram in P. L. Deshpande Garden, Sinhagad Road.",
+    "pdf_says": "The Standing Committee resolution grants after-the-fact approval for paying the bill and places its report before the General Body for information (खालील बाबींस पश्चात मान्यता देणेस तसेच त्याचे प्रतिवृत्त मा.मुख्य सभेच्या अवलोकनार्थ सादर करण्यात येत आहे).",
+    "correct_value": "A report is placed before the General Body for information on after-the-fact approval to pay a contractor for daily cleaning at Kalagram in P. L. Deshpande Garden, Sinhagad Road. The work was done from August 2025 to March 2026, after the contract had ended.",
+    "severity": "wrong",
+    "reader_note": "The General Body is only given a report for information on the Standing Committee's after-the-fact approval, not asked to approve the payment."
+   }
+  ]
+ },
+ "377": {
+  "mark": "ffbbc2571b60",
+  "page": 2,
+  "private": false,
+  "problems": []
+ },
+ "378": {
+  "mark": "668f88d4f621",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "379": {
+  "mark": "de9b43c63280",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "380": {
+  "mark": "117297ba3b18",
+  "page": 3,
+  "private": false,
+  "problems": []
+ },
+ "missing": []
+}

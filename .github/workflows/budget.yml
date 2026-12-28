@@ -1,0 +1,41 @@
+name: Read the budget book
+
+on:
+  push:
+    branches-ignore: [main]
+    paths: [data/budget_request.json]
+
+permissions:
+  contents: write
+
+concurrency: read-budget
+
+jobs:
+  budget:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Read the tables, check the totals, translate with Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.CLAUDE_PMCDASHBOARD }}
+        run: |
+          set -o pipefail
+          mkdir -p data/budget
+          python pipeline/budget.py --limit "$(jq -r .limit data/budget_request.json)" \
+            $(jq -r 'if .check then "--check" else "" end' data/budget_request.json) \
+            --max-dollars "$(jq -r .max_dollars data/budget_request.json)" 2>&1 | tee data/budget/last_run.txt
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/budget
+          git diff --cached --quiet || git commit -m "Update the budget"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push

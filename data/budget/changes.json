@@ -1,0 +1,20 @@
+{
+ "income": [
+  {"code": "CI78A101", "en": "Additional grants from the central and state governments", "rupees": 5000000000, "page": 24},
+  {"code": "RI11A110", "en": "Property tax from properties not yet assessed", "rupees": 3000000000, "page": 2},
+  {"code": "RI20A120", "en": "Fines for illegal overhead cables", "rupees": 3000000000, "page": 10},
+  {"code": "RI23A148", "en": "Building permission and development charges from the 23 villages", "rupees": 3000000000, "page": 12},
+  {"code": "RI11A109", "en": "Property tax from the 23 villages", "rupees": 2300000000, "page": 2},
+  {"code": "RI25A113", "en": "Income from the hoarding policy on municipal land", "rupees": 450000000, "page": 14},
+  {"code": "RI26D101", "en": "Entry fees at the Rajiv Gandhi Zoo", "rupees": -10000000, "page": 16}
+ ],
+ "dropped": [
+  {"code": "CE20A102/A2-2568", "work": "Reduce the slope of the road at Sunny's World on the Sus-Nande regional plan road, and widen it"},
+  {"code": "CE20D170/L1-97", "work": "Build a bridge over the Ram river joining Bavdhan Khurd (S.No. 57) and Bavdhan Budruk (S.No. 350)"},
+  {"code": "CE27A241/J24-182", "work": "Make a dog playground or dog park at S.No. 25, 26, Kharadi"},
+  {"code": "CE17A242/J6-131", "work": "Build a maternity hospital at S.No. 16, Baner"},
+  {"code": "RE20B120/R12-226", "work": "Repair and reinstate roads in the newly included villages in the Hadapsar area: Manjari Budruk, Holkarwadi, Shewalewadi, Autade Handewadi"},
+  {"code": "CE20A103/A13-320", "work": "Appoint a consultant to survey underground and overhead optical fibre cables in Pune, and pay the fee"},
+  {"code": "RE20B120/R12-224", "work": "Repair and reinstate roads in the newly included villages in the Kondhwa-Yewalewadi area: Gujarwadi, Nimbalkarwadi, Wadachiwadi, Pisoli"}
+ ]
+}

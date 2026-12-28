@@ -1,0 +1,5 @@
+17713 rows, 13028 works. 218 printed totals match, 0 do not: []
+160 requests, 23,706 tokens in each, about $12.39
+Cost: $5.96
+303 pages checked, 126 works corrected. Test: 63 of 63 planted errors found.
+13044 works, ₹7,108.6 crore; 11176 name a ward, ₹1,869.0 crore

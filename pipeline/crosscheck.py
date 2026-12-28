@@ -36,9 +36,9 @@ def ask(model, params):
         f"{BASE}/v1beta/models/{model}:generateContent", json.dumps(body).encode(),
         {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
     began = time.time()
-    for wait in (15, 60, 120, 0):
+    for wait in (60, 300, 600, 0):  # a refused call may count towards the daily limit, so do not hurry
         try:
-            with urllib.request.urlopen(request, timeout=400) as reply:
+            with urllib.request.urlopen(request, timeout=900) as reply:
                 answer = json.load(reply)
             break
         except urllib.error.HTTPError as error:
@@ -81,6 +81,12 @@ def ask_any(models, params, deadline):
     return None, total_in, total_out
 
 
+def largest(params):
+    """The largest amount in rupees among the records of one request."""
+    records = json.loads(params["messages"][0]["content"][1]["text"].split("\n\n", 1)[1])
+    return max((r.get("amount_rupees") or 0 for r in records), default=0)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--models", default="gemini-4-hydrogen,gemini-3.8-flash", help="in order of preference")
@@ -101,7 +107,8 @@ def main():
                 verify_test.score(m, trial, [a.result()[0] for a in answers[m]])
     if args.limit < 0:
         return
-    work = verify.plan(folder=CROSSCHECKED)
+    # the free plan needs weeks for everything, so the requests with the largest amounts go first
+    work = sorted(verify.plan(folder=CROSSCHECKED), key=lambda w: -largest(w[4]))
     work = work[:: max(1, len(work) // args.limit)][:args.limit] if args.limit else work
     total_in = total_out = failed = items = 0
     with ThreadPoolExecutor(args.workers) as pool:

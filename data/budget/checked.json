@@ -1,0 +1,1034 @@
+{
+ "fixes": {
+  "155.1": {
+   "problem": "The ward column of this row prints 22, but the website shows ward 19, which it took from the ward number mentioned in the work's description.",
+   "en": "Concrete the road from Juna Motor Stand Chowk to Alankar Medical in Ward 19, and do related works",
+   "ward": "22"
+  },
+  "393.11": {
+   "problem": "The row prints ward 15 in the ward column, but the website shows no ward.",
+   "en": "Repair lights and do other electrical works in Keshavnagar, Anandnagar, Gurukrupa Society and the surrounding area",
+   "ward": "15"
+  },
+  "393.12": {
+   "problem": "The row prints ward 15 in the ward column, but the website shows no ward.",
+   "en": "Carry out electrical and other related works in the Manjari Budruk, Keshavnagar and Sadesatara Nali area",
+   "ward": "15"
+  },
+  "393.19": {
+   "problem": "The row prints ward 16 in the ward column, but the website shows no ward.",
+   "en": "Lay drainage lines in the Sasanenagar, Kalepadal, Kale Boratenagar and Tukai Darshan area",
+   "ward": "16"
+  },
+  "393.21": {
+   "problem": "The row prints ward 16 in the ward column, but the website shows no ward.",
+   "en": "Carry out drainage line and concrete works in the Hadapsar Gaothan, Alhat Vasti area",
+   "ward": "16"
+  },
+  "393.22": {
+   "problem": "The row prints ward 16 in the ward column, but the website shows no ward.",
+   "en": "Do asphalt and concrete works in the Sasanenagar, Kalepadal, Kale Boratenagar and Tukai Darshan area",
+   "ward": "16"
+  },
+  "393.23": {
+   "problem": "The row prints ward 16 in the ward column, but the website shows no ward.",
+   "en": "Carry out electrical maintenance and repairs in municipal buildings under the Hadapsar-Mundhwa Ward Office",
+   "ward": "16"
+  },
+  "393.24": {
+   "problem": "The row prints ward 16 in the ward column, but the website shows no ward.",
+   "en": "Carry out the remaining electrical works in the ward committee hall of the Hadapsar-Mundhwa Ward Office building",
+   "ward": "16"
+  },
+  "393.26": {
+   "problem": "\"गवनि\" is the short form for slum clearance (गलिच्छ वस्ती निर्मूलन), with the money in the slum column, so \"gavani area\" wrongly reads as a place name instead of slum areas.",
+   "en": "Carry out maintenance and repairs as needed in slum areas in Ward 16",
+   "ward": "16"
+  },
+  "394.2": {
+   "problem": "The row prints ward 17 in the ward column, but the website shows no ward.",
+   "en": "Put up chain-link fencing along the canal from Bhagirathinagar to Anand Park",
+   "ward": "17"
+  },
+  "425.5": {
+   "problem": "The ward is missing; the row prints ward 5.",
+   "en": "Remove silt from chambers in Vadgaonsheri and carry out incidental works",
+   "ward": "5"
+  },
+  "425.6": {
+   "problem": "The ward is missing; the row prints ward 5.",
+   "en": "Lay drainage lines at various places in Vadgaonsheri",
+   "ward": "5"
+  },
+  "425.7": {
+   "problem": "The ward is missing; the row prints ward 5.",
+   "en": "Repair sunken chambers in Vadgaonsheri and Kalyaninagar",
+   "ward": "5"
+  },
+  "425.9": {
+   "problem": "The ward is missing; the row prints ward 5.",
+   "en": "Provide lighting on the road leading to the ghat in Vadgaonsheri",
+   "ward": "5"
+  },
+  "425.24": {
+   "problem": "The ward is missing; the row prints ward 29.",
+   "en": "Carry out electrical works in the Arogyavardhini (health and wellness) centre in Warje-Karvenagar",
+   "ward": "29"
+  },
+  "365.3": {
+   "problem": "The ward is missing; the row prints ward 34.",
+   "en": "Provide lighting at Bank of Maharashtra, Gokul Nagar and Shiv Parvati Mangal Karyalay main road",
+   "ward": "34"
+  },
+  "365.8": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Lay drainage lines in the Ektanagari area",
+   "ward": "35"
+  },
+  "365.9": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Lay drainage lines in the Manik Baug area",
+   "ward": "35"
+  },
+  "365.10": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Lay drainage lines in the Hingane and Anandnagar area",
+   "ward": "35"
+  },
+  "365.11": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Lay drainage lines in the Vadgaon Budruk Pathar area",
+   "ward": "35"
+  },
+  "365.12": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Lay drainage lines in Khorad Vasti, Anand Vihar and other areas",
+   "ward": "35"
+  },
+  "365.13": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Lay drainage lines in Tukainagar, Jadhavnagar and other areas",
+   "ward": "35"
+  },
+  "365.15": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Lay and repair drainage lines in Sun City and various other areas",
+   "ward": "35"
+  },
+  "365.21": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Lay paving blocks and repair roads in Vadgaon Budruk Pathar, Jadhavnagar and other areas",
+   "ward": "35"
+  },
+  "365.22": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Develop roads in Khorad Vasti, Vadgaon and other areas",
+   "ward": "35"
+  },
+  "365.25": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Carry out Swachh Survekshan (cleanliness survey) works in public toilets in Manik Baug, Hingane, Sun City and various other areas",
+   "ward": "35"
+  },
+  "365.26": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Do painting and other related works under Swachh Survekshan (cleanliness survey) in Manik Baug, Hingane, Sun City and various other areas",
+   "ward": "35"
+  },
+  "365.28": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Install netting and railings along the canal and at other places in Manik Baug, Hingane, Sun City and various other areas",
+   "ward": "35"
+  },
+  "365.29": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Carry out building works at municipal properties in Manik Baug, Hingane, Sun City and various other areas",
+   "ward": "35"
+  },
+  "365.30": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Carry out building works at municipal properties (schools, cremation grounds and anganwadis) in Manik Baug, Hingane, Sun City and various other areas",
+   "ward": "35"
+  },
+  "365.31": {
+   "problem": "The ward is missing; the row prints ward 35.",
+   "en": "Carry out Ganpati immersion works in Manik Baug, Hingane, Sun City and various other areas",
+   "ward": "35"
+  },
+  "344.23": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Repair the footpath from Garpir Vasti to outside the National Institute of Virology",
+   "ward": "13"
+  },
+  "344.24": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Repair the footpath outside the New Administrative Building",
+   "ward": "13"
+  },
+  "344.25": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Repair chambers on Tadiwala Road and bring them level with the road",
+   "ward": "13"
+  },
+  "344.26": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Repair chambers on Tadiwala Road and Private Road and bring them level with the road",
+   "ward": "13"
+  },
+  "344.27": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Lay concrete and carry out other repairs in Jay Jawan Nagar",
+   "ward": "13"
+  },
+  "344.28": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Mill and asphalt Ladkatwadi Road",
+   "ward": "13"
+  },
+  "344.29": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Repair footpaths in the area from Rajguru Chowk to Jagtap Chawl, Tadiwala Road",
+   "ward": "13"
+  },
+  "344.30": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Carry out electrical repairs in Jay Jawan Nagar, Ramnagar Yerawada and the Pune Station area",
+   "ward": "13"
+  },
+  "344.31": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Carry out repair works in the Pune Station area and in the ward",
+   "ward": "13"
+  },
+  "344.32": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Carry out electrical repairs in the Tadiwala Road area",
+   "ward": "13"
+  },
+  "344.33": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Carry out electrical works at Dr. Babasaheb Ambedkar Udyan (garden), Pune Station",
+   "ward": "13"
+  },
+  "344.34": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Carry out electrical repairs in Jay Jawan Nagar",
+   "ward": "13"
+  },
+  "344.35": {
+   "problem": "The ward is missing; the row prints ward 13.",
+   "en": "Install electric motors and carry out other repairs in toilets in the Tadiwala Road area",
+   "ward": "13"
+  },
+  "199.2": {
+   "problem": "The row prints ward 42 in the ward column, but the website shows no ward.",
+   "en": "Repair and improve schools in the newly included villages",
+   "ward": "42"
+  },
+  "371.10": {
+   "problem": "The row prints ward 15, but the website shows no ward.",
+   "en": "Do electrical maintenance and repairs in municipal buildings, Sulabh toilets and sports complexes in Manjari Budruk, Keshavnagar and Sadesatara Nali",
+   "ward": "15"
+  },
+  "371.11": {
+   "problem": "The row prints ward 15, but the website shows no ward.",
+   "en": "Repair lights and do other electrical works in Keshavnagar, Anandnagar, Gurukrupa Society and the surrounding area",
+   "ward": "15"
+  },
+  "371.12": {
+   "problem": "The row prints ward 15, but the website shows no ward.",
+   "en": "Do electrical works in the Sadesatara Nali area, Mahadevnagar, Gopalpatti, Bhapkar Mala and other places",
+   "ward": "15"
+  },
+  "371.27": {
+   "problem": "The row prints ward 16, but the website shows no ward.",
+   "en": "Repair lights and do other electrical works in the Hadapsar, Satavwadi, Kalepadal, Hingane Mala, Sasanenagar and Ramoshi Ali area",
+   "ward": "16"
+  },
+  "371.28": {
+   "problem": "The row prints ward 16, but the website shows no ward.",
+   "en": "Do electrical works in Hadapsar village, Sasanenagar, Dangmali Mala and the surrounding area",
+   "ward": "16"
+  },
+  "371.29": {
+   "problem": "The row prints ward 16, but the website shows no ward.",
+   "en": "Do electrical and other related works in the Hadapsar, Satavwadi, Gondhalenagar and Kalepadal area",
+   "ward": "16"
+  },
+  "371.33": {
+   "problem": "The row prints ward 17, but the website shows no ward.",
+   "en": "Do electrical works in Malwadi, Vaiduwadi, Magarpatta and the surrounding area",
+   "ward": "17"
+  },
+  "371.34": {
+   "problem": "The row prints ward 17, but the website shows no ward.",
+   "en": "Repair lights and do other electrical works in Malwadi, Vaiduwadi, Ramtekdi, Magarpatta, 15 No. and the surrounding area",
+   "ward": "17"
+  },
+  "371.35": {
+   "problem": "The row prints ward 17, but the website shows no ward.",
+   "en": "Replace damaged street light pole cables and do other related works in the Malwadi, Vaiduwadi, Ramtekdi, Magarpatta, 15 No., Akashwani and D.P. Road area",
+   "ward": "17"
+  },
+  "372.2": {
+   "problem": "The ward is missing; the row prints ward 17.",
+   "en": "Do electrical works at municipal schools, clinics, cremation grounds and community halls in Malwadi, Vaiduwadi and Ramtekdi",
+   "ward": "17"
+  },
+  "372.3": {
+   "problem": "The ward is missing; the row prints ward 17.",
+   "en": "Do electrical works at municipal buildings, Sulabh toilets and sports complexes in Malwadi, Vaiduwadi and Ramtekdi",
+   "ward": "17"
+  },
+  "372.4": {
+   "problem": "The ward is missing; the row prints ward 17.",
+   "en": "Repair LED fittings that have stopped working in the Malwadi, Vaiduwadi and Ramtekdi ward and do other related works",
+   "ward": "17"
+  },
+  "372.5": {
+   "problem": "The ward is missing; the row prints ward 17.",
+   "en": "Do electrical and other related works in the Malwadi, Vaiduwadi and Ramtekdi area",
+   "ward": "17"
+  },
+  "372.6": {
+   "problem": "The ward is missing; the row prints ward 17.",
+   "en": "Repair LED fittings under the Hadapsar-Mundhwa ward office",
+   "ward": "17"
+  },
+  "373.16": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Maintain and repair municipal buildings in Wanowrie ward",
+   "ward": "18"
+  },
+  "373.17": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Maintain and repair municipal buildings, schools, clinics and kothis (ward staff depots) in Wanowrie ward",
+   "ward": "18"
+  },
+  "373.18": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Carry out repairs at the Wanowrie gas crematorium and cremation ground",
+   "ward": "18"
+  },
+  "373.19": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Carry out repairs and related works at municipal buildings, schools, clinics and kothis (ward staff depots) in Wanowrie ward",
+   "ward": "18"
+  },
+  "373.20": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Maintain and repair municipal buildings in Wanowrie ward and do related works",
+   "ward": "18"
+  },
+  "373.21": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Carry out various civil development works at various places in Wanowrie ward",
+   "ward": "18"
+  },
+  "373.22": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Repair toilets at various places in Wanowrie Gaothan and nearby areas",
+   "ward": "18"
+  },
+  "373.23": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Repair toilets at various places in Laxminagar and nearby areas",
+   "ward": "18"
+  },
+  "373.24": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Repair toilets in Kawade Mala and nearby areas",
+   "ward": "18"
+  },
+  "373.25": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Repair toilets in Laxminagar and nearby areas",
+   "ward": "18"
+  },
+  "373.26": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Repair toilets in the Wanowrie area and at various places",
+   "ward": "18"
+  },
+  "373.27": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Repair toilets at Jambhulkar Chowk and at various places",
+   "ward": "18"
+  },
+  "373.28": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Carry out electrical and other related works in Wanowrie",
+   "ward": "18"
+  },
+  "373.29": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Carry out electrical and other related works in schools in Wanowrie",
+   "ward": "18"
+  },
+  "373.30": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Carry out electrical and other related works in Azadnagar and at various places",
+   "ward": "18"
+  },
+  "373.31": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Improve lighting in Hadapsar Industrial Area and at various places, and do other related works",
+   "ward": "18"
+  },
+  "373.32": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Carry out electrical and other related works at the community hall and school in Salunke Vihar, Wanowrie",
+   "ward": "18"
+  },
+  "373.33": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Carry out electrical and other related works in the toilets in Salunke Vihar, Wanowrie",
+   "ward": "18"
+  },
+  "373.34": {
+   "problem": "The ward is missing; the row prints ward 18.",
+   "en": "Carry out electrical and other related works at the cremation ground and clinic in Salunke Vihar, Wanowrie",
+   "ward": "18"
+  },
+  "340.31": {
+   "problem": "The ward is missing; the row prints ward 1.",
+   "en": "Carry out electrical works at Saraswati English Medium municipal school, Munjaba Vasti",
+   "ward": "1"
+  },
+  "341.25": {
+   "problem": "The ward is missing; the row prints ward 2.",
+   "en": "Replace old, corroded poles with new shockproof FRP poles in Adarsh Indiranagar, Phulenagar, Katarwadi, Bharat Nagar and Shantinagar",
+   "ward": "2"
+  },
+  "300.56": {
+   "problem": "The row names Gavliwadi (गवळीवाडी), not Gavliwada.",
+   "en": "Repair and replace drainage lines in the Janatanagar and Gavliwadi area",
+   "ward": "6B"
+  },
+  "374.35": {
+   "problem": "The website shows no ward, but the row prints ward 19.",
+   "en": "Carry out electrical works in Kondhwa Khurd and at various places",
+   "ward": "19"
+  },
+  "374.36": {
+   "problem": "The website shows no ward, but the row prints ward 19.",
+   "en": "Carry out electrical works in Kausar Baug and at various places",
+   "ward": "19"
+  },
+  "398.4": {
+   "problem": "The row prints ward 1, but the website shows no ward.",
+   "en": "Lay concrete at Mhaske Vasti and Khalse Vasti, Kalas",
+   "ward": "1"
+  },
+  "398.5": {
+   "problem": "The row prints ward 1, but the website shows no ward.",
+   "en": "Build a footpath at Laxmi Township Phase 2, Kalas",
+   "ward": "1"
+  },
+  "398.6": {
+   "problem": "The row prints ward 1, but the website shows no ward.",
+   "en": "Lay concrete at Ganesh Nagar, Road Nos. 9 to 18",
+   "ward": "1"
+  },
+  "398.7": {
+   "problem": "The row prints ward 1, but the website shows no ward.",
+   "en": "Develop a playground for children at the late Vasantrao Anandrao Tingre Vidyalaya",
+   "ward": "1"
+  },
+  "398.8": {
+   "problem": "The row prints ward 1, but the website shows no ward.",
+   "en": "Lay asphalt in the late Surendra Anand Garden area",
+   "ward": "1"
+  },
+  "398.9": {
+   "problem": "The row prints ward 1, but the website shows no ward.",
+   "en": "Lay a drainage line at Gokulmagar, Survey No. 55/67",
+   "ward": "1"
+  },
+  "398.10": {
+   "problem": "The row prints ward 1, but the website shows no ward.",
+   "en": "Lay asphalt on the Kamal Park Lane No. 11 road",
+   "ward": "1"
+  },
+  "398.18": {
+   "problem": "The row prints ward 1, but the website shows no ward.",
+   "en": "Improve the lighting at the Dhanori Gaothan cremation ground",
+   "ward": "1"
+  },
+  "398.19": {
+   "problem": "The row prints ward 1, but the website shows no ward.",
+   "en": "Build a toilet in the Pathan Shah Dargah area, Alandi Road",
+   "ward": "1"
+  },
+  "398.22": {
+   "problem": "The row prints ward 1, but the website shows no ward.",
+   "en": "Lay a new drainage line at Kalas Gaothan",
+   "ward": "1"
+  },
+  "398.27": {
+   "problem": "The row prints ward 2, but the website shows no ward.",
+   "en": "Improve the lighting in the Bharatnagar-Katarwadi area",
+   "ward": "2"
+  },
+  "398.28": {
+   "problem": "The row prints ward 2, but the website shows no ward.",
+   "en": "Repair drainage lines in Swatantrya Sainik Nagar and other areas",
+   "ward": "2"
+  },
+  "398.29": {
+   "problem": "The row prints ward 2, but the website shows no ward.",
+   "en": "Lay a drainage line at Indiranagar, near the Congress office",
+   "ward": "2"
+  },
+  "398.30": {
+   "problem": "The row prints ward 2, but the website shows no ward.",
+   "en": "Lay a drainage line and concrete behind the mosque, near a private house",
+   "ward": "2"
+  },
+  "398.31": {
+   "problem": "The row prints ward 2, but the website shows no ward.",
+   "en": "Lay a drainage line and concrete near a private house",
+   "ward": "2"
+  },
+  "398.32": {
+   "problem": "The row prints ward 2, but the website shows no ward.",
+   "en": "Install CCTV in Vidyanagar Lane No. 7",
+   "ward": "2"
+  },
+  "398.34": {
+   "problem": "\"Co. office\" misreads the abbreviation कॉ. कचेरी, which is the Congress office at Indiranagar named in full in another row on the page.",
+   "en": "Repair toilets at various places near the Adarsh Indiranagar Buddha Vihar and the Congress office, Survey No. 90, Ward 2",
+   "ward": "2"
+  },
+  "398.35": {
+   "problem": "The row prints ward 2, but the website shows no ward.",
+   "en": "Carry out various repairs at the late V. D. Ghate School",
+   "ward": "2"
+  },
+  "398.36": {
+   "problem": "The row prints ward 2, but the website shows no ward.",
+   "en": "Replace the drainage line behind a private house near Takshashila Buddha Vihar, Nagpur Chawl",
+   "ward": "2"
+  },
+  "150.8": {
+   "problem": "The ward column of the row prints 36, not 35; the 35 comes only from the prabhag number inside the work's description.",
+   "en": "Develop the road from Teen Hatti Chowk to Panchavati to Chavan Nagar, Ward 35, with asphalt, concrete, footpaths and a stormwater drain",
+   "ward": "36"
+  },
+  "377.2": {
+   "problem": "The row prints ward 21, but the website shows no ward.",
+   "en": "Carry out various development works for Ganeshotsav in Gultekdi Vasahat, Mukund Nagar, Maharshi Nagar, the Market Yard area and various other places",
+   "ward": "21"
+  },
+  "377.3": {
+   "problem": "The row prints ward 21, but the website shows no ward.",
+   "en": "Carry out drainage line works and repairs in the Mukund Nagar area and other places",
+   "ward": "21"
+  },
+  "377.4": {
+   "problem": "The row prints ward 21, but the website shows no ward.",
+   "en": "Repair and clean drains in Audyogik Vasahat (industrial estate)",
+   "ward": "21"
+  },
+  "377.5": {
+   "problem": "The row prints ward 21, but the website shows no ward.",
+   "en": "Repair and clean drains in the Dias Plot canal slum area",
+   "ward": "21"
+  },
+  "377.6": {
+   "problem": "The row prints ward 21, but the website shows no ward.",
+   "en": "Repair and clean drainage lines at various places in Mukund Nagar, Maharshi Nagar, Dias Plot and other slum areas",
+   "ward": "21"
+  },
+  "377.7": {
+   "problem": "The row prints ward 21, but the website shows no ward.",
+   "en": "Repair and clean drainage lines around Bohra Masjid, Hyde Park Society, Market Yard and other places",
+   "ward": "21"
+  },
+  "377.8": {
+   "problem": "The row prints ward 21, but the website shows no ward.",
+   "en": "Lay drainage lines and concrete in the Swami Samarth Mandir area",
+   "ward": "21"
+  },
+  "377.9": {
+   "problem": "The row prints ward 21, but the website shows no ward.",
+   "en": "Clean drainage lines with a jetting machine at various places in the Salisbury Park, Maharshi Nagar ward, and do related works",
+   "ward": "21"
+  },
+  "424.4": {
+   "problem": "The ward is missing; the row prints ward 3.",
+   "en": "Develop roads at Pawar Vasti, Shivraj Chowk, Pawar Colony",
+   "ward": "3"
+  },
+  "424.5": {
+   "problem": "The ward is missing; the row prints ward 3.",
+   "en": "Develop roads at Dattanagar on Lohegaon-Wagholi Road",
+   "ward": "3"
+  },
+  "424.8": {
+   "problem": "The ward is missing; the row prints ward 3.",
+   "en": "Carry out drainage repair works in the Lohegaon area",
+   "ward": "3"
+  },
+  "424.9": {
+   "problem": "The ward is missing; the row prints ward 3.",
+   "en": "Carry out drainage repair works at More Vasti, Wagholi (near a private house)",
+   "ward": "3"
+  },
+  "424.23": {
+   "problem": "The ward is missing; the row prints ward 4.",
+   "en": "Carry out drainage works at Patil Buva Nagar",
+   "ward": "4"
+  },
+  "424.24": {
+   "problem": "The ward is missing; the row prints ward 4.",
+   "en": "Carry out drainage works at various places in the Chandannagar area",
+   "ward": "4"
+  },
+  "424.25": {
+   "problem": "The ward is missing; the row prints ward 4.",
+   "en": "Carry out road works at Suryaprakashnagar, Juna Jakat Naka (old octroi post)",
+   "ward": "4"
+  },
+  "424.26": {
+   "problem": "The ward is missing; the row prints ward 4.",
+   "en": "Carry out road works at Yashwant Nagar",
+   "ward": "4"
+  },
+  "424.27": {
+   "problem": "The ward is missing; the row prints ward 4.",
+   "en": "Carry out drainage works at Survey No. 54, Tuljabhavaninagar",
+   "ward": "4"
+  },
+  "424.28": {
+   "problem": "The ward is missing; the row prints ward 4.",
+   "en": "Lay a new drainage line at Lane No. 1, Samarth Colony, Yashwant Nagar",
+   "ward": "4"
+  },
+  "424.29": {
+   "problem": "The ward is missing; the row prints ward 4.",
+   "en": "Carry out drainage works in the Bhandalkar Ali area of Wagholi",
+   "ward": "4"
+  },
+  "424.30": {
+   "problem": "The ward is missing; the row prints ward 4.",
+   "en": "Carry out drainage works at various places in the Chandannagar area",
+   "ward": "4"
+  },
+  "424.31": {
+   "problem": "The ward is missing; the row prints ward 4.",
+   "en": "Carry out drainage works at Kalbhairav Colony, Kharadi",
+   "ward": "4"
+  },
+  "424.32": {
+   "problem": "The ward is missing; the row prints ward 4.",
+   "en": "Carry out drainage works in the area around Nuri Jama Masjid",
+   "ward": "4"
+  },
+  "362.31": {
+   "problem": "'Gavani' is not a kind of work: the row's गवनि is the abbreviation ग.व.नि. (slum clearance/improvement), and the amount is in the slum column, so the English hides that these are slum improvement works.",
+   "en": "Carry out slum improvement works at various places in Dandekar Pul, Panmala and Rajiv Gandhi Nagar",
+   "ward": "28"
+  },
+  "316.50": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay drainage lines in slum areas",
+   "ward": "27A"
+  },
+  "316.51": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay drainage lines, paving and concrete in slum areas",
+   "ward": "27B"
+  },
+  "384.6": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Repair drainage lines in the slum parts of the Audumbar Vasahat and Bhavsar Mangal Karyalaya area in Ward 26",
+   "ward": "26"
+  },
+  "384.22": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Repair drainage lines and lay concrete in the slum areas of Dattawadi and Hanumannagar",
+   "ward": "27"
+  },
+  "384.23": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Clean drainage lines with a 'champiyan' machine and do related works in Parvati, Dattawadi, Dandekar Pul and the slum areas of the ward",
+   "ward": "27"
+  },
+  "384.24": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay concrete and repair drainage lines in the slum areas of Parvati Darshan and Rajendranagar",
+   "ward": "27"
+  },
+  "162.40": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay concrete and replace floor tiles in slum areas",
+   "ward": "27A"
+  },
+  "251.48": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out repairs and related works in the slum part of the Dhayari area",
+   "ward": "34D"
+  },
+  "370.20": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Repair toilets and do various slum improvement works in Ward 41",
+   "ward": "41"
+  },
+  "426.5": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Concrete the lanes and alleys in slum areas, Ward 32",
+   "ward": "32"
+  },
+  "426.6": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay a drainage line and carry out incidental works in slum areas, Ward 32",
+   "ward": "32"
+  },
+  "247.41": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out slum improvement works in the Janata Vasahat area",
+   "ward": "28B"
+  },
+  "247.42": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out repairs at various places under slum improvement",
+   "ward": "13A"
+  },
+  "247.43": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out slum improvement works in the Pune Lok Sabha constituency",
+   "ward": null
+  },
+  "287.24": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Lay water lines in the slum and settlement (vasti) areas",
+   "ward": "27D"
+  },
+  "285.26": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Replace bad water lines in slum areas",
+   "ward": "29B"
+  },
+  "429.33": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out slum improvement works in Rajiv Gandhi Vasahat",
+   "ward": "18"
+  },
+  "429.34": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Carry out slum improvement works in Siddharthnagar",
+   "ward": "18"
+  },
+  "359.33": {
+   "problem": "गवनि is PMC's short form for slum clearance and improvement, not a place. Set by hand.",
+   "en": "Repair concrete in slum areas in Ward 30",
+   "ward": "30"
+  }
+ },
+ "pages": [
+  154,
+  155,
+  393,
+  394,
+  425,
+  426,
+  250,
+  251,
+  164,
+  165,
+  364,
+  365,
+  301,
+  302,
+  206,
+  207,
+  160,
+  161,
+  220,
+  221,
+  113,
+  114,
+  136,
+  137,
+  222,
+  223,
+  178,
+  179,
+  277,
+  278,
+  410,
+  411,
+  406,
+  407,
+  162,
+  163,
+  325,
+  326,
+  119,
+  121,
+  327,
+  328,
+  144,
+  145,
+  344,
+  345,
+  346,
+  347,
+  204,
+  205,
+  303,
+  304,
+  305,
+  306,
+  172,
+  173,
+  329,
+  330,
+  186,
+  187,
+  238,
+  239,
+  134,
+  135,
+  366,
+  367,
+  168,
+  169,
+  309,
+  310,
+  350,
+  351,
+  252,
+  253,
+  124,
+  125,
+  224,
+  225,
+  315,
+  316,
+  384,
+  385,
+  152,
+  153,
+  198,
+  199,
+  354,
+  355,
+  429,
+  430,
+  402,
+  403,
+  378,
+  379,
+  234,
+  235,
+  228,
+  229,
+  370,
+  371,
+  174,
+  175,
+  202,
+  203,
+  360,
+  361,
+  311,
+  312,
+  158,
+  159,
+  109,
+  110,
+  431,
+  142,
+  143,
+  138,
+  139,
+  297,
+  298,
+  105,
+  106,
+  358,
+  359,
+  122,
+  123,
+  166,
+  167,
+  111,
+  112,
+  200,
+  201,
+  408,
+  409,
+  126,
+  127,
+  372,
+  373,
+  240,
+  241,
+  196,
+  197,
+  340,
+  341,
+  427,
+  428,
+  382,
+  383,
+  299,
+  300,
+  374,
+  375,
+  192,
+  193,
+  323,
+  324,
+  412,
+  413,
+  418,
+  419,
+  156,
+  157,
+  389,
+  390,
+  242,
+  243,
+  230,
+  231,
+  404,
+  405,
+  130,
+  131,
+  283,
+  284,
+  214,
+  215,
+  190,
+  191,
+  216,
+  217,
+  254,
+  255,
+  210,
+  211,
+  128,
+  129,
+  414,
+  415,
+  398,
+  399,
+  352,
+  353,
+  176,
+  177,
+  400,
+  401,
+  416,
+  417,
+  275,
+  276,
+  132,
+  133,
+  218,
+  219,
+  226,
+  227,
+  150,
+  151,
+  348,
+  349,
+  115,
+  116,
+  307,
+  308,
+  244,
+  245,
+  342,
+  343,
+  212,
+  213,
+  287,
+  288,
+  317,
+  318,
+  368,
+  369,
+  281,
+  282,
+  184,
+  185,
+  356,
+  357,
+  279,
+  280,
+  313,
+  314,
+  232,
+  233,
+  337,
+  338,
+  194,
+  195,
+  376,
+  377,
+  246,
+  247,
+  319,
+  320,
+  182,
+  183,
+  289,
+  290,
+  422,
+  424,
+  285,
+  286,
+  387,
+  388,
+  208,
+  209,
+  395,
+  396,
+  420,
+  421,
+  248,
+  249,
+  170,
+  171,
+  291,
+  292,
+  362,
+  363,
+  180,
+  181,
+  107,
+  108,
+  391,
+  392,
+  321,
+  322,
+  148,
+  149,
+  295,
+  296,
+  293,
+  294,
+  188,
+  189,
+  333,
+  334,
+  140,
+  141,
+  335,
+  336,
+  331,
+  332,
+  236,
+  237,
+  380,
+  381,
+  146,
+  147,
+  117,
+  118
+ ]
+}
