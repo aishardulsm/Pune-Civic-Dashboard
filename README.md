@@ -17,6 +17,8 @@ Shows what Pune's Standing Committee and General Body were asked to decide, from
 
 `pipeline/budget.py` reads PMC's budget book for 2026-27 once. Codes, wards and amounts come from the tables in the PDF and must add up to every total printed there. Claude writes the English and compares it with the pages in a second reading. The result is `data/budget/works.json`, which `build.py` puts on the site. Changing `data/budget_request.json` on a branch starts it. Next year's book needs new page ranges at the top of the script.
 
+`pipeline/draft.py` reads the Municipal Commissioner's draft the same way, without AI, and writes `data/budget/draft.json`. `build.py` matches the two by budget code for the page "What the Standing Committee changed". Added income and dropped works are described in `data/budget/changes.json`.
+
 ## Setting it up
 
 1. Settings > Secrets and variables > Actions > New repository secret: `CLAUDE_PMCDASHBOARD`, holding a Claude API key.

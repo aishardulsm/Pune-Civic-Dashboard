@@ -64,10 +64,10 @@ def number(cell):
     return float(cell.replace(",", "")) if re.fullmatch(r"-?[\d,]*\d(\.\d+)?", cell) else None
 
 
-def tables(pages):
+def tables(pages, pdf=PDF):
     """All table rows on some pages, as [page, cells]."""
     out = []
-    with pdfplumber.open(PDF) as book:
+    with pdfplumber.open(pdf) as book:
         for n in pages:
             page = book.pages[n - 1]
             for table in page.extract_tables():

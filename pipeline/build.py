@@ -24,7 +24,11 @@ TITLE_DATE = re.compile(r"(?<!\d)(\d{1,2})[ ./_-]+(\d{1,2})[ ./_-]+(20)?(\d\d)(?
 
 SITE = ROOT / "site"
 WORKS = DATA / "budget" / "works.json"          # written by budget.py
+DRAFT = DATA / "budget" / "draft.json"          # written by draft.py
+CHANGES = DATA / "budget" / "changes.json"
 BUDGET_PDF = "https://webadmin.pmc.gov.in/sites/default/files/2026-04/2026-27%20PMC%20Budget%20SC.pdf"
+DRAFT_PDF = "https://webadmin.pmc.gov.in/sites/default/files/2026-03/2026-27%20PMC%20Budget%20MC_0.pdf"
+TOTALS = 156690000000, 139950000000              # the whole budget, and the whole draft
 DETAIL = ("tm", "dt", "l", "f", "uq", "q")      # shown only on an item's own page
 LINKING = ("ln", "ld", "rn", "rd")   # used here, not on the page
 
@@ -307,9 +311,34 @@ def second_reading(matters, notes):
 
 
 # ---------- budget ----------
+def compare(works):
+    """What the Standing Committee changed in the Commissioner's draft: [works, rupees in the draft, rupees now]."""
+    draft, lines = load(DRAFT, {}), load(CHANGES, {})
+    if not draft:
+        return None
+    kinds = {k: [0, 0, 0] for k in ("added", "raised", "reduced", "same")}
+    added, new_topics, by15 = {}, {}, 0
+    for w in works:
+        before, now = draft.get(w["code"], [0])[0], w["rupees"]
+        kind = "added" if not before else "same" if before == now else "raised" if now > before else "reduced"
+        by15 += kind == "reduced" and abs(now - before * 0.85) <= 1
+        for i, n in enumerate((1, before, now)):
+            kinds[kind][i] += n
+        if kind == "added":
+            for group, key in ((added, w["ward"]), (new_topics, w["topic"])):
+                count, rupees = group.get(key, (0, 0))
+                group[key] = (count + 1, rupees + now)
+    dropped = [w | dict(zip(("rupees", "page"), draft[w["code"]])) for w in lines["dropped"]]
+    income = lines["income"]
+    assert sum(x["rupees"] for x in income) == TOTALS[0] - TOTALS[1], "the added income does not explain the larger budget"
+    assert sum(k[1] for k in kinds.values()) + sum(w["rupees"] for w in dropped) == sum(w[0] for w in draft.values())
+    return dict(kinds=kinds, by15=by15, wards={k: v for k, v in added.items() if k}, topics=new_topics, dropped=dropped,
+                income=income, count=len(draft), rupees=sum(w[0] for w in draft.values()), pdf=DRAFT_PDF)
+
+
 def budget(matters):
     """The budgeted works for site/budget.json, and totals for the front page. Links works and agenda items by code."""
-    works = load(WORKS, [])
+    works, draft = load(WORKS, []), load(DRAFT, {})
     by_code = {w["code"]: w for w in works}
     cited = {}
     for m in matters:
@@ -320,7 +349,8 @@ def budget(matters):
                 cited.setdefault(work["code"], []).append(f"{m['b']}-{m['n']}")
     topics = sorted({w["topic"] for w in works})
     rows = [[w["code"], w["work"], f"{w['ward'] or ''}{w['seat'] or ''}", topics.index(w["topic"]), w["rupees"], w["page"],
-             w["note"] or "", [p for p in w["places"] if p not in w["work"]], list(dict.fromkeys(cited.get(w["code"], [])))]
+             w["note"] or "", [p for p in w["places"] if p not in w["work"]], list(dict.fromkeys(cited.get(w["code"], []))),
+             *draft.get(w["code"], [])]
             for w in sorted(works, key=lambda w: (-w["rupees"], w["page"], w["code"]))]
     by_topic, by_ward = {}, {}
     for w in works:
@@ -328,7 +358,7 @@ def budget(matters):
             count, rupees = group.get(key, (0, 0))
             group[key] = (count + 1, rupees + w["rupees"])
     return rows, dict(topics=topics, by_topic=by_topic, wards={k: v for k, v in by_ward.items() if k}, count=len(works),
-                      rupees=sum(w["rupees"] for w in works), pdf=BUDGET_PDF)
+                      rupees=sum(w["rupees"] for w in works), pdf=BUDGET_PDF, draft=compare(works), totals=TOTALS)
 
 
 # ---------- page ----------
