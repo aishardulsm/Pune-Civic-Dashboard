@@ -9,6 +9,7 @@ import hashlib
 import json
 import re
 import sys
+from difflib import SequenceMatcher
 from collections import Counter
 from datetime import date
 
@@ -311,6 +312,41 @@ def second_reading(matters, notes):
     return unchecked
 
 
+def funds(matters):
+    """Budget transfers that cite a Standing Committee resolution, for the Analysis page. Each row is [item number,
+    where the money stays, {ward: rupees gained or lost}]. "in": every ward named ends with what it had. "across":
+    money goes from one ward to another. "": the agenda does not make it clear, because a line names no ward or an
+    old number, or because the same work is printed under another ward. A transfer that a later resolution cancels, or
+    that is on the agenda twice, is counted once."""
+    passed = [m for m in matters if m["b"] == "GB" and m["k"] == "transfer" and m.get("sc") and m["m"]]
+    cancelled = {int(n) for m in passed for n in re.findall(r"resolution (?:no\. )?(\d+) is being cancelled|no\. (\d+) is being cancelled",
+                                                           m["dt"]) for n in n if n}
+    alike = lambda a, b: SequenceMatcher(None, a["w"].lower(), b["w"].lower()).ratio() > 0.7
+
+    def repeats(a, b):
+        same = lambda x, y: (x["x"], x["d"][:2], x["a"], x["c"]) == (y["x"], y["d"][:2], y["a"], y["c"]) and alike(x, y)
+        return set(a["m"]) & set(b["m"]) and len(a["l"]) == len(b["l"]) and all(map(same, a["l"], b["l"]))
+
+    rows, left, twice, kept = [], [], [], []
+    for m in sorted(passed, key=lambda m: m["n"]):
+        if m["rn"] in cancelled or any(repeats(m, k) for k in kept):
+            twice.append(m["n"])
+            continue
+        kept.append(m)
+        sums = {x: sum(l["a"] or 0 for l in m["l"] if l["x"] == x) for x in ("from", "to")}
+        if not m["a"] or any(abs(total - m["a"]) > m["a"] / 100 for total in sums.values()):
+            left.append(m["n"])   # the agenda's own lines are more than 1% away from its total
+            continue
+        net = Counter()
+        for line in m["l"]:
+            net[re.sub(r"\D", "", line["d"])] += (line["a"] or 0) * (1 if line["x"] == "to" else -1)
+        moved = {w: round(a) for w, a in net.items() if abs(a) > 1}
+        renumbered = len(m["l"]) == 2 and alike(*m["l"])
+        kind = "" if "" in net or m.get("wn") or moved and renumbered else "across" if moved else "in"
+        rows.append([m["n"], kind, moved if kind == "across" else {}])
+    return dict(rows=rows, left=left, twice=twice)
+
+
 # ---------- budget ----------
 def compare(works):
     """What the Standing Committee changed in the Commissioner's draft: [works, rupees in the draft, rupees now]."""
@@ -413,7 +449,7 @@ def main():
     for name, items in sorted(files.items()):
         (SITE / f"{name}.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")), "utf-8")
     stamp = hashlib.sha256(json.dumps(files, sort_keys=True).encode()).hexdigest()[:8]
-    data = dict(matters=light, wards=[[k, v, wards.get(k, []), *facts[k]] for k, v in names.items()], ward_order=WARD_ORDER, people=people, urls=urls, budget=budget_totals,
+    data = dict(matters=light, wards=[[k, v, wards.get(k, []), *facts[k]] for k, v in names.items()], ward_order=WARD_ORDER, people=people, urls=urls, budget=budget_totals, funds=funds(matters),
                 unverified=unchecked, checked=f"{today.day} {today:%B %Y}", stamp=stamp,
                 unread=sum(s["status"] == "new" for s in load(SOURCES, [])))
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
