@@ -392,7 +392,7 @@ const pages={
         $('an').innerHTML=top?`The highest is ${f(top)}${unit}, the lowest ${low?f(low)+unit:'nothing'}.${m==='total'?'':` For the whole city it is ${f(of(DATA.wards))}.`}${lv==='office'?' Tap a ward office to see its wards.':''}`:'No work on this subject names a ward here.';
         $('ab').innerHTML=top?bars(rows.map(([h,l,v])=>[h,l,v,f(v)||'₹0']),top):'';
         const w=DATA.wards.find(w=>w[0]===$('aw').value),s=seats(w),z=loose[w[0]],big=Math.max(...s.map(x=>x[3]));
-        $('as').innerHTML=bars(s.map(([c,n,k,a])=>['#/budget?ward='+c,`${c}, ${n} (${plural(k,'work')})`,a,money(Math.round(a/1e5)*1e5)]),big||1)+(z?`<p class="note">Another ${money(Math.round(z[1]/1e5)*1e5)} for ${plural(z[0],'work')} names ward ${w[0]} but no seat.</p>`:'');
+        $('as').innerHTML=bars(s.map(([c,n,k,a])=>['#/budget?ward='+c,`${c}, ${n} (${plural(k,'work')})`,a,money(Math.round(a/1e5)*1e5)]),big||1)+(z?`<p class="note">Another ${money(Math.round(z[1]/1e5)*1e5)} for ${plural(z[0],'work')} names ward ${w[0]} but no seat.</p>`:'')+s.map(([c])=>{const l=W.filter(x=>x.w===c&&/special fund of the Leader of the House/i.test(x.t));return l.length?`<p class="note">Of the amount for ${c}, ${money(l.reduce((t,x)=>t+x.a,0))} for ${plural(l.length,'work')} is marked in the budget as the “special fund of the Leader of the House”: ${l.map(x=>`<a href="#/work/${enc(x.c)}">${money(x.a)}</a>`).join(', ')}.</p>`:''}).join('');
         const p=new URLSearchParams();if(lv!=='office')p.set('area',lv);if(m!=='person')p.set('show',m);if(t)p.set('topic',t);if($('aw').value!==gaps[0][0][0])p.set('ward',$('aw').value);try{history.replaceState(null,'','#/analysis'+(p.toString()?'?'+p:''))}catch(e){}
       };
       if(!q.get('ward'))$('aw').value=gaps[0][0][0];
