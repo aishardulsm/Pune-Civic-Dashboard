@@ -19,6 +19,10 @@ Shows what Pune's Standing Committee and General Body were asked to decide, from
 
 `pipeline/draft.py` reads the Municipal Commissioner's draft the same way, without AI, and writes `data/budget/draft.json`. `build.py` matches the two by budget code for the page "What the Standing Committee changed". Added income and dropped works are described in `data/budget/changes.json`.
 
+## Wards
+
+`pipeline/wards.csv` holds the ward office, population and area of the 41 wards, copied from the Municipal Commissioner's order of 6 March 2026 (`WARD_ORDER` in `build.py`). The populations add up to 34,81,359, the city's figure in the 2011 census. The Analysis page uses them for amounts per person. Letters A to E are corporators' seats, not areas.
+
 ## Setting it up
 
 1. Settings > Secrets and variables > Actions > New repository secret: `CLAUDE_PMCDASHBOARD`, holding a Claude API key.

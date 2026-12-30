@@ -248,7 +248,7 @@ def ward_of(row, printed):
     The book mixes today's wards with those from before the 2026 election. Today's are used in the ward office lists,
     in the members' lists (their names start with S) and in the ward column of the road lists. Elsewhere the places
     named often lie in another ward, so those works are not tied to one."""
-    named = re.match(r"(\d+)([A-D]?)", printed or "")
+    named = re.match(r"(\d+)([A-E]?)", printed or "")
     ward, seat = (int(named[1]), named[2]) if named else (None, "")
     column = re.match(r"\d+", row["ward"])
     column = int(column[0]) if column else None

@@ -26,6 +26,7 @@ SITE = ROOT / "site"
 WORKS = DATA / "budget" / "works.json"          # written by budget.py
 DRAFT = DATA / "budget" / "draft.json"          # written by draft.py
 CHANGES = DATA / "budget" / "changes.json"
+WARD_ORDER = "https://webadmin.pmc.gov.in/sites/default/files/circular/Ward%20distribution%20Circular%20Updated.pdf"
 BUDGET_PDF = "https://webadmin.pmc.gov.in/sites/default/files/2026-04/2026-27%20PMC%20Budget%20SC.pdf"
 DRAFT_PDF = "https://webadmin.pmc.gov.in/sites/default/files/2026-03/2026-27%20PMC%20Budget%20MC_0.pdf"
 TOTALS = 156690000000, 139950000000              # the whole budget, and the whole draft
@@ -391,6 +392,9 @@ def main():
     listed = {p[0] for p in people}
     people += [[name, "", "", "", "", ""] for name in sorted({n for m in matters for n in m["m"]} - listed)]
     names = load(ROOT / "pipeline" / "ward_names.json", {})
+    # ward office, population and area, from the Municipal Commissioner's order of 6 March 2026 (WARD_ORDER)
+    facts = {r["ward"]: [r["office"], int(r["population"]), float(r["area_sqkm"])]
+             for r in csv.DictReader(open(ROOT / "pipeline" / "wards.csv", encoding="utf-8"))}
     today = date.today()
     works, budget_totals = budget(matters)
     urls = list(dict.fromkeys(h["u"] for m in matters for h in m["h"] if h.get("u")))
@@ -409,7 +413,7 @@ def main():
     for name, items in sorted(files.items()):
         (SITE / f"{name}.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")), "utf-8")
     stamp = hashlib.sha256(json.dumps(files, sort_keys=True).encode()).hexdigest()[:8]
-    data = dict(matters=light, wards=[[k, v, wards.get(k, [])] for k, v in names.items()], people=people, urls=urls, budget=budget_totals,
+    data = dict(matters=light, wards=[[k, v, wards.get(k, []), *facts[k]] for k, v in names.items()], ward_order=WARD_ORDER, people=people, urls=urls, budget=budget_totals,
                 unverified=unchecked, checked=f"{today.day} {today:%B %Y}", stamp=stamp,
                 unread=sum(s["status"] == "new" for s in load(SOURCES, [])))
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
