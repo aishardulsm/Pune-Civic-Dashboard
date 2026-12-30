@@ -104,10 +104,12 @@ h1.page{font-size:clamp(26px,4vw,36px);max-width:24em;outline:none}
 .side dl{margin:0}.side dt{font-size:14px;color:var(--grey);margin-top:12px}.side dt:first-child{margin-top:0}.side dd{margin:0;overflow-wrap:anywhere}
 .side .big{font:600 26px/1.2 'Zilla Slab',Georgia,serif}
 .scroll{overflow-x:auto}
+#funds~.scroll .r{padding-left:12px}
 table{border-collapse:collapse;width:100%;font-size:15px}
 th{text-align:left;font-weight:500;color:var(--grey);font-size:14px;border-bottom:1px solid var(--ink);padding:6px 12px 6px 0}
 td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
 .r{text-align:right;padding-right:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.wide{min-width:680px}
 th.r{white-space:normal;padding-left:10px}
 .code{display:block;font-size:13px;color:var(--grey)}
 .figs{display:flex;flex-wrap:wrap;gap:14px 40px;margin:22px 0 0;padding:18px 0;border-block:1px solid var(--line)}
@@ -134,7 +136,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#/">Pune Civic Dashboard<span lang="mr">पुणे सिव्हिक डॅशबोर्ड</span></a>
-    <nav aria-label="Main"><a href="#/items">All records</a><a href="#/budget">Budget</a><a href="#/meetings">Meetings</a><a href="#/wards">Wards</a><a href="#/people">Corporators</a><a href="#/firms">Contractors</a><a href="#/about">About</a></nav>
+    <nav aria-label="Main"><a href="#/items">All records</a><a href="#/budget">Budget</a><a href="#/analysis">Analysis</a><a href="#/meetings">Meetings</a><a href="#/wards">Wards</a><a href="#/people">Corporators</a><a href="#/firms">Contractors</a><a href="#/about">About</a></nav>
   </div>
   <div class="wrap hero" id="hero">
     <h1 tabindex="-1">Find out what’s happening in your ward</h1>
@@ -267,22 +269,42 @@ const CHANGE={added:'Added by the Standing Committee',raised:'Raised',reduced:'R
 const draftPdf=(p,t)=>`<a href="${DR.pdf}#page=${p}" target="_blank" rel="noopener">${t}</a>`;
 const NOLOAD='<p class="note">The budget could not be loaded. Reload the page, or open PMC’s PDF.</p>';
 const budgetPdf=(x,t)=>`<a href="${B.pdf}#page=${x.p}" target="_blank" rel="noopener">${t}</a>`;
+const seatOf=Object.fromEntries(DATA.wards.flatMap(w=>w[2].map(s=>[s[0],s]))),ALLPOP=DATA.wards.reduce((t,w)=>t+w[4],0),rupees=a=>'₹'+Math.round(a).toLocaleString('en-IN'),orderLink=t=>`<a href="${DATA.ward_order}" target="_blank" rel="noopener">${t}</a>`;
 const crore=a=>'₹'+Math.round(a/1e7).toLocaleString('en-IN')+' crore';
 function budgetTopics(k){const l=Object.entries(B.by_topic).sort((a,b)=>b[1][1]-a[1][1]).slice(0,k);return bars(l.map(([c,[,a]])=>['#/budget?topic='+enc(c),topicName(c),a,crore(a)]),l[0][1][1])}
 function budgetWards(k){const l=Object.entries(B.wards).sort((a,b)=>b[1][1]-a[1][1]).slice(0,k);return bars(l.map(([w,[,a]])=>['#/budget?ward='+w,`Ward ${w}, ${wardName[w]}`,a,crore(a)]),l[0][1][1])}
+// Transfers the Standing Committee passed, by the corporator whose letter or motion the agenda cites
+const FUNDS=(DATA.funds?.rows||[]).map(([n,k,net])=>({m:byItem['GB-'+n],k,net}));
+const movers=(()=>{const o={};FUNDS.forEach(({m})=>m.m.forEach(p=>{const x=o[p]=o[p]||{p,n:0,own:0,shared:0};x.n++;x[m.m.length>1?'shared':'own']+=m.a}));return Object.values(o)})();
+function moved(){
+  const all=FUNDS.reduce((t,x)=>t+x.m.a,0),by=k=>FUNDS.filter(x=>x.k===k),sum=l=>l.reduce((t,x)=>t+x.m.a,0),cross=by('across').sort((a,b)=>b.m.a-a.m.a),gone=DATA.funds.left,twice=DATA.funds.twice,days=uniq(FUNDS.map(x=>x.m.sc.d)).sort();
+  const wards=(net,sign)=>Object.entries(net).filter(([,a])=>a*sign>0).map(([w,a])=>`<a href="#/ward/${w}">Ward ${w}</a><span class="code">${money(Math.abs(a))}</span>`).join('');
+  return `<h2 style="margin-top:56px" id="funds">Who moved funds</h2><p class="sub">During the year, corporators can ask to take money from one budgeted work and give it to another. These are the requests that the Standing Committee passed and sent to the General Body.</p>
+    ${figs([[FUNDS.length,'transfers passed by the Standing Committee'],[crore(all),'to move between works'],[movers.length,'corporators named']])}
+    <p class="callout"><b>Most of the money stays in the same ward.</b> In ${by('in').length} of the ${FUNDS.length} transfers (${crore(sum(by('in')))}), every ward keeps as much as it had, and only the works change. In ${cross.length} (${crore(sum(cross))}), money would go from one ward to another. In the other ${by('').length} (${crore(sum(by('')))}), the agenda does not make the wards clear.</p>
+    <h3 style="margin-top:32px">By corporator</h3><p class="sub">Transfers that name the corporator. When several ask together, the full amount is shown for each of them, so the last column cannot be added up.</p>
+    <div class="filters" style="margin-top:16px"><label>Sort by<select id="fs"><option value="own">Asked for alone</option><option value="shared">Asked for with others</option><option value="n">Number of transfers</option></select></label></div>
+    <div class="scroll"><table><thead><tr><th scope="col">Corporator</th><th scope="col" class="r">Transfers</th><th scope="col" class="r">Alone</th><th scope="col" class="r">With others</th></tr></thead><tbody id="fb"></tbody></table></div><button class="more" id="fm" type="button">Show all ${movers.length}</button>
+    <h3 style="margin-top:36px">From one ward to another</h3><div class="scroll"><table class="wide"><thead><tr><th scope="col">Transfer</th><th scope="col">Asked for by</th><th scope="col">Would lose</th><th scope="col">Would gain</th></tr></thead><tbody>${cross.map(({m,net})=>`<tr><td><a href="#/item/${m.id}">${esc(m.t||m.s)}</a><span class="code">${pdf(m.last,'PMC’s PDF, page '+m.last.p)}</span></td><td>${m.m.map(personLink).join(', ')}</td><td>${wards(net,-1)}</td><td>${wards(net,1)}</td></tr>`).join('')}</tbody></table></div>${cross.some(x=>Object.values(x.net).reduce((t,a)=>t+a,0))?'<p class="note">Where the two amounts differ, the agenda itself prints them that way.</p>':''}
+    <p class="note" style="margin-top:18px">The General Body’s agendas cite these resolutions, dated ${day(days[0])} to ${day(days[days.length-1])}. PMC has not published minutes of its 2026 meetings, so this does not show whether the General Body approved a transfer or whether the money was spent. Transfers that cite no resolution are not counted, and some agendas are missing, so a corporator’s real total can be higher.${gone.length?` Left out because the agenda’s own lines do not come within 1% of its total: ${gone.map(n=>itemLink('GB',n,'item '+n)).join(', ')}.`:''}${twice.length?` Not counted because a later resolution cancels them or the same transfer is listed twice: ${twice.map(n=>itemLink('GB',n,'item '+n)).join(', ')}.`:''} Asking for a transfer is a normal part of a corporator’s work, and an amount here is not money given to the corporator.</p>`;
+}
+function movedList(){
+  let open=false;const draw=()=>{const k=$('fs').value,l=[...movers].sort((a,b)=>b[k]-a[k]||b.own+b.shared-a.own-a.shared||a.p.localeCompare(b.p));$('fb').innerHTML=l.slice(0,open?undefined:10).map(x=>`<tr><td>${personLink(x.p)}<span class="code">${people[x.p]?.[1]?'Seat '+esc(people[x.p][1]):'Nominated member'}</span></td><td class="r">${x.n}</td><td class="r">${x.own?money(x.own):'–'}</td><td class="r">${x.shared?money(x.shared):'–'}</td></tr>`).join('');$('fm').hidden=open||l.length<=10};
+  $('fs').onchange=draw;$('fm').onclick=()=>{open=true;draw();$('fb').children[10]?.querySelector('a')?.focus({preventScroll:true})};draw();
+}
 let worksFile;
 const works=()=>worksFile=worksFile||fetch(`site/budget.json?${DATA.stamp}`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(l=>l.map(([c,t,w,s,a,p,o,pl,i,f,fp])=>({c,t,w,n:num(w),s:B.topics[s],a,p,o,i,f,fp,g:!f?'added':f===a?'same':a>f?'raised':'reduced',text:[t,c,...pl,w?`ward ${w} ${wardName[num(w)]}`:''].join(' ').toLowerCase()}))).catch(e=>{worksFile=null;throw e});
 function workList(el,W,q0){
   const opt=(v,t,on)=>`<option value="${esc(v)}"${on===v?' selected':''}>${esc(t)}</option>`;
   el.innerHTML=`<label class="find">Search<input type="search" id="bq" value="${esc(q0.get('q')||'')}" placeholder="Area, road, school or budget code" autocomplete="off"></label>
-    <div class="filters"><label>Ward<select id="bw"><option value="">All wards</option>${opt('none','City-wide, or no ward given',q0.get('ward'))}${DATA.wards.map(([n,t])=>opt(n,n+' '+t,q0.get('ward'))).join('')}</select></label>
+    <div class="filters"><label>Ward<select id="bw"><option value="">All wards</option>${opt('none','City-wide, or no ward given',q0.get('ward'))}${DATA.wards.map(([n,t])=>opt(n,n+' '+t,q0.get('ward'))).join('')}${seatOf[q0.get('ward')]?opt(q0.get('ward'),`Seat ${q0.get('ward')} only`,q0.get('ward')):''}</select></label>
     <label>Subject<select id="bt"><option value="">All subjects</option>${B.topics.map(c=>opt(c,topicName(c),q0.get('topic'))).join('')}</select></label>${DR?`
     <label>Compared with the draft<select id="bd"><option value="">All works</option>${Object.entries(CHANGE).map(([k,t])=>opt(k,t,q0.get('change'))).join('')}</select></label>`:''}</div>
     <div class="bar"><p id="bn" role="status"></p><button class="link" id="bc" type="button" hidden>Clear search and filters</button></div><ul class="items" id="bl"></ul><button class="more" id="bm" type="button" hidden>Show more</button>`;
   let shown=20;
   function draw(){
     const q=$('bq').value.trim(),w=$('bw').value,t=$('bt').value,d=$('bd')?.value||'',words=q.toLowerCase().split(/\s+/).filter(Boolean);
-    const r=W.filter(x=>(!w||(w==='none'?!x.w:x.n===w))&&(!t||x.s===t)&&(!d||x.g===d)&&words.every(k=>x.text.includes(k)));
+    const r=W.filter(x=>(!w||(w==='none'?!x.w:/[A-E]$/.test(w)?x.w===w:x.n===w))&&(!t||x.s===t)&&(!d||x.g===d)&&words.every(k=>x.text.includes(k)));
     $('bn').textContent=r.length?`${plural(r.length,'work')}, ${money(Math.round(r.reduce((s,x)=>s+x.a,0)/1e5)*1e5)}. Largest first.`:'';
     $('bl').innerHTML=r.slice(0,shown).map(x=>`<li><div><p class="kind"><b>${esc(topicName(x.s))}</b>${x.w?' · '+wardLink(x.w):''}</p><h3><a href="#/work/${enc(x.c)}">${esc(x.t)}</a></h3></div><div class="amt"><strong>${money(x.a)}</strong><span>set aside</span>${DR&&x.g!=='same'?`<span class="was">${x.f?money(x.f)+' in the draft':'not in the draft'}</span>`:''}</div><div class="src">Budget code ${esc(x.c)} · ${budgetPdf(x,`PMC’s PDF, page ${x.p}<span class="sr">, for ${esc(x.c)}</span>`)}${x.i.length?` · ${plural(x.i.length,'agenda item')}`:''}</div></li>`).join('')||'<li class="empty"><p class="sum">No budgeted work matches. Try another spelling, or clear the filters.</p></li>';
     $('bm').hidden=r.length<=shown;$('bc').hidden=!(q||w||t||d);
@@ -344,8 +366,8 @@ const pages={
   ward([n]){
     const w=DATA.wards.find(x=>x[0]===n);if(!w)return pages.none();const l=byWard[n]||[],sc=of('SC',l),count={};l.forEach(m=>(m.pl||[]).forEach(p=>count[p]=(count[p]||0)+1));
     const pl=Object.entries(count).sort((a,b)=>b[1]-a[1]).slice(0,24);
-    main.innerHTML=crumbs([['#/wards','Wards'],['',`Ward ${n}`]])+title(`Ward ${n}, ${w[1]}`)+figs([[l.length,'matters naming this ward'],add(sc,'transfer')&&[round(add(sc,'transfer')),'in budget transfers put to the Standing Committee']])+
-    `<h2 style="margin-top:30px">Corporators</h2><ul class="people" style="margin-top:12px">${w[2].map(c=>`<li><b>${esc(c[0])}</b>${personLink(c[1])} <small>${esc(c[2])}</small></li>`).join('')}</ul>`+
+    main.innerHTML=crumbs([['#/wards','Wards'],['',`Ward ${n}`]])+title(`Ward ${n}, ${w[1]}`)+figs([[l.length,'matters naming this ward'],[w[4].toLocaleString('en-IN'),'people (2011 census)'],B.wards[n]&&[rupees(B.wards[n][1]/w[4]),'budgeted per person, 2026-27'],add(sc,'transfer')&&[round(add(sc,'transfer')),'in budget transfers put to the Standing Committee']])+
+    `<p class="note">Under the ${esc(w[3])} ward office, with ${w[5]} sq km (${orderLink('PMC’s order')}). <a href="#/analysis?area=${enc(w[3])}">Compare with the wards around it</a> or <a href="#/analysis?ward=${n}">see its seats side by side</a>.</p><h2 style="margin-top:30px">Corporators</h2><ul class="people" style="margin-top:12px">${w[2].map(c=>`<li><b>${esc(c[0])}</b>${personLink(c[1])} <small>${esc(c[2])}</small></li>`).join('')}</ul>`+
     (B.wards[n]?`<h2 style="margin-top:34px">Budgeted for this ward, 2026-27</h2><p class="sub">${money(Math.round(B.wards[n][1]/1e5)*1e5)} for ${plural(B.wards[n][0],'work')} that name this ward. City-wide works and works that name only an area are not counted. ${EDITION}</p>${DR&&DR.wards[n]?`<p class="note">Of these, <a href="#/budget?ward=${n}&amp;change=added">${plural(DR.wards[n][0],'work')}</a>, for ${money(Math.round(DR.wards[n][1]/1e5)*1e5)}, were not in the Municipal Commissioner’s draft. <a href="#/changes">What the Standing Committee changed</a></p>`:''}<div id="wb"><p class="note">Loading the largest works…</p></div>`:'')+
     `<h2 style="margin-top:34px">More about this area</h2><p class="sub">Many matters name an area but no ward number, so they are not in the list below. Search by area:</p><ul class="chips">${w[1].replace(/ \(.*?\)/g,'').split('-').map(a=>`<li><a href="#/items?q=${enc(a)}">${esc(a)}</a></li>`).join('')}</ul>`+
     (pl.length?`<h2 style="margin-top:34px">Places named in these items</h2><ul class="chips">${pl.map(([p,k])=>`<li><a href="#/items?q=${enc(p)}">${esc(p)}${k>1?` (${k})`:''}</a></li>`).join('')}</ul>`:'')+LIST;
@@ -360,6 +382,47 @@ const pages={
     <div class="two" style="margin-top:32px"><section><h2>Subjects with the most money</h2>${budgetTopics(8)}</section><section><h2>Wards with the most money</h2>${budgetWards(8)}</section></div>
     <h2 style="margin-top:48px" id="all">Find a work</h2><div id="works"><p class="note">Loading the works…</p></div>`;
     works().then(W=>{if($('works')&&location.hash.startsWith('#/budget'))workList($('works'),W,q)}).catch(()=>{if($('works'))$('works').innerHTML=NOLOAD});
+  },
+  analysis(_,q){
+    if(!B.count)return pages.none();
+    const offices={};DATA.wards.forEach(w=>(offices[w[3]]=offices[w[3]]||[]).push(w));
+    const pick=(id,label,opts,on)=>`<label>${label}<select id="${id}">${opts.map(([v,t])=>`<option value="${esc(v)}"${on===v?' selected':''}>${esc(t)}</option>`).join('')}</select></label>`;
+    main.innerHTML=title('How evenly is the budget spread?','Compare the 2026-27 budget between ward offices, wards and corporators’ seats.'+(FUNDS.length?' <button class="link" id="jf" type="button">Or see who moved funds during the year</button>':''))+
+    `<p class="callout"><b>What is counted.</b> Only budgeted works that name one of today’s wards: ${crore(Object.values(B.wards).reduce((t,w)=>t+w[1],0))} of the whole ${crore(B.totals[0])}. Salaries, city-wide works and works that name only an area are left out, so a low figure does not prove that an area is neglected. These are plans, not money spent.</p>
+    <h2 style="margin-top:44px">Between areas</h2><div class="filters">${pick('al','Compare',[['office','15 ward offices'],['ward','41 wards'],...Object.keys(offices).sort().map(o=>[o,'Wards under '+o])],q.get('area')||'office')}${pick('am','Show',[['person','Per person'],['total','Total'],['area','Per square kilometre']],q.get('show')||'person')}${pick('at','Subject',[['','All subjects'],...B.topics.map(t=>[t,topicName(t)])],q.get('topic')||'')}</div><p class="sub" id="an" role="status" style="margin-top:18px">Loading…</p><div id="ab"></div>
+    <p class="note">Ward offices, population and area are from the ${orderLink('Municipal Commissioner’s order of 6 March 2026')}. The population is from the 2011 census, so areas that have grown fast since then show more per person than residents get today.</p>
+    <h2 style="margin-top:48px">Within a ward</h2><p class="sub">Each ward elects four corporators, ward 38 five, to seats A, B, C, D (and E). The seats are not separate areas: every voter in the ward votes for all of them, so there is no population for a single seat. The budget prints a seat beside many works, and this adds them up.</p>
+    <div class="filters" style="margin-top:16px">${pick('aw','Ward',DATA.wards.map(w=>[w[0],w[0]+' '+w[1]]),q.get('ward')||'')}</div><div id="as"></div>
+    <h2 style="margin-top:48px">Widest gaps between seats</h2><p class="sub" id="gn"></p><div class="scroll"><table class="wide"><thead><tr><th scope="col">Ward</th><th scope="col">Most</th><th scope="col">Least</th><th scope="col" class="r">No seat named</th><th scope="col" class="r">Gap</th></tr></thead><tbody id="gb"></tbody></table></div>
+    <p class="note" style="margin-top:18px">A seat’s total shows which works the book marks with that seat. It does not say why amounts differ, and it is not money given to the corporator. ${EDITION}</p>${FUNDS.length?moved():''}`;
+    if(FUNDS.length){movedList();$('jf').onclick=()=>$('funds').scrollIntoView()}
+    works().then(W=>{
+      if(!$('ab')||!location.hash.startsWith('#/analysis'))return;
+      const seat={},loose={};DATA.wards.forEach(w=>w[2].forEach(s=>seat[s[0]]=[0,0]));
+      W.forEach(x=>{if(!x.n)return;const o=seat[x.w]||(loose[x.n]=loose[x.n]||[0,0]);o[0]++;o[1]+=x.a});
+      const seats=w=>w[2].map(s=>[s[0],s[1],...seat[s[0]]]);
+      const gaps=DATA.wards.map(w=>{const l=seats(w).sort((a,b)=>b[3]-a[3]);const low=l[l.length-1][3];return[w,l[0],l.filter(x=>x[3]===low),l[0][3]-low,(loose[w[0]]||[0,0])[1],low]}).sort((a,b)=>b[3]-a[3]);
+      const go=()=>{
+        const lv=$('al').value,m=$('am').value,t=$('at').value,sum={};
+        W.forEach(x=>{if(x.n&&(!t||x.s===t))sum[x.n]=(sum[x.n]||0)+x.a});
+        const of=(ws)=>{const a=ws.reduce((s,w)=>s+(sum[w[0]]||0),0),d=m==='person'?4:5;return m==='total'?a:a/ws.reduce((s,w)=>s+w[d],0)};
+        const f=m==='person'?rupees:m==='total'?a=>money(Math.round(a/1e5)*1e5):a=>money(Math.round(a/1e4)*1e4);
+        const people=ws=>(ws.reduce((s,w)=>s+w[4],0)/1e5).toFixed(2)+' lakh people';
+        const rows=(lv==='office'?Object.entries(offices).map(([o,ws])=>['#/analysis?area='+enc(o)+'&show='+m+(t?'&topic='+enc(t):''),`${o} (wards ${ws.map(w=>w[0]).join(', ')}; ${people(ws)})`,of(ws)]):(lv==='ward'?DATA.wards:offices[lv]||DATA.wards).map(w=>['#/ward/'+w[0],`Ward ${w[0]}, ${w[1]} (${people([w])})`,of([w])])).sort((a,b)=>b[2]-a[2]);
+        const top=rows[0][2],low=rows[rows.length-1][2],unit={person:' per person',total:'',area:' per square kilometre'}[m];
+        $('an').innerHTML=top?`The highest is ${f(top)}${unit}, the lowest ${low?f(low)+unit:'nothing'}.${m==='total'?'':` For the whole city it is ${f(of(DATA.wards))}.`}${lv==='office'?' Tap a ward office to see its wards.':''}`:'No work on this subject names a ward here.';
+        $('ab').innerHTML=top?bars(rows.map(([h,l,v])=>[h,l,v,f(v)||'₹0']),top):'';
+        const w=DATA.wards.find(w=>w[0]===$('aw').value),s=seats(w),z=loose[w[0]],big=Math.max(...s.map(x=>x[3]));
+        $('as').innerHTML=bars(s.map(([c,n,k,a])=>['#/budget?ward='+c,`${c}, ${n} (${plural(k,'work')})`,a,money(Math.round(a/1e5)*1e5)]),big||1)+(z?`<p class="note">Another ${money(Math.round(z[1]/1e5)*1e5)} for ${plural(z[0],'work')} names ward ${w[0]} but no seat.</p>`:'')+s.map(([c])=>{const l=W.filter(x=>x.w===c&&/special fund of the Leader of the House/i.test(x.t));return l.length?`<p class="note">Of the amount for ${c}, ${money(l.reduce((t,x)=>t+x.a,0))} for ${plural(l.length,'work')} is marked in the budget as the “special fund of the Leader of the House”: ${l.map(x=>`<a href="#/work/${enc(x.c)}">${money(x.a)}</a>`).join(', ')}.</p>`:''}).join('');
+        const p=new URLSearchParams();if(lv!=='office')p.set('area',lv);if(m!=='person')p.set('show',m);if(t)p.set('topic',t);if($('aw').value!==gaps[0][0][0])p.set('ward',$('aw').value);try{history.replaceState(null,'','#/analysis'+(p.toString()?'?'+p:''))}catch(e){}
+      };
+      if(!q.get('ward'))$('aw').value=gaps[0][0][0];
+      const cell=l=>`${l.map(x=>`<a href="#/budget?ward=${x[0]}">${x[0]}</a>`).join(', ')}${l.length===1?', '+esc(l[0][1]):''}<span class="code">${money(Math.round(l[0][3]/1e5)*1e5)}${l.length>1?' each':''}</span>`;
+      const sure=gaps.filter(g=>g[3]>g[4]);
+      $('gn').textContent=`In ${gaps.filter(g=>g[1][3]>=2*(g[5]+g[4])).length} of 41 wards, one seat has at least twice as much marked for it as another, even if every work without a seat were added to the lower one. The table shows only wards where works without a seat could not close the gap.`;
+      $('gb').innerHTML=sure.slice(0,10).map(([w,a,b,d,z])=>`<tr><td><a href="#/ward/${w[0]}">Ward ${w[0]}</a>, ${esc(w[1])}</td><td>${cell([a])}</td><td>${cell(b)}</td><td class="r">${money(Math.round(z/1e5)*1e5)}</td><td class="r">${money(Math.round(d/1e5)*1e5)}</td></tr>`).join('');
+      ['al','am','at','aw'].forEach(i=>$(i).onchange=go);go();
+    }).catch(()=>{if($('ab')){$('an').textContent='';$('ab').innerHTML=NOLOAD}});
   },
   changes(){
     if(!DR)return pages.none();const K=DR.kinds,gone=DR.dropped.reduce((t,w)=>t+w.rupees,0),less=K.reduced[1]-K.reduced[2],n=x=>x.toLocaleString('en-IN'),top=(o,k)=>Object.entries(o).sort((a,b)=>b[1][1]-a[1][1]).slice(0,k);
